@@ -1,0 +1,128 @@
+# GhostWriter – was zum Programm gehört und was dem Buch
+#
+# Ein Buch-Repository entsteht aus dem GhostWriter-Starter (Fork oder Template)
+# und bekommt Updates automatisch aus dem Hauptrepository (`upstream`), siehe
+# docs/UPDATES.md. Beim Update werden nur die Programmdateien unter `managed`
+# durch den Stand von `upstream` ersetzt. Was unter `book` steht, gehört dem
+# Buch und wird nie überschrieben. Alles andere bleibt unverändert.
+#
+# Lokale Änderungen an Programmdateien gehen beim nächsten Update verloren.
+# Buchspezifisches gehört deshalb in ghostwriter.yml oder unter chapters/.
+
+name: GhostWriter
+
+# Programmversion. Wird beim Merge eines Versionsschritts nach main erhöht.
+# Ein Buch wird nie auf eine ältere Version zurückgesetzt.
+version: 1.8.7
+
+upstream:
+  repo: ploeffler/GhostWriter
+  ref: main     # Kanal `main`; Vorgabe der Updates ist der neueste Release (GHOSTWRITER_UPDATE_CHANNEL, #604)
+
+# Programmdateien: beim Update vom Upstream übernommen (Ordner mit /)
+managed:
+  - START.md                # zentrale Quelle; Update erzeugt daraus den kurzen Instanz-Einstieg
+  - BUCHSTATUS.md             # verbindliche Orientierung zu Buch- und Arbeits-Branches
+  - README.md
+  - README.en.md
+  - CLAUDE.md                 # Einstieg für Claude (#136)
+  - AGENTS.md                 # Einstieg für andere Assistenten (#136)
+  - .claude/skills/ghostwriter/   # entfällt (#569): das Update entfernt die alte Kopie, der Ablauf steht in START.md; der Name bleibt für den Skill im Konto reserviert
+  - .claude/skills/ghostwriter-buchgedaechtnis/  # lesender Fakten-/Kontinuitätsabgleich
+  - .claude/skills/ghostwriter-lektorat/  # gezielte redaktionelle Prüfarten
+  - .claude/skills/ghostwriter-gegenlesen/  # Auschecken zum Gegenlesen, Einchecken (#572, #573)
+  - .claude/skills/ghostwriter-material/  # Material einbringen (#574)
+  - .claude/skills/ghostwriter-figurenbild/  # Figurenbild-Assistent (#540)
+  - .claude/skills/ghostwriter-kurz-und-klar/  # Antwortstil „Kurz und klar“ (#698)
+  - .claude/skills/ghostwriter-anekdoten/  # Anekdoten erfassen und einbauen (#643)
+  - ghostwriter-manifest.yml
+  - ghostwriter-skills.yml     # festgelegte Quelle und Prüfsummen allgemeiner Skills
+  - workflow.yml
+  - apps/web/update-web.js
+  - apps/web/version.json
+  - providers.yml
+  - .gitattributes
+  - .gitignore
+  - docs/
+  - schemas/
+  - scripts/
+  - integrations/             # offizielle Chat-Anbindungen; Installation im Client bleibt ausdrücklich
+  - templates/
+  - assets/
+  - .github/workflows/
+
+# Gehören dem Buch; werden beim Update nie geändert (außer durch Migrationen
+# in scripts/migrate_project.py und die Übersichtsdatei)
+book:
+  - ghostwriter.yml
+  - approvals.yml
+  - chapters/
+  - matter/                 # Vor- und Nachspann: Widmung, Prolog, Epilog, Danksagung (#57)
+  - cover/                  # Umschlag: Bilder und Rückseitentexte (#68)
+  - reference-images/       # Originale und Metadaten visueller Referenzen (#143)
+  - characters/             # Figuren (#53); Bilder je Figur unter characters/<id>/ (#540)
+  - translation/            # Begriffsliste und Stand je Abschnitt einer Sprachfassung (#75)
+  - images/                 # Bildstil des Projekts (images/stil.yml, #540)
+  - story/                  # Schauplätze und Zeitleiste (#124)
+  - costs/
+  - research/
+  - ghostwriter-index.json
+  - library.json            # Bücherregal einer Bibliothek (Standard-Branch)
+  - series/                 # Serien einer Bibliothek (Standard-Branch, #116)
+  - ghostwriter-plugins.yml # eingespielte Plugins: Quelle, Tag, Quellcommit, Prüfsummen (#811)
+  - plugins/                # Daten der Plugins (ghostwriter-plugins#2); Plugin-Programm liegt unter .ghostwriter/plugins/
+  - conversations/          # Gesprächssicherungen; nie im Manuskript oder in Auflagen
+  - analysis/               # Analysen im Hintergrund: Läufe, Vorschläge, Zwischenspeicher (#123)
+  - import/                 # Manuskript-Import: Original, Umwandlung, Vorschlag (#124)
+  - editorial/              # Prüfberichte und Prüfprotokoll checks.yml (#331)
+  - checkouts.yml           # Bereiche zum Gegenlesen: ausgecheckt und gesperrt (#572)
+  - checkouts/              # Rückgaben zu Checkouts: Originale, Seiten, Bericht (#573)
+  - quellen/                # eingebrachtes Material: Originale, Aufbereitung, Markierungen (#574)
+  - sources/                # Quellenverzeichnis und Belege des Buchs (#789); Programm und Update fassen sie nie an
+  - assistant.yml           # Assistenten-Profil (#136): Repo, Git-Benutzer, Autor, Stimme
+  # Der persönliche Skill .claude/skills/<skill>/ (aus assistant.yml) steht absichtlich nicht
+  # hier: Er gibt es nur im Buch, ein Update fasst ihn deshalb nie an; .claude/skills/ als
+  # Ganzes hier aufzunehmen würde den allgemeinen Skill bei jedem Update zurücksetzen.
+  - editions/
+  - .ghostwriter/
+  # Nur Bibliotheken haben sie (#825): Texte, Logo, Thema und Vorlagen der Bibliothek, dazu ihre eigene Lizenz.
+  # Ein Update fasst sie nie an und bringt sie nie aus dem Hauptrepository mit. site/readme.md ist die Quelle der generierten README.md.
+  - site/
+  - LICENSE
+
+# Wird nach dem Update aus eigenen Daten neu gebaut (#825), statt aus dem Hauptrepository übernommen zu werden: je Eintrag die
+# Zieldatei (path) und die Quelle im Buch (source). Gibt es die Quelle, entsteht die Datei daraus (heute eine Kopie; die
+# Website #826 hängt hier einen Generator ein); sonst gilt der Programmstand der Datei unter managed.
+generated:
+  - path: README.md
+    source: site/readme.md
+
+# Bibliothek (#36): mehrere Bücher in einem Repository, je Buch ein Branch.
+# Erkennungsregel und Namen: scripts/library.py. Im Bibliotheksmodus enthält der
+# Standard-Branch nur Programm und Starter; Bücher werden nie dorthin gemergt.
+library:
+  book_prefix: buch/          # Buch-Branch: buch/<slug aus dem Kurztitel>
+  work_prefix: ghostwriter/   # Arbeits-Branch: ghostwriter/<buch-branch>
+
+# Vorgaben für Plugins (Q30, #816): Vorschläge, nie automatisches Einschalten. `base` gilt für jedes neue Buch, `book_types` zusätzlich je
+# Buchtyp (Stichwort im Wert von project.book_type, Groß-/Kleinschreibung egal). `film` ist nie Vorgabe. „Buch anlegen“ zeigt die
+# Vorschläge vor dem Anlegen, die Einstellungen-Ansicht zeigt Wert und Herkunft; bestehende Bücher bekommen nichts nachträglich.
+plugins:
+  defaults:
+    base: [leserunde, veroeffentlichen]
+    book_types:
+      figuren: [roman, erzählung, erzaehlung, kinderbuch, novelle, krimi, fantasy]
+      erinnerung: [erfahrungsbericht, memoiren, erinnerung, biografie, biographie, autobiografie, familiengeschichte]
+      guide: [revierführer, reiseführer, wanderführer, radführer, stadtführer, revierfuehrer, reisefuehrer, wanderfuehrer]
+  # Kernfunktionen, die in Plugins umziehen (Q31, #812/#645): „uses“ = Dateien im Buch, an denen die Nutzung erkennbar ist (nie der Text).
+  # Ein Update schaltet das Plugin nur in Büchern ein, die die Funktion nutzen; die Daten bleiben an ihrem Platz.
+  migrate:
+    figuren: {plugin: figuren, uses: ['images/stil.yml', 'characters/*/bilder.yml']}
+    anekdoten: {plugin: erinnerung, uses: ['anekdoten/*.yml']}
+    material: {plugin: erinnerung, uses: ['quellen/*/material.yml']}
+    colorieren: {plugin: erinnerung, uses: ['quellen/*/coloriert.jpg']}
+
+update:
+  # Liegt ein Buch als Branch im Hauptrepository selbst (z. B. das Testbuch),
+  # werden diese Branches nie aktualisiert:
+  skip_branches: [main, 'v*', 'ghostwriter/*', 'codex/*', 'claude/*', 'dependabot/*', gh-pages]   # gh-pages: Website der Bibliothek, kein Buch (#825)

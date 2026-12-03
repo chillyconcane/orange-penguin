@@ -1,0 +1,56 @@
+# Roadmap: Wo GhostWriter steht
+
+**Veröffentlicht ist GhostWriter 1.8.0. Die Arbeit beginnt an 1.9. Dahinter steht eine Planung ohne Zusage.**
+
+Diese Seite trennt drei Dinge, die sonst leicht vermischt werden: was du heute bekommst, woran gerade gearbeitet wird und was nur geplant ist. Sie nennt keine Termine.
+
+> **So liest du die Seite:** *Veröffentlicht* heißt: Die Version steht als Release bereit und kommt über das tägliche Update in dein Buch. *In Entwicklung* heißt: Die Änderung ist im Hauptzweig, aber noch in keinem Release; sie ist **noch nicht verfügbar**. *Geplant* heißt: Vorhaben aus der Planung. Sie sind weder zugesagt noch terminiert, und Reihenfolge und Umfang können sich ändern.
+
+## Veröffentlicht
+
+Die vollständigen Hinweise je Version stehen bei den [Releases auf GitHub](https://github.com/ploeffler/GhostWriter/releases).
+
+| Version | Schwerpunkt |
+|---|---|
+| **0.7** | Figuren und Bilder: Figurenprofile, Illustrationen und Grafiken, Referenzbilder, Bildposition und Textumfluss; Bibliothek mit mehreren Büchern als Branches (0.6 hatte kein eigenes Release); Manuskriptimport mit Gliederungsvorschlag |
+| **0.8** | Figurengespräch: im Chat mit einer Figur sprechen, in ihrer Rolle; schlankere Prüfung im Pull Request |
+| **0.9** | Übersicht aller Einstellungen, Recherche mit Internet, Rundumprüfung eines Kapitels, Zeitleiste in Spalten, Fotos colorieren |
+| **1.0** | Hintergrundaufträge gehen nicht mehr verloren: eine Warteschlange je Buch für Recherche, Analyse, Colorieren und Import; Team und Rollen je Buch |
+| **1.1** | Hinweisdurchsicht in Stufen, Modelle der KI-Anbieter zentral gepflegt, Abschnitte als „veraltet“ markieren (mit 1.1.1 und 1.1.2) |
+| **1.2** | Sicherer und mehr Überblick: Bereiche zum Gegenlesen auschecken, Colorieren über das Material, Referenzbilder, Glossar-Analyse |
+| **1.4** | Hintergrund-Warteschlange und Kosten: Startbedingungen für Aufträge, Preistabelle mit Kurs des Tages, lesbare Widget-Antworten |
+| **1.5** | Figuren, Hintergrundaufträge und schnellere Ansichten: Figurenbild-Assistent, Korrektur der Hinweisdurchsicht |
+| **1.6** | Eigene Web-App (installierbar, offline schreiben), Modell im Browser als Gerüst, Medien über eine Warteschlange (mit 1.6.2 und 1.6.3) |
+| **1.7** | Plugins, Feingliederung und Karte der Schauplätze, Verbesserungen der Web-App (mit 1.7.1) |
+| **1.7.2** | Recherche ohne KI-Anbieter (Fundliste über Tavily), Web-App am Handy, Update schützt eigene Dateien der Bibliothek |
+| **1.8** | Wissen: Quellenverzeichnis, Belege, Zitate mit Fußnoten und Literaturverzeichnis, Wissensquellen mit Suchadaptern; Plugins erweitert (Prüfungen, Aufträge, Exporte, Ansichten, Vorgaben je Buchtyp, Bausteine im Text); Umzug von Figuren und Erinnerung in Plugins vorbereitet; Website der Bibliothek, Ortsverweise, Übersetzungsfassungen |
+| **1.8.1** | Zwischenrelease für die Web-App: kleine Handy-Modelle als Probemodelle (nur mit Schalter, nie vorgeschlagen), Messseite für Bedienbefehle, Werkzeugformate Hermes und Python-Stil, Fix der Speicherprüfung nach dem Download (#865) |
+| **1.8.2** | Fehlerkorrekturen: Leiste „Ungesicherte Änderungen“ im dunklen Design, Probemodelle ohne `preprocessor_config.json`, leeres Regal auf der öffentlichen Website, fal-Vorgabemodell H3 Max Turbo mit Preis je Sekunde |
+| **1.8.3** | Fehlerkorrektur für die Probemodelle in der Web-App: Chat-Vorlage im Tokenizer-Weg, volle Fehlermeldung in Messseite und Diagnose, Tab-Absturz von Ausnahme unterscheiden |
+| **1.8.4** | Bevollmächtigung in Cloud-Sitzungen prüfbar (nur REST, konkrete Sperrgründe) und auswählbare Themen für die Website der Bibliothek (`public.theme`, fünf Themen) |
+| **1.8.5** | Ansicht „Bevollmächtigungen“ in der Web-App (mehrere Bücher in einem Lauf), Freigaberecht über den Team-Eintrag mit Herkunftsprüfung des Eigentümers, Kernhinweis „Plugin aktiv“ |
+| **1.8.6** | Web-App: offene Gesprächssicherungen in der Projektübersicht und Chat-Ansicht, Serienansicht, „Neu laden“ im Bücherregal, Inventar der Web-App mit Knöpfen für Sicherung, Update und Auflage öffnen, Vorschaubilder der Website-Themen |
+| **1.8.7** | Web-App: Zeitleiste, Bilder eines Abschnitts, Vor- und Nachspann (lesend), „Buch anlegen“ und alle offenen Pakete des Buchs; Reihenkachel im Regal der Website und neue Vorschaubilder der Themen |
+
+## In Entwicklung (1.9 „Erzählen und Leser“, noch nicht veröffentlicht)
+
+Die Arbeit an 1.9 beginnt erst nach dem veröffentlichten 1.8.0. **Noch nichts davon ist in einem Release**; die Vorhaben stehen in der Tabelle unten und sind weder zugesagt noch terminiert.
+
+## Geplant (Planung, keine Zusage)
+
+| Version | Vorhaben in der Planung |
+|---|---|
+| **1.8.8 · Web-App, Projekt** | Einstellungen, Regeln, Ausgabe, KI-Offenlegung, Anbieter und Analyse (`project.*`) in der Web-App |
+| **1.8.9 · Web-App, Serie und Vor-/Nachspann** | Knöpfe `series.*` und `matter.*` (ohne KI) |
+| **1.8.10 · App-Editor** | Baustein-Block im App-Editor (#792, vorgezogen aus 2.5) |
+| **1.8.11 · Abschnittsseite** | Breite Abschnittsseite der Web-App mit drei Spalten (#756, Teil 1) |
+| **2.0 · Assistenten und Anbieter** | Grundsatz für Assistenten, Stapelbetrieb der Anbieter, Chat-Anbieter mit Konto oder Schlüssel in der App, Austausch mit KI-Wissensbasen anderer Anbieter |
+| **2.1 · Veröffentlichen** | Plugin „Guide“ (aus 1.8 verschoben), Plugin „Veröffentlichen“ mit Verlagspaket, Self-Publishing und Hörbuch; Trailer-Export im Plugin „Film“ |
+| **2.5 · Übersetzung** | Übersetzung des Buchs (#75); der Baustein-Block im App-Editor ist nach 1.8.10 vorgezogen |
+
+Welche Funktion in welcher Version erscheint, entscheidet sich bei der Umsetzung. Verbindlich ist nur, was in den Release-Hinweisen einer veröffentlichten Version steht.
+
+---
+
+
+<p align="right"><sub>Entwickelt mit Unterstützung von Claude (Anthropic) · <a href="https://claude.ai">claude.ai</a><br>Entwickelt mit Unterstützung von Codex (OpenAI)</sub>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/logo-dark.svg"><img src="../assets/logo.svg" alt="GhostWriter" height="22" align="absmiddle"></picture></p>

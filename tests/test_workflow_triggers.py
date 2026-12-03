@@ -1,0 +1,103 @@
+"""#287: Pushes auf Arbeits-Branches legen keine Workflow-Läufe an (weniger Läufe, weniger E-Mails)."""
+import fnmatch
+import pathlib
+import unittest
+
+import yaml
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+WORKFLOWS = ['validate.yml', 'index.yml', 'edition.yml', 'library.yml']
+WORK_BRANCHES = ['ghostwriter/buch/x', 'ghostwriter/chat/2026-11-13-a', 'codex/x', 'claude/x', 'feat/x', 'fix/x']
+BOOK_BRANCHES = ['main', 'buch/x']
+
+
+def push_filter(name):
+    data = yaml.safe_load((ROOT / '.github' / 'workflows' / name).read_text(encoding='utf-8'))
+    on = data.get('on', data.get(True))
+    return on['push'].get('branches-ignore', [])
+
+
+def ignored(patterns, branch):
+    # GitHub-Glob: ** passt auch über „/“ hinweg; fnmatch-* tut das ebenfalls.
+    return any(fnmatch.fnmatchcase(branch, p.replace('**', '*')) for p in patterns)
+
+
+class WorkflowTriggerTest(unittest.TestCase):
+    def test_work_branches_start_no_push_run(self):
+        for name in WORKFLOWS:
+            patterns = push_filter(name)
+            for b in WORK_BRANCHES:
+                self.assertTrue(ignored(patterns, b), f'{name}: {b} würde einen Lauf starten')
+
+    def test_book_branches_still_run(self):
+        for name in WORKFLOWS:
+            patterns = push_filter(name)
+            for b in BOOK_BRANCHES:
+                self.assertFalse(ignored(patterns, b), f'{name}: {b} wäre ausgeschlossen')
+
+
+class ValidateDoubleRunTest(unittest.TestCase):
+    """#485: kein zweiter Volllauf auf dem Standard-Branch für einen schon geprüften Baum."""
+
+    def setUp(self):
+        self.text = (ROOT / '.github' / 'workflows' / 'validate.yml').read_text(encoding='utf-8')
+        self.data = yaml.safe_load(self.text)
+
+    def steps(self):
+        return self.data['jobs']['validate']['steps']
+
+    def test_newest_push_cancels_older_run(self):
+        self.assertIs(self.data['concurrency']['cancel-in-progress'], True)
+
+    def test_full_pr_run_records_tree_as_last_step(self):
+        last = self.steps()[-1]
+        self.assertEqual(last.get('uses'), 'actions/upload-artifact@v4')
+        self.assertEqual(last['with']['name'], 'validate-full-${{ steps.scope.outputs.tree }}')
+        self.assertIn("github.event_name == 'pull_request'", last['if'])
+        self.assertIn("steps.scope.outputs.mode == 'full'", last['if'])
+
+    def test_default_branch_skips_tests_for_checked_tree(self):
+        scope = next(s for s in self.steps() if s.get('id') == 'scope')
+        self.assertIn('actions/artifacts?name=validate-full-$tree', scope['run'])
+        self.assertIn('mode=skip', scope['run'])
+        tests = next(s for s in self.steps() if s.get('name', '').startswith('Tests'))
+        self.assertIn('"$MODE" = "skip"', tests['run'])
+        self.assertEqual(self.data['permissions'].get('actions'), 'read')
+
+
+class ValidateScopeTest(unittest.TestCase):
+    """#833: Die volle Suite läuft nicht bei jedem Push; sie läuft im Release-PR und beim Handstart."""
+
+    def setUp(self):
+        self.data = yaml.safe_load((ROOT / '.github' / 'workflows' / 'validate.yml').read_text(encoding='utf-8'))
+        steps = self.data['jobs']['validate']['steps']
+        self.scope = next(s for s in steps if s.get('id') == 'scope')['run']
+
+    def test_triggers_have_manual_start_and_no_schedule(self):
+        on = self.data.get('on', self.data.get(True))
+        self.assertIn('workflow_dispatch', on)
+        self.assertNotIn('schedule', on)
+
+    def test_manual_start_and_release_pr_run_everything(self):
+        first = self.scope.index('workflow_dispatch')
+        self.assertLess(first, self.scope.index('release/*'))
+        self.assertLess(self.scope.index('release/*'), self.scope.index('select_tests.py'))   # vor jeder Auswahl
+        self.assertIn('$HEAD_REF', self.scope)
+
+    def test_default_branch_push_uses_selection_from_the_push(self):
+        self.assertIn('select_tests.py --git-diff "$BEFORE" "$GITHUB_SHA"', self.scope)
+        self.assertIn('github.event.before', yaml.safe_dump(self.data['jobs']['validate']['steps']))
+
+    def test_unknown_state_ends_in_full_run(self):
+        self.assertRegex(self.scope.rstrip(), r'else\s+full "Alle Tests"\s+fi$')
+
+    def test_scope_script_is_valid_shell(self):
+        import subprocess, tempfile
+        with tempfile.NamedTemporaryFile('w', suffix='.sh', delete=False) as fh:
+            fh.write(self.scope)
+        done = subprocess.run(['bash', '-n', fh.name], capture_output=True, text=True)
+        self.assertEqual(done.returncode, 0, done.stderr)
+
+
+if __name__ == '__main__':
+    unittest.main()
