@@ -14,6 +14,32 @@
   ],
   "books": [],
   "sessions": [],
+  "series": [
+    {
+      "id": "ser-kurze-geschichten-fuer-erwachsene",
+      "title": "Kurze Geschichten für Erwachsene",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Kurze, in einer Sitzung lesbare Erzählungen zum Lesen, Vorlesen und Zuhören für Erwachsene. Sprachliche Vereinfachung führt nicht zu einer kindlichen Ansprache. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "volumes": []
+    },
+    {
+      "id": "ser-maerchen-fuer-erwachsene",
+      "title": "Märchen für Erwachsene",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Volksmärchen und Kunstmärchen für Erwachsene. Erwachsene Themen und ein respektvoller Ton bleiben auch in sprachlich vereinfachten Fassungen erhalten. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "volumes": []
+    },
+    {
+      "id": "ser-maerchen-fuer-kinder",
+      "title": "Märchen für Kinder",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Märchen zum Lesen, Vorlesen und Zuhören für Kinder. Inhalte und Alterseignung werden je Werk geprüft; Kinderalter, Lesefertigkeit und Deutschkenntnisse werden getrennt betrachtet. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "volumes": []
+    }
+  ],
   "secrets": {
     "GHOSTWRITER_UPDATE_TOKEN": false
   }
