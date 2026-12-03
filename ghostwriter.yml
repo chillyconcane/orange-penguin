@@ -93,3 +93,4 @@ structure:
 
 public:
   site: true
+  theme: modern
