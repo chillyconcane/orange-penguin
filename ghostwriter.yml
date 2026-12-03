@@ -90,3 +90,6 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   chapters: []
+
+public:
+  site: true
