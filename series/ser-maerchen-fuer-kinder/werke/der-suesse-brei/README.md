@@ -1,5 +1,5 @@
 # Der süße Brei – Illustrationsvorbereitung
-Teil der Reihe „Märchen für Kinder“. Noch kein Buch-Branch und kein Band in `series.yml` vorhanden. Diese Ablage sichert die beauftragte Vorbereitung; sie legt kein Manuskript und keine freigegebene Buchstruktur an.
+Teil der Reihe „Märchen für Kinder“. Die ursprüngliche Illustrationsvorbereitung bleibt hier als Herkunftssicherung. Die aktuelle Buchfassung wird auf [buch/der-suesse-brei](https://github.com/chillyconcane/orange-penguin/tree/buch/der-suesse-brei) geführt. Dort liegen überarbeiteter Text, Lernmaterial und werkbezogene Illustrationsunterlagen.
 
 - [Verbindlicher Reihenstil](../../illustrationen/README.md)
 - [Figuren- und Objektreferenzen](FIGURENREFERENZEN.md)
