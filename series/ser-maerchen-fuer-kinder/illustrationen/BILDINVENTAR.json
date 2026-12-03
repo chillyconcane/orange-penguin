@@ -1,0 +1,239 @@
+{
+  "archive": "Orange-Penguin-Chat-Bilder.zip",
+  "archive_sha256": "b6d9d9f645a3ab0bd721b8321802cb1e64600a992438511e26056d85539f87fd",
+  "import_date": "2026-12-04",
+  "images": [
+    {
+      "source_filename": "a_clean_flat_vector_style_logo_icon_of_a_cute_car.png",
+      "sha256": "6447c30db47cae840a4489169d92057a90cf2b2970b63cca877b6737b226adea",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "ausgeschlossen: Pinguin-/Logo-Material, keine Märchenreferenz"
+    },
+    {
+      "source_filename": "a_clean_modern_logo_style_illustration_on_a_white.png",
+      "sha256": "5380cb2de2aa907c708313f8bed91bbdfd19df9a65acf0627f33e351b95b38ee",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "ausgeschlossen: Pinguin-/Logo-Material, keine Märchenreferenz"
+    },
+    {
+      "source_filename": "a_cozy_pixel_art_winter_night_landscape_in_the_sam.png",
+      "sha256": "ac5b79b4b976bc340c61485ebb7162ac39d249c5d2ff75945fa254ca1be4ae47",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "ausgeschlossen: Pinguin-/Logo-Material, keine Märchenreferenz"
+    },
+    {
+      "source_filename": "a_delicate_watercolor_illustration_in_the_same_sty.png",
+      "sha256": "e377cc5ed1b58337d45aee8075c3602dce192daaf738d157f2378c31df4dfbd2",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/vorlagen/mutter-maedchen-hell.png",
+      "status": "gesicherte Originalvorlage; historische Einzelfreigabe noch zuzuordnen"
+    },
+    {
+      "source_filename": "a_delicate_watercolor_illustration_on_a_white_back.png",
+      "sha256": "6873d54e7f5ad086c64af6e40793f70d6f370b7596d43dd4b0700a143521090e",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/vorlagen/figuren-und-topf.png",
+      "status": "gesicherte Originalvorlage; historische Einzelfreigabe noch zuzuordnen"
+    },
+    {
+      "source_filename": "a_detailed_pixel_art_2d_scene_a_cute_chibi_style.png",
+      "sha256": "5695e15d4dacb10a4ac8099b1c854948263b64bd159fa6d6b535bf150009023a",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "ausgeschlossen: Pinguin-/Logo-Material, keine Märchenreferenz"
+    },
+    {
+      "source_filename": "a_detailed_pixel_art_scene_a_cozy_nighttime_snowy.png",
+      "sha256": "d1c4ff26a84b818adc3f68530819826ec9742623d45838503c307a1a950b7a4f",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "ausgeschlossen: Pinguin-/Logo-Material, keine Märchenreferenz"
+    },
+    {
+      "source_filename": "a_gentle_watercolor_watercolor_style_illustration.png",
+      "sha256": "d5c82acabdead09b31433fdcb9bde9664a12e95e3fcf786eaf1cebb9a744f3d0",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/zusatzmaterial/katzen/fenster-katze.png",
+      "status": "Zusatzmaterial, keine Brei-Szene"
+    },
+    {
+      "source_filename": "a_similar_watercolor_scene_as_before_but_lighter_b.png",
+      "sha256": "62ffb1b8633affa367bdd378a534b46b8c8e7ea308ecf4600539e2a768d9b8d3",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/zusatzmaterial/katzen/schlafend-katze-hell.png",
+      "status": "Zusatzmaterial, keine Brei-Szene"
+    },
+    {
+      "source_filename": "a_soft_watercolor_illustration_a_young_white_euro.png",
+      "sha256": "e07f27457321335c8fc33a39f150e7a2d2d7130656f0a631fb896027d648d1bf",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "nicht übernommen: alternative Aquarellvariante; keine eindeutige Variantenfreigabe"
+    },
+    {
+      "source_filename": "a_soft_watercolor_illustration_in_the_same_gentle.png",
+      "sha256": "f42793db70d74f13112cef20b1bd320e99bea9b30b78ecb4d7e1c35cb91cd099",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "nicht übernommen: alternative Aquarellvariante; keine eindeutige Variantenfreigabe"
+    },
+    {
+      "source_filename": "a_warm_watercolor_illustration_a_smiling_girl_wi.png",
+      "sha256": "1590a3d7bd384a4fc70414116fb755ad324df1fdd5a8fc9e313b712d8c977e70",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/zusatzmaterial/katzen/katze-wollknauel.png",
+      "status": "Zusatzmaterial, keine Brei-Szene"
+    },
+    {
+      "source_filename": "a_warm_watercolor_illustration_in_a_soft_airy_sty.png",
+      "sha256": "6f2683151f967022fa8e9d304b9a812c14448713562aee7694d2829cdc28eb02",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "nicht übernommen: alternative Aquarellvariante; keine eindeutige Variantenfreigabe"
+    },
+    {
+      "source_filename": "a_warm_watercolor_illustration_in_the_same_light.png",
+      "sha256": "c9b1effba11e7fccbd9e2bc5ee3150d7fbda114582d4802b5f7ebb1f8cd30d03",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "nicht übernommen: alternative Aquarellvariante; keine eindeutige Variantenfreigabe"
+    },
+    {
+      "source_filename": "a_warm_watercolor_illustration_in_the_same_soft_s.png",
+      "sha256": "2d6bb5662151a9862d9d7dafe962ff101d732f118fcac2d85df52084b7f8abd4",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/zusatzmaterial/katzen/schlafend-katze-decke.png",
+      "status": "Zusatzmaterial, keine Brei-Szene"
+    },
+    {
+      "source_filename": "a_warm_watercolor_illustration_in_the_same_soft_st.png",
+      "sha256": "e007fd24e75a96f1dc9eaf4f48a65b3cfc69532db2a956b068b01f0e490f91a5",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "nicht übernommen: alternative Aquarellvariante; keine eindeutige Variantenfreigabe"
+    },
+    {
+      "source_filename": "a_warm_watercolor_illustration_in_the_same_storybo.png",
+      "sha256": "1b9947dba7f9ea8e9faa005157a214b3afa8b45c70da0e72e1443218f395c1d0",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "ausgeschlossen: Mutter rot, großer dunkler Topf statt Vorgaben"
+    },
+    {
+      "source_filename": "a_warm_watercolor_illustration_in_the_same_style.png",
+      "sha256": "b888c11eeb6cbc265a1a5fa2799c0765f594d072ef706a47e2510087e7d06081",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/zusatzmaterial/katzen/lesen-katze.png",
+      "status": "Zusatzmaterial, keine Brei-Szene"
+    },
+    {
+      "source_filename": "a_warm_watercolor_illustration_the_girl_asleep_in.png",
+      "sha256": "71f584feb9370e7e23eb7bb42adbf078c8448c167afede12ac20e6b397172336",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "nicht übernommen: alternative Aquarellvariante; keine eindeutige Variantenfreigabe"
+    },
+    {
+      "source_filename": "a_warm_watercolor_illustration_the_same_young_gir.png",
+      "sha256": "64634016bc1ef7473f0150af2204fd748f09b50179ed41af0c549c085c7416c8",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/zusatzmaterial/katzen/katze-fuettern.png",
+      "status": "Zusatzmaterial, keine Brei-Szene"
+    },
+    {
+      "source_filename": "a_warm_watercolor_style_illustration_a_cozy_rusti.png",
+      "sha256": "65027e0d27dc66f363d6e5cadb784495a75c0936339875454c30f9f2f77ac3cd",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "ausgeschlossen: Mutter rot, großer dunkler Topf statt Vorgaben"
+    },
+    {
+      "source_filename": "a_watercolor_illustration_in_the_same_soft_style.png",
+      "sha256": "9a610a755313324928b6d80450a8ee185c637f07c0a17c58b0a1308943c8526a",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "nicht übernommen: alternative Aquarellvariante; keine eindeutige Variantenfreigabe"
+    },
+    {
+      "source_filename": "a_watercolor_illustration_similar_to_before_but_wi.png",
+      "sha256": "ec53fc1a41503187a1f20a74c95680135519629027739af3a5be2e3bced9187d",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "nicht übernommen: alternative Aquarellvariante; keine eindeutige Variantenfreigabe"
+    },
+    {
+      "source_filename": "a_watercolor_style_illustration_same_scene_but_l.png",
+      "sha256": "3af4e8316462b2e0e2ae394e3f0f7c1a4a75d68c2c29f9ec5a5b4ab5b3e03995",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/vorlagen/maedchen-topf-hell.png",
+      "status": "gesicherte Originalvorlage; historische Einzelfreigabe noch zuzuordnen"
+    },
+    {
+      "source_filename": "ansprechend_die_zweite_szene_ist_damit_freigegebe.png",
+      "sha256": "8b1faaeb4c50480ea1d3e6d6f7fe2ab7ee1289edcbe3f7086c377af052a8489c",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": "series/ser-maerchen-fuer-kinder/illustrationen/vorlagen/alte-frau-topfuebergabe-hell.png",
+      "status": "gesicherte Originalvorlage; historische Einzelfreigabe noch zuzuordnen"
+    },
+    {
+      "source_filename": "orange-penguin-favicon.png",
+      "sha256": "c21ef62298ddc99cf54a281f1e8f7ed65bda55a06069803891d9c4890fdd4d94",
+      "width_px": 64,
+      "height_px": 64,
+      "repository_path": null,
+      "status": "ausgeschlossen: Pinguin-/Logo-Material, keine Märchenreferenz"
+    },
+    {
+      "source_filename": "orange-penguin-logo.png",
+      "sha256": "a53ba6979689775f66d5c8ce297a196a6ffca084dac1b4e6ea03cd9f2ef2617a",
+      "width_px": 256,
+      "height_px": 256,
+      "repository_path": null,
+      "status": "ausgeschlossen: Pinguin-/Logo-Material, keine Märchenreferenz"
+    },
+    {
+      "source_filename": "orange-penguin-preview.png",
+      "sha256": "9f7fb020ecadd038895994325797d6362019343cc9038da3505e2bca28260040",
+      "width_px": 520,
+      "height_px": 160,
+      "repository_path": null,
+      "status": "ausgeschlossen: Pinguin-/Logo-Material, keine Märchenreferenz"
+    },
+    {
+      "source_filename": "pixel_art_scene_a_cute_small_orange_penguin_pixe.png",
+      "sha256": "fae40177f52648ee14bc7ad58fc11b46d380755c999adeccdab99cf352d945e1",
+      "width_px": 1536,
+      "height_px": 1024,
+      "repository_path": null,
+      "status": "ausgeschlossen: Pinguin-/Logo-Material, keine Märchenreferenz"
+    }
+  ]
+}

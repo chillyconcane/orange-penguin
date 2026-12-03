@@ -1,5 +1,5 @@
 # Figuren- und Objektreferenzen
-Status: verbindliche Textmerkmale gemäß Auftrag vom 4. Dezember 2026. Bilddateien und exakte visuelle Identitäten noch nicht zugänglich. Keine erfundenen Altersangaben, Gesichtszüge, Farbcodes oder Körpermaße ergänzen.
+Status: verbindliche Textmerkmale gemäß Auftrag vom 4. Dezember 2026. Eine [gemeinsame Figuren- und Topfvorlage](../../illustrationen/vorlagen/figuren-und-topf.png) ist jetzt als Original gesichert; historische Einzelfreigabe noch zuzuordnen. Keine erfundenen Altersangaben, Gesichtszüge, Farbcodes oder Körpermaße ergänzen.
 
 | Kennung | Figur / Objekt | Verbindliche Merkmale |
 |---|---|---|

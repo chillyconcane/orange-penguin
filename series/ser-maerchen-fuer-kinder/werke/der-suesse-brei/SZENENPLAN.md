@@ -1,5 +1,5 @@
 # Szenenplan und Freigabestatus
-Redaktioneller Arbeitsvorschlag zur Illustration von „Der süße Brei“, keine rekonstruierte freigegebene Chat-Reihenfolge. Mit der später gewählten Textfassung abgleichen. Keine Szene hat eine sicher zugeordnete Originalbilddatei.
+Redaktioneller Arbeitsvorschlag zur Illustration von „Der süße Brei“, keine rekonstruierte freigegebene Chat-Reihenfolge. Mit der später gewählten Textfassung abgleichen. Originaldateien sind jetzt gesichert. Mögliche Zuordnung: brei-01 → `../../illustrationen/vorlagen/mutter-maedchen-hell.png`; brei-03 → `../../illustrationen/vorlagen/alte-frau-topfuebergabe-hell.png`; brei-04 → `../../illustrationen/vorlagen/maedchen-topf-hell.png` (nur Mädchen, daher keine vollständige Abdeckung der Szene). Das sind Motivzuordnungen, keine nachträglich erteilten Bildfreigaben.
 
 | ID | Bildinhalt / Handlung | Kontinuität und Prüfung | Status |
 |---|---|---|---|

@@ -19,4 +19,6 @@ Ausschlüsse: Pinguine in Märchenszenen; falsche Mutterdarstellung; falscher To
 Die Regeln sind durch den aktuellen Speicherauftrag verbindlich. Modell, Seed, Auflösung, Seitenverhältnis und exakte technische Farbwerte sind nicht belegt und bleiben offen. Die Prozentangabe ist eine visuelle Zielvorgabe, kein behaupteter reproduzierbarer Modellparameter.
 Neue Bilder einzeln auf Szene, Kontinuität und Stil prüfen. Eine Stilfreigabe ersetzt keine Bildfreigabe. Keine automatische Änderung von Manuskript-, Bild- oder Auflagenfreigaben.
 
-[Quellen und Bildstatus](QUELLEN-UND-FREIGABEN.md)
+[Quellen und Bildstatus](QUELLEN-UND-FREIGABEN.md) · [Bildinventar](BILDINVENTAR.json)
+
+Originalvorlagen liegen unter `vorlagen/`, Katzenszenen ausschließlich unter `zusatzmaterial/katzen/`. Die Auswahl ersetzt keine nachweisbare Einzelfreigabe.

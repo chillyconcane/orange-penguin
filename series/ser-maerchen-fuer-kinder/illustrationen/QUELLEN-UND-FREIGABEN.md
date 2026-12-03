@@ -13,19 +13,19 @@ Quelle: Chat „Das Märchen“, Gespräch-ID `6b11e971-dbcc-83ea-8ea1-97cf5fb12
 
 Die Bett-/Fensterbeispiele belegen den Stil; ihre Werkzuordnung ist nicht nachweisbar. Sie werden nicht in den Brei-Szenenplan übernommen.
 
-## Bilddateien: Import offen
-Beim Gesprächsabruf werden Assistentenantworten nur als `chatgpt-content-reference` geliefert, ohne zugängliche Bilddateien; die gelesenen Seiten enthalten keine abrufbaren Bildanhänge. Daher wurden keine Originalaquarelle kopiert und keine Ersatzbilder generiert. Es wird keine vorhandene Datei als freigegeben ausgegeben.
+## Originaldateien nachgeliefert
+Am 4. Dezember 2026 wurde `Orange-Penguin-Chat-Bilder.zip` vom Benutzer bereitgestellt. Alle 29 PNG-Dateien wurden visuell in einer Übersicht geprüft; zehn passende Originaldateien wurden unverändert gesichert. SHA-256, Abmessungen, Herkunftsname, Zielpfad und Entscheidung für sämtliche 29 Dateien stehen in [BILDINVENTAR.json](BILDINVENTAR.json).
 
-Im Chat gibt es „übernehmen“- und „perfekt“-Entscheidungen, aber ohne sichtbare Bilder ist ihre Zuordnung zu einer konkreten Datei/Szene nicht belastbar. „Weiter“ allein ist keine Bildfreigabe. Die späteren Fehlermeldungen und Ablehnung verbieten eine pauschale Freigabe aller Varianten.
+### Gesicherte Vorlagen
+- [Figuren und Topf](vorlagen/figuren-und-topf.png): Mutter salbeigrün, Mädchen rostorange mit heller Schürze und braunem Zopf, alte Frau mit blauem Tuch, Terrakottatopf mit zwei Henkeln.
+- [Mutter und Mädchen, heller Hintergrund](vorlagen/mutter-maedchen-hell.png): Stilvorlage für klare Personen und zurückgenommenes Umfeld.
+- [Mädchen am Topf, heller Hintergrund](vorlagen/maedchen-topf-hell.png): mögliche Szenenvorlage; Deckel-/Handstellung und Topfgröße vor Buchverwendung im Detail prüfen.
+- [Topfübergabe durch die alte Frau](vorlagen/alte-frau-topfuebergabe-hell.png): mögliche Übergabeszene. Der Quelldateiname enthält „die zweite szene ist damit freigegebe“; dies ist ein Herkunftshinweis, keine unabhängig bestätigte Freigabeanweisung.
 
-| Material | Status | Verwendung |
-|---|---|---|
-| Freigegebene Aquarelle aus dem Chat | Originaldateien fehlen; Import und eindeutige Zuordnung offen | Nach Wiederbeschaffung bevorzugt als Originalreferenzen nutzen |
-| Figuren Mutter, Mädchen, alte Frau; Topf | Textmerkmale verbindlich; Bildreferenzen fehlen | Siehe Figurenreferenzen |
-| Fehlerhafte Pinguinbilder | ausgeschlossen | Weder Stil- noch Szenenreferenz |
-| Falsche Topf-/Mutter-Szenen | ausgeschlossen | Nicht wiederverwenden |
-| Letzte abgelehnte Variante | ausgeschlossen; Datei nicht identifiziert | Nicht pauschal importieren |
-| Katzenszenen | nur Zusatzmaterial; Dateien fehlen | Keine Brei-Szene |
+Die Dateien sind nun gesichert und als visuell passende Arbeitsreferenzen ausgewählt. Die ausdrücklichen Stil- und Figurenregeln gelten weiterhin verbindlich. Eine zweifelsfreie Zuordnung jeder historischen Chat-Freigabe zur jeweiligen Datei ist weiterhin nicht möglich; die Originaldateinamen ersetzen diese Prüfung nicht. Daher keine pauschale formale Bildfreigabe und keine Registrierung als `approved` im GhostWriter-Bildschema. Diese Reihenablage ist eine Materialsammlung vor der Einrichtung eines Buchs, kein bereits angelegter GhostWriter-Bilddatensatz.
 
-## Nachlieferung
-Originaldateien mit ihrer konkreten Chat-Nachricht und Freigabe zuordnen und visuell prüfen. Danach gemäß vorhandener GhostWriter-Referenzverwaltung (`scripts/reference_images.py`, Schema `schemas/reference-image.schema.json`) ablegen, Prüfsummen und Herkunft dokumentieren. Erst bei vorhandener Datei echte Referenzmetadaten anlegen. Keine Platzhalter als `approved` registrieren. Die offene Importliste ist keine neue Freigabe.
+### Zusatzmaterial und Ausschlüsse
+Sechs Katzenaquarelle liegen ausschließlich unter `zusatzmaterial/katzen/`. Sie sind keine Illustrationen des Brei-Szenenplans. Pinguin-/Logo-Dateien, die beiden falschen Mutter-/Topf-Küchenszenen und nicht eindeutig ausgewählte Varianten wurden nicht kopiert. Alle Ausschlüsse sind im Inventar nachvollziehbar. Kein neues Bild wurde generiert oder verändert.
+
+### Nächste Prüfung
+Die ausgewählten Vorlagen bei der Buchanlage mit dem tatsächlichen Manuskript abgleichen. Historische Einzelfreigaben anhand sichtbarer Chat-Bilder oder einer ausdrücklichen Dateiauswahl zuordnen; danach Referenzen über die bestehende GhostWriter-Referenzverwaltung übernehmen. Keine Dateifreigabe aus „weiter“ oder einem Dateinamen ableiten.
