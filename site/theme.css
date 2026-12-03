@@ -1,0 +1,13 @@
+/* Orange Penguin: Akzentfarben für das Theme Modern. */
+:root {
+  --accent: #c2410c;
+  --on-accent: #ffffff;
+  --mark: #fed7aa;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #fb923c;
+    --on-accent: #0f0f14;
+    --mark: #7c2d12;
+  }
+}
