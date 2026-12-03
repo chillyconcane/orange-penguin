@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "program": {
+    "version": "1.8.7",
+    "upstream": "ploeffler/GhostWriter:main",
+    "ui_version": "1.8.7",
+    "ui_commit": "b925b9fde11524c096564ba2a7ed22743d6887df",
+    "skills_version": "1.8.7",
+    "last_update": "",
+    "skipped_workflows": []
+  },
+  "secret_names": [
+    "GHOSTWRITER_UPDATE_TOKEN"
+  ],
+  "books": [],
+  "sessions": [],
+  "secrets": {
+    "GHOSTWRITER_UPDATE_TOKEN": false
+  }
+}
