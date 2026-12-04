@@ -2,11 +2,11 @@
 id: sec-02-01-lernen
 number: '2.1'
 title: Wörter verstehen
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Wörter verstehen

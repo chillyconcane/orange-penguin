@@ -2,11 +2,11 @@
 id: sec-02-02-lernen
 number: '2.2'
 title: Fragen zum Text
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Fragen zum Text

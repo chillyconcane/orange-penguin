@@ -8,10 +8,10 @@ Wortschatz, Textverständnis, gemeinsame Lektüre und Lösungsteil.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Wörter verstehen | revision |
-| 2.2 | Fragen zum Text | revision |
-| 2.3 | Gemeinsam lesen und sprechen | revision |
-| 2.4 | Lösungen | revision |
+| 2.1 | Wörter verstehen | approved |
+| 2.2 | Fragen zum Text | approved |
+| 2.3 | Gemeinsam lesen und sprechen | approved |
+| 2.4 | Lösungen | approved |
 
 ## Kapitelstatus
 
