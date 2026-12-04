@@ -2,11 +2,11 @@
 id: sec-01-05-szene
 number: '1.5'
 title: Der zweite Weg
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Der zweite Weg
