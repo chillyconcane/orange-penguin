@@ -49,34 +49,29 @@
       "title_short": "Das kalte Herz",
       "slug": "das-kalte-herz",
       "language": "de",
-      "status": "setup",
+      "status": "ready",
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/das-kalte-herz",
       "author": "Nach Wilhelm Hauff",
-      "chapters_total": 0,
+      "chapters_total": 2,
       "chapters_approved": 0,
-      "sections_total": 0,
+      "sections_total": 7,
       "sections_approved": 0,
       "cost": {
-        "amount": 0.0,
+        "amount": null,
         "estimated": false,
-        "text": "0,00 €"
+        "text": "–"
       },
       "data_version": 1,
       "migration_pending": false,
-      "auto_merge": false,
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-04T21:55:11+01:00",
-      "last_commit": "#21: Buch Das kalte Herz anlegen",
+      "auto_merge": true,
+      "pending": 0,
+      "updated_at": "2026-12-04T21:56:29+01:00",
+      "last_commit": "Merge pull request #34 from chillyconcane/ghostwriter/buch/das-kalte-herz",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-maerchen-fuer-erwachsene",
+      "volume": 1
     },
     {
       "branch": "buch/der-blonde-eckbert",
@@ -104,7 +99,9 @@
       "updated_at": "2026-12-04T20:55:51Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-maerchen-fuer-erwachsene",
+      "volume": 2
     },
     {
       "branch": "buch/der-geheilte-patient",
@@ -432,7 +429,9 @@
       "updated_at": "2026-12-04T20:55:49Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-maerchen-fuer-erwachsene",
+      "volume": 3
     },
     {
       "branch": "buch/fink-und-frosch",
@@ -711,7 +710,11 @@
       "subtitle": "",
       "kind": "standalone",
       "description": "Volksmärchen und Kunstmärchen für Erwachsene. Erwachsene Themen und ein respektvoller Ton bleiben auch in sprachlich vereinfachten Fassungen erhalten. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
-      "volumes": []
+      "volumes": [
+        "buch/das-kalte-herz",
+        "buch/der-blonde-eckbert",
+        "buch/die-neue-melusine"
+      ]
     },
     {
       "id": "ser-maerchen-fuer-kinder",
