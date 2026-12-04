@@ -1,19 +1,152 @@
-/* Orange Penguin: Akzentfarben für das Theme Modern. */
+/* Orange Penguin: eigenständiges, ruhiges Lesedesign.
+   Die GhostWriter-Grundstruktur bleibt für Buchseiten und Navigation erhalten. */
 :root {
-  --bg: #fefcf9;
-  --soft: #f2ebe1;
-  --line: #ded5c8;
-  --accent: #c2410c;
+  --bg: #fffaf2;
+  --fg: #292016;
+  --muted: #625448;
+  --soft: #fff4e3;
+  --line: #e8d8c3;
+  --accent: #a63e0b;
   --on-accent: #ffffff;
-  --mark: #fed7aa;
+  --mark: #ffe2a3;
+  --font-body: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  --font-ui: var(--font-body);
+  --font-head: Georgia, "Times New Roman", serif;
+  --size: 17px;
+  --leading: 1.65;
+  --page: 72rem;
+  --measure: 42rem;
+  --radius: 22px;
+  --head-weight: 700;
+  --head-leading: 1.12;
+  --head-spacing: -.025em;
+  --h1: clamp(2.5rem, 7vw, 5.2rem);
+  --h2: clamp(1.7rem, 3vw, 2.5rem);
+  --h3: 1.35rem;
+  --card-border: 1px solid #e8d7bf;
+  --card-shadow: 0 12px 30px rgba(100, 54, 18, .09);
+  --focus: 3px solid #a63e0b;
+  --scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0f0f14;
-    --soft: #18181f;
-    --line: #27272a;
-    --accent: #fb923c;
-    --on-accent: #0f0f14;
-    --mark: #7c2d12;
-  }
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 5% 12%, rgba(255, 195, 91, .25), transparent 25rem),
+    radial-gradient(circle at 95% 78%, rgba(244, 139, 34, .12), transparent 26rem),
+    #fffaf2;
+}
+.top {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 1rem clamp(1rem, 4vw, 2.5rem);
+  border-bottom: 0;
+}
+.brand {
+  gap: .75rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+.brand img { width: 2.5rem; height: 2.5rem; object-fit: contain; }
+.top nav a {
+  display: inline-block;
+  margin-left: .5rem;
+  padding: .45rem .9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255,255,255,.72);
+  font-weight: 700;
+  text-decoration: none;
+}
+.top nav a:hover, .top nav a:focus-visible { background: #ffe6bf; }
+main { max-width: var(--page); padding: 1.5rem clamp(1rem, 4vw, 2.5rem) 4rem; }
+.hero {
+  position: relative;
+  min-height: 19rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  padding: clamp(2rem, 6vw, 5rem);
+  padding-right: min(36%, 23rem);
+  border: 1px solid #edcfa5;
+  border-radius: 2rem;
+  background:
+    radial-gradient(circle at 78% 24%, rgba(255,255,255,.75), transparent 16rem),
+    linear-gradient(125deg, #fff4df 0%, #ffd495 100%);
+  box-shadow: 0 22px 50px rgba(111, 58, 12, .10);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 23rem;
+  height: 23rem;
+  right: -3rem;
+  bottom: -7rem;
+  border: 1px solid rgba(166,62,11,.16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3rem rgba(255,255,255,.15), 0 0 0 6rem rgba(255,255,255,.12);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  right: clamp(1rem, 7%, 5rem);
+  bottom: .7rem;
+  width: min(28%, 17rem);
+  aspect-ratio: 1;
+  background: url("logo.png") center / contain no-repeat;
+  filter: drop-shadow(0 16px 14px rgba(113,54,10,.16));
+}
+.hero h1 {
+  position: relative;
+  z-index: 1;
+  max-width: 12ch;
+  margin: 0;
+  color: #52280f;
+  overflow-wrap: anywhere;
+}
+.hero .lead {
+  position: relative;
+  z-index: 1;
+  max-width: 37rem;
+  margin: 1.4rem 0 0;
+  color: #503c2c;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.55;
+}
+main > section { margin-top: clamp(2.5rem, 6vw, 4.5rem); }
+main > section h2 { margin: 0 0 1.2rem; }
+main > section > .muted {
+  display: inline-block;
+  margin: 0;
+  padding: 1.2rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: rgba(255,255,255,.7);
+}
+.shelf, .shelf-series { gap: 1.25rem; }
+.shelf a, .series-tile details {
+  background: #fffdf8;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.shelf a:hover, .series-tile details:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 34px rgba(100,54,18,.14);
+}
+.shelf a { padding: 1rem; }
+.strip { background: linear-gradient(135deg, #a63e0b, #ec831b); }
+.badge { background: #fff2dd; }
+.foot {
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: 1.2rem clamp(1rem, 4vw, 2.5rem) 2.5rem;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 700px) {
+  .hero { min-height: 27rem; justify-content: flex-start; padding: 2rem 1.5rem 13rem; }
+  .hero::after { width: 11rem; right: 1.2rem; bottom: .2rem; }
+  .hero::before { right: -8rem; bottom: -12rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shelf a, .series-tile details { transition: none; }
 }
