@@ -2,11 +2,11 @@
 id: sec-01-04-text
 number: '1.4'
 title: Ihr Auftrag
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Ihr Auftrag

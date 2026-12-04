@@ -1,6 +1,6 @@
 # Die neue Melusine
 
-Nach Johann Wolfgang von Goethe · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Johann Wolfgang von Goethe · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Die Frau mit dem Kästchen
 
