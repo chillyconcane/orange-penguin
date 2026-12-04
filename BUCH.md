@@ -1,6 +1,6 @@
 # Peter Schlemihls wundersame Geschichte
 
-Nach Adelbert von Chamisso · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Adelbert von Chamisso · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Ein Bericht für einen Freund
 

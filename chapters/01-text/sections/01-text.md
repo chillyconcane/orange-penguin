@@ -2,11 +2,11 @@
 id: sec-01-01-text
 number: '1.1'
 title: Ein Bericht für einen Freund
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Ein Bericht für einen Freund

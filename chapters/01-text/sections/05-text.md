@@ -2,11 +2,11 @@
 id: sec-01-05-text
 number: '1.5'
 title: Der zweite Preis
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Der zweite Preis

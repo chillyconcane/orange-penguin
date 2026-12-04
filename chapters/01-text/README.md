@@ -12,20 +12,20 @@ Den gesamten Textbogen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Ein Bericht für einen Freund | `revision` |
-| 1.2 | Der Tausch | `revision` |
-| 1.3 | Bendel | `revision` |
-| 1.4 | Mina | `revision` |
-| 1.5 | Der zweite Preis | `revision` |
-| 1.6 | Ohne Gold | `revision` |
-| 1.7 | Die Stiefel | `revision` |
-| 1.8 | Im Hospital | `revision` |
-| 1.9 | Die Aufzeichnungen | `revision` |
+| 1.1 | Ein Bericht für einen Freund | `approved` |
+| 1.2 | Der Tausch | `approved` |
+| 1.3 | Bendel | `approved` |
+| 1.4 | Mina | `approved` |
+| 1.5 | Der zweite Preis | `approved` |
+| 1.6 | Ohne Gold | `approved` |
+| 1.7 | Die Stiefel | `approved` |
+| 1.8 | Im Hospital | `approved` |
+| 1.9 | Die Aufzeichnungen | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.
