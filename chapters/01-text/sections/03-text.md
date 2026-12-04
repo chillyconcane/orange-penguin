@@ -2,11 +2,11 @@
 id: sec-01-03-text
 number: '1.3'
 title: Ein Herz aus Stein
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Ein Herz aus Stein

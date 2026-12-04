@@ -1,6 +1,6 @@
 # Das kalte Herz
 
-Nach Wilhelm Hauff · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Wilhelm Hauff · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Peter im Schwarzwald
 
