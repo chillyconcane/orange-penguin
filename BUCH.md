@@ -1,6 +1,6 @@
 # Kannitverstan
 
-Bearbeitete Lesefassung nach Johann Peter Hebel · Zielniveau B1 · Arbeitsentwurf
+Bearbeitete Lesefassung nach Johann Peter Hebel · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Ein Name für ein Haus
 
