@@ -1,0 +1,20 @@
+---
+id: sec-01-01-text
+number: '1.1'
+title: Die Originalparabel
+status: revision
+fact_check: optional
+approvals:
+  writing: false
+  section: false
+---
+
+# Die Originalparabel
+
+## Ziel des Abschnitts
+
+Den historischen Text in der dokumentierten Fassung lesen.
+
+## Manuskript
+
+„Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag. Zuerst war sie so breit, daß ich Angst hatte, ich lief weiter und war glücklich, daß ich endlich rechts und links in der Ferne Mauern sah, aber diese langen Mauern eilen so schnell aufeinander zu, daß ich schon im letzten Zimmer bin, und dort im Winkel steht die Falle, in die ich laufe.“ – „Du mußt nur die Laufrichtung ändern“, sagte die Katze und fraß sie.
