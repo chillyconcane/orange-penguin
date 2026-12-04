@@ -1,6 +1,6 @@
 # Herr von Ribbeck auf Ribbeck im Havelland
 
-Theodor Fontane · Originaltext mit Lese- und Sprechhilfen · Arbeitsentwurf
+Theodor Fontane · Originaltext mit Lese- und Sprechhilfen · abgeschlossene Lesefassung
 
 ## Die Originalballade
 
