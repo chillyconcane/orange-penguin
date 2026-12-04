@@ -1,6 +1,6 @@
 # Der Zaunkönig
 
-Nach Jacob und Wilhelm Grimm · Lesefassung · Zielniveau A2 · Arbeitsentwurf
+Nach Jacob und Wilhelm Grimm · Lesefassung · Zielniveau A2 · abgeschlossene Lesefassung
 
 ## Wer fliegt am höchsten?
 

@@ -2,11 +2,11 @@
 id: sec-01-02-text
 number: '1.2'
 title: Wer kommt am tiefsten?
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Wer kommt am tiefsten?
