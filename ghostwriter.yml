@@ -102,7 +102,7 @@ structure:
       title: Wörter, Fragen und Gespräch
       path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
 public:
-  show: true
+  show: false
   content: approved
 style:
   register: Jugendliche ab etwa 12 Jahren; A2-Lesefassung mit erklärten Märchenwörtern; Vorlesen mit Pausen, Hörverstehen
