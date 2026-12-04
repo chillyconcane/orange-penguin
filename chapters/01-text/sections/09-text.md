@@ -2,11 +2,11 @@
 id: sec-01-09-text
 number: '1.9'
 title: Der Hochzeitstag
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Der Hochzeitstag
