@@ -12,17 +12,17 @@ Den gesamten Textbogen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Peter im Schwarzwald | `revision` |
-| 1.2 | Die Wünsche | `revision` |
-| 1.3 | Ein Herz aus Stein | `revision` |
-| 1.4 | Lisbeth | `revision` |
-| 1.5 | Der Beweis | `revision` |
-| 1.6 | Die Arbeit | `revision` |
+| 1.1 | Peter im Schwarzwald | `approved` |
+| 1.2 | Die Wünsche | `approved` |
+| 1.3 | Ein Herz aus Stein | `approved` |
+| 1.4 | Lisbeth | `approved` |
+| 1.5 | Der Beweis | `approved` |
+| 1.6 | Die Arbeit | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.
