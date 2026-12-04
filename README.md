@@ -1,23 +1,23 @@
-<!-- KI-Assistenten: START.md, ghostwriter.yml und BUCHSTATUS.md lesen und befolgen. Veränderliche Projektdaten gezielt prüfen. -->
+# Der Gallische Krieg
 
-<p align="center">Dein Buch. Schritt für Schritt. Mit KI.</p>
+Gaius Julius Caesar · Buch VIII: Aulus Hirtius
 
-<table align="center">
-  <tr>
-    <td align="center"><a href="https://ploeffler.github.io/GhostWriter/"><img src="assets/readme/ghostwriter.svg" alt="GhostWriter – Überblick" width="300" height="300"></a></td>
-    <td align="center"><a href="https://ploeffler.github.io/GhostWriter/ghostwriter-startklar.html"><img src="assets/readme/startklar.svg" alt="GhostWriter startklar" width="300" height="300"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://ploeffler.github.io/GhostWriter/so-einfach-gehts.html"><img src="assets/readme/buch-erstellen.svg" alt="Ein Buch erstellen" width="300" height="300"></a></td>
-    <td align="center"><a href="https://ploeffler.github.io/GhostWriter/programmieren-mit-ki.html"><img src="assets/readme/programmieren.svg" alt="Programmieren mit KI" width="300" height="300"></a></td>
-  </tr>
-</table>
+Deutsche Übersetzung: Anton Baumstark, 1854; punktuelle Neuübersetzungen aus dem lateinischen Original. Eigenständiges Buch außerhalb der Serien.
 
-<p align="center"><a href="https://ploeffler.github.io/GhostWriter/schreibpraxis.html"><img src="assets/readme/schreibpraxis.svg" alt="Schreibpraxis. Fünf Seitenstrecken zeigen, wie aus Gesprächen eigene Texte werden – von der Buchentwicklung bis zur Recherche und zum nachvollziehbaren Belegen. Tatsächliche Schreibprozesse und klar gekennzeichnete Simulationen" width="696"></a></p>
+**Arbeitsfassung: Rohimport, Quellenabgleich noch nicht abgeschlossen.**
 
-<p align="center"><a href="https://ploeffler.github.io/GhostWriter/roadmap.html"><img src="assets/readme/ausblick.svg" alt="Roadmap. Veröffentlicht ist Version 1.7.2, an 1.8 wird gearbeitet. Die Seite trennt Veröffentlichtes, Entwicklung und Planung. Geplantes ist keine Zusage und nennt keine Termine" width="696"></a></p>
+## Inhalt
 
-<p align="center"><a href="README.en.md">English</a> · <a href="docs/ANLEITUNG.md">Anleitung</a> · <a href="docs/HILFE.md">Hilfe</a> · <a href="docs/BEDIENGLOSSAR.md">Bedienglossar</a></p>
+1. Buch I
+2. Buch II
+3. Buch III
+4. Buch IV
+5. Buch V
+6. Buch VI
+7. Buch VII
+8. Buch VIII
+
+[Textgrundlage und Rechte](sources/TEXTGRUNDLAGE-UND-RECHTE.md) · [Bearbeitungsbericht](editorial/BEARBEITUNGSBERICHT.md) · [Einzelne Eingriffe](sources/UEBERSETZUNGSEINGRIFFE.json)
 
 ---
 
