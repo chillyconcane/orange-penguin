@@ -12,15 +12,15 @@ Den vollständigen Handlungsbogen der gekürzten Bearbeitung lesen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Ein Schneider kommt in einer Kutsche | `revision` |
-| 1.2 | Der Graf wider Willen | `revision` |
-| 1.3 | Eine Verlobung und ein Schauspiel | `revision` |
-| 1.4 | Nettchen verlangt die Wahrheit | `revision` |
-| 1.5 | Ein Geschäft statt eines Grafentitels | `revision` |
+| 1.1 | Ein Schneider kommt in einer Kutsche | `approved` |
+| 1.2 | Der Graf wider Willen | `approved` |
+| 1.3 | Eine Verlobung und ein Schauspiel | `approved` |
+| 1.4 | Nettchen verlangt die Wahrheit | `approved` |
+| 1.5 | Ein Geschäft statt eines Grafentitels | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

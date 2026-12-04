@@ -2,11 +2,11 @@
 id: sec-01-05-erzaehlung
 number: '1.5'
 title: Ein Geschäft statt eines Grafentitels
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Ein Geschäft statt eines Grafentitels
