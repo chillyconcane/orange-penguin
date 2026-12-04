@@ -1,0 +1,15 @@
+checks:
+- id: pr-001
+  kind: language
+  scope:
+  - book
+  date: '2026-12-04'
+  result: passed_with_notes
+  time: '21:47'
+  digests:
+    sec-01-01-text: sha256:cbfe979682f46f84
+    sec-01-02-text: sha256:d4a05622eeeb6246
+    sec-01-03-text: sha256:693f9002e782640e
+    sec-02-01-lernen: sha256:3ee884b8497a5ad9
+  report: editorial/BEARBEITUNGSBERICHT.md
+  notes: 1
