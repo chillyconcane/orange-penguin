@@ -12,19 +12,19 @@ Den gesamten Textbogen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Das Bild | `revision` |
-| 1.2 | Die Kinder | `revision` |
-| 1.3 | Weihnachten in der Fremde | `revision` |
-| 1.4 | Das ungesagte Wort | `revision` |
-| 1.5 | Auf Gut Immensee | `revision` |
-| 1.6 | Das Lied und die Lilie | `revision` |
-| 1.7 | Der letzte Tag | `revision` |
-| 1.8 | Wieder im Zimmer | `revision` |
+| 1.1 | Das Bild | `approved` |
+| 1.2 | Die Kinder | `approved` |
+| 1.3 | Weihnachten in der Fremde | `approved` |
+| 1.4 | Das ungesagte Wort | `approved` |
+| 1.5 | Auf Gut Immensee | `approved` |
+| 1.6 | Das Lied und die Lilie | `approved` |
+| 1.7 | Der letzte Tag | `approved` |
+| 1.8 | Wieder im Zimmer | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.
