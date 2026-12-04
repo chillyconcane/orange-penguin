@@ -12,11 +12,11 @@ Textverständnis und begründete Deutung unterstützen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Wörter, Fragen und Gespräch | `revision` |
+| 2.1 | Wörter, Fragen und Gespräch | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

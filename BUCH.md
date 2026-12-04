@@ -1,6 +1,6 @@
 # Der kluge Richter
 
-Bearbeitete Lesefassung nach Johann Peter Hebel · Zielniveau A2 · Arbeitsentwurf
+Bearbeitete Lesefassung nach Johann Peter Hebel · Zielniveau A2 · abgeschlossene Lesefassung
 
 ## Das verlorene Geld
 
