@@ -1,0 +1,21 @@
+id: img-die-vier-tiere-am-fenster
+section_id: sec-01-04-szene
+file: img-die-vier-tiere-am-fenster.png
+caption: Die vier Tiere am Fenster
+alt: Die vier Tiere am Fenster; helle Aquarellillustration mit nur angedeutetem Hintergrund.
+status: draft
+ai_generated: true
+source: chat
+original_file: img-die-vier-tiere-am-fenster.png
+original_sha256: d619798db10c12f711ea39cfa112d0bebf7bf4aae678e7f199f7898cfef53e73
+provider: OpenAI ImageGen
+prompt: 'Use case: illustration-story. New scene illustration for Die Bremer Stadtmusikanten, chapter 1.4. Use supplied character reference for the exact four animal identities, pale watercolor rendering and their relative sizes. Scene: at dusk outside a simple woodland cottage, an old grey donkey with long ears and pale muzzle has his two front hooves on a LOW windowsill; the brown floppy-eared elderly dog stands on the donkey''s back; the small grey tabby cat with pale chest stands on the dog; the cream rooster with red comb and dark green tail perches on the cat. Exactly four animals in this strict bottom-to-top order. Show full stack including all donkey feet and rooster tail with generous margin. They have just started their loud animal voices to frighten the unseen robbers; no human bodies visible, no injuries, no weapons, no glass shards, no musical instruments, no penguins. Animals and their immediate window clearly readable. Background cottage wall and forest only a few very pale strokes, roughly 30 percent reduced color intensity, fine translucent watercolor, low detail, wide white soft feathered vignette edges fading completely to white paper. No captions, words, labels, frame or watermark.'
+characters:
+- char-esel
+- char-hund
+- char-katze
+- char-hahn
+run: run-001
+credit: Mit KI erzeugter Illustrationsentwurf; Bildfreigabe offen.
+width_px: 1536
+height_px: 1024

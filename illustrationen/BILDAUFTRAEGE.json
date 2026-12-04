@@ -43,9 +43,11 @@
     "id": "szene-06",
     "section_number": "1.4",
     "title": "Tierturm am Fenster",
-    "status": "planned",
+    "status": "draft",
     "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Tierturm am Fenster. Reihenfolge zwingend: Esel, Hund, Katze, Hahn. Keine Instrumente; Fensterglas nicht als gefährliche Splitter darstellen. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
-    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher",
+    "image_id": "img-die-vier-tiere-am-fenster",
+    "file": "chapters/01-maerchen/images/sec-01-04-szene/img-die-vier-tiere-am-fenster.png"
   },
   {
     "id": "szene-07",

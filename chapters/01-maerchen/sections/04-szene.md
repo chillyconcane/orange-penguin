@@ -30,3 +30,5 @@ Die Räuber erschrecken. Sie glauben, ein Gespenst kommt herein, und laufen in d
 Jetzt können die vier Tiere essen. Danach löschen sie das Licht.
 
 Die Katze legt sich an den warmen Herd. Der Hund schläft hinter der Tür. Der Esel legt sich auf den Hof. Der Hahn sitzt auf einem Balken unter dem Dach.
+
+![](bild:img-die-vier-tiere-am-fenster)
