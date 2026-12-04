@@ -1,0 +1,7 @@
+title: Bearbeitungsdurchsicht
+scope: book
+status: draft
+findings:
+- severity: minor
+  location: gesamte Lesefassung
+  text: Zielniveau B2 ist nicht standardisiert oder mit der Zielgruppe geprüft.
