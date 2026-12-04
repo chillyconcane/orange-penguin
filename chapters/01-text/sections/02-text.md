@@ -2,11 +2,11 @@
 id: sec-01-02-text
 number: '1.2'
 title: Ein Fremder zu Hause
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Ein Fremder zu Hause

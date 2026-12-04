@@ -12,16 +12,16 @@ Den gesamten Textbogen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Auf dem Markt | `revision` |
-| 1.2 | Ein Fremder zu Hause | `revision` |
-| 1.3 | Der neue Koch | `revision` |
-| 1.4 | Die fehlende Zutat | `revision` |
-| 1.5 | Die Heimkehr | `revision` |
+| 1.1 | Auf dem Markt | `approved` |
+| 1.2 | Ein Fremder zu Hause | `approved` |
+| 1.3 | Der neue Koch | `approved` |
+| 1.4 | Die fehlende Zutat | `approved` |
+| 1.5 | Die Heimkehr | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.

@@ -1,6 +1,6 @@
 # Der Zwerg Nase
 
-Nach Wilhelm Hauff · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Wilhelm Hauff · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Auf dem Markt
 
