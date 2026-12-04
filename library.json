@@ -101,7 +101,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-erwachsene",
-      "volume": 2
+      "volume": 3
     },
     {
       "branch": "buch/der-geheilte-patient",
@@ -521,7 +521,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-erwachsene",
-      "volume": 3
+      "volume": 4
     },
     {
       "branch": "buch/fink-und-frosch",
@@ -739,10 +739,40 @@
       "title_short": "Peter Schlemihls wundersame Geschichte",
       "slug": "peter-schlemihls-wundersame-geschichte",
       "language": "de",
-      "status": "setup",
+      "status": "ready",
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/peter-schlemihls-wundersame-geschichte",
       "author": "Nach Adelbert von Chamisso",
+      "chapters_total": 2,
+      "chapters_approved": 0,
+      "sections_total": 10,
+      "sections_approved": 0,
+      "cost": {
+        "amount": null,
+        "estimated": false,
+        "text": "–"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": true,
+      "pending": 0,
+      "updated_at": "2026-12-04T21:16:10Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
+      "editions": [],
+      "last_edition": null,
+      "series": "ser-maerchen-fuer-erwachsene",
+      "volume": 2
+    },
+    {
+      "branch": "buch/pole-poppenspaeler",
+      "title": "Pole Poppenspäler",
+      "title_short": "Pole Poppenspäler",
+      "slug": "pole-poppenspaeler",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/pole-poppenspaeler",
+      "author": "Nach Theodor Storm",
       "chapters_total": 0,
       "chapters_approved": 0,
       "sections_total": 0,
@@ -763,8 +793,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-04T22:12:44+01:00",
-      "last_commit": "#21: Buch Peter Schlemihls wundersame Geschichte anlegen",
+      "updated_at": "2026-12-04T22:15:50+01:00",
+      "last_commit": "#21: Buch Pole Poppenspäler anlegen",
       "editions": [],
       "last_edition": null
     },
@@ -871,6 +901,7 @@
       "description": "Volksmärchen und Kunstmärchen für Erwachsene. Erwachsene Themen und ein respektvoller Ton bleiben auch in sprachlich vereinfachten Fassungen erhalten. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
       "volumes": [
         "buch/das-kalte-herz",
+        "buch/peter-schlemihls-wundersame-geschichte",
         "buch/der-blonde-eckbert",
         "buch/die-neue-melusine"
       ]
