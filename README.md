@@ -13,7 +13,7 @@ Erwachsenenfassung über verpasste Nähe, unerfüllte Liebe und Erinnerung. Armu
 
 [Quelle und Rechte](sources/TEXTGRUNDLAGE-UND-RECHTE.md) · [Bearbeitungsbericht](editorial/BEARBEITUNGSBERICHT.md)
 
-Nicht abgeschlossener Arbeitsentwurf. Keine Webveröffentlichung oder Auflage.
+Abschnitte und Kapitel abgeschlossen; für die Web-Lesefassung freigegeben. Keine nummerierte Auflage erstellt.
 
 ---
 

@@ -2,11 +2,11 @@
 id: sec-01-08-text
 number: '1.8'
 title: Wieder im Zimmer
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Wieder im Zimmer

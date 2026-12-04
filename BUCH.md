@@ -1,6 +1,6 @@
 # Immensee
 
-Nach Theodor Storm · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Theodor Storm · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Das Bild
 

@@ -2,11 +2,11 @@
 id: sec-01-07-text
 number: '1.7'
 title: Der letzte Tag
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Der letzte Tag
