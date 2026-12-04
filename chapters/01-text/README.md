@@ -12,14 +12,14 @@ Den gesamten Textbogen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Vor der Hochzeit | `revision` |
-| 1.2 | Fünfzig Jahre | `revision` |
-| 1.3 | Das Halstuch | `revision` |
+| 1.1 | Vor der Hochzeit | `approved` |
+| 1.2 | Fünfzig Jahre | `approved` |
+| 1.3 | Das Halstuch | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.

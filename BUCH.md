@@ -1,6 +1,6 @@
 # Unverhofftes Wiedersehen
 
-Nach Johann Peter Hebel · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Johann Peter Hebel · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Vor der Hochzeit
 
