@@ -39,7 +39,9 @@
       "updated_at": "2026-12-04T00:09:02Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-maerchen-fuer-kinder",
+      "volume": 1
     },
     {
       "branch": "buch/die-bremer-stadtmusikanten",
@@ -67,7 +69,9 @@
       "updated_at": "2026-12-04T00:09:13Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-maerchen-fuer-kinder",
+      "volume": 2
     },
     {
       "branch": "buch/frau-holle",
@@ -95,7 +99,9 @@
       "updated_at": "2026-12-04T00:09:08Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-maerchen-fuer-kinder",
+      "volume": 3
     }
   ],
   "sessions": [],
@@ -137,8 +143,12 @@
       "title": "Märchen für Kinder",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Märchen zum Lesen, Vorlesen und Zuhören für Kinder. Inhalte und Alterseignung werden je Werk geprüft; Kinderalter, Lesefertigkeit und Deutschkenntnisse werden getrennt betrachtet. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
-      "volumes": []
+      "description": "Märchen zum Lesen, Vorlesen und Zuhören für Kinder. Inhalte und Alterseignung werden je Werk geprüft; Kinderalter, Lesefertigkeit und Deutschkenntnisse werden getrennt betrachtet. Die ersten drei Bearbeitungen haben die Zielniveaus GER A1, A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "volumes": [
+        "buch/der-suesse-brei",
+        "buch/die-bremer-stadtmusikanten",
+        "buch/frau-holle"
+      ]
     },
     {
       "id": "ser-tierisch-erzaehlt",
