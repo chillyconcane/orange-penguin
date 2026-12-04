@@ -1,6 +1,6 @@
 # Der Rabe und der Fuchs
 
-Nach Gotthold Ephraim Lessing · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Gotthold Ephraim Lessing · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Die Gabe des Adlers
 
