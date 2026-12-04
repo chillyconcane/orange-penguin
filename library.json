@@ -26,7 +26,7 @@
       "chapters_total": 2,
       "chapters_approved": 0,
       "sections_total": 9,
-      "sections_approved": 0,
+      "sections_approved": 9,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -35,16 +35,9 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-04T11:48:38+01:00",
-      "last_commit": "Merge pull request #10 from chillyconcane/ghostwriter/webfreigabe-der-suesse-brei",
+      "pending": 0,
+      "updated_at": "2026-12-04T14:39:07+01:00",
+      "last_commit": "Merge pull request #12 from chillyconcane/ghostwriter/buch/der-suesse-brei",
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-kinder",
