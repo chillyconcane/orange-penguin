@@ -2,11 +2,11 @@
 id: sec-01-04-erzaehlung
 number: '1.4'
 title: Nettchen verlangt die Wahrheit
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Nettchen verlangt die Wahrheit

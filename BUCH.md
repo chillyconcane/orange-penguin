@@ -1,6 +1,6 @@
 # Kleider machen Leute
 
-Bearbeitete Lesefassung nach Gottfried Keller · Zielniveau B1 · Arbeitsentwurf
+Bearbeitete Lesefassung nach Gottfried Keller · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Ein Schneider kommt in einer Kutsche
 
