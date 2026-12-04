@@ -1,6 +1,6 @@
 # Die drei gerechten Kammacher
 
-Bearbeitete Lesefassung nach Gottfried Keller · Zielniveau B2 · Arbeitsentwurf
+Bearbeitete Lesefassung nach Gottfried Keller · Zielniveau B2 · abgeschlossene Lesefassung
 
 ## Drei Männer wollen bleiben
 
