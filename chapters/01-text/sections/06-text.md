@@ -2,11 +2,11 @@
 id: sec-01-06-text
 number: '1.6'
 title: Die Jungen
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Die Jungen

@@ -12,17 +12,17 @@ Den gesamten Textbogen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Der alte Muck | `revision` |
-| 1.2 | Fort aus dem Elternhaus | `revision` |
-| 1.3 | Schuhe und Stock | `revision` |
-| 1.4 | Der König nimmt alles | `revision` |
-| 1.5 | Die Feigen | `revision` |
-| 1.6 | Die Jungen | `revision` |
+| 1.1 | Der alte Muck | `approved` |
+| 1.2 | Fort aus dem Elternhaus | `approved` |
+| 1.3 | Schuhe und Stock | `approved` |
+| 1.4 | Der König nimmt alles | `approved` |
+| 1.5 | Die Feigen | `approved` |
+| 1.6 | Die Jungen | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.

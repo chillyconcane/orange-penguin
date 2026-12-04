@@ -1,6 +1,6 @@
 # Die Geschichte von dem kleinen Muck
 
-Nach Wilhelm Hauff · Lesefassung · Zielniveau A2 · Arbeitsentwurf
+Nach Wilhelm Hauff · Lesefassung · Zielniveau A2 · abgeschlossene Lesefassung
 
 ## Der alte Muck
 
