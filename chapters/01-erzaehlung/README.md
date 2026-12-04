@@ -12,15 +12,15 @@ Den vollständigen Handlungsbogen der gekürzten Bearbeitung lesen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Drei Männer wollen bleiben | `revision` |
-| 1.2 | Die vierte Gerechte | `revision` |
-| 1.3 | Ein Wettlauf um die Zukunft | `revision` |
-| 1.4 | Zwei laufen, einer bleibt zurück | `revision` |
-| 1.5 | Kein glücklicher Sieger | `revision` |
+| 1.1 | Drei Männer wollen bleiben | `approved` |
+| 1.2 | Die vierte Gerechte | `approved` |
+| 1.3 | Ein Wettlauf um die Zukunft | `approved` |
+| 1.4 | Zwei laufen, einer bleibt zurück | `approved` |
+| 1.5 | Kein glücklicher Sieger | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

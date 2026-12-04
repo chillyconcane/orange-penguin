@@ -2,11 +2,11 @@
 id: sec-01-05-erzaehlung
 number: '1.5'
 title: Kein glücklicher Sieger
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Kein glücklicher Sieger

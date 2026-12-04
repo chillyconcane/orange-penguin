@@ -2,11 +2,11 @@
 id: sec-01-03-erzaehlung
 number: '1.3'
 title: Ein Wettlauf um die Zukunft
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Ein Wettlauf um die Zukunft
