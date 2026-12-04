@@ -86,7 +86,7 @@ structure:
       title: Wörter, Fragen und Gespräch
       path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
 public:
-  show: true
+  show: false
   content: approved
 style:
   register: Erwachsene; B1-Lesefassung mit längeren Erzählabschnitten; Vorlesen mit Pausen, Hörverstehen getrennt prüfen
