@@ -35,7 +35,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-04T00:09:02Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -65,7 +72,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-04T00:09:13Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -95,7 +109,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-04T00:09:08Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
