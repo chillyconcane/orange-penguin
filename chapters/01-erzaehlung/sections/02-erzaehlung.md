@@ -2,11 +2,11 @@
 id: sec-01-02-erzaehlung
 number: '1.2'
 title: Die Reise zum Arzt
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Die Reise zum Arzt
