@@ -1,6 +1,6 @@
 # Kleine Fabel
 
-Franz Kafka · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Franz Kafka · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Die Originalparabel
 
