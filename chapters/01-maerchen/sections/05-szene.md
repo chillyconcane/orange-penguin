@@ -2,11 +2,11 @@
 id: sec-01-05-szene
 number: '1.5'
 title: Das Mädchen kommt zurück
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Das Mädchen kommt zurück

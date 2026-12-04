@@ -2,11 +2,11 @@
 id: sec-01-02-szene
 number: '1.2'
 title: Der Topf kocht
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Der Topf kocht

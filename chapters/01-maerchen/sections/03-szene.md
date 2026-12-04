@@ -2,11 +2,11 @@
 id: sec-01-03-szene
 number: '1.3'
 title: Die Mutter ist allein
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Die Mutter ist allein

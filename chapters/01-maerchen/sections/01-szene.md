@@ -2,11 +2,11 @@
 id: sec-01-01-szene
 number: '1.1'
 title: Ein Mädchen hat Hunger
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Ein Mädchen hat Hunger
