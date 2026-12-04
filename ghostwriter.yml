@@ -1,10 +1,10 @@
 data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
 project:
   title: ""
-  title_short: ""          # Kurztitel für Badge, Listen und Auflagen-Namen
-  working_title: ""
+  title_short: "Die neue Melusine"          # Kurztitel für Badge, Listen und Auflagen-Namen
+  working_title: "Die neue Melusine"
   subtitle: ""
-  author: ""
+  author: "Nach Johann Wolfgang von Goethe"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: ""   # ein Satz
