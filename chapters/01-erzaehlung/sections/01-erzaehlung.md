@@ -2,11 +2,11 @@
 id: sec-01-01-erzaehlung
 number: '1.1'
 title: Die roten Päckchen
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Die roten Päckchen
