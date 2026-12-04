@@ -43,9 +43,11 @@
     "id": "szene-06",
     "section_number": "1.3",
     "title": "Federn und Schnee",
-    "status": "planned",
+    "status": "draft",
     "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Federn und Schnee. Bett und handelnde Person deutlich; fliegende Federn, Schnee außerhalb des Fensters nur angedeutet. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
-    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher",
+    "image_id": "img-federn-und-schnee",
+    "file": "chapters/01-maerchen/images/sec-01-03-szene/img-federn-und-schnee.png"
   },
   {
     "id": "szene-07",
