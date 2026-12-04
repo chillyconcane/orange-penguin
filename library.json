@@ -36,6 +36,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T20:50:25Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -66,6 +73,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T20:56:47Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -96,6 +110,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T20:55:51Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -126,6 +147,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T15:28:53Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -156,6 +184,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T21:07:21Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -186,6 +221,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T15:28:36Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -216,6 +258,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T21:09:40Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -246,6 +295,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T14:12:31Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.7 (c585e60)",
       "editions": [],
@@ -276,6 +332,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T15:28:47Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -306,6 +369,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T20:43:52Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
