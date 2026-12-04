@@ -1,6 +1,6 @@
 # Die drei Spatzen
 
-Christian Morgenstern · Originaltext mit Lese- und Sprechhilfen · Arbeitsentwurf
+Christian Morgenstern · Originaltext mit Lese- und Sprechhilfen · abgeschlossene Lesefassung
 
 ## Das Originalgedicht
 
