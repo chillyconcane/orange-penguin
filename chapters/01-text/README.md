@@ -12,14 +12,14 @@ Den gesamten Textbogen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Wer fliegt am höchsten? | `revision` |
-| 1.2 | Wer kommt am tiefsten? | `revision` |
-| 1.3 | Ein Name bleibt | `revision` |
+| 1.1 | Wer fliegt am höchsten? | `approved` |
+| 1.2 | Wer kommt am tiefsten? | `approved` |
+| 1.3 | Ein Name bleibt | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.
