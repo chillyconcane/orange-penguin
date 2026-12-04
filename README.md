@@ -1,23 +1,19 @@
-<!-- KI-Assistenten: START.md, ghostwriter.yml und BUCHSTATUS.md lesen und befolgen. Veränderliche Projektdaten gezielt prüfen. -->
+# Der Rabe und der Fuchs
 
-<p align="center">Dein Buch. Schritt für Schritt. Mit KI.</p>
+Nach Gotthold Ephraim Lessing · Lesefassung · Zielniveau B1
 
-<table align="center">
-  <tr>
-    <td align="center"><a href="https://ploeffler.github.io/GhostWriter/"><img src="assets/readme/ghostwriter.svg" alt="GhostWriter – Überblick" width="300" height="300"></a></td>
-    <td align="center"><a href="https://ploeffler.github.io/GhostWriter/ghostwriter-startklar.html"><img src="assets/readme/startklar.svg" alt="GhostWriter startklar" width="300" height="300"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://ploeffler.github.io/GhostWriter/so-einfach-gehts.html"><img src="assets/readme/buch-erstellen.svg" alt="Ein Buch erstellen" width="300" height="300"></a></td>
-    <td align="center"><a href="https://ploeffler.github.io/GhostWriter/programmieren-mit-ki.html"><img src="assets/readme/programmieren.svg" alt="Programmieren mit KI" width="300" height="300"></a></td>
-  </tr>
-</table>
+Erwachsene; B1-Lesefassung mit längeren Erzählabschnitten; Vorlesen mit Pausen, Hörverstehen getrennt prüfen.
 
-<p align="center"><a href="https://ploeffler.github.io/GhostWriter/schreibpraxis.html"><img src="assets/readme/schreibpraxis.svg" alt="Schreibpraxis. Fünf Seitenstrecken zeigen, wie aus Gesprächen eigene Texte werden – von der Buchentwicklung bis zur Recherche und zum nachvollziehbaren Belegen. Tatsächliche Schreibprozesse und klar gekennzeichnete Simulationen" width="696"></a></p>
+Fabel für Erwachsene: vergiftetes Fleisch, Tiervergiftung und tödlicher Schluss. Keine kindgerechte Käse-Fabel und keine Anleitung zum Umgang mit Tieren.
 
-<p align="center"><a href="https://ploeffler.github.io/GhostWriter/roadmap.html"><img src="assets/readme/ausblick.svg" alt="Roadmap. Veröffentlicht ist Version 1.7.2, an 1.8 wird gearbeitet. Die Seite trennt Veröffentlichtes, Entwicklung und Planung. Geplantes ist keine Zusage und nennt keine Termine" width="696"></a></p>
+## Inhalt
 
-<p align="center"><a href="README.en.md">English</a> · <a href="docs/ANLEITUNG.md">Anleitung</a> · <a href="docs/HILFE.md">Hilfe</a> · <a href="docs/BEDIENGLOSSAR.md">Bedienglossar</a></p>
+1. Die Erzählung: Die Gabe des Adlers
+2. Lesen und verstehen: Worterklärungen, Textfragen, offene Gesprächsfrage und Lösungen.
+
+[Quelle und Rechte](sources/TEXTGRUNDLAGE-UND-RECHTE.md) · [Bearbeitungsbericht](editorial/BEARBEITUNGSBERICHT.md)
+
+Nicht abgeschlossener Arbeitsentwurf. Keine Webveröffentlichung oder Auflage.
 
 ---
 
