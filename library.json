@@ -159,7 +159,9 @@
       "updated_at": "2026-12-04T21:07:21Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-kleine-abenteuer",
+      "volume": 1
     },
     {
       "branch": "buch/der-kluge-richter",
@@ -197,34 +199,29 @@
       "title_short": "Der Rabe und der Fuchs",
       "slug": "der-rabe-und-der-fuchs",
       "language": "de",
-      "status": "setup",
+      "status": "ready",
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/der-rabe-und-der-fuchs",
       "author": "Nach Gotthold Ephraim Lessing",
-      "chapters_total": 0,
+      "chapters_total": 2,
       "chapters_approved": 0,
-      "sections_total": 0,
+      "sections_total": 2,
       "sections_approved": 0,
       "cost": {
-        "amount": 0.0,
+        "amount": null,
         "estimated": false,
-        "text": "0,00 €"
+        "text": "–"
       },
       "data_version": 1,
       "migration_pending": false,
-      "auto_merge": false,
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-04T22:06:36+01:00",
-      "last_commit": "#21: Buch Der Rabe und der Fuchs anlegen",
+      "auto_merge": true,
+      "pending": 0,
+      "updated_at": "2026-12-04T21:09:40Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-tierisch-erzaehlt",
+      "volume": 3
     },
     {
       "branch": "buch/der-suesse-brei",
@@ -372,7 +369,9 @@
       "updated_at": "2026-12-04T21:07:16Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-kleine-abenteuer",
+      "volume": 2
     },
     {
       "branch": "buch/die-bienenkoenigin",
@@ -615,6 +614,41 @@
       "volume": 2
     },
     {
+      "branch": "buch/immensee",
+      "title": "Immensee",
+      "title_short": "Immensee",
+      "slug": "immensee",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/immensee",
+      "author": "Nach Theodor Storm",
+      "chapters_total": 0,
+      "chapters_approved": 0,
+      "sections_total": 0,
+      "sections_approved": 0,
+      "cost": {
+        "amount": 0.0,
+        "estimated": false,
+        "text": "0,00 €"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-04T22:09:18+01:00",
+      "last_commit": "#21: Buch Immensee anlegen",
+      "editions": [],
+      "last_edition": null
+    },
+    {
       "branch": "buch/kannitverstan",
       "title": "Kannitverstan",
       "title_short": "Kannitverstan",
@@ -702,7 +736,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-tierisch-erzaehlt",
-      "volume": 3
+      "volume": 4
     },
     {
       "branch": "buch/unverhofftes-wiedersehen",
@@ -781,7 +815,10 @@
       "subtitle": "",
       "kind": "standalone",
       "description": "Spannende Geschichten für Kinder und Jugendliche. Geplante Fassungen: GER A1, A2 und B1. Alterseignung und mögliche belastende Inhalte werden je Werk geprüft. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
-      "volumes": []
+      "volumes": [
+        "buch/der-kleine-muck",
+        "buch/der-zwerg-nase"
+      ]
     },
     {
       "id": "ser-kurze-geschichten-fuer-erwachsene",
@@ -828,6 +865,7 @@
       "volumes": [
         "buch/die-bienenkoenigin",
         "buch/der-zaunkoenig",
+        "buch/der-rabe-und-der-fuchs",
         "buch/kleine-fabel"
       ]
     },
