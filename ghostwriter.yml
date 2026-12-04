@@ -108,6 +108,8 @@ structure:
 public:
   site: false
   theme: modern
+  show: true
+  content: approved
 images:
   style: Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder.
   credit_in_imprint: true
