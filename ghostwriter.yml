@@ -86,7 +86,7 @@ structure:
       title: Wörter, Fragen und Gespräch
       path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
 public:
-  show: true
+  show: false
   content: approved
 style:
   register: Jugendliche und Erwachsene beim Rollenlesen; historische Sprache gesondert erschließen
