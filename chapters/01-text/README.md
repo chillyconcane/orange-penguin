@@ -12,20 +12,20 @@ Den gesamten Textbogen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Ein seltsamer Beiname | `revision` |
-| 1.2 | Lisei und die Puppen | `revision` |
-| 1.3 | Die Nacht in der Kiste | `revision` |
-| 1.4 | Der erste Abschied | `revision` |
-| 1.5 | Zwölf Jahre später | `revision` |
-| 1.6 | Ein gemeinsames Haus | `revision` |
-| 1.7 | Die Aufführung | `revision` |
-| 1.8 | Kasperl im Grab | `revision` |
-| 1.9 | Der Hochzeitstag | `revision` |
+| 1.1 | Ein seltsamer Beiname | `approved` |
+| 1.2 | Lisei und die Puppen | `approved` |
+| 1.3 | Die Nacht in der Kiste | `approved` |
+| 1.4 | Der erste Abschied | `approved` |
+| 1.5 | Zwölf Jahre später | `approved` |
+| 1.6 | Ein gemeinsames Haus | `approved` |
+| 1.7 | Die Aufführung | `approved` |
+| 1.8 | Kasperl im Grab | `approved` |
+| 1.9 | Der Hochzeitstag | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.

@@ -1,6 +1,6 @@
 # Pole Poppenspäler
 
-Nach Theodor Storm · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Theodor Storm · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Ein seltsamer Beiname
 
