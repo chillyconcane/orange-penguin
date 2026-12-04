@@ -25,3 +25,5 @@ Ungleiche Behandlung, Arbeitszwang, wunde Hände, Angst am Brunnen, Bewusstlosig
 - Satz, Impressum und Veröffentlichungsfreigabe erst im gesonderten Ausgabeschritt.
 
 Technisches `validate` prüft die Projektstruktur, keine pädagogische Eignung. Alle Abschnitte bleiben `revision`, Abschlussfreigaben `false`. Schreibfreigabe beruht auf dem ausdrücklichen Umsetzungsauftrag dieses Chats.
+
+Nachkorrektur: Szenenüberschrift „Das goldene Tor“ in „Der Goldregen“ geändert; die Quelle bezeichnet das Tor nur als groß. Kein goldenes Material als Handlungstatsache ergänzen.

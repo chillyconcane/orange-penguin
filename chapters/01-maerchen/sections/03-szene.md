@@ -32,3 +32,5 @@ Nach einiger Zeit wurde das Mädchen trotzdem traurig. Zuerst wusste es nicht, w
 Frau Holle hörte ihm zu.
 
 „Weil du mir so gut geholfen hast, bringe ich dich selbst zurück“, sagte sie.
+
+![](bild:img-federn-und-schnee)

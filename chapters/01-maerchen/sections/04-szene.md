@@ -1,7 +1,7 @@
 ---
 id: sec-01-04-szene
 number: '1.4'
-title: Das goldene Tor
+title: Der Goldregen
 status: revision
 fact_check: optional
 approvals:
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# Das goldene Tor
+# Der Goldregen
 
 ## Ziel des Abschnitts
 
