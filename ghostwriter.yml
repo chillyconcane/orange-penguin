@@ -12,7 +12,7 @@ project:
     zertifiziert. Arbeitsfassung, keine freigegebene Originalausgabe.
   target_audience: Erwachsene und Jugendliche mit Deutschkenntnissen auf Zielniveau B1; konkrete Alterseignung gesondert prüfen.
   book_type: Erzählung · sprachlich bearbeitete Lesefassung
-  status: draft
+  status: approved
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -48,7 +48,7 @@ ai_providers:
     fact_check_independent_of_writing: recommended
     require_web_research_for_research_role: true
 workflow:
-  current_phase: revision
+  current_phase: completed
   current_chapter_id: ch-02-lernen
   current_section_id: sec-02-01-lernen
   require_section_writing_approval: true
@@ -72,7 +72,7 @@ structure:
   - id: ch-01-erzaehlung
     title: Die Erzählung
     path: chapters/01-erzaehlung
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-erzaehlung
       title: Ein reicher Mann sucht Hilfe
@@ -86,13 +86,13 @@ structure:
   - id: ch-02-lernen
     title: Lesen und verstehen
     path: chapters/02-lesen-und-verstehen
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-lernen
       title: Wörter, Fragen und Gespräch
       path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
 public:
-  show: false
+  show: true
   content: approved
 style:
   perspective: er/sie

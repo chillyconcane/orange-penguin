@@ -12,13 +12,13 @@ Den vollständigen Handlungsbogen der gekürzten Bearbeitung lesen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Ein reicher Mann sucht Hilfe | `revision` |
-| 1.2 | Die Reise zum Arzt | `revision` |
-| 1.3 | Der Arzt lächelt | `revision` |
+| 1.1 | Ein reicher Mann sucht Hilfe | `approved` |
+| 1.2 | Die Reise zum Arzt | `approved` |
+| 1.3 | Der Arzt lächelt | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
