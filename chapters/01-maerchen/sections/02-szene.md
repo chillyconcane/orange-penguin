@@ -2,11 +2,11 @@
 id: sec-01-02-szene
 number: '1.2'
 title: Vier Tiere auf dem Weg
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Vier Tiere auf dem Weg

@@ -2,11 +2,11 @@
 id: sec-02-04-lernen
 number: '2.4'
 title: Lösungen
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Lösungen

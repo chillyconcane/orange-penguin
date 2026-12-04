@@ -2,11 +2,11 @@
 id: sec-02-03-lernen
 number: '2.3'
 title: Gemeinsam lesen und sprechen
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Gemeinsam lesen und sprechen
