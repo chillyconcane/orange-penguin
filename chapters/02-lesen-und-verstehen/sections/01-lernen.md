@@ -2,11 +2,11 @@
 id: sec-02-01-lernen
 number: '2.1'
 title: Wörter, Fragen und Gespräch
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Wörter, Fragen und Gespräch

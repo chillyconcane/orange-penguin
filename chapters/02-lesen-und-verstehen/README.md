@@ -12,12 +12,12 @@ Verstehen und begründetes Sprechen über den Text ermöglichen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Wörter, Fragen und Gespräch | `revision` |
+| 2.1 | Wörter, Fragen und Gespräch | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.
