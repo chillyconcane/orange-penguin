@@ -12,12 +12,12 @@ Den vollständigen Handlungsbogen der gekürzten Bearbeitung lesen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Das verlorene Geld | `revision` |
-| 1.2 | Vor dem Richter | `revision` |
+| 1.1 | Das verlorene Geld | `approved` |
+| 1.2 | Vor dem Richter | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
