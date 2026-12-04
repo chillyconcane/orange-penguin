@@ -1,6 +1,6 @@
 # Die Bienenkönigin
 
-Nach Jacob und Wilhelm Grimm · Lesefassung · Zielniveau A1 · Arbeitsentwurf
+Nach Jacob und Wilhelm Grimm · Lesefassung · Zielniveau A1 · abgeschlossene Lesefassung
 
 ## Drei Brüder und die Tiere
 

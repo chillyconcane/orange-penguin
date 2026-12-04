@@ -2,11 +2,11 @@
 id: sec-01-01-text
 number: '1.1'
 title: Drei Brüder und die Tiere
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Drei Brüder und die Tiere

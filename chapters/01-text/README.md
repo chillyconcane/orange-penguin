@@ -12,14 +12,14 @@ Den gesamten Textbogen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Drei Brüder und die Tiere | `revision` |
-| 1.2 | Die Perlen und der Schlüssel | `revision` |
-| 1.3 | Die Bienenkönigin hilft | `revision` |
+| 1.1 | Drei Brüder und die Tiere | `approved` |
+| 1.2 | Die Perlen und der Schlüssel | `approved` |
+| 1.3 | Die Bienenkönigin hilft | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Arbeitsfassung; inhaltlicher Abschluss offen.
+Zusammengeführtes Kapitel am 2026-12-04 ausdrücklich durch den Benutzer abgeschlossen.
