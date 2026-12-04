@@ -1,6 +1,6 @@
 # Fink und Frosch
 
-Wilhelm Busch · Originaltext mit Lese- und Sprechhilfen · Arbeitsentwurf
+Wilhelm Busch · Originaltext mit Lese- und Sprechhilfen · abgeschlossene Lesefassung
 
 ## Das Originalgedicht
 
