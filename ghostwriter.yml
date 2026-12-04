@@ -1,87 +1,140 @@
-ai_providers:
-  available: []
-  brainstorming:
-    model: ''
-    provider: ''
-  default:
-    model: ''
-    provider: chat
-  fact_check:
-    model: ''
-    provider: ''
-  queue_processing:
-    agent: manual
-    model: ''
-  research:
-    model: ''
-    provider: ''
-    search_tools: []
-  revision:
-    model: ''
-    provider: ''
-  rules:
-    fact_check_independent_of_writing: recommended
-    require_web_research_for_research_role: true
-  writing:
-    model: ''
-    provider: ''
+data_version: 1
+project:
+  title: Die Bremer Stadtmusikanten
+  title_short: Die Bremer Stadtmusikanten
+  working_title: Die Bremer Stadtmusikanten
+  subtitle: Sprachlich vereinfachte Bearbeitung · Zielniveau A2
+  author: Nach Jacob und Wilhelm Grimm
+  language: de
+  translations_planned: []
+  description_short: Die Bremer Stadtmusikanten als gekürzte Lesefassung mit Wortschatz und Verständnisfragen.
+  description: Eigenständige Bearbeitung nach KHM 27, Ausgabe 1857. Zielniveau GER A2, nicht zertifiziert. Reihe Märchen für Kinder. Keine freigegebene Originalfassung.
+  target_audience: Kinder beim Lesen, Vorlesen und Zuhören; Deutschkenntnisse Zielniveau A2. Alterseignung gesondert prüfen.
+  book_type: Märchen · vereinfachte Bearbeitung
+  status: draft
+  current_edition: 0
 ai_settings:
-  creativity: balanced
   hallucination_policy: strict
   source_policy: required
   uncertainty_policy: explicit
+  creativity: balanced
   web_research: research
+ai_providers:
+  available: []
+  default:
+    provider: chat
+    model: ''
+  research:
+    provider: ''
+    model: ''
+    search_tools: []
+  brainstorming:
+    provider: ''
+    model: ''
+  writing:
+    provider: ''
+    model: ''
+  revision:
+    provider: ''
+    model: ''
+  fact_check:
+    provider: ''
+    model: ''
+  queue_processing:
+    agent: manual
+    model: ''
+  rules:
+    fact_check_independent_of_writing: recommended
+    require_web_research_for_research_role: true
+workflow:
+  current_phase: revision
+  current_chapter_id: ch-01-maerchen
+  current_section_id: sec-01-01-szene
+  require_section_writing_approval: true
+  require_section_approval: true
+  require_chapter_approval: true
+  fact_checking_default: optional
+updates:
+  auto: true
 changes:
   auto_merge: true
-data_version: 1
-images:
-  credit_in_imprint: true
-  style: Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder.
-project:
-  author: Nach Jacob und Wilhelm Grimm
-  book_type: Märchen · vereinfachte Bearbeitung
-  current_edition: 0
-  description: Eigenständige Bearbeitung nach KHM 27, Ausgabe 1857. Zielniveau GER A2, nicht zertifiziert. Reihe Märchen für Kinder. Keine freigegebene Originalfassung.
-  description_short: Die Bremer Stadtmusikanten als gekürzte Lesefassung mit Wortschatz und Verständnisfragen.
-  language: de
-  status: concept
-  subtitle: Sprachlich vereinfachte Bearbeitung · Zielniveau A2
-  target_audience: Kinder beim Lesen, Vorlesen und Zuhören; Deutschkenntnisse Zielniveau A2. Alterseignung gesondert prüfen.
-  title: Die Bremer Stadtmusikanten
-  title_short: Die Bremer Stadtmusikanten
-  translations_planned: []
-  working_title: Die Bremer Stadtmusikanten
+typesetting:
+  page_size: a5
+  font: serif
+  font_size: 11
+  title_page: true
+  imprint: true
+  toc: true
+  toc_depth: 1
+structure:
+  chapters:
+  - id: ch-01-maerchen
+    title: Das Märchen
+    path: chapters/01-maerchen
+    status: in_progress
+    sections:
+    - id: sec-01-01-szene
+      title: Der Esel geht fort
+      path: chapters/01-maerchen/sections/01-szene.md
+    - id: sec-01-02-szene
+      title: Vier Tiere auf dem Weg
+      path: chapters/01-maerchen/sections/02-szene.md
+    - id: sec-01-03-szene
+      title: Ein Licht im Wald
+      path: chapters/01-maerchen/sections/03-szene.md
+    - id: sec-01-04-szene
+      title: Die lauteste Musik
+      path: chapters/01-maerchen/sections/04-szene.md
+    - id: sec-01-05-szene
+      title: Die Räuber kommen nicht zurück
+      path: chapters/01-maerchen/sections/05-szene.md
+  - id: ch-02-lernen
+    title: Lesen und verstehen
+    path: chapters/02-lesen-und-verstehen
+    status: in_progress
+    sections:
+    - id: sec-02-01-lernen
+      title: Wörter verstehen
+      path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
+    - id: sec-02-02-lernen
+      title: Fragen zum Text
+      path: chapters/02-lesen-und-verstehen/sections/02-lernen.md
+    - id: sec-02-03-lernen
+      title: Gemeinsam lesen und sprechen
+      path: chapters/02-lesen-und-verstehen/sections/03-lernen.md
+    - id: sec-02-04-lernen
+      title: Lösungen
+      path: chapters/02-lesen-und-verstehen/sections/04-lernen.md
 public:
   site: false
   theme: modern
-structure:
-  chapters: []
+images:
+  style: Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder.
+  credit_in_imprint: true
 style:
-  features:
-  - keine zusätzliche Moral
-  - Erklärungen außerhalb der Erzählung
   perspective: er/sie
-  register: einfach, Zielniveau A2
-  source: editorial/PRUEFBERICHT.md
   tense: Präsens
+  register: einfach, Zielniveau A2
   tone:
   - ruhig
   - kindgerecht
-typesetting:
-  font: serif
-  font_size: 11
-  imprint: true
-  page_size: a5
-  title_page: true
-  toc: true
-  toc_depth: 1
-updates:
-  auto: true
-workflow:
-  current_chapter_id: null
-  current_phase: wizard
-  current_section_id: null
-  fact_checking_default: optional
-  require_chapter_approval: true
-  require_section_approval: true
-  require_section_writing_approval: true
+  features:
+  - keine zusätzliche Moral
+  - Erklärungen außerhalb der Erzählung
+  source: editorial/PRUEFBERICHT.md
+characters:
+- id: char-esel
+  name: Esel
+  path: characters/char-esel.md
+- id: char-hahn
+  name: Hahn
+  path: characters/char-hahn.md
+- id: char-hund
+  name: Hund
+  path: characters/char-hund.md
+- id: char-katze
+  name: Katze
+  path: characters/char-katze.md
+- id: char-raeuber
+  name: Räuber
+  path: characters/char-raeuber.md

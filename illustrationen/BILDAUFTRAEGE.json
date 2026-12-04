@@ -1,0 +1,66 @@
+[
+  {
+    "id": "szene-01",
+    "section_number": "1.1",
+    "title": "Esel verlässt die Mühle",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Esel verlässt die Mühle. Grauer alter Esel, Mühlensack am Wegrand; Mühle nur angedeutet. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-02",
+    "section_number": "1.1",
+    "title": "Esel trifft den Hund",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Esel trifft den Hund. Esel neben ruhendem braunem Hund; keine Bedrohung durch Menschen im Bild. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-03",
+    "section_number": "1.2",
+    "title": "Katze schließt sich an",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Katze schließt sich an. Drei Tiere, Katze grau getigert. Keine Katze-und-Mädchen-Szene aus anderem Material. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-04",
+    "section_number": "1.2",
+    "title": "Hahn am Hoftor",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Hahn am Hoftor. Vier Tiere klar unterscheidbar; roter Kamm des Hahns. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-05",
+    "section_number": "1.3",
+    "title": "Licht im Wald",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Licht im Wald. Hahn im Baumwipfel, Katze auf Ast, Esel und Hund unten; Haus nur als heller Fleck. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-06",
+    "section_number": "1.4",
+    "title": "Tierturm am Fenster",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Tierturm am Fenster. Reihenfolge zwingend: Esel, Hund, Katze, Hahn. Keine Instrumente; Fensterglas nicht als gefährliche Splitter darstellen. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-07",
+    "section_number": "1.5",
+    "title": "Nächtlicher Rückkehrer",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Nächtlicher Rückkehrer. Erwachsener Räuber erschrickt vor Katzenaugen; keine Verletzungen, Waffen oder echten Hexen. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-08",
+    "section_number": "1.5",
+    "title": "Neues Zuhause",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Neues Zuhause. Alle vier Tiere im und am Haus; keine Ankunftsszene in Bremen. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  }
+]
