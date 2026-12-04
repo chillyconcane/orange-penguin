@@ -1,6 +1,6 @@
 # Vor dem Gesetz
 
-Nach Franz Kafka · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Franz Kafka · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Die offene Tür
 
