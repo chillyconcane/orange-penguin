@@ -1,0 +1,66 @@
+[
+  {
+    "id": "szene-01",
+    "section_number": "1.1",
+    "title": "Mädchen und Mutter im Haus",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Mädchen und Mutter im Haus. Beide Personen deutlich; leere Essschale im nahen Umfeld. Keine dramatische Elendskulisse. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-02",
+    "section_number": "1.1",
+    "title": "Begegnung im Wald und Übergabe",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Begegnung im Wald und Übergabe. Alte Frau mit blauem Tuch reicht dem Mädchen den kleinen Terrakottatopf mit genau zwei Henkeln; Wald nur angedeutet. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-03",
+    "section_number": "1.2",
+    "title": "Gemeinsames Essen",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Gemeinsames Essen. Mutter salbeigrün, Mädchen rostorange; beide essen aus Schalen. Gleicher kleiner Topf. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-04",
+    "section_number": "1.3",
+    "title": "Mutter allein am Topf",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Mutter allein am Topf. Nur Mutter als handelnde Figur. Gleicher kleiner Terrakottatopf; kein großer schwarzer Kessel. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-05",
+    "section_number": "1.4",
+    "title": "Brei im Haus",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Brei im Haus. Brei läuft über den Rand auf den Boden. Mutter sichtbar, nicht hilflos im Brei versinkend. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-06",
+    "section_number": "1.4",
+    "title": "Brei im Ort",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Brei im Ort. Straße und Häuser nur skizziert; helle Breimasse als handlungsrelevantes Umfeld. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-07",
+    "section_number": "1.5",
+    "title": "Mädchen stoppt den Topf",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Mädchen stoppt den Topf. Mädchen mit geöffnetem Mund dem Topf zugewandt; Kochen kommt zur Ruhe. Keine schriftlichen Sprechblasen. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  },
+  {
+    "id": "szene-08",
+    "section_number": "1.5",
+    "title": "Schlussbild",
+    "status": "planned",
+    "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Schlussbild. Menschen mit Löffeln am Breiweg, freundlich und deutlich; keine Katzenszene. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+  }
+]

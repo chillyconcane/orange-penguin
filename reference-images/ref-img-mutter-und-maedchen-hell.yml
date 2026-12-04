@@ -1,0 +1,17 @@
+id: ref-img-mutter-und-maedchen-hell
+file: ref-img-mutter-und-maedchen-hell.png
+caption: Mutter und Mädchen hell
+description: Unveränderte Originaldatei aus Orange-Penguin-Chat-Bilder.zip; Herkunft und historische Freigabelücken im Bildinventar der Serie. Motivzuordnung zur Prüfung, kein approved.
+purpose: Stil- und Motivvorlage; historische Einzelfreigabe noch zuzuordnen
+roles:
+- visual_reference
+status: stored
+origin: provided
+license: ''
+consent: ''
+created_at: '2026-12-04T00:00:32+00:00'
+links:
+- kind: scene
+  id: szene-01
+width_px: 1536
+height_px: 1024

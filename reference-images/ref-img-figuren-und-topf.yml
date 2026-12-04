@@ -1,0 +1,23 @@
+id: ref-img-figuren-und-topf
+file: ref-img-figuren-und-topf.png
+caption: Figuren und Topf
+description: Unveränderte Originaldatei aus Orange-Penguin-Chat-Bilder.zip; Herkunft und historische Freigabelücken im Bildinventar der Serie. Motivzuordnung zur Prüfung, kein approved.
+purpose: Stil- und Motivvorlage; historische Einzelfreigabe noch zuzuordnen
+roles:
+- visual_reference
+status: stored
+origin: provided
+license: ''
+consent: ''
+created_at: '2026-12-04T00:00:31+00:00'
+links:
+- kind: person
+  id: char-maedchen
+- kind: person
+  id: char-mutter
+- kind: person
+  id: char-alte-frau
+- kind: object
+  id: brei-topf
+width_px: 1536
+height_px: 1024

@@ -1,0 +1,17 @@
+id: ref-img-topfuebergabe-hell
+file: ref-img-topfuebergabe-hell.png
+caption: Topfübergabe hell
+description: Unveränderte Originaldatei aus Orange-Penguin-Chat-Bilder.zip; Herkunft und historische Freigabelücken im Bildinventar der Serie. Motivzuordnung zur Prüfung, kein approved.
+purpose: Stil- und Motivvorlage; historische Einzelfreigabe noch zuzuordnen
+roles:
+- visual_reference
+status: stored
+origin: provided
+license: ''
+consent: ''
+created_at: '2026-12-04T00:00:32+00:00'
+links:
+- kind: scene
+  id: szene-02
+width_px: 1536
+height_px: 1024
