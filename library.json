@@ -14,6 +14,41 @@
   ],
   "books": [
     {
+      "branch": "buch/das-brot",
+      "title": "Das Brot",
+      "title_short": "Das Brot",
+      "slug": "das-brot",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/das-brot",
+      "author": "Nach Wolfgang Borchert",
+      "chapters_total": 0,
+      "chapters_approved": 0,
+      "sections_total": 0,
+      "sections_approved": 0,
+      "cost": {
+        "amount": 0.0,
+        "estimated": false,
+        "text": "0,00 €"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-04T21:48:02+01:00",
+      "last_commit": "#21: Buch Das Brot anlegen",
+      "editions": [],
+      "last_edition": null
+    },
+    {
       "branch": "buch/der-geheilte-patient",
       "title": "Der geheilte Patient",
       "title_short": "Der geheilte Patient",
@@ -159,7 +194,9 @@
       "updated_at": "2026-12-04T20:43:52Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-worte-zum-klingen",
+      "volume": 3
     },
     {
       "branch": "buch/der-zaunkoenig",
@@ -187,7 +224,9 @@
       "updated_at": "2026-12-04T20:44:12Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-tierisch-erzaehlt",
+      "volume": 2
     },
     {
       "branch": "buch/die-bienenkoenigin",
@@ -215,7 +254,9 @@
       "updated_at": "2026-12-04T20:44:05Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-tierisch-erzaehlt",
+      "volume": 1
     },
     {
       "branch": "buch/die-bremer-stadtmusikanten",
@@ -303,7 +344,9 @@
       "updated_at": "2026-12-04T20:43:39Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-worte-zum-klingen",
+      "volume": 1
     },
     {
       "branch": "buch/fink-und-frosch",
@@ -331,7 +374,9 @@
       "updated_at": "2026-12-04T20:43:56Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-worte-zum-klingen",
+      "volume": 4
     },
     {
       "branch": "buch/frau-holle",
@@ -389,7 +434,9 @@
       "updated_at": "2026-12-04T20:43:52Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-worte-zum-klingen",
+      "volume": 2
     },
     {
       "branch": "buch/kannitverstan",
@@ -477,6 +524,43 @@
       "updated_at": "2026-12-04T20:43:58Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
+      "last_edition": null,
+      "series": "ser-tierisch-erzaehlt",
+      "volume": 3
+    },
+    {
+      "branch": "buch/unverhofftes-wiedersehen",
+      "title": "Unverhofftes Wiedersehen",
+      "title_short": "Unverhofftes Wiedersehen",
+      "slug": "unverhofftes-wiedersehen",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/unverhofftes-wiedersehen",
+      "author": "Nach Johann Peter Hebel",
+      "chapters_total": 0,
+      "chapters_approved": 0,
+      "sections_total": 0,
+      "sections_approved": 0,
+      "cost": {
+        "amount": 0.0,
+        "estimated": false,
+        "text": "0,00 €"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-04T21:48:10+01:00",
+      "last_commit": "#21: Buch Unverhofftes Wiedersehen anlegen",
+      "editions": [],
       "last_edition": null
     },
     {
@@ -505,7 +589,9 @@
       "updated_at": "2026-12-04T20:44:02Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-kurze-geschichten-fuer-erwachsene",
+      "volume": 1
     }
   ],
   "sessions": [],
@@ -532,7 +618,9 @@
       "subtitle": "",
       "kind": "standalone",
       "description": "Kurze, in einer Sitzung lesbare Erzählungen zum Lesen, Vorlesen und Zuhören für Erwachsene. Sprachliche Vereinfachung führt nicht zu einer kindlichen Ansprache. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
-      "volumes": []
+      "volumes": [
+        "buch/vor-dem-gesetz"
+      ]
     },
     {
       "id": "ser-maerchen-fuer-erwachsene",
@@ -560,7 +648,11 @@
       "subtitle": "",
       "kind": "standalone",
       "description": "Tiergeschichten und Fabeln mit getrennter Auswahl für Kinder und Erwachsene. Geplante Fassungen: GER A1, A2 und B1. Historische Wertungen und die Deutung einer Fabel werden bei der Auswahl berücksichtigt. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
-      "volumes": []
+      "volumes": [
+        "buch/die-bienenkoenigin",
+        "buch/der-zaunkoenig",
+        "buch/kleine-fabel"
+      ]
     },
     {
       "id": "ser-worte-zum-klingen",
@@ -568,7 +660,12 @@
       "subtitle": "",
       "kind": "standalone",
       "description": "Gedichte, Reime und kurze Texte zum Hören und Mitsprechen. Die Sprachstufe wird je Text und Fassung geprüft; es gibt keine pauschale GER-Zuordnung für die Reihe. Rhythmus, Aussprache, bildhafte Sprache und historische Wörter werden gesondert berücksichtigt. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
-      "volumes": []
+      "volumes": [
+        "buch/die-drei-spatzen",
+        "buch/herr-von-ribbeck-auf-ribbeck-im-havelland",
+        "buch/der-zauberlehrling",
+        "buch/fink-und-frosch"
+      ]
     },
     {
       "id": "ser-zum-schmunzeln",
