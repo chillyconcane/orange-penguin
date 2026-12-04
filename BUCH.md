@@ -1,6 +1,6 @@
 # Der Zauberlehrling
 
-Johann Wolfgang von Goethe · Originaltext mit Lese- und Sprechhilfen · Arbeitsentwurf
+Johann Wolfgang von Goethe · Originaltext mit Lese- und Sprechhilfen · abgeschlossene Lesefassung
 
 ## Die Originalballade
 
