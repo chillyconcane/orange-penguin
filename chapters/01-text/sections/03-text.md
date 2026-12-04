@@ -2,11 +2,11 @@
 id: sec-01-03-text
 number: '1.3'
 title: Der neue Koch
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Der neue Koch
