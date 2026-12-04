@@ -1,5 +1,5 @@
 queue: https://github.com/chillyconcane/orange-penguin/issues/21
 job: IMP-ME-03
 requested_by: Benutzerauftrag im Chat vom 2026-12-04
-status: draft
-writing_approval: false
+status: completed
+writing_approval: true

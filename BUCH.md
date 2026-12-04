@@ -1,6 +1,6 @@
 # Der blonde Eckbert
 
-Nach Ludwig Tieck · Lesefassung · Zielniveau B1 · Arbeitsentwurf
+Nach Ludwig Tieck · Lesefassung · Zielniveau B1 · abgeschlossene Lesefassung
 
 ## Am Feuer
 
