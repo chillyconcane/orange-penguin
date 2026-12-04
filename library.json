@@ -134,6 +134,41 @@
       "volume": 4
     },
     {
+      "branch": "buch/der-zauberlehrling",
+      "title": "Der Zauberlehrling",
+      "title_short": "Der Zauberlehrling",
+      "slug": "der-zauberlehrling",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/der-zauberlehrling",
+      "author": "Johann Wolfgang von Goethe",
+      "chapters_total": 0,
+      "chapters_approved": 0,
+      "sections_total": 0,
+      "sections_approved": 0,
+      "cost": {
+        "amount": 0.0,
+        "estimated": false,
+        "text": "0,00 €"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-04T21:39:44+01:00",
+      "last_commit": "Neues Buch angelegt: Der Zauberlehrling",
+      "editions": [],
+      "last_edition": null
+    },
+    {
       "branch": "buch/die-bremer-stadtmusikanten",
       "title": "Die Bremer Stadtmusikanten",
       "title_short": "Die Bremer Stadtmusikanten",
@@ -194,6 +229,76 @@
       "volume": 5
     },
     {
+      "branch": "buch/die-drei-spatzen",
+      "title": "Die drei Spatzen",
+      "title_short": "Die drei Spatzen",
+      "slug": "die-drei-spatzen",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/die-drei-spatzen",
+      "author": "Christian Morgenstern",
+      "chapters_total": 0,
+      "chapters_approved": 0,
+      "sections_total": 0,
+      "sections_approved": 0,
+      "cost": {
+        "amount": 0.0,
+        "estimated": false,
+        "text": "0,00 €"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-04T21:39:29+01:00",
+      "last_commit": "Neues Buch angelegt: Die drei Spatzen",
+      "editions": [],
+      "last_edition": null
+    },
+    {
+      "branch": "buch/fink-und-frosch",
+      "title": "Fink und Frosch",
+      "title_short": "Fink und Frosch",
+      "slug": "fink-und-frosch",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/fink-und-frosch",
+      "author": "Wilhelm Busch",
+      "chapters_total": 0,
+      "chapters_approved": 0,
+      "sections_total": 0,
+      "sections_approved": 0,
+      "cost": {
+        "amount": 0.0,
+        "estimated": false,
+        "text": "0,00 €"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-04T21:39:52+01:00",
+      "last_commit": "Neues Buch angelegt: Fink und Frosch",
+      "editions": [],
+      "last_edition": null
+    },
+    {
       "branch": "buch/frau-holle",
       "title": "Frau Holle",
       "title_short": "Frau Holle",
@@ -222,6 +327,41 @@
       "last_edition": null,
       "series": "ser-maerchen-fuer-kinder",
       "volume": 3
+    },
+    {
+      "branch": "buch/herr-von-ribbeck-auf-ribbeck-im-havelland",
+      "title": "Herr von Ribbeck auf Ribbeck im Havelland",
+      "title_short": "Herr von Ribbeck auf Ribbeck im Havelland",
+      "slug": "herr-von-ribbeck-auf-ribbeck-im-havelland",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/herr-von-ribbeck-auf-ribbeck-im-havelland",
+      "author": "Theodor Fontane",
+      "chapters_total": 0,
+      "chapters_approved": 0,
+      "sections_total": 0,
+      "sections_approved": 0,
+      "cost": {
+        "amount": 0.0,
+        "estimated": false,
+        "text": "0,00 €"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-04T21:39:37+01:00",
+      "last_commit": "Neues Buch angelegt: Herr von Ribbeck auf Ribbeck im Havelland",
+      "editions": [],
+      "last_edition": null
     },
     {
       "branch": "buch/kannitverstan",
