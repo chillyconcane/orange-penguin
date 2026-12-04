@@ -2,11 +2,11 @@
 id: sec-01-01-erzaehlung
 number: '1.1'
 title: Ein Name für ein Haus
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Ein Name für ein Haus
