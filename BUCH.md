@@ -1,6 +1,6 @@
 # Das Brot
 
-Nach Wolfgang Borchert · Lesefassung · Zielniveau A2 · Arbeitsentwurf
+Nach Wolfgang Borchert · Lesefassung · Zielniveau A2 · abgeschlossene Lesefassung
 
 ## In der Küche
 
