@@ -36,6 +36,13 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T01:13:50+01:00",
       "last_commit": "Erste Märchenillustration übernehmen: der-suesse-brei",
       "editions": [],
