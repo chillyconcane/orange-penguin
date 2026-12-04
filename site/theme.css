@@ -176,3 +176,6 @@ main > section > .muted {
     }
   }
 }
+
+/* Die Regalüberschrift auf der Startseite ausblenden. */
+main > .hero + section > h2:first-child { display: none; }
