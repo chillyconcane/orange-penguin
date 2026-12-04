@@ -1,7 +1,3 @@
-# Freigabe-Protokoll: jede erteilte oder zurückgenommene Freigabe als eigener
-# Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
-#   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
-#   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
 entries:
 - kind: section
   id: sec-01-01-szene
@@ -66,3 +62,15 @@ entries:
   by: ploeffler
   commit: db910e3705d2515d476c2013aa710b75c784cf91
   note: content_sha256=d44b5fd33bfaa1f283c4059dc3beef4354012f57c65700494d79bd41c5306934
+- kind: chapter
+  id: ch-01-maerchen
+  action: granted
+  at: '2026-12-04T22:22:01+01:00'
+  by: chillyconcane
+  commit: 82f62a59d019b64968b8dca88682e277cf74a269
+- kind: chapter
+  id: ch-02-lernen
+  action: granted
+  at: '2026-12-04T22:22:01+01:00'
+  by: chillyconcane
+  commit: 82f62a59d019b64968b8dca88682e277cf74a269
