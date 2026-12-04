@@ -1,0 +1,23 @@
+id: ref-img-figurenreferenz-entwurf
+file: ref-img-figurenreferenz-entwurf.png
+caption: Figurenreferenz Entwurf
+description: Neue Figurenentwicklung im verbindlichen Aquarellstil der Serie; visuell auf Vollständigkeit, Farben und fehlenden Hintergrund geprüft. Noch keine Benutzerfreigabe.
+purpose: visual_reference
+roles:
+- visual_reference
+status: stored
+origin: generated
+license: ''
+consent: ''
+created_at: '2026-12-04T00:00:31+00:00'
+links:
+- kind: person
+  id: char-esel
+- kind: person
+  id: char-hund
+- kind: person
+  id: char-katze
+- kind: person
+  id: char-hahn
+width_px: 1536
+height_px: 1024
