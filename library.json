@@ -39,7 +39,9 @@
       "updated_at": "2026-12-04T15:28:53Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-zum-schmunzeln",
+      "volume": 6
     },
     {
       "branch": "buch/der-kluge-richter",
@@ -67,7 +69,9 @@
       "updated_at": "2026-12-04T15:28:36Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-zum-schmunzeln",
+      "volume": 1
     },
     {
       "branch": "buch/der-suesse-brei",
@@ -125,7 +129,9 @@
       "updated_at": "2026-12-04T15:28:47Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-zum-schmunzeln",
+      "volume": 4
     },
     {
       "branch": "buch/die-bremer-stadtmusikanten",
@@ -180,10 +186,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "pending": 0,
-      "updated_at": "2026-12-04T16:28:37+01:00",
-      "last_commit": "Merge pull request #18 from chillyconcane/ghostwriter/buch/die-drei-gerechten-kammacher",
+      "updated_at": "2026-12-04T15:29:00Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-zum-schmunzeln",
+      "volume": 5
     },
     {
       "branch": "buch/frau-holle",
@@ -241,7 +249,9 @@
       "updated_at": "2026-12-04T15:28:39Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-zum-schmunzeln",
+      "volume": 2
     },
     {
       "branch": "buch/kleider-machen-leute",
@@ -269,7 +279,9 @@
       "updated_at": "2026-12-04T15:28:42Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-zum-schmunzeln",
+      "volume": 3
     }
   ],
   "sessions": [],
@@ -340,7 +352,14 @@
       "subtitle": "",
       "kind": "standalone",
       "description": "Humorvolle Geschichten, Schwänke und überraschende Begebenheiten. Geplante Fassungen: GER A2, B1 und B2. Zielgruppe, kulturelles Vorwissen, Wortspiele und Ironie werden je Text geprüft; Erklärungen stehen getrennt vom Erzähltext. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
-      "volumes": []
+      "volumes": [
+        "buch/der-kluge-richter",
+        "buch/kannitverstan",
+        "buch/kleider-machen-leute",
+        "buch/der-zahnarzt",
+        "buch/die-drei-gerechten-kammacher",
+        "buch/der-geheilte-patient"
+      ]
     }
   ],
   "secrets": {
