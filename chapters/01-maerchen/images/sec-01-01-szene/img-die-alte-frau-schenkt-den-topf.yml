@@ -1,0 +1,18 @@
+id: img-die-alte-frau-schenkt-den-topf
+section_id: sec-01-01-szene
+file: img-die-alte-frau-schenkt-den-topf.png
+caption: Die alte Frau schenkt den Topf
+alt: Die alte Frau mit blauem Tuch reicht dem Mädchen einen kleinen Terrakottatopf mit zwei Henkeln.
+status: draft
+ai_generated: true
+source: copy
+original_file: img-die-alte-frau-schenkt-den-topf.png
+original_sha256: 8b1faaeb4c50480ea1d3e6d6f7fe2ab7ee1289edcbe3f7086c377af052a8489c
+provider: Chat-Original, Anbieter nicht belegt
+characters:
+- char-maedchen
+- char-alte-frau
+run: run-001
+credit: Original aus Orange-Penguin-Chat-Bilder.zip; historische Einzelfreigabe noch zuzuordnen.
+width_px: 1536
+height_px: 1024

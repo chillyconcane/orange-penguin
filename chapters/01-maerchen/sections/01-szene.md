@@ -26,3 +26,5 @@ Sie gibt dem Mädchen einen kleinen Topf.
 „Sag: Töpfchen, koche! Dann kocht der Topf süßen Brei aus Hirse. Sag: Töpfchen, steh! Dann hört der Topf auf.“
 
 Das Mädchen nimmt den Topf und geht nach Hause.
+
+![](bild:img-die-alte-frau-schenkt-den-topf)

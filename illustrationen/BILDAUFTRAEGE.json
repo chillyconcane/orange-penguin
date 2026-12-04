@@ -11,9 +11,11 @@
     "id": "szene-02",
     "section_number": "1.1",
     "title": "Begegnung im Wald und Übergabe",
-    "status": "planned",
+    "status": "draft",
     "prompt": "Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder. Begegnung im Wald und Übergabe. Alte Frau mit blauem Tuch reicht dem Mädchen den kleinen Terrakottatopf mit genau zwei Henkeln; Wald nur angedeutet. Figurenmerkmale aus characters/ dieses Buchs. Keine Schrift im Bild, keine harten Rahmen, kein Pinguin.",
-    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher"
+    "negative": "keine Verletzungen, keine dominante Hintergrundkulisse, keine ungeprüften Figuren anderer Bücher",
+    "image_id": "img-die-alte-frau-schenkt-den-topf",
+    "file": "chapters/01-maerchen/images/sec-01-01-szene/img-die-alte-frau-schenkt-den-topf.png"
   },
   {
     "id": "szene-03",
