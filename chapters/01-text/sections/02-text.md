@@ -2,11 +2,11 @@
 id: sec-01-02-text
 number: '1.2'
 title: Der Tausch
-status: revision
+status: approved
 fact_check: optional
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Der Tausch
