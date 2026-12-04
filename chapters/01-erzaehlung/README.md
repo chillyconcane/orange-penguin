@@ -12,12 +12,12 @@ Den vollständigen Handlungsbogen der gekürzten Bearbeitung lesen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Die roten Päckchen | `revision` |
-| 1.2 | Eine Heilung vor Publikum | `revision` |
+| 1.1 | Die roten Päckchen | `approved` |
+| 1.2 | Eine Heilung vor Publikum | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
