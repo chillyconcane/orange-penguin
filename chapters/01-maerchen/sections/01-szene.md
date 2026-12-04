@@ -2,11 +2,11 @@
 id: sec-01-01-szene
 number: '1.1'
 title: Der Esel geht fort
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Der Esel geht fort

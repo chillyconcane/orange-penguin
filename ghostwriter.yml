@@ -8,10 +8,11 @@ project:
   language: de
   translations_planned: []
   description_short: Die Bremer Stadtmusikanten als gekürzte Lesefassung mit Wortschatz und Verständnisfragen.
-  description: Eigenständige Bearbeitung nach KHM 27, Ausgabe 1857. Zielniveau GER A2, nicht zertifiziert. Reihe Märchen für Kinder. Keine freigegebene Originalfassung.
+  description: Eigenständige Bearbeitung nach KHM 27, Ausgabe 1857. Zielniveau GER A2, nicht zertifiziert. Reihe Märchen für
+    Kinder. Keine freigegebene Originalfassung.
   target_audience: Kinder beim Lesen, Vorlesen und Zuhören; Deutschkenntnisse Zielniveau A2. Alterseignung gesondert prüfen.
   book_type: Märchen · vereinfachte Bearbeitung
-  status: draft
+  status: approved
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -47,7 +48,7 @@ ai_providers:
     fact_check_independent_of_writing: recommended
     require_web_research_for_research_role: true
 workflow:
-  current_phase: revision
+  current_phase: completed
   current_chapter_id: ch-01-maerchen
   current_section_id: sec-01-01-szene
   require_section_writing_approval: true
@@ -71,7 +72,7 @@ structure:
   - id: ch-01-maerchen
     title: Das Märchen
     path: chapters/01-maerchen
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-szene
       title: Der Esel geht fort
@@ -91,7 +92,7 @@ structure:
   - id: ch-02-lernen
     title: Lesen und verstehen
     path: chapters/02-lesen-und-verstehen
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-lernen
       title: Wörter verstehen
@@ -108,8 +109,12 @@ structure:
 public:
   site: false
   theme: modern
+  show: true
+  content: approved
 images:
-  style: Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände der Serie Märchen für Kinder.
+  style: Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares
+    handlungsrelevantes Umfeld deutlich, Hintergrund nur angedeutet, weiße weiche auslaufende Ränder; gilt für alle Bände
+    der Serie Märchen für Kinder.
   credit_in_imprint: true
 style:
   perspective: er/sie

@@ -2,11 +2,11 @@
 id: sec-01-04-szene
 number: '1.4'
 title: Die lauteste Musik
-status: revision
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Die lauteste Musik
