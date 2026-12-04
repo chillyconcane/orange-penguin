@@ -2,4 +2,7 @@ id: ser-tierisch-erzaehlt
 title: "Tierisch erzählt"
 kind: standalone
 description: "Tiergeschichten und Fabeln mit getrennter Auswahl für Kinder und Erwachsene. Geplante Fassungen: GER A1, A2 und B1. Historische Wertungen und die Deutung einer Fabel werden bei der Auswahl berücksichtigt. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft."
-volumes: []
+volumes:
+- buch/die-bienenkoenigin
+- buch/der-zaunkoenig
+- buch/kleine-fabel
