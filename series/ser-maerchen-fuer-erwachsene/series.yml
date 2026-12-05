@@ -1,7 +1,7 @@
 id: ser-maerchen-fuer-erwachsene
 title: "Märchen für Erwachsene"
 kind: standalone
-description: "Volksmärchen und Kunstmärchen für Erwachsene. Erwachsene Themen und ein respektvoller Ton bleiben auch in sprachlich vereinfachten Fassungen erhalten. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft."
+description: "Märchen für Erwachsene, in denen Wünsche ihren Preis haben und das Vertraute unheimlich wird – voller Zauber und überraschender Wendungen."
 volumes:
 - buch/das-kalte-herz
 - buch/peter-schlemihls-wundersame-geschichte
