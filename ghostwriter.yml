@@ -92,7 +92,7 @@ structure:
       title: Wörter, Fragen und Gespräch
       path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
 public:
-  show: true
+  show: false
   content: approved
 style:
   register: Kinder beim Lesen, Vorlesen und Zuhören, Zielniveau A2; Alterseignung gesondert prüfen
