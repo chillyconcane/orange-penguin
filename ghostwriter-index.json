@@ -1,4 +1,4 @@
-{"format":1,"project":{"title":"Frau Holle","title_short":"Frau Holle","author":"Nach Jacob und Wilhelm Grimm","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-maerchen","current_section_id":"sec-01-01-szene"},
+{"format":1,"project":{"title":"Frau Holle","title_short":"Frau Holle","author":"Nach J. und W. Grimm","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-maerchen","current_section_id":"sec-01-01-szene"},
 "characters":[
 {"id":"char-frau-holle","name":"Frau Holle","role":"supporting","appears_in":[]},
 {"id":"char-hahn","name":"Hahn am Brunnen","role":"minor","appears_in":[]},
