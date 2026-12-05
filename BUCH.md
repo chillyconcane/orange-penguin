@@ -10,7 +10,7 @@ Eine Gruppe Kaufleute reist durch die Wüste. Bei einer Rast erzählt der junge 
 
 Eines Tages trete ich absichtlich auf seinen großen Schuh. Muck fällt hin. Er beschwert sich bei meinem Vater.
 
-Mein Vater behandelt ihn freundlich. Danach schlägt er mich zur Strafe. Ich soll erfahren, was Muck erlebt hat.“
+Mein Vater behandelt ihn freundlich. Danach schimpft er mit mir. Zur Strafe soll ich erfahren, was Muck erlebt hat.“
 
 Der Vater beginnt zu erzählen.
 

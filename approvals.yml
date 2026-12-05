@@ -102,3 +102,17 @@ entries:
   at: '2026-12-04T22:21:58+01:00'
   by: chillyconcane
   commit: af0e381b4614b64a5496c7fe822d3ee94039a63f
+- kind: section
+  id: sec-01-01-text
+  action: revoked
+  at: '2026-12-05T18:45:00+01:00'
+  by: chillyconcane
+  commit: 82cb2e8637afd08e173acacb703d8d82869d2db0
+  note: Text geändert (kein Schlagen), neu abgeschlossen
+- kind: section
+  id: sec-01-01-text
+  action: granted
+  at: '2026-12-05T18:45:00+01:00'
+  by: chillyconcane
+  commit: 82cb2e8637afd08e173acacb703d8d82869d2db0
+  note: content_sha256=8b94ad94a612dd1ad4d8b3574aeadbcf223a8afa8f2cca690e92d410c6b50854
