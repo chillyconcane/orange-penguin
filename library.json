@@ -889,7 +889,7 @@
       "title": "Klassiker entdecken",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zugang zu längeren oder sprachlich anspruchsvollen Werken. Geplante Fassungen: GER B1 und B2 sowie gesonderte Originalfassungen. Kürzungen und sprachliche Bearbeitungen werden ausdrücklich gekennzeichnet. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "description": "Klassiker der Literatur über Liebe, Freiheit und menschliche Entscheidungen – Geschichten und Figuren, die auch heute zum Nachdenken anregen.",
       "volumes": []
     },
     {
@@ -909,7 +909,7 @@
       "title": "Kurze Geschichten für Erwachsene",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Kurze, in einer Sitzung lesbare Erzählungen zum Lesen, Vorlesen und Zuhören für Erwachsene. Sprachliche Vereinfachung führt nicht zu einer kindlichen Ansprache. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "description": "Kurze Erzählungen für Erwachsene über Begegnungen, Erinnerungen und die Wendungen des Lebens – zum Lesen und Vorlesen.",
       "volumes": [
         "buch/das-brot",
         "buch/unverhofftes-wiedersehen",
@@ -922,7 +922,7 @@
       "title": "Märchen für Erwachsene",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Volksmärchen und Kunstmärchen für Erwachsene. Erwachsene Themen und ein respektvoller Ton bleiben auch in sprachlich vereinfachten Fassungen erhalten. Geplant sind zunächst Fassungen auf GER A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "description": "Märchen für Erwachsene, in denen Wünsche ihren Preis haben und das Vertraute unheimlich wird – voller Zauber und überraschender Wendungen.",
       "volumes": [
         "buch/das-kalte-herz",
         "buch/peter-schlemihls-wundersame-geschichte",
@@ -935,7 +935,7 @@
       "title": "Märchen für Kinder",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Märchen zum Lesen, Vorlesen und Zuhören für Kinder. Inhalte und Alterseignung werden je Werk geprüft; Kinderalter, Lesefertigkeit und Deutschkenntnisse werden getrennt betrachtet. Die ersten drei Bearbeitungen haben die Zielniveaus GER A1, A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "description": "Märchen zum Lesen und Vorlesen für Kinder – von sprechenden Tieren, wunderbaren Gaben und dem Mut, das Richtige zu tun.",
       "volumes": [
         "buch/der-suesse-brei",
         "buch/die-bremer-stadtmusikanten",
@@ -947,7 +947,7 @@
       "title": "Tierisch erzählt",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Tiergeschichten und Fabeln mit getrennter Auswahl für Kinder und Erwachsene. Geplante Fassungen: GER A1, A2 und B1. Historische Wertungen und die Deutung einer Fabel werden bei der Auswahl berücksichtigt. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "description": "Tiergeschichten und Fabeln über List, Hilfsbereitschaft und die Tücken des Zusammenlebens – mal heiter, mal nachdenklich.",
       "volumes": [
         "buch/die-bienenkoenigin",
         "buch/der-zaunkoenig",
@@ -960,7 +960,7 @@
       "title": "Worte zum Klingen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Gedichte, Reime und kurze Texte zum Hören und Mitsprechen. Die Sprachstufe wird je Text und Fassung geprüft; es gibt keine pauschale GER-Zuordnung für die Reihe. Rhythmus, Aussprache, bildhafte Sprache und historische Wörter werden gesondert berücksichtigt. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "description": "Gedichte und Balladen zum Lesen, Vorlesen und Mitsprechen – mit einprägsamen Reimen und Geschichten, die im Ohr bleiben.",
       "volumes": [
         "buch/die-drei-spatzen",
         "buch/herr-von-ribbeck-auf-ribbeck-im-havelland",
@@ -973,7 +973,7 @@
       "title": "Zum Schmunzeln",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Humorvolle Geschichten, Schwänke und überraschende Begebenheiten. Geplante Fassungen: GER A2, B1 und B2. Zielgruppe, kulturelles Vorwissen, Wortspiele und Ironie werden je Text geprüft; Erklärungen stehen getrennt vom Erzähltext. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.",
+      "description": "Humorvolle Geschichten und Schwänke über menschliche Schwächen, schlaue Einfälle und überraschende Wendungen.",
       "volumes": [
         "buch/der-kluge-richter",
         "buch/kannitverstan",
