@@ -1,7 +1,7 @@
 id: ser-kleine-abenteuer
 title: "Kleine Abenteuer"
 kind: standalone
-description: "Spannende Geschichten für Kinder und Jugendliche. Geplante Fassungen: GER A1, A2 und B1. Alterseignung und mögliche belastende Inhalte werden je Werk geprüft. Zielalter, Lesefertigkeit, Deutschkenntnisse und Hörverstehen werden getrennt betrachtet. Vereinfachte Texte für Erwachsene behalten eine erwachsene Ansprache. Sprachstufen sind redaktionell zu prüfende Zielvorgaben, keine Zertifizierung. Originaltexte werden nicht pauschal einer Sprachstufe zugeordnet. Projekt Gutenberg dient als zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft."
+description: "Spannende Geschichten für Kinder und Jugendliche – von wundersamen Begegnungen, mutigen Entscheidungen und unerwarteten Abenteuern."
 volumes:
 - buch/der-kleine-muck
 - buch/der-zwerg-nase
