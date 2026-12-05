@@ -4,7 +4,7 @@ project:
   title_short: Der süße Brei
   working_title: Der süße Brei
   subtitle: Sprachlich vereinfachte Bearbeitung · Zielniveau A1
-  author: Nach Jacob und Wilhelm Grimm
+  author: "Nach J. und W. Grimm"
   language: de
   translations_planned: []
   description_short: Der süße Brei als gekürzte Lesefassung mit Wortschatz und Verständnisfragen.
@@ -109,7 +109,7 @@ structure:
 public:
   site: false
   theme: modern
-  show: false
+  show: true
   content: approved
 images:
   style: Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares
