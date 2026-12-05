@@ -134,8 +134,10 @@ structure:
       title: Buch VIII · Aulus Hirtius
       path: chapters/08-buch-viii/sections/01-text.md
 public:
-  show: false
-  content: approved
+  show: true
+  content: listing
+  notices:
+  - Der redaktionelle Quellenabgleich ist noch nicht abgeschlossen. Der Werktext wird derzeit nicht veröffentlicht.
 style:
   register: Historische deutsche Übersetzung; punktuelle Neuübersetzungen aus dem Lateinischen. Kein festgelegtes GER-Zielniveau.
   source: sources/TEXTGRUNDLAGE-UND-RECHTE.md
