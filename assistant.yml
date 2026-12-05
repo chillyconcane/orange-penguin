@@ -1,0 +1,14 @@
+# Assistenten-Profil (#136): gilt für alle Bücher dieses Repositorys; daraus entsteht
+# .claude/skills/<skill>/SKILL.md (python scripts/assistant.py . skill). Keine Secrets, keine Manuskripttexte.
+format: 1
+repo: chillyconcane/orange-penguin
+skill: orangepenguin-auf-orange-penguin
+git:
+  name: chillyconcane
+  email: 351102904+chillyconcane@users.noreply.github.com
+author: OrangePenguin
+voice:
+  text: |-
+    Bearbeitungen nach Vorlagen anderer Autorinnen und Autoren (Grimm, Hauff, Storm u. a.): Inhalt und Handlung der Vorlage bleiben erhalten, die Sprache folgt dem Zielniveau des jeweiligen Buchs. Kein Pathos. Nichts von anderen Autoren oder aus anderen Büchern der Bibliothek übernehmen. Sauber schreiben, keine Vorrede und kein Nachwort im Manuskript.
+
+    KI-typische Muster vermeiden (Liste templates/qa/ki-muster.yml, ergänzt durch style.avoid des Buchs): kein Schlusssatz, der nur ankündigt, was später kommt; keine zusammenfassenden Formeln (z. B. „Zusammenfassend lässt sich sagen“); keine KI-Floskeln; keine automatischen Dreierreihen von Adjektiven; keine erklärende Moral am Absatzende. Der Text endet mit seinem letzten Gedanken, nicht mit seiner Wiederholung. Figuren in sexuellen oder sexualisierten Szenen sind immer eindeutig erwachsen.
