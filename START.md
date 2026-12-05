@@ -7,8 +7,8 @@ Lektorat: `docs/LEKTORAT.md` laden.
 
 ## Instanz
 
-- Repository: `chillyconcane/orange-penguin`; dieser Branch: `main`; Standard-Branch: `main`.
-- Typ: `library` (book = Buch, library = Bibliothek); Einstieg: `resume` (resume = Wiedereinstieg, setup = Einrichtung).
+- Repository: `chillyconcane/orange-penguin`; dieser Branch: `buch/die-drei-gerechten-kammacher`; Standard-Branch: `main`.
+- Typ: `book` (book = Buch, library = Bibliothek); Einstieg: `resume` (resume = Wiedereinstieg, setup = Einrichtung).
 - Bediensprache: `de`; Client: `unknown`; Profil auf dem Standard-Branch: nicht vorhanden / absent.
 - Start-Werkzeug: `nicht konfiguriert / not configured`; Datei-Lesewerkzeug: `nicht konfiguriert / not configured`. Fehlende Zuordnungen sind keine Werkzeugnamen: nur tatsächlich verfügbare Werkzeuge, nichts erfinden.
 
