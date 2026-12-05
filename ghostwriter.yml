@@ -93,7 +93,7 @@ structure:
       title: Wörter, Fragen und Gespräch
       path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
 public:
-  show: true
+  show: false
   content: approved
 style:
   register: Kinder beim begleiteten Lesen, Vorlesen und Zuhören; Deutschkenntnisse Ziel A1, Alterseignung gesondert prüfen
