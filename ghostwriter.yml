@@ -4,7 +4,7 @@ project:
   title_short: Der blonde Eckbert
   working_title: Der blonde Eckbert
   subtitle: Lesefassung · Zielniveau B1
-  author: Nach Ludwig Tieck
+  author: "Nach L. Tieck"
   language: de
   translations_planned: []
   description_short: Der blonde Eckbert mit eigenen Worterklärungen, Textfragen und Gesprächsimpulsen.
@@ -101,7 +101,7 @@ structure:
       title: Wörter, Fragen und Gespräch
       path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
 public:
-  show: false
+  show: true
   content: approved
 style:
   register: Erwachsene; B1-Lesefassung mit längeren Erzählabschnitten; Vorlesen mit Pausen, Hörverstehen getrennt prüfen
