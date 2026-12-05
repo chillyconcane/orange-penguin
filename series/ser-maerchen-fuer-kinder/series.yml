@@ -1,7 +1,7 @@
 id: ser-maerchen-fuer-kinder
 title: Märchen für Kinder
 kind: standalone
-description: Märchen zum Lesen, Vorlesen und Zuhören für Kinder. Inhalte und Alterseignung werden je Werk geprüft; Kinderalter, Lesefertigkeit und Deutschkenntnisse werden getrennt betrachtet. Die ersten drei Bearbeitungen haben die Zielniveaus GER A1, A2 und B1 mit Worterklärungen und Verständnisfragen; Einstufungen werden je Fassung redaktionell geprüft und sind keine Zertifizierung. Originalfassungen werden gesondert gekennzeichnet und nicht pauschal einer Sprachstufe zugeordnet. Lesen und Hörverstehen werden getrennt eingeschätzt. Projekt Gutenberg ist die zentrale Recherche- und Auswahlquelle gemäß sources/README.md; vor öffentlicher Text- oder Audioübernahme werden die Nutzungsrechte der konkreten Ausgabe geprüft.
+description: "Märchen zum Lesen und Vorlesen für Kinder – von sprechenden Tieren, wunderbaren Gaben und dem Mut, das Richtige zu tun."
 volumes:
 - buch/der-suesse-brei
 - buch/die-bremer-stadtmusikanten
