@@ -134,7 +134,7 @@ structure:
       title: Buch VIII · Aulus Hirtius
       path: chapters/08-buch-viii/sections/01-text.md
 public:
-  show: true
+  show: false
   content: listing
   notices:
   - Der redaktionelle Quellenabgleich ist noch nicht abgeschlossen. Der Werktext wird derzeit nicht veröffentlicht.
