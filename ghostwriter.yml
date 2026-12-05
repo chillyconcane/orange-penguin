@@ -109,7 +109,7 @@ structure:
 public:
   site: false
   theme: modern
-  show: true
+  show: false
   content: approved
 images:
   style: Aquarell, geringe Deckkraft, wenige Details, ungefähr 30 Prozent reduzierte Farbintensität, Personen und unmittelbares
