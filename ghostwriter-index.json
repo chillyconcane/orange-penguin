@@ -1,4 +1,4 @@
-{"format":1,"project":{"title":"Die Bremer Stadtmusikanten","title_short":"Die Bremer Stadtmusikanten","author":"Nach Jacob und Wilhelm Grimm","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-maerchen","current_section_id":"sec-01-01-szene"},
+{"format":1,"project":{"title":"Die Bremer Stadtmusikanten","title_short":"Die Bremer Stadtmusikanten","author":"Nach J. und W. Grimm","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-maerchen","current_section_id":"sec-01-01-szene"},
 "characters":[
 {"id":"char-esel","name":"Esel","role":"main","appears_in":[]},
 {"id":"char-hahn","name":"Hahn","role":"main","appears_in":[]},
