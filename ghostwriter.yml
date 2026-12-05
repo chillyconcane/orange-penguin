@@ -4,7 +4,7 @@ project:
   title_short: Die neue Melusine
   working_title: Die neue Melusine
   subtitle: Lesefassung · Zielniveau B1
-  author: Nach Johann Wolfgang von Goethe
+  author: "Nach J. W. von Goethe"
   language: de
   translations_planned: []
   description_short: Die neue Melusine mit eigenen Worterklärungen, Textfragen und Gesprächsimpulsen.
@@ -101,7 +101,7 @@ structure:
       title: Wörter, Fragen und Gespräch
       path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
 public:
-  show: false
+  show: true
   content: approved
 style:
   register: Erwachsene; B1-Lesefassung mit längeren Erzählabschnitten; Vorlesen mit Pausen, Hörverstehen getrennt prüfen
