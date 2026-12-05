@@ -1,4 +1,4 @@
-{"format":1,"project":{"title":"Der süße Brei","title_short":"Der süße Brei","author":"Nach Jacob und Wilhelm Grimm","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-maerchen","current_section_id":"sec-01-01-szene"},
+{"format":1,"project":{"title":"Der süße Brei","title_short":"Der süße Brei","author":"Nach J. und W. Grimm","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-maerchen","current_section_id":"sec-01-01-szene"},
 "characters":[
 {"id":"char-alte-frau","name":"Alte Frau","role":"supporting","appears_in":[]},
 {"id":"char-maedchen","name":"Mädchen","role":"main","appears_in":[]},
