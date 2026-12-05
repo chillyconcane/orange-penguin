@@ -4,7 +4,7 @@ project:
   title_short: Peter Schlemihls wundersame Geschichte
   working_title: Peter Schlemihls wundersame Geschichte
   subtitle: Lesefassung · Zielniveau B1
-  author: Nach Adelbert von Chamisso
+  author: "Nach A. von Chamisso"
   language: de
   translations_planned: []
   description_short: Peter Schlemihls wundersame Geschichte mit eigenen Worterklärungen, Textfragen und Gesprächsimpulsen.
@@ -110,7 +110,7 @@ structure:
       title: Wörter, Fragen und Gespräch
       path: chapters/02-lesen-und-verstehen/sections/01-lernen.md
 public:
-  show: false
+  show: true
   content: approved
 style:
   register: Erwachsene; B1-Lesefassung mit längeren Erzählabschnitten; Vorlesen mit Pausen, Hörverstehen getrennt prüfen
