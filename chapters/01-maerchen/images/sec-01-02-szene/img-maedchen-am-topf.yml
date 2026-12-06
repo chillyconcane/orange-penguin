@@ -1,0 +1,16 @@
+id: img-maedchen-am-topf
+section_id: sec-01-02-szene
+file: img-maedchen-am-topf.png
+caption: Das Mädchen am Topf
+alt: Das Mädchen hebt den Deckel eines Topfes mit Brei.
+status: approved
+ai_generated: true
+source: copy
+original_file: img-maedchen-am-topf.png
+original_sha256: 3af4e8316462b2e0e2ae394e3f0f7c1a4a75d68c2c29f9ec5a5b4ab5b3e03995
+provider: Chat-Original, Anbieter nicht belegt
+characters:
+- char-maedchen
+credit: Original aus Orange-Penguin-Chat-Bilder.zip
+width_px: 1536
+height_px: 1024
