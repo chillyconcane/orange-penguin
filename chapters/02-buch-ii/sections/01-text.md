@@ -2,11 +2,11 @@
 id: sec-02-01-text
 number: '2.1'
 title: Buch II
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Buch II

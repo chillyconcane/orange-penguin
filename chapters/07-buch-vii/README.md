@@ -12,7 +12,7 @@ Vollständige und quellengerechte Übernahme des antiken Buches.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Buch VII | `revision` |
+| 7.1 | Buch VII | `approved` |
 
 ## Kapitelstatus
 

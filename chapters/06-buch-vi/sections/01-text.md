@@ -2,11 +2,11 @@
 id: sec-06-01-text
 number: '6.1'
 title: Buch VI
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Buch VI

@@ -2,11 +2,11 @@
 id: sec-03-01-text
 number: '3.1'
 title: Buch III
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Buch III

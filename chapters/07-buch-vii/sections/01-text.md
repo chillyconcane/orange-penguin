@@ -2,11 +2,11 @@
 id: sec-07-01-text
 number: '7.1'
 title: Buch VII
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Buch VII
