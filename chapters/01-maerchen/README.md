@@ -16,4 +16,4 @@ Vollständige vereinfachte Märchenhandlung.
 
 ## Kapitelstatus
 
-in_progress – keine Abschlussfreigabe.
+approved – Kapitel abgeschlossen.
