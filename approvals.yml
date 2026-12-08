@@ -134,3 +134,17 @@ entries:
   at: '2026-12-06T08:13:50.050Z'
   by: ploeffler
   commit: 08c0f38e33294f8b30e3675db90b2b7df3db5fc4
+- kind: section
+  id: sec-01-01-szene
+  action: granted
+  at: '2026-12-08T09:37:10+01:00'
+  by: chillyconcane
+  commit: 6126989813e5b5067137f86aa7b27918da91950e
+  note: content_sha256=9b03109272a438b0236697f8a7edb2edec74cba334d435fd5568c99c9ff08a53
+- kind: section
+  id: sec-01-02-szene
+  action: granted
+  at: '2026-12-08T09:37:10+01:00'
+  by: chillyconcane
+  commit: 6126989813e5b5067137f86aa7b27918da91950e
+  note: content_sha256=b01d1f3e5d916ebf35a852c4a48900b6f713952f6bd13216a42973631bfc08ba
