@@ -9,7 +9,7 @@ Lektorat: `docs/LEKTORAT.md` laden.
 
 - Repository: `chillyconcane/orange-penguin`; dieser Branch: `buch/der-blonde-eckbert`; Standard-Branch: `main`.
 - Typ: `book` (book = Buch, library = Bibliothek); Einstieg: `resume` (resume = Wiedereinstieg, setup = Einrichtung).
-- Bediensprache: `de`; Client: `unknown`; Profil auf dem Standard-Branch: nicht vorhanden / absent.
+- Bediensprache: `de`; Client: `unknown`; Profil auf dem Standard-Branch: assistant.yml.
 - Start-Werkzeug: `nicht konfiguriert / not configured`; Datei-Lesewerkzeug: `nicht konfiguriert / not configured`. Fehlende Zuordnungen sind keine Werkzeugnamen: nur tatsächlich verfügbare Werkzeuge, nichts erfinden.
 
 Standard: übersichtlich, Antworten einfach, Chatwahl geht vor; Claude Widgets, sonst Markdown.
