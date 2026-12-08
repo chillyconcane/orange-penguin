@@ -1,6 +1,6 @@
 # Roadmap: where GhostWriter stands
 
-**GhostWriter 1.8.0 is released. Work begins on 1.9. Beyond that there is a plan without commitments.**
+**GhostWriter 1.8.11 is published. 1.8.13 is prepared but not yet published. There is no separate 1.8.12 release. Further version steps are planning without commitments.**
 
 This page keeps three things apart that are easily mixed up: what you get today, what is being worked on, and what is only planned. It gives no dates.
 
@@ -31,24 +31,40 @@ The full notes for each version are on the [GitHub releases page](https://github
 | **1.8.5** | “Bevollmächtigungen” (delegations) view in the web app (several books in one run), approval authority through the team entry with origin check by the owner, core hint “plugin active” |
 | **1.8.6** | Web app: open conversation backups in the project overview and chat view, series view, “reload” on the bookshelf, inventory of the web app with buttons for backup, update and opening an edition, preview images for website themes |
 | **1.8.7** | Web app: timeline, images of a section, front and back matter (read-only), “create book” and all open packages of the book; series tile on the website shelf and new theme preview images |
+| **1.8.8** | Fixes for merging, notes review, outbox accounts and check reports; personal delegation requests; readable website series; chapter README preservation and cleaned RIS results |
+| **1.8.9** | Web app: several accounts on one device, creating series and arranging volumes, delegation fixes; website: book license in the footer and `public.content: draft`; PDF without empty emoji boxes; series without confirmation in chat |
+| **1.8.10** | Web app: delegating for large libraries, fully read evidence, correct check states, merging with draft and changed head, note and keywords on the package; update action with a clear message when access is missing |
+| **1.8.11** | Web app: creating and saving front and back matter, glossary with series comparison, editing the omnibus, locked models hidden in the browser; chapter subtitle, own font size for section text, series subtitle in the website template, visibility per chapter and section |
+| **1.8.13 · prepared, not published** | Combined release of the steps 1.8.12 and 1.8.13. Web app: insert and edit blocks in the editor, wide section page with three columns, neighbouring paragraphs, marking text and “set marker”, remarks on passages (notes list per section), “remember for later” (reminder list); chat: read the notes list per section and the reminder queue |
 
-## In development (1.9 “Storytelling and readers”, not yet released)
+The last table row records the prepared documentation version and explicitly has no published status. 1.8.11 remains the latest published release; preparing 1.8.13 creates neither a tag nor a release. There is no separate 1.8.12 release; its orders belong to 1.8.13.
 
-Work on 1.9 begins only after 1.8.0 is released. **None of it is in a release yet**; the intentions are in the table below and are neither promised nor scheduled.
+## In development
+
+1.8.13 is prepared but not yet published. Nothing beyond it is committed; further steps are listed below as planning.
 
 ## Planned (planning, no commitment)
 
+This sequence follows the latest coding queue and issue assignments checked on 5 December 2026. Older milestone descriptions still name different contents in places; the newer assignment applies to the partial tasks listed below. This creates no new approvals or implementation guarantees.
+
 | Version | Intentions in the planning |
 |---|---|
-| **1.8.8 · Web app, project** | Settings, rules, output, AI disclosure, providers and analysis (`project.*`) in the web app |
-| **1.8.9 · Web app, series and matter** | Buttons `series.*` and `matter.*` (without AI) |
-| **1.8.10 · App editor** | Typesetting block in the app editor (#792, moved up from 2.5) |
-| **1.8.11 · Section page** | Wide section page of the web app with three columns (#756, part 1) |
-| **2.0 · Assistants and providers** | Principle for assistants, batch operation of providers, chat providers with an account or key in the app, exchange with AI knowledge bases of other providers |
-| **2.1 · Publishing** | “Guide” plugin (moved from 1.8), “Publishing” plugin with publisher package, self-publishing and audiobook; trailer export in the “Film” plugin |
-| **2.5 · Translation** | Translation of the book (#75); the block element in the app editor moved up to 1.8.10 |
+| **1.9.0 · Storytelling and readers** | Existing storytelling/reader plans and workflow actions for editions, checkout, images and material |
+| **1.9.1 · AI foundation and website** | AI source/foundation (#525), website index and map (#828), audiobook workflow and plugin (#1007) |
+| **1.9.2 · Claude AI** | Group 3 AI actions in the Claude app |
+| **1.9.3 · Web AI** | Group 3 AI actions in the standalone web app, import and character images |
+| **1.9.4 · Principles and upload** | Assistant principles (#659), upload architecture (#616), self-publishing check (#655) |
+| **1.9.5 · Models and reports** | Models/prices (#661), error reports from forks (#660) |
+| **1.9.6 · Queue** | Agents and start conditions (#65) |
+| **1.9.7 · Continuity and checks** | Continuity watcher (#647), evaluation loop (#339) |
+| **1.9.8 · Prompt profiler** | Prompt profiler (#204) |
+| **1.9.9 · More clients** | Views for other clients (#555), Google AI Studio (#667) |
+| **2.0 · Character conversation** | Stage 3 (#431) and related conversation actions |
+| **2.1 · Publishing** | “Guide” and “Publishing” plugins, trailer export in the “Film” plugin |
+| **2.2 · Appearance** | Website-theme selection in the web app (#972, planned no later than this version) |
+| **2.5 · Translation** | Translation of the book (#75) |
 
-Which feature arrives in which version is decided during implementation. Only what the release notes of a published version say is binding.
+The broad steps in `workflow.yml` remain the planning framework. The more specific queue assignments above take precedence over contradictory older targets; they do not themselves create new roadmap decisions. Only what a published release delivers is available.
 
 ---
 

@@ -16,7 +16,7 @@ Was gebaut wird (immer, in jedem Repository; veröffentlicht wird nur durch .git
 
 Quellen: Einzelbuch (Standard-Branch hat Kapitel) = der Ordner selbst; sonst Bibliothek = alle Bücher aus den Branches
 (scripts/library.py, Erkennungsregel). Eingelesen wird nur eine feste Erlaubt-Liste (ghostwriter.yml, approvals.yml,
-chapters/, matter/, cover/); `conversations/`, `quellen/`, `checkouts/`, `costs/`, `analysis/`, `editorial/`, `research/`,
+chapters/, matter/, cover/); `conversations/`, `quellen/`, `checkouts/`, `costs/`, `analysis/`, `editorial/`, `hinweisliste/`, `research/`,
 `assistant.yml` und `approvals.yml` kommen nie in die Seite.
 
 Einstellungen (alles standardmäßig aus, Block `public:` in ghostwriter.yml, Schema schemas/ghostwriter.schema.json):
@@ -29,7 +29,7 @@ Veröffentlicht wird nur, wenn das Repository öffentlich ist (nicht --private),
 Buch angezeigt wird. Sonst entsteht die Seite als Vorschau und die Meldung nennt den Grund.
 Vor dem Abschluss prüft der Lauf die Ausgabe auf unerlaubte Pfade und Schlüsselmuster; ein Fund bricht ab (Exit 2).
 
-Vorlagen: templates/site/ (base.html, style.css, site.js, logo.svg); eigene Dateien gleichen Namens in site/templates/
+Vorlagen: templates/site/ (base.html, series-tile.html, style.css, site.js, logo.svg); eigene Dateien gleichen Namens in site/templates/
 haben Vorrang, site/logo.* ersetzt das Logo.
 Aussehen (#934): public.theme (neutral | klassisch | revier | modern | nacht, Vorgabe neutral) wählt templates/site/themes/<name>.css;
 Reihenfolge der Stile: style.css (Grundgerüst) → Thema → site/theme.css (eigene Anpassung). --theme <name> überschreibt für einen lokalen Bau.
@@ -58,7 +58,7 @@ THEMES = ('neutral', 'klassisch', 'revier', 'modern', 'nacht')   # #934: Dateien
 DEFAULT_THEME = 'neutral'
 EXPORT = ('ghostwriter.yml', 'approvals.yml', 'chapters', 'matter', 'cover')
 # Nie in der Seite, auch nicht durch einen Fehler in der Erlaubt-Liste.
-DENY = ('conversations', 'quellen', 'checkouts', 'costs', 'analysis', 'editorial', 'research', 'assistant.yml',
+DENY = ('conversations', 'quellen', 'checkouts', 'costs', 'analysis', 'editorial', 'hinweisliste', 'research', 'assistant.yml',
         'approvals.yml', '.ghostwriter', '.git', '.github')
 OUTPUT_SUFFIXES = {'.html', '.css', '.js', '.json', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.md', '.txt'}
 SECRET_PATTERNS = {
@@ -79,7 +79,7 @@ TEXT = {
            'all_rights': 'Alle Rechte vorbehalten', 'skip': 'Zum Inhalt', 'noscript': 'Die Suche benötigt JavaScript.',
            'no_text': 'Noch kein Abschnitt dieses Buchs ist abgeschlossen.', 'no_books': 'Noch keine Bücher freigegeben.', 'listing': 'Der Text wird hier nicht gezeigt.',
            'volume': 'Band', 'chapter': 'Kapitel', 'built': 'Gebaut mit GhostWriter', 'notices': 'Hinweise',
-           'excerpt': 'Leseprobe', 'cover': 'Umschlag von', 'type_none': 'Weitere',
+           'excerpt': 'Leseprobe', 'draft': 'Entwurf', 'draft_book': 'Dieses Buch ist ein Entwurf: Nicht abgeschlossene Abschnitte sind als „Entwurf“ gekennzeichnet.', 'cover': 'Umschlag von', 'type_none': 'Weitere',
            'series_badge': 'Reihe', 'volumes': 'Bände', 'volumes_one': 'Band', 'show_volumes': 'Bände zeigen',
            'start_vol1': 'Mit Band 1 beginnen', 'new_in_series': 'Neu in der Reihe', 'series_vols': 'Bände der Reihe'},
     'en': {'library': 'Library', 'shelf': 'Shelf', 'all': 'All', 'series': 'Series', 'new': 'New', 'book': 'Book',
@@ -90,13 +90,13 @@ TEXT = {
            'all_rights': 'All rights reserved', 'skip': 'Skip to content', 'noscript': 'Search requires JavaScript.',
            'no_text': 'No section of this book is completed yet.', 'no_books': 'No books released yet.', 'listing': 'The text is not shown here.',
            'volume': 'Volume', 'chapter': 'Chapter', 'built': 'Built with GhostWriter', 'notices': 'Notices',
-           'excerpt': 'Excerpt', 'cover': 'Cover of', 'type_none': 'Other',
+           'excerpt': 'Excerpt', 'draft': 'Draft', 'draft_book': 'This book is a draft: sections that are not finished are marked “Draft”.', 'cover': 'Cover of', 'type_none': 'Other',
            'series_badge': 'Series', 'volumes': 'volumes', 'volumes_one': 'volume', 'show_volumes': 'Show volumes',
            'start_vol1': 'Start with volume 1', 'new_in_series': 'New in the series', 'series_vols': 'Volumes of the series'},
 }
 ALLOWED_TAGS = {'p', 'br', 'hr', 'em', 'strong', 'i', 'b', 'u', 'sub', 'sup', 'blockquote', 'ul', 'ol', 'li', 'dl', 'dt', 'dd',
                 'h2', 'h3', 'h4', 'h5', 'h6', 'a', 'code', 'pre', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'div', 'span'}
-CONTENT_MODES = ('approved', 'edition', 'excerpt', 'listing')
+CONTENT_MODES = ('approved', 'draft', 'edition', 'excerpt', 'listing')
 
 
 def esc(text):
@@ -147,7 +147,7 @@ def discover(root, namespace, work):
         dest.mkdir(parents=True)
         export_dir(root, dest)
         return config, [{'branch': '', 'dir': dest, 'ref': None, 'slug': slugify(library.short_title(config))}]
-    found = library.books(library.branch_configs(namespace, root), None, library.default_branch(root))
+    found = library.books(library.branch_configs(namespace, root), library.load_manifest(), library.default_branch(root))
     found, _ = library.split_editions(found)
     out = []
     for n, b in enumerate(found):
@@ -249,6 +249,7 @@ def book_model(entry, lib_config, meta, mode_override=None):
             mode = 'listing'
     model = {
         'slug': slug, 'title': project.get('title') or project.get('working_title') or slug,
+        'cover_title': project.get('title_short') or project.get('title') or project.get('working_title') or slug,
         'subtitle': project.get('subtitle') or '', 'author': project.get('author') or '',
         'language': project.get('language') or 'de', 'short': project.get('description_short') or '',
         'description': project.get('description') or '', 'type': (project.get('book_type') or '').strip(),
@@ -266,16 +267,24 @@ def book_model(entry, lib_config, meta, mode_override=None):
         subtitle, _ = assemble.readme_parts(base, chapter)
         sections = []
         for si, section in enumerate(chapter.get('sections') or [], start=1):
+            explicit = section.get('public') if isinstance(section.get('public'), bool) else chapter.get('public')
+            if explicit is False:   # Sichtbarkeit je Kapitel/Abschnitt (#1005): ausdrücklich verborgen, auch wenn abgeschlossen
+                continue
             try:
                 head, _, _, manuscript = assemble.section_file(base, section)
             except (OSError, yaml.YAMLError, AttributeError):
                 continue
-            if not assemble.section_approved(base, section, head, manuscript) or not manuscript.strip():
+            if not manuscript.strip():
+                continue
+            approved = assemble.section_approved(base, section, head, manuscript)
+            # draft (#1005): Text zeigen, Freigaben bleiben unberührt; ebenso ein ausdrückliches public: true
+            # (nur dort, wo der Text vom Branch kommt, nicht bei Auflage und Leseprobe)
+            if not approved and mode != 'draft' and not (explicit is True and mode == 'approved'):
                 continue
             body = assemble.shift_headings(manuscript.strip(), 3)
             markup = render_markdown(body)
             sections.append({'number': f'{ci}.{si}', 'file': f'{ci}-{si}.html', 'title': head.get('title') or section['title'],
-                             'html': markup, 'text': plain(markup)})
+                             'html': markup, 'text': plain(markup), 'draft': not approved})
         if sections:
             model['chapters'].append({'number': ci, 'title': chapter['title'], 'subtitle': subtitle, 'sections': sections})
         if mode == 'excerpt' and model['chapters']:
@@ -315,12 +324,12 @@ class Site:
         own = self.root / 'site' / 'templates' / name
         return (own if own.is_file() else TEMPLATES / name).read_text(encoding='utf-8')
 
-    def page(self, rel, title, body, depth=0, description=''):
+    def page(self, rel, title, body, depth=0, description='', book=None):
         base = '../' * depth
         nav = [f'<a href="{base}index.html">{esc(self.t["home"])}</a>']
         if self.search:
             nav.append(f'<a href="{base}suche.html">{esc(self.t["search"])}</a>')
-        license_text = self.license_text()
+        license_text = self.license_text(book)
         theme = '<link rel="stylesheet" href="%sthema.css">' % base
         if (self.out / 'theme.css').is_file():
             theme += '\n<link rel="stylesheet" href="%stheme.css">' % base
@@ -412,12 +421,12 @@ class Site:
         return 'reihe-' + (re.sub(r'[^a-z0-9]+', '-', str(sid).lower()).strip('-') or 'reihe')
 
     def cover_mark(self, b, prefix='buch/'):
-        """Umschlag des Buchs oder, ohne Umschlag, eine Titelkarte mit Anfangsbuchstabe."""
+        """Umschlag des Buchs oder, ohne Umschlag, eine lesbare Titelkarte."""
         if b['cover']:
             return (f'<img src="{prefix}{esc(b["slug"])}/cover{b["cover"].suffix.lower()}" '
                     f'alt="{esc(self.t["cover"])} {esc(b["title"])}" loading="lazy">')
-        letter = (b['title'].strip()[:1] or '?').upper()
-        return f'<span class="initial" aria-hidden="true">{esc(letter)}</span>'
+        title = b.get('cover_title') or b['title']
+        return f'<span class="initial" aria-hidden="true">{esc(title)}</span>'
 
     def series_tile(self, sid, items):
         t = self.t
@@ -436,22 +445,25 @@ class Site:
         strip = ''.join(f'<span class="vol">{self.cover_mark(b)}</span>' for b in items[:4])
         if n > 4:
             strip += f'<span class="more">+{n - 4}</span>'
-        label = [f'<span class="badge">{esc(t["series_badge"])} · {esc(count)}</span>', f'<strong>{esc(title)}</strong>']
-        if by:
-            label.append(f'<span class="muted">{esc(t["by"])} {esc(by)}</span>')
-        label.append(f'<span class="open">{esc(t["show_volumes"])}</span>')
-        card = [f'<div class="series-card" role="region" aria-label="{esc(title)}"><h3>{esc(title)}</h3>',
-                f'<p class="muted">{esc(t["series_badge"])} · {esc(count)}' + (f' · {esc(t["by"])} {esc(by)}' if by else '') + '</p>']
-        if info.get('description'):
-            card.append(f'<p>{esc(info["description"])}</p>')
-        card.append(f'<p><a class="start" href="buch/{esc(items[0]["slug"])}/index.html">{esc(t["start_vol1"])}</a></p>')
-        card.append(f'<ol class="volumes" aria-label="{esc(t["series_vols"])}">' + ''.join(
-            f'<li><a href="buch/{esc(b["slug"])}/index.html">{self.cover_mark(b)}'
+        subtitle = (info.get('subtitle') or '').strip()   # Serienuntertitel (#1015): eigener Wert für die Vorlage
+        by_text = f'{t["by"]} {by}' if by else ''
+        sub_line = f'<span class="muted subtitle">{esc(subtitle)}</span>' if subtitle else ''
+        # Vorgabe: Untertitel statt der aus den Bänden zusammengesetzten Autorenliste, sonst die Autorenliste wie bisher
+        byline = sub_line or (f'<span class="muted">{esc(by_text)}</span>' if by else '')
+        card_extra = subtitle or by_text
+        description = f'\n<p>{esc(info["description"])}</p>' if info.get('description') else ''
+        has_covers = any(b['cover'] for b in items)
+        volume_class = 'volumes' if has_covers else 'volumes volumes-text'
+        volumes = ''.join(
+            f'<li><a href="buch/{esc(b["slug"])}/index.html">' + (self.cover_mark(b) if has_covers else '')
             + (f'<span class="muted">{esc(t["volume"])} {b["volume"]}</span>' if b['volume'] else '')
-            + f'<strong>{esc(b["title"])}</strong></a></li>' for b in items) + '</ol></div>')
-        return (f'<li class="series-tile" data-types="{esc(types)}"><details id="{anchor}">'
-                f'<summary><span class="strip">{strip}</span><span class="label">{"".join(label)}</span></summary>'
-                + ''.join(card) + '</details></li>')
+            + f'<strong>{esc(b["title"])}</strong></a></li>' for b in items)
+        return Template(self.template('series-tile.html')).safe_substitute(
+            types=esc(types), anchor=anchor, strip=strip, badge=esc(t['series_badge']), count=esc(count), title=esc(title),
+            subtitle=esc(subtitle), subtitle_line=sub_line, authors=esc(by), by_line=(f'<span class="muted">{esc(by_text)}</span>' if by else ''),
+            byline=byline, card_by=(f' · {esc(card_extra)}' if card_extra else ''), description=description,
+            show_volumes=esc(t['show_volumes']), start_href=f'buch/{esc(items[0]["slug"])}/index.html',
+            start_label=esc(t['start_vol1']), volume_class=volume_class, vols_label=esc(t['series_vols']), volumes=volumes)
 
     def new_item(self, b):
         link = f'<a href="buch/{esc(b["slug"])}/index.html">{esc(b["title"])}</a>'
@@ -497,10 +509,11 @@ class Site:
         elif not b['chapters']:
             body.append(f'<p class="muted">{esc(t["no_text"])}</p>')
         else:
-            body.append(f'<h2>{esc(t["toc"])}</h2>' + (f'<p class="muted">{esc(t["excerpt"])}</p>' if b['mode'] == 'excerpt' else ''))
+            body.append(f'<h2>{esc(t["toc"])}</h2>' + (f'<p class="muted">{esc(t["excerpt"])}</p>' if b['mode'] == 'excerpt' else '')
+                        + (f'<p class="notice">{esc(t["draft_book"])}</p>' if b['mode'] == 'draft' else ''))
             body.append('<ol class="toc">' + ''.join(
                 f'<li><strong>{esc(c["title"])}</strong>' + (f'<br><span class="muted">{esc(c["subtitle"])}</span>' if c['subtitle'] else '') +
-                '<ul>' + ''.join(f'<li><a href="{esc(s["file"])}">{esc(s["number"])} {esc(s["title"])}</a></li>' for s in c['sections']) +
+                '<ul>' + ''.join(f'<li><a href="{esc(s["file"])}">{esc(s["number"])} {esc(s["title"])}</a>' + (f' <span class="muted">({esc(t["draft"])})</span>' if s.get('draft') else '') + '</li>' for s in c['sections']) +
                 '</ul></li>' for c in b['chapters']) + '</ol>')
         if b['editions']:
             body.append(f'<h2>{esc(t["editions"])}</h2><ul class="plain">' + ''.join(
@@ -513,7 +526,7 @@ class Site:
             body.append(f'<p>{esc(t["downloads"])}: ' + ', '.join(
                 f'<a href="https://github.com/{esc(self.args.repo)}/releases/tag/{esc(tag)}">{esc(d.upper())}</a>' for d in b['downloads']) + '</p>')
         body.append('</article>')
-        self.page(f'{rel}/index.html', b['title'], '\n'.join(body), depth=2, description=b['short'])
+        self.page(f'{rel}/index.html', b['title'], '\n'.join(body), depth=2, description=b['short'], book=b)
         for c in b['chapters']:
             self.chapter(b, c, rel)
 
@@ -534,11 +547,12 @@ class Site:
                 title = f'{b["title"]}, {s["number"]} {s["title"]}'
                 report = (f'<p class="report"><a href="https://github.com/{esc(self.args.repo)}/issues/new?title='
                           f'{esc(title.replace(" ", "+"))}">{esc(t["report"])}</a></p>')
+            draft = f'<p class="notice draft">{esc(t["draft"])}</p>' if s.get('draft') else ''
             body = (f'<nav class="crumbs"><a href="../../index.html">{esc(self.name)}</a> / <a href="index.html">{esc(b["title"])}</a></nav>'
                     f'<div class="reading"><aside><p><strong>{esc(t["chapter"])} {c["number"]}: {esc(c["title"])}</strong></p><ol class="side">{toc}</ol></aside>'
-                    f'<article><h1>{esc(s["number"])} {esc(s["title"])}</h1>{s["html"]}{report}</article></div>'
+                    f'<article><h1>{esc(s["number"])} {esc(s["title"])}</h1>{draft}{s["html"]}{report}</article></div>'
                     f'<nav class="pager">{" ".join(nav)}</nav>')
-            self.page(f'{rel}/{s["file"]}', f'{s["title"]} – {b["title"]}', body, depth=2)
+            self.page(f'{rel}/{s["file"]}', f'{s["title"]} – {b["title"]}', body, depth=2, book=b)
             self.index.append({'u': f'{rel}/{s["file"]}', 't': f'{s["number"]} {s["title"]}', 'b': b['title'],
                                'c': c['title'], 'x': s['text']})
 
@@ -619,15 +633,17 @@ def build(args):
                 series = data.get('series') or []
             except (ValueError, KeyError):
                 pass
-        models = []
+        models, branch_of = [], {}
         for e in entries:
             e['cwd'] = root
             m = book_model(e, config, meta)
             if m:
                 models.append(m)
+                branch_of.setdefault(m['slug'], []).append(e['branch'] or '(Standard-Branch)')
         slugs = [m['slug'] for m in models]
         if len(slugs) != len(set(slugs)):
-            print('✗ Zwei Bücher haben denselben Kurztitel-Slug; die Seite wird nicht gebaut.', file=sys.stderr)
+            dup = '; '.join(f'{slug}: {", ".join(b)}' for slug, b in sorted(branch_of.items()) if len(b) > 1)
+            print(f'✗ Zwei Bücher haben denselben Kurztitel-Slug ({dup}); die Seite wird nicht gebaut.', file=sys.stderr)
             return 1
         site = Site(root, out, args, config, models)
         site.meta_series = series
