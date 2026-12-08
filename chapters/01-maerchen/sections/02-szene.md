@@ -2,11 +2,11 @@
 id: sec-01-02-szene
 number: '1.2'
 title: Der Topf kocht
-status: approved
+status: revision
 fact_check: optional
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # Der Topf kocht
@@ -20,6 +20,8 @@ Die Handlung verständlich und zusammenhängend erzählen.
 Zu Hause sagt das Mädchen:
 
 „Töpfchen, koche!“
+
+![](bild:img-maedchen-am-topf)
 
 Der Topf kocht süßen Brei. Das Mädchen und seine Mutter essen. Jetzt sind sie satt.
 

@@ -2,11 +2,11 @@
 id: sec-01-01-szene
 number: '1.1'
 title: Ein Mädchen hat Hunger
-status: approved
+status: revision
 fact_check: optional
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # Ein Mädchen hat Hunger
@@ -17,7 +17,13 @@ Die Handlung verständlich und zusammenhängend erzählen.
 
 ## Manuskript
 
+### Zu Hause
+
 Ein Mädchen lebt mit seiner Mutter in einem kleinen Haus. Sie sind arm. Heute haben sie nichts mehr zu essen.
+
+![](bild:img-mutter-und-maedchen)
+
+### Im Wald
 
 Das Mädchen geht in den Wald. Dort trifft es eine alte Frau. Die Frau weiß: Das Mädchen hat Hunger.
 

@@ -1,0 +1,17 @@
+id: img-mutter-und-maedchen
+section_id: sec-01-01-szene
+file: img-mutter-und-maedchen.png
+caption: Mutter und Mädchen
+alt: Mutter und Mädchen sitzen an einem Tisch mit einer Schale.
+status: approved
+ai_generated: true
+source: copy
+original_file: img-mutter-und-maedchen.png
+original_sha256: e377cc5ed1b58337d45aee8075c3602dce192daaf738d157f2378c31df4dfbd2
+provider: Chat-Original, Anbieter nicht belegt
+characters:
+- char-maedchen
+- char-mutter
+credit: Original aus Orange-Penguin-Chat-Bilder.zip
+width_px: 1536
+height_px: 1024
