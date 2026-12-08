@@ -2,11 +2,11 @@
 id: sec-08-01-text
 number: '8.1'
 title: Buch VIII · Aulus Hirtius
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Buch VIII · Aulus Hirtius

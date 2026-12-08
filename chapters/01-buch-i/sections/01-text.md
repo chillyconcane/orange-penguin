@@ -2,11 +2,11 @@
 id: sec-01-01-text
 number: '1.1'
 title: Buch I
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Buch I

@@ -2,11 +2,11 @@
 id: sec-05-01-text
 number: '5.1'
 title: Buch V
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # Buch V
