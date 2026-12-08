@@ -21,6 +21,8 @@ Zu Hause sagt das Mädchen:
 
 „Töpfchen, koche!“
 
+![](bild:img-maedchen-am-topf)
+
 Der Topf kocht süßen Brei. Das Mädchen und seine Mutter essen. Jetzt sind sie satt.
 
 Das Mädchen sagt:
