@@ -126,15 +126,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-08T10:31:04+01:00",
-      "last_commit": "Merge pull request #143 from chillyconcane/claude/gk-buch-5",
+      "updated_at": "2026-12-08T10:36:57+01:00",
+      "last_commit": "Merge pull request #148 from chillyconcane/claude/gk-abschluss",
       "editions": [],
       "last_edition": null
     },
