@@ -23,6 +23,6 @@ Verwandte nehmen den Besitz. Muck bekommt nur die Kleider des Vaters. Sie sind v
 
 Nach einer langen Wanderung kommt er hungrig in eine Stadt. Aus einem Fenster ruft eine Frau zum Essen. Muck geht hin. Doch das Essen ist für ihre Katzen und Hunde bestimmt.
 
-Die Frau heißt Ahavzi. Sie gibt auch Muck etwas und lässt ihn für sich arbeiten. Er muss die Tiere versorgen. Wenn die Katzen etwas kaputt machen, bestraft sie ihn. Seinen Lohn bekommt er nicht.
+Die Frau heißt Ahavzi. Sie gibt auch Muck etwas und lässt ihn für sich arbeiten. Er muss die Tiere versorgen. Wenn die Katzen etwas kaputt machen, schimpft sie mit ihm. Seinen Lohn bekommt er nicht.
 
 Nur ein Hund ist freundlich zu ihm. Er führt Muck in eine verborgene Kammer. Muck sucht dort nach Geld. Dabei zerbricht etwas aus Glas. Er bekommt Angst und flieht. Ein Paar große Schuhe und einen Stock mit einem Löwenkopf nimmt er mit.

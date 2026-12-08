@@ -116,3 +116,31 @@ entries:
   by: chillyconcane
   commit: 82cb2e8637afd08e173acacb703d8d82869d2db0
   note: content_sha256=8b94ad94a612dd1ad4d8b3574aeadbcf223a8afa8f2cca690e92d410c6b50854
+- kind: section
+  id: sec-01-01-text
+  action: revoked
+  at: '2026-12-08T09:35:00+01:00'
+  by: chillyconcane
+  commit: 5c015ca4e94a24f22934af7790e3cd4f4c55c9ae
+  note: Text geändert (gewaltfrei), neu abgeschlossen
+- kind: section
+  id: sec-01-01-text
+  action: granted
+  at: '2026-12-08T09:35:00+01:00'
+  by: chillyconcane
+  commit: 5c015ca4e94a24f22934af7790e3cd4f4c55c9ae
+  note: content_sha256=6ca27de6b984d92819a6fd9709b46c57a1d9cf3d8c7d959da0102c4d50e3b409
+- kind: section
+  id: sec-01-02-text
+  action: revoked
+  at: '2026-12-08T09:35:00+01:00'
+  by: chillyconcane
+  commit: 5c015ca4e94a24f22934af7790e3cd4f4c55c9ae
+  note: Text geändert (gewaltfrei), neu abgeschlossen
+- kind: section
+  id: sec-01-02-text
+  action: granted
+  at: '2026-12-08T09:35:00+01:00'
+  by: chillyconcane
+  commit: 5c015ca4e94a24f22934af7790e3cd4f4c55c9ae
+  note: content_sha256=8e25a6b4d23a69aee18118c0c48aba3de7e81c6e710de7824d4e4866fc8e5052
