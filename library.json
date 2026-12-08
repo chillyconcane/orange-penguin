@@ -273,7 +273,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
-      "pending": 3,
+      "pending": 5,
       "updated_at": "2026-12-05T16:45:54Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.9 (4c6628d)",
       "editions": [],
