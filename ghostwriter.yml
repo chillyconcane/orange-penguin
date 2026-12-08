@@ -12,7 +12,7 @@ project:
     für Kinder. Keine freigegebene Originalfassung.
   target_audience: Kinder beim Lesen, Vorlesen und Zuhören; Deutschkenntnisse Zielniveau A1. Alterseignung gesondert prüfen.
   book_type: Märchen · vereinfachte Bearbeitung
-  status: draft
+  status: approved
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -48,7 +48,7 @@ ai_providers:
     fact_check_independent_of_writing: recommended
     require_web_research_for_research_role: true
 workflow:
-  current_phase: revision
+  current_phase: completed
   current_chapter_id: ch-01-maerchen
   current_section_id: sec-01-01-szene
   require_section_writing_approval: true
@@ -73,7 +73,7 @@ structure:
   - id: ch-01-maerchen
     title: Das Märchen
     path: chapters/01-maerchen
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-szene
       title: Ein Mädchen hat Hunger

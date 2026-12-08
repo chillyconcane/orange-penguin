@@ -148,3 +148,9 @@ entries:
   by: chillyconcane
   commit: 6126989813e5b5067137f86aa7b27918da91950e
   note: content_sha256=b01d1f3e5d916ebf35a852c4a48900b6f713952f6bd13216a42973631bfc08ba
+- kind: chapter
+  id: ch-01-maerchen
+  action: granted
+  at: '2026-12-08T09:40:38+01:00'
+  by: chillyconcane
+  commit: 80511595b41faa76d192cab1cb0c439c3db221b5
