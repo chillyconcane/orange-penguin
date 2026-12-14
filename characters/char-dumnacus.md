@@ -6,6 +6,7 @@ short: Führer der Anden, belagert Duratius.
 relations:
 - to: char-duratius
   kind: Gegner
+portrait: ref-img-portraet-dumnacus
 ---
 
 # Dumnacus

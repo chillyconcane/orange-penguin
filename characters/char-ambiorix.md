@@ -8,6 +8,7 @@ relations:
   kind: Mitkönig
 - to: char-titurius-sabinus
   kind: Gegner
+portrait: ref-img-portraet-ambiorix
 ---
 
 # Ambiorix

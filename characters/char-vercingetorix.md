@@ -10,6 +10,7 @@ relations:
   kind: Onkel
 - to: char-caesar
   kind: Gegner
+portrait: ref-img-portraet-vercingetorix
 ---
 
 # Vercingetorix

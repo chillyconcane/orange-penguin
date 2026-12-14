@@ -1,0 +1,24 @@
+figur: char-divico
+bilder:
+- id: bild-001
+  datei: bilder/bild-001.png
+  sha256: c76ac98e7da668db3b4ad768dc9c39aa42a618ae9b5ee8bd39fcc140e8e4ad97
+  angelegt: '2026-12-14T09:21:02+00:00'
+  art: erzeugung
+  prompt: 'STYLE ANCHOR: Match the supplied book cover''s warm, softly realistic historical WATERCOLOR illustration on textured cream parchment. Translucent ochre and sienna washes, muted terracotta red and olive green, fine restrained facial detail, diffuse natural daylight, soft painted edges fading into blank parchment. Handmade watercolor, NOT photography, NOT CGI, NOT comic inking. Reference is a STYLE source, not a layout template.
+
+
+    CHARACTER ANCHOR: Divico, VERY OLD Helvetian envoy and former war leader, about 80. Invent a broad weathered face, long softly flowing white beard, long silver hair brushed back, patient stern eyes and a slightly stooped shoulder line. Coarse undyed light gray wool cloak with subtle woven check and a plain bronze clasp. Not a fantasy wizard, no staff, no Roman costume.
+
+
+    SHOT: Exactly ONE adult historical character, chest-up portrait, centered at the same scale, gentle three-quarter turn, face fully visible, shoulders and upper chest visible, no hands in frame, understated unfocused hint of a Gallic hillside dissolving into parchment. Square 1:1, head well within the frame, generous margin above hair. No text, no title, no captions, no lettering, no logo, no watermark, no frame, no collage. First-century BCE clothing; no medieval armor, no horned helmets, no modern items. This is a clearly painterly artistic reconstruction, not an alleged authentic historical photograph.'
+  eingabe: []
+  werkzeug: FAL MCP
+  modell: google/nano-banana-3/edit
+  quelle_profil: e8730199dd70c120
+  status: gewaehlt
+  herkunft:
+    figur: profil
+    stil: autor
+    aussehen: bildgestaltung
+    kleidung: bildgestaltung

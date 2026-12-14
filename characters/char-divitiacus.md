@@ -12,6 +12,7 @@ relations:
   kind: Bruder
 - to: char-caesar
   kind: Verbündeter
+portrait: ref-img-portraet-divitiacus
 ---
 
 # Divitiacus

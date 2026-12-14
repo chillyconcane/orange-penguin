@@ -1,0 +1,17 @@
+id: ref-img-portraet-caesar
+file: ref-img-portraet-caesar.png
+caption: Porträt Caesar
+description: KI-erzeugte künstlerische Rekonstruktion im Aquarellstil des Buchcovers. Kein gesichertes historisches Bildnis.
+purpose: Ausgewähltes Personen-/Profilbild für Der gallische Krieg. Keine Freigabe als Eingabe für weitere KI-Bildaufträge.
+roles:
+- book_image
+status: approved
+origin: generated
+license: KI-generiert über FAL / google/nano-banana-3/edit; kein recherchiertes Fremdbild.
+consent: 'Benutzer bestätigt im Chat: „mit ins buch übernehmen“ (14.12.2026).'
+created_at: '2026-12-14T09:21:02+00:00'
+links:
+- kind: person
+  id: char-caesar
+width_px: 1024
+height_px: 1024

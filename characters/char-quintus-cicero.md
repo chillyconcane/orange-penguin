@@ -3,6 +3,7 @@ id: char-quintus-cicero
 name: Quintus Cicero
 role: supporting
 short: Legat, im Winterlager bei den Nerviern belagert.
+portrait: ref-img-portraet-quintus-cicero
 ---
 
 # Quintus Cicero

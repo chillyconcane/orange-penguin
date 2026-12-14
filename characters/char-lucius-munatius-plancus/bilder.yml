@@ -1,0 +1,24 @@
+figur: char-lucius-munatius-plancus
+bilder:
+- id: bild-001
+  datei: bilder/bild-001.png
+  sha256: 51aeb5ea65a269412688b1034a18d30c21a20fbec77dd460f5104103bb1f759c
+  angelegt: '2026-12-14T09:21:04+00:00'
+  art: erzeugung
+  prompt: 'STYLE ANCHOR: Match the supplied book cover''s warm, softly realistic historical WATERCOLOR illustration on textured cream parchment. Translucent ochre and sienna washes, muted terracotta red and olive green, fine restrained facial detail, diffuse natural daylight, soft painted edges fading into blank parchment. Handmade watercolor, NOT photography, NOT CGI, NOT comic inking. Reference is a STYLE source, not a layout template.
+
+
+    CHARACTER ANCHOR: Lucius Munatius Plancus, adult Roman legate about 40. Invent a long rectangular clean-shaven face, close dark hair beginning to gray at temples, straight nose and composed observant eyes. Slate-gray Roman military mantle, cream tunic and a little late-Republican chainmail at the neckline; modest bronze clasp. Clearly distinct from both Caesar and Labienus, no laurel wreath.
+
+
+    SHOT: Exactly ONE adult historical character, chest-up portrait, centered at the same scale, gentle three-quarter turn, face fully visible, shoulders and upper chest visible, no hands in frame, understated unfocused hint of a Gallic hillside dissolving into parchment. Square 1:1, head well within the frame, generous margin above hair. No text, no title, no captions, no lettering, no logo, no watermark, no frame, no collage. First-century BCE clothing; no medieval armor, no horned helmets, no modern items. This is a clearly painterly artistic reconstruction, not an alleged authentic historical photograph.'
+  eingabe: []
+  werkzeug: FAL MCP
+  modell: google/nano-banana-3/edit
+  quelle_profil: e16c8bb719c86bea
+  status: gewaehlt
+  herkunft:
+    figur: profil
+    stil: autor
+    aussehen: bildgestaltung
+    kleidung: bildgestaltung

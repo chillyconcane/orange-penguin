@@ -3,6 +3,7 @@ id: char-camulogenus
 name: Camulogenus
 role: supporting
 short: Aulerker, führt den Oberbefehl gegen Labienus.
+portrait: ref-img-portraet-camulogenus
 ---
 
 # Camulogenus

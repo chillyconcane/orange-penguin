@@ -1,0 +1,24 @@
+figur: char-camulogenus
+bilder:
+- id: bild-001
+  datei: bilder/bild-001.png
+  sha256: 3a9549e8e8c0b3826d1abfc19fd33187cd119af8e61f773ba06789dd5e78bbb5
+  angelegt: '2026-12-14T09:21:02+00:00'
+  art: erzeugung
+  prompt: 'STYLE ANCHOR: Match the supplied book cover''s warm, softly realistic historical WATERCOLOR illustration on textured cream parchment. Translucent ochre and sienna washes, muted terracotta red and olive green, fine restrained facial detail, diffuse natural daylight, soft painted edges fading into blank parchment. Handmade watercolor, NOT photography, NOT CGI, NOT comic inking. Reference is a STYLE source, not a layout template.
+
+
+    CHARACTER ANCHOR: Camulogenus, VERY ELDERLY Aulerci commander, about 75 to 80, physically frail but experienced. Invent a narrow deeply lined face, thinning silver hair, wispy short white beard, sunken cheeks, intelligent steady eyes. Faded gray-violet wool mantle and modest linen tunic, simple clasp. Respectful, dignified rendering. Do not copy Caesar or make him muscular and young.
+
+
+    SHOT: Exactly ONE adult historical character, chest-up portrait, centered at the same scale, gentle three-quarter turn, face fully visible, shoulders and upper chest visible, no hands in frame, understated unfocused hint of a Gallic hillside dissolving into parchment. Square 1:1, head well within the frame, generous margin above hair. No text, no title, no captions, no lettering, no logo, no watermark, no frame, no collage. First-century BCE clothing; no medieval armor, no horned helmets, no modern items. This is a clearly painterly artistic reconstruction, not an alleged authentic historical photograph.'
+  eingabe: []
+  werkzeug: FAL MCP
+  modell: google/nano-banana-3/edit
+  quelle_profil: 54e4e31e847f74a0
+  status: gewaehlt
+  herkunft:
+    figur: profil
+    stil: autor
+    aussehen: bildgestaltung
+    kleidung: bildgestaltung

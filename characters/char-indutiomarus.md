@@ -6,6 +6,7 @@ short: Treverer, treibt den Aufstand und fällt gegen Labienus.
 relations:
 - to: char-cingetorix
   kind: Rivale
+portrait: ref-img-portraet-indutiomarus
 ---
 
 # Indutiomarus

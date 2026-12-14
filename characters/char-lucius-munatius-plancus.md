@@ -3,6 +3,7 @@ id: char-lucius-munatius-plancus
 name: Lucius Munatius Plancus
 role: supporting
 short: Legat in Belgien.
+portrait: ref-img-portraet-lucius-munatius-plancus
 ---
 
 # Lucius Munatius Plancus
