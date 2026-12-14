@@ -1,0 +1,24 @@
+figur: char-ariovistus
+bilder:
+- id: bild-001
+  datei: bilder/bild-001.png
+  sha256: 81187e1ffc96c4eb85b2444ac59d36baced268b811037e0dd1b20080e09b33a2
+  angelegt: '2026-12-14T09:21:02+00:00'
+  art: erzeugung
+  prompt: 'STYLE ANCHOR: Match the supplied book cover''s warm, softly realistic historical WATERCOLOR illustration on textured cream parchment. Translucent ochre and sienna washes, muted terracotta red and olive green, fine restrained facial detail, diffuse natural daylight, soft painted edges fading into blank parchment. Handmade watercolor, NOT photography, NOT CGI, NOT comic inking. Reference is a STYLE source, not a layout template.
+
+
+    CHARACTER ANCHOR: Ariovistus, mature Germanic king about 50. Invent a broad square face, shoulder-length dark blond hair, short full tawny beard with gray, firm mouth and watchful gaze. Heavy dark moss-green wool mantle, modest bronze pin and woven tunic. Proud upright posture without theatrical villainy. A distinct new face; no Roman wreath, no fantasy crown.
+
+
+    SHOT: Exactly ONE adult historical character, chest-up portrait, centered at the same scale, gentle three-quarter turn, face fully visible, shoulders and upper chest visible, no hands in frame, understated unfocused hint of a Gallic hillside dissolving into parchment. Square 1:1, head well within the frame, generous margin above hair. No text, no title, no captions, no lettering, no logo, no watermark, no frame, no collage. First-century BCE clothing; no medieval armor, no horned helmets, no modern items. This is a clearly painterly artistic reconstruction, not an alleged authentic historical photograph.'
+  eingabe: []
+  werkzeug: FAL MCP
+  modell: google/nano-banana-3/edit
+  quelle_profil: c738c8648a04dbf6
+  status: gewaehlt
+  herkunft:
+    figur: profil
+    stil: autor
+    aussehen: bildgestaltung
+    kleidung: bildgestaltung

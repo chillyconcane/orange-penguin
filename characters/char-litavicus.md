@@ -8,6 +8,7 @@ relations:
   kind: verleumdet
 - to: char-viridomarus
   kind: verleumdet
+portrait: ref-img-portraet-litavicus
 ---
 
 # Litavicus

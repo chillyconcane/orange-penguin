@@ -1,0 +1,24 @@
+figur: char-quintus-cicero
+bilder:
+- id: bild-001
+  datei: bilder/bild-001.png
+  sha256: 4971eb15e978bd1e244b44d94fa2f6f25bfe85c50fd73f1fd25e79982603e442
+  angelegt: '2026-12-14T09:21:04+00:00'
+  art: erzeugung
+  prompt: 'STYLE ANCHOR: Match the supplied book cover''s warm, softly realistic historical WATERCOLOR illustration on textured cream parchment. Translucent ochre and sienna washes, muted terracotta red and olive green, fine restrained facial detail, diffuse natural daylight, soft painted edges fading into blank parchment. Handmade watercolor, NOT photography, NOT CGI, NOT comic inking. Reference is a STYLE source, not a layout template.
+
+
+    CHARACTER ANCHOR: QUINTUS Tullius Cicero, adult Roman legate about 45, brother of Marcus Cicero, NOT the famous orator Marcus. Invent a lean oval clean-shaven face, short chestnut curls, arched brow, long slightly hooked nose, concentrated tired eyes. Dark olive Roman military cloak with a modest clasp over late-Republican chainmail and linen. Thoughtful soldier, no toga or laurel, not Caesar''s face.
+
+
+    SHOT: Exactly ONE adult historical character, chest-up portrait, centered at the same scale, gentle three-quarter turn, face fully visible, shoulders and upper chest visible, no hands in frame, understated unfocused hint of a Gallic hillside dissolving into parchment. Square 1:1, head well within the frame, generous margin above hair. No text, no title, no captions, no lettering, no logo, no watermark, no frame, no collage. First-century BCE clothing; no medieval armor, no horned helmets, no modern items. This is a clearly painterly artistic reconstruction, not an alleged authentic historical photograph.'
+  eingabe: []
+  werkzeug: FAL MCP
+  modell: google/nano-banana-3/edit
+  quelle_profil: ad23bbdd07f0457b
+  status: gewaehlt
+  herkunft:
+    figur: profil
+    stil: autor
+    aussehen: bildgestaltung
+    kleidung: bildgestaltung

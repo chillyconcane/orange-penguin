@@ -6,6 +6,7 @@ short: Caesars Legat, besetzt mit zwei Legionen die Bergeshöhe.
 relations:
 - to: char-caesar
   kind: Legat
+portrait: ref-img-portraet-labienus
 ---
 
 # Labienus

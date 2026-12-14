@@ -13,6 +13,7 @@ relations:
   kind: Bruder
 - to: char-orgetorix
   kind: Schwiegersohn
+portrait: ref-img-portraet-dumnorix
 ---
 
 # Dumnorix

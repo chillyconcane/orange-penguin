@@ -12,6 +12,7 @@ relations:
   kind: Vorgesetzter
 - to: char-procillus
   kind: Vertrauter
+portrait: ref-img-portraet-caesar
 ---
 
 # Caesar

@@ -1,0 +1,24 @@
+figur: char-litavicus
+bilder:
+- id: bild-001
+  datei: bilder/bild-001.png
+  sha256: 5baf39f5bc659997b4d1a7eecc6905dcbc5f5d68648926d83e7e255688d0d25f
+  angelegt: '2026-12-14T09:21:04+00:00'
+  art: erzeugung
+  prompt: 'STYLE ANCHOR: Match the supplied book cover''s warm, softly realistic historical WATERCOLOR illustration on textured cream parchment. Translucent ochre and sienna washes, muted terracotta red and olive green, fine restrained facial detail, diffuse natural daylight, soft painted edges fading into blank parchment. Handmade watercolor, NOT photography, NOT CGI, NOT comic inking. Reference is a STYLE source, not a layout template.
+
+
+    CHARACTER ANCHOR: Litavicus, young-to-middle-aged Aeduan cavalry aristocrat about 35. Invent a narrow tapering face, dark shoulder-length straight hair tied loosely behind, neat short moustache and small beard, watchful brown eyes. Fine muted blue-gray wool cloak with bronze fibula over a light tunic. Reserved proud expression, no theatrical villainy. Not Caesar''s face, no Roman crown.
+
+
+    SHOT: Exactly ONE adult historical character, chest-up portrait, centered at the same scale, gentle three-quarter turn, face fully visible, shoulders and upper chest visible, no hands in frame, understated unfocused hint of a Gallic hillside dissolving into parchment. Square 1:1, head well within the frame, generous margin above hair. No text, no title, no captions, no lettering, no logo, no watermark, no frame, no collage. First-century BCE clothing; no medieval armor, no horned helmets, no modern items. This is a clearly painterly artistic reconstruction, not an alleged authentic historical photograph.'
+  eingabe: []
+  werkzeug: FAL MCP
+  modell: google/nano-banana-3/edit
+  quelle_profil: 8a6e3188f36575be
+  status: gewaehlt
+  herkunft:
+    figur: profil
+    stil: autor
+    aussehen: bildgestaltung
+    kleidung: bildgestaltung

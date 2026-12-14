@@ -3,6 +3,7 @@ id: char-divico
 name: Divico
 role: supporting
 short: Helvetischer Gesandter, früher Feldherr im Krieg gegen Cassius.
+portrait: ref-img-portraet-divico
 ---
 
 # Divico

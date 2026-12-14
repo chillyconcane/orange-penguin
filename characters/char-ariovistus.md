@@ -12,6 +12,7 @@ relations:
   kind: Gegner
 - to: char-vocio
   kind: Schwiegersohn
+portrait: ref-img-portraet-ariovistus
 ---
 
 # Ariovistus
