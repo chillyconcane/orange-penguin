@@ -70,7 +70,7 @@ Vollständige und quellengerechte Übernahme des antiken Buches.
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

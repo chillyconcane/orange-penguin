@@ -2,12 +2,12 @@
 id: sec-04-31
 number: "4.31"
 title: "Kapitel 31"
-status: revision
+status: approved
 fact_check: requested
 characters: []
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.31 Kapitel 31

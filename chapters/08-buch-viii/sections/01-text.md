@@ -2,12 +2,12 @@
 id: sec-08-01-text
 number: "8.1"
 title: "Sendschreiben und Kapitel 1"
-status: revision
+status: approved
 fact_check: requested
 characters: []
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.1 Sendschreiben und Kapitel 1

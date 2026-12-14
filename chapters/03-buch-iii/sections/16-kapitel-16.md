@@ -2,12 +2,12 @@
 id: sec-03-16
 number: "3.16"
 title: "Kapitel 16"
-status: revision
+status: approved
 fact_check: requested
 characters: []
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.16 Kapitel 16

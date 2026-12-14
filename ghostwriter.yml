@@ -358,7 +358,7 @@ structure:
   - id: ch-01-buch-i
     title: Buch I
     path: chapters/01-buch-i
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-text
       title: Kapitel 1
@@ -525,7 +525,7 @@ structure:
   - id: ch-02-buch-ii
     title: Buch II
     path: chapters/02-buch-ii
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-text
       title: Kapitel 1
@@ -635,7 +635,7 @@ structure:
   - id: ch-03-buch-iii
     title: Buch III
     path: chapters/03-buch-iii
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-text
       title: Kapitel 1
@@ -727,7 +727,7 @@ structure:
   - id: ch-04-buch-iv
     title: Buch IV
     path: chapters/04-buch-iv
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-text
       title: Kapitel 1
@@ -846,7 +846,7 @@ structure:
   - id: ch-05-buch-v
     title: Buch V
     path: chapters/05-buch-v
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-text
       title: Kapitel 1
@@ -1025,7 +1025,7 @@ structure:
   - id: ch-06-buch-vi
     title: Buch VI
     path: chapters/06-buch-vi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-text
       title: Kapitel 1
@@ -1162,7 +1162,7 @@ structure:
   - id: ch-07-buch-vii
     title: Buch VII
     path: chapters/07-buch-vii
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-text
       title: Kapitel 1
@@ -1437,7 +1437,7 @@ structure:
   - id: ch-08-buch-viii
     title: Buch VIII
     path: chapters/08-buch-viii
-    status: in_progress
+    status: approved
     sections:
     - id: sec-08-01-text
       title: Sendschreiben und Kapitel 1

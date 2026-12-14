@@ -2,12 +2,12 @@
 id: sec-02-06
 number: "2.6"
 title: "Kapitel 6"
-status: revision
+status: approved
 fact_check: requested
 characters: []
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.6 Kapitel 6

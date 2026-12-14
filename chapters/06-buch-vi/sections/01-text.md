@@ -2,12 +2,12 @@
 id: sec-06-01-text
 number: "6.1"
 title: "Kapitel 1"
-status: revision
+status: approved
 fact_check: requested
 characters: []
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.1 Kapitel 1

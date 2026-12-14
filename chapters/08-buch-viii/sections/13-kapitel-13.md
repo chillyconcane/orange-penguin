@@ -2,12 +2,12 @@
 id: sec-08-13
 number: "8.13"
 title: "Kapitel 13"
-status: revision
+status: approved
 fact_check: requested
 characters: []
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.13 Kapitel 13

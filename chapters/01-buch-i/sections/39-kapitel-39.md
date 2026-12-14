@@ -2,12 +2,12 @@
 id: sec-01-39
 number: "1.39"
 title: "Kapitel 39"
-status: revision
+status: approved
 fact_check: requested
 characters: []
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.39 Kapitel 39
