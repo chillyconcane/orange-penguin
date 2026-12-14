@@ -1,0 +1,21 @@
+---
+id: sec-06-06
+number: "6.6"
+title: "Kapitel 6"
+status: revision
+fact_check: requested
+characters: []
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.6 Kapitel 6
+
+## Ziel des Abschnitts
+
+Den Werktext dieses Kapitels übernehmen und mit den dokumentierten Quellen abgleichen.
+
+## Manuskript
+
+**6.** Caesar theilte seine Truppen mit dem Legaten Cajus Fabius und dem Quästor Marcus Crassus, ließ schnell Brücken schlagen, drang in drei Abtheilungen vor, brannte Häuser und Dörfer nieder, und machte große Beute an Menschen und Vieh. Hiedurch gezwungen schickten die Menapier Gesandte zu ihm mit der Bitte um Frieden. Caesar ließ sich Geisel stellen und drohte sie als Feinde zu behandeln, falls sie den Ambiorix oder Boten von ihm aufnähmen. Hierauf ließ er den Atrebaten Commius mit einer Reiterabtheilung als Beobachter in ihrem Lande, und zog gegen die Treverer.

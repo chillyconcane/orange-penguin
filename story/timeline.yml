@@ -1,6 +1,6 @@
 events:
 - id: ev-001
-  section: sec-01-01-text
+  section: sec-01-06
   what: Die Helvetier stehen vor der Wahl, durch das Sequanerland oder durch die römische Provinz zu ziehen.
   quote: Der andere Weg gieng durch die römische Provinz in Gallien und war viel leichter und bequemer, weil zwischen dem Gebiet der Helvetier und der Allobroger, die sich kurz zuvor der römischen Oberherrschaft
     gefügt hatten, der Rhodanus fließt, über den man an einigen Stellen zu Fuß geht.
@@ -8,14 +8,14 @@ events:
   characters:
   - char-caesar
 - id: ev-002
-  section: sec-01-01-text
+  section: sec-01-12
   what: Caesar überfällt den noch diesseits des Arar stehenden Teil der Helvetier.
   quote: Es waren dieß die Helvetier des Tiguriner-Gaues.
   chronology: chr-002
   characters:
   - char-caesar
 - id: ev-003
-  section: sec-01-01-text
+  section: sec-01-13
   what: Divico verhandelt im Namen der Helvetier mit Caesar.
   quote: An der Spitze dieser Gesandtschaft stand Divico, im Kriege gegen die Römer unter Cassius einst helvetischer Feldherr.
   chronology: chr-002
@@ -23,7 +23,7 @@ events:
   - char-divico
   - char-caesar
 - id: ev-004
-  section: sec-01-01-text
+  section: sec-01-17
   what: Liscus nennt in der Versammlung die Gegner der Getreidelieferung und belastet Dumnorix.
   quote: 'Diese Rede Caesar''s bewog nun endlich Liscus sein bisheriges Schweigen zu brechen und zu erklären: „gewisse Leute hätten bei der Masse seiner Landsleute ungemein großen Einfluß und könnten als
     Privatleute mehr ausrichten als selbst die Obrigkeiten.'
@@ -34,21 +34,21 @@ events:
   - char-divitiacus
   - char-caesar
 - id: ev-005
-  section: sec-01-01-text
+  section: sec-01-25
   what: Caesar beginnt die Schlacht gegen die Helvetier.
   quote: Caesar ließ zuerst sein Pferd, dann die Pferde aller Uebrigen weit wegführen, um die Gefahr für Alle gleich zu machen und ihnen die Hoffnung der Flucht zu nehmen.
   chronology: chr-004
   characters:
   - char-caesar
 - id: ev-006
-  section: sec-01-01-text
+  section: sec-01-28
   what: Die Helvetier, Tulinger und Latobriger müssen in ihre Heimat zurückkehren.
   quote: Die Helvetier, Tulinger und Latobriger mußten auf seinen Befehl in ihre verlassene Heimat zurückkehren.
   chronology: chr-004
   characters:
   - char-caesar
 - id: ev-007
-  section: sec-01-01-text
+  section: sec-01-35
   what: Ariovistus hat von Caesar und dem Senat den Namen eines Königs und Freundes erhalten.
   when: (695)
   quote: 'Auf diese Antwort schickte Caesar wiederum Gesandte an ihn, mit der Erklärung: „Weil er ihm und dem römischen Volke die besondere Gunst daß er unter seinem Consulate (695) den Namen eines Königs
@@ -59,7 +59,7 @@ events:
   - char-ariovistus
   - char-caesar
 - id: ev-008
-  section: sec-01-01-text
+  section: sec-01-38
   what: Caesar besetzt Vesontio und sichert die Getreidevorräte.
   quote: Nach einem Wege von drei Tagen erhielt er die Nachricht, Ariovistus habe sich mit seinem ganzen Heere in Bewegung gesetzt, um Vesontio, die größte Stadt der Sequaner, wegzunehmen; bereits sei er
     drei Tagreisen weit außerhalb seines Gebietes vorgerückt.
@@ -67,7 +67,7 @@ events:
   characters:
   - char-caesar
 - id: ev-009
-  section: sec-01-01-text
+  section: sec-01-43
   what: Caesar und Ariovistus verhandeln auf einer Ebene zwischen den Lagern.
   quote: Es dehnte sich dort eine große Ebene aus, auf welcher in fast gleicher Entfernung von beiden Lägern ein ziemlich starker Erdhügel emporstieg.
   chronology: chr-005
@@ -75,7 +75,7 @@ events:
   - char-caesar
   - char-ariovistus
 - id: ev-010
-  section: sec-01-01-text
+  section: sec-01-52
   what: Caesar eröffnet die Schlacht gegen Ariovistus auf dem rechten Flügel.
   quote: Er selbst begann das Treffen auf dem rechten Flügel weil er bemerkt hatte daß hier der Feind am schwächsten war.
   chronology: chr-005
@@ -84,7 +84,7 @@ events:
   - char-ariovistus
   - char-publius-crassus
 - id: ev-011
-  section: sec-01-01-text
+  section: sec-01-53
   what: Ariovistus entkommt mit einem Boot über den Rhein.
   quote: Unter ihnen war Ariovistus, der ein am Ufer angebundenes Schiffchen erhaschte und entfloh; alle Uebrigen wurden von Caesars Reiterei eingeholt und niedergehauen.
   chronology: chr-005
@@ -99,7 +99,7 @@ events:
   characters:
   - char-caesar
 - id: ev-013
-  section: sec-02-01-text
+  section: sec-02-03
   what: Die Remer unterwerfen sich Caesar und stellen Geiseln.
   when: mit dem Beginn des Sommers (697)
   quote: Als er daselbst unversehens und schneller als man je geglaubt hatte erschien, schickten die Remer, eine belgische Völkerschaft an der Grenze von Keltenland, Gesandte an ihn, in der Person des Iccius
@@ -110,7 +110,7 @@ events:
   - char-andocumborius
   - char-caesar
 - id: ev-014
-  section: sec-02-01-text
+  section: sec-02-06
   what: Die Belgier belagern Bibrax, die Stadt der Remer.
   quote: Von diesem Lager war die remische Stadt Bibrax acht Millien entfernt.
   chronology: chr-006
@@ -118,7 +118,7 @@ events:
   - char-caesar
   - char-iccius
 - id: ev-015
-  section: sec-02-01-text
+  section: sec-02-23
   what: Die Nervier greifen unter Boduognatus die römische Stellung an der Sabis an.
   quote: Seite die zwölfte Legion, und nicht weit von ihr die siebente Stand gefaßt hatte, so machte die gesammte Masse der Nervier in dicht gedrängten Gliedern unter Anführung ihres obersten Befehlshabers
     Boduognatus einen Angriff auf jenen Punkt, und suchte zum Theil die Legionen auf der offenen Seite zu umzingeln, zum Theil auf die Anhöhe vorzudringen wo sich das Lager befand.
@@ -128,7 +128,7 @@ events:
   - char-boduognatus
   - char-publius-sextius-baculus
 - id: ev-016
-  section: sec-02-01-text
+  section: sec-02-31
   what: Die Aduatukerfestung wird genommen, die Überlebenden werden verkauft.
   quote: Wenn er auch den Aduatukern seine anderwärts bewiesene Milde und Gnade angedeihen lassen und ihnen Leben und Vaterland schenken wolle, so möge er sie nicht entwaffnen; fast alle Nachbarn seien
     ihnen feind und auf ihre Tapferkeit eifersüchtig.
@@ -146,7 +146,7 @@ events:
   - char-publius-sextius-baculus
   - char-cajus-volusenus
 - id: ev-018
-  section: sec-03-01-text
+  section: sec-03-11
   what: Brutus erhält den Befehl über die Flotte gegen die Veneter.
   quote: Dem jungen Decimus Brutus gab er den Befehl über die Flotte und die gallischen Schiffe, die er aus dem Lande der Pictonen und Santonen und aus anderen ihm unterworfenen Gegenden Galliens hatte
     zusammenkommen lassen, um mit denselben sobald als möglich gegen die Veneter auszulaufen.
@@ -155,7 +155,7 @@ events:
   - char-decimus-brutus
   - char-caesar
 - id: ev-019
-  section: sec-03-01-text
+  section: sec-03-17
   what: Sabinus besiegt die von Viridovix geführten Gegner.
   quote: Während dieser Vorfälle im Lande der Veneter gelangte Quintus Titurius Sabinus mit den Truppen die ihm Caesar übergeben hatte in das Gebiet der Uneller, an deren Spitze Viridovix stand, welcher
     den Oberbefehl über alle jüngst von den Römern abgefallenen Staaten führte, und deßhalb ein großes Heer und viele Streitkräfte um sich versammelt hatte.
@@ -164,7 +164,7 @@ events:
   - char-titurius-sabinus
   - char-viridovix
 - id: ev-020
-  section: sec-03-01-text
+  section: sec-03-11
   what: Crassus führt den Feldzug in Aquitanien.
   quote: Publius Crassus mußte mit zwölf Cohorten verschiedener Legionen und mit zahlreicher Reiterei nach Aquitanien ziehen, damit die dortigen Stämme keine Unterstützung nach Keltenland schickten, und
     kein Bündniß so großer Völkerschaften entstände.
@@ -172,7 +172,7 @@ events:
   characters:
   - char-publius-crassus
 - id: ev-021
-  section: sec-03-01-text
+  section: sec-03-28
   what: Caesar zieht gegen Moriner und Menapier, wird aber durch Wald und Wetter aufgehalten.
   quote: Fast um dieselbe Zeit rückte Caesar in eigener Person gegen die Menapier und Moriner zu Felde, obgleich der Sommer schon vorüber war.
   chronology: chr-013
@@ -188,7 +188,7 @@ events:
   characters:
   - char-caesar
 - id: ev-023
-  section: sec-04-01-text
+  section: sec-04-17
   what: Caesar lässt eine Brücke über den Rhein bauen.
   quote: Obgleich sich ihm nun wegen der Breite, Heftigkeit und Tiefe des Flusses für den Bau einer Brücke die größten Schwierigkeiten entgegenstellten, glaubte er doch, er müsse entweder die Sache durchsetzen
     oder sein Heer lieber gar nicht über den Fluß führen.
@@ -196,7 +196,7 @@ events:
   characters:
   - char-caesar
 - id: ev-024
-  section: sec-04-01-text
+  section: sec-04-21
   what: Volusenus erkundet mit einem Kriegsschiff die Küste Britanniens.
   quote: Um sich hierüber zu unterrichten, ehe er in eigner Person die gefahrvolle Unternehmung begann, ward Cajus Volusenus, den er hiezu für geeignet hielt, mit einem Kriegsschiffe vorausgeschickt.
   chronology: chr-016
@@ -204,7 +204,7 @@ events:
   - char-cajus-volusenus
   - char-caesar
 - id: ev-025
-  section: sec-04-01-text
+  section: sec-04-21
   what: Caesar setzt Commius über die Atrebaten und schickt ihn zu den Britanniern.
   quote: Dann entließ er sie in ihre Heimat, und gab ihnen einen gewissen Commius mit, welchen er über die unterworfenen Atrebaten als König gesetzt, und von dessen persönlicher Tapferkeit und Klugheit
     er eine günstige Meinung hatte.
@@ -221,7 +221,7 @@ events:
   characters:
   - char-caesar
 - id: ev-027
-  section: sec-05-01-text
+  section: sec-05-11
   what: Cassivellaunus erhält den Oberbefehl über die Britannier.
   quote: 'Daselbst angekommen, traf er bereits zahlreichere britannische Truppen, die sich von allen Seiten zusammengezogen hatten: der Oberbefehl in der Leitung und Führung des Krieges war durch einen
     gemeinschaftlichen Beschluß dem Cassivellaunus übertragen, dessen Gebiet, etwa achtzig Millien weit vom Meere, von den Küstenstrichen durch den Fluß Tamesis getrennt wird.'
@@ -230,7 +230,7 @@ events:
   - char-cassivellaunus
   - char-caesar
 - id: ev-028
-  section: sec-05-01-text
+  section: sec-05-06
   what: Dumnorix versucht bei Caesar zu bleiben und wird auf der Flucht getötet.
   quote: Unter diesen befand sich der Aeduer Dumnorix, von dem wir schon oben sprachen (I, 3. 18).
   chronology: chr-017
@@ -238,7 +238,7 @@ events:
   - char-dumnorix
   - char-caesar
 - id: ev-029
-  section: sec-05-01-text
+  section: sec-05-26
   what: Ambiorix und Catuvolcus beginnen den Aufstand der Eburonen.
   quote: Nachdem etwa fünfzehn Tage seit der Beziehung der Standlager verflossen waren fieng der Ausbruch eines plötzlichen Aufstands und Abfalls durch Ambiorix und Catuvolcus an.
   chronology: chr-019
@@ -248,7 +248,7 @@ events:
   - char-titurius-sabinus
   - char-lucius-aurunculejus-cotta
 - id: ev-030
-  section: sec-05-01-text
+  section: sec-05-37
   what: Die Legion des Sabinus und Cotta wird beim Abzug vernichtet.
   quote: Während zwischen ihnen über die Bedingungen verhandelt wurde und Ambiorix absichtlich das Gespräch in die Länge zog wurde Titurius allmählich umringt und getödtet.
   chronology: chr-019
@@ -257,7 +257,7 @@ events:
   - char-lucius-aurunculejus-cotta
   - char-ambiorix
 - id: ev-031
-  section: sec-05-01-text
+  section: sec-05-39
   what: Das Winterlager des Quintus Cicero wird belagert und von Caesar entsetzt.
   quote: Sie schicken eilends zu den Ceutronen, Grudiern, Levakern, Pleumoriern und Geidunen, die Alle unter ihrer Hoheit standen, treiben so viel Truppen zusammen als möglich und stürmen unvermuthet, noch
     ehe das Gerücht über Titurius' Tod und Niederlage zu ihm kam, auf Cicero's Lager los.
@@ -267,7 +267,7 @@ events:
   - char-caesar
   - char-ambiorix
 - id: ev-032
-  section: sec-05-01-text
+  section: sec-05-03
   what: Labienus schlägt die Treverer; Indutiomarus fällt.
   quote: Um den Vorrang in ihrer Mitte stritten damals zwei Männer, Indutiomarus und Cingetorix.
   chronology: chr-021
@@ -286,14 +286,14 @@ events:
   - char-antistius-reginus
   - char-titus-sextius
 - id: ev-034
-  section: sec-06-01-text
+  section: sec-06-09
   what: Caesar geht ein zweites Mal über den Rhein.
   quote: Nachdem Caesar aus dem Lande der Menapier in das der Treverer gekommen beschloß er aus zwei Gründen über den Rhein zu gehen.
   chronology: chr-023
   characters:
   - char-caesar
 - id: ev-035
-  section: sec-06-01-text
+  section: sec-06-35
   what: Kämpfe um Aduatuca; Ambiorix entkommt.
   quote: In drei Stunden seid ihr in Aduatuca, wohin alle Schätze des römischen Heeres gebracht wurden; die Mannschaft des Ortes ist so gering daß sie nicht einmal die Mauer besetzen kann und sich Niemand
     untersteht vor die Festung hinauszugehen.“ Durch solche Hoffnung eingeladen versteckten die Germanen ihre bisher gemachte Beute und zogen gen Aduatuca, unter der Führung eben dessen der ihnen diese
@@ -303,7 +303,7 @@ events:
   - char-ambiorix
   - char-caesar
 - id: ev-036
-  section: sec-06-01-text
+  section: sec-06-04
   what: Acco wird zur Hinrichtung ausgeliefert.
   quote: Bei der Nachricht von seiner Ankunft befahl das Haupt der ganzen Empörung, Acco, die Bevölkerung solle sich in die festen Plätze begeben; doch während man dieses zu bewerkstelligen suchte gieng,
     noch ehe man fertig werden konnte, die Nachricht vom Eintreffen der Römer ein.
@@ -318,7 +318,7 @@ events:
   characters:
   - char-caesar
 - id: ev-038
-  section: sec-07-01-text
+  section: sec-07-13
   what: Caesar belagert und erobert Avaricum.
   quote: Hierauf zog Caesar gen Avaricum, den größten und festesten Ort im Lande der Bituriger, in einer äußerst fruchtbaren Gegend; wenn er Herr dieses Platzes wäre, glaubte er das ganze Land der Bituriger
     in seine Gewalt zu bekommen.
@@ -327,7 +327,7 @@ events:
   - char-caesar
   - char-vercingetorix
 - id: ev-039
-  section: sec-07-01-text
+  section: sec-07-36
   what: Der römische Angriff bei Gergovia scheitert.
   quote: Caesar kam hierauf in fünf Tagmärschen bei Gergovia an, und hatte noch an demselben Tage ein kleines Reitergefecht.
   chronology: chr-027
@@ -335,7 +335,7 @@ events:
   - char-caesar
   - char-vercingetorix
 - id: ev-040
-  section: sec-07-01-text
+  section: sec-07-57
   what: Labienus besiegt das Heer des Camulogenus bei Lutetia.
   quote: Den Oberbefehl erhielt der Aulerke Camulogenus, der, fast altersschwach, dennoch ob seiner ausgezeichneten Kenntniß des Kriegswesens zu dieser Ehre berufen wurde.
   chronology: chr-028
@@ -343,7 +343,7 @@ events:
   - char-labienus
   - char-camulogenus
 - id: ev-041
-  section: sec-07-01-text
+  section: sec-07-68
   what: Vercingetorix wird in Alesia eingeschlossen und ergibt sich.
   quote: Den andern Tag schlug er sein Lager bei Alesia auf.
   chronology: chr-029
@@ -353,7 +353,7 @@ events:
   - char-vercassivellaunus
   - char-commius
 - id: ev-042
-  section: sec-08-01-text
+  section: sec-08-06
   what: Die Bellovaken erheben sich unter Correus und Commius; Correus fällt.
   quote: die Remer wiederholt Nachricht gaben, die Bellovaken, welche an Kriegsruhm alle Kelten und Belgier übertrafen, rüsteten in Verbindung mit ihren Nachbarn, unter der Anführung ihres Landsmannes Correus
     und des Atrebaten Commius, ein Heer, das sich jetzt bereits zusammenziehe, um die Suessionen, Schutzgenossen der Remer, zu bedrängen, so meinte Caesar, nicht allein seine Ehre, sondern auch seine
@@ -363,7 +363,7 @@ events:
   - char-commius
   - char-caesar
 - id: ev-043
-  section: sec-08-01-text
+  section: sec-08-26
   what: Dumnacus belagert Duratius in Limo und wird geschlagen.
   quote: Bei seiner Ankunft sagten ihm Gefangene, Duratius werde von Dumnacus, dem Führer der Anden, welcher ein Heer von vielen Tausenden habe, zu Limo hart eingeschlossen.
   chronology: chr-032
@@ -372,7 +372,7 @@ events:
   - char-duratius
   - char-cajus-caninius-rebilus
 - id: ev-044
-  section: sec-08-01-text
+  section: sec-08-40
   what: Uxellodunum wird belagert und kapituliert.
   quote: Als er gegen Aller Erwartung vor Uxellodunum ankam und die Festung mit einer Linie umgeben fand, so dachte er, die Belagerung dürfe durchaus nicht mehr aufgehoben werden.
   chronology: chr-033
@@ -390,7 +390,7 @@ events:
   characters:
   - char-caesar
 - id: ev-046
-  section: sec-08-01-text
+  section: sec-08-52
   what: Zwei Legionen werden Caesar entzogen; der Konflikt mit Pompejus spitzt sich zu.
   quote: Denn der Volkstribun Cajus Curio, welcher Caesars Sache und Ehre in Rom vertrat, hatte dem Senat oft erklärt, wenn Jemanden die Furcht vor Caesars Waffenmacht beunruhige, so möge man, weil die
     unumschränkte Macht und Waffengewalt des Pompejus dem Forum keine geringe Furcht einflöße, beschließen daß Beide die Waffen niederlegen und ihre Heere entlassen sollten; dann werde der Staat frei und

@@ -1,0 +1,21 @@
+---
+id: sec-08-25
+number: "8.25"
+title: "Kapitel 25"
+status: revision
+fact_check: requested
+characters: []
+approvals:
+  writing: false
+  section: false
+---
+
+# 8.25 Kapitel 25
+
+## Ziel des Abschnitts
+
+Den Werktext dieses Kapitels übernehmen und mit den dokumentierten Quellen abgleichen.
+
+## Manuskript
+
+**25.** Als die Legionen und Hülfsvölker das ganze Land des Ambiorix nach allen Seiten hin durchstreift und mordend, brandstiftend, plündernd verwüstet hatten, indem viel Volk gefangen oder niedergemacht wurde, so zog auf Caesars Befehl Labienus in das Gebiet der Treverer, welche, wegen der Nähe Germanien's stets in Kriege verwickelt, in der Wildheit der Lebensweise von den Germanen selbst nicht viel verschieden waren und nur wenn sie mit Gewalt gezwungen wurden die römischen Befehle annahmen.
