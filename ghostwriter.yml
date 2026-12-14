@@ -67,6 +67,58 @@ typesetting:
   imprint: true
   toc: true
   toc_depth: 1
+characters:
+- id: char-caesar
+  name: Caesar
+  path: characters/char-caesar.md
+- id: char-ariovistus
+  name: Ariovistus
+  path: characters/char-ariovistus.md
+- id: char-orgetorix
+  name: Orgetorix
+  path: characters/char-orgetorix.md
+- id: char-divitiacus
+  name: Divitiacus
+  path: characters/char-divitiacus.md
+- id: char-dumnorix
+  name: Dumnorix
+  path: characters/char-dumnorix.md
+- id: char-divico
+  name: Divico
+  path: characters/char-divico.md
+- id: char-liscus
+  name: Liscus
+  path: characters/char-liscus.md
+- id: char-casticus
+  name: Casticus
+  path: characters/char-casticus.md
+- id: char-labienus
+  name: Labienus
+  path: characters/char-labienus.md
+- id: char-procillus
+  name: Procillus
+  path: characters/char-procillus.md
+- id: char-metius
+  name: Metius
+  path: characters/char-metius.md
+- id: char-publius-crassus
+  name: Publius Crassus
+  path: characters/char-publius-crassus.md
+- id: char-considius
+  name: Considius
+  path: characters/char-considius.md
+- id: char-catamantalondes
+  name: Catamantalondes
+  path: characters/char-catamantalondes.md
+- id: char-nasua
+  name: Nasua
+  path: characters/char-nasua.md
+- id: char-cimberius
+  name: Cimberius
+  path: characters/char-cimberius.md
+- id: char-vocio
+  name: Vocio
+  path: characters/char-vocio.md
 structure:
   chapters:
   - id: ch-01-buch-i

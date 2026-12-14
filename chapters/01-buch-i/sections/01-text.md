@@ -4,6 +4,7 @@ number: '1.1'
 title: Buch I
 status: approved
 fact_check: requested
+characters: [char-caesar, char-ariovistus, char-orgetorix, char-divitiacus, char-dumnorix, char-divico, char-liscus, char-casticus, char-labienus, char-procillus, char-metius, char-publius-crassus, char-considius, char-catamantalondes, char-nasua, char-cimberius, char-vocio]
 approvals:
   writing: true
   section: true
