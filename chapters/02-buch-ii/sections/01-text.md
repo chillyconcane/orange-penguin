@@ -4,6 +4,7 @@ number: '2.1'
 title: Buch II
 status: approved
 fact_check: requested
+characters: [char-iccius, char-andocumborius, char-quintus-pedius, char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-galba-belgier, char-boduognatus, char-publius-sextius-baculus, char-caesar, char-labienus]
 approvals:
   writing: true
   section: true

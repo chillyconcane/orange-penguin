@@ -4,6 +4,7 @@ number: '8.1'
 title: Buch VIII · Aulus Hirtius
 status: approved
 fact_check: requested
+characters: [char-servius-galba, char-cajus-volusenus, char-commius, char-quintus-cicero, char-cajus-fabius, char-cajus-trebonius, char-antistius-reginus, char-titus-sextius, char-lucterius, char-cajus-caninius-rebilus, char-correus, char-drappes, char-dumnacus, char-duratius, char-gutruatus, char-quintus-calenus, char-quintus-atius-varus, char-publius-vatinius, char-cnejus-pompejus, char-cajus-curio, char-caesar, char-labienus]
 approvals:
   writing: true
   section: true

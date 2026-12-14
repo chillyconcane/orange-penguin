@@ -4,6 +4,7 @@ number: '6.1'
 title: Buch VI
 status: approved
 fact_check: requested
+characters: [char-commius, char-quintus-cicero, char-indutiomarus, char-cingetorix, char-ambiorix, char-cajus-fabius, char-cajus-trebonius, char-cavarinus, char-marcus-crassus, char-minucius-basilus, char-acco, char-marcus-silanus, char-antistius-reginus, char-titus-sextius, char-cajus-volcatius-tullus, char-caesar, char-labienus, char-divitiacus]
 approvals:
   writing: true
   section: true

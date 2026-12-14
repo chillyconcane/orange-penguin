@@ -4,6 +4,7 @@ number: '4.1'
 title: Buch IV
 status: approved
 fact_check: requested
+characters: [char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-cajus-volusenus, char-commius, char-publius-sulpicius-rufus, char-piso-aquitanier, char-caesar, char-labienus]
 approvals:
   writing: true
   section: true
