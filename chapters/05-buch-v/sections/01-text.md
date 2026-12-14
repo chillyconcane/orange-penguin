@@ -4,6 +4,7 @@ number: '5.1'
 title: Buch V
 status: approved
 fact_check: requested
+characters: [char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-quintus-cicero, char-indutiomarus, char-cingetorix, char-ambiorix, char-catuvolcus, char-cassivellaunus, char-mandubracius, char-imanuentius, char-titus-pulio, char-lucius-vorenus, char-cajus-fabius, char-lucius-roscius, char-cajus-trebonius, char-lucius-munatius-plancus, char-cajus-arpinejus, char-quintus-junius, char-cavarinus, char-quintus-laberius-durus, char-quintus-atrius, char-vertico, char-tasgetius, char-marcus-crassus, char-caesar, char-labienus, char-dumnorix]
 approvals:
   writing: true
   section: true

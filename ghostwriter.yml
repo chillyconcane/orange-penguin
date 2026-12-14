@@ -67,6 +67,292 @@ typesetting:
   imprint: true
   toc: true
   toc_depth: 1
+characters:
+- id: char-caesar
+  name: Caesar
+  path: characters/char-caesar.md
+- id: char-ariovistus
+  name: Ariovistus
+  path: characters/char-ariovistus.md
+- id: char-orgetorix
+  name: Orgetorix
+  path: characters/char-orgetorix.md
+- id: char-divitiacus
+  name: Divitiacus
+  path: characters/char-divitiacus.md
+- id: char-dumnorix
+  name: Dumnorix
+  path: characters/char-dumnorix.md
+- id: char-divico
+  name: Divico
+  path: characters/char-divico.md
+- id: char-liscus
+  name: Liscus
+  path: characters/char-liscus.md
+- id: char-casticus
+  name: Casticus
+  path: characters/char-casticus.md
+- id: char-labienus
+  name: Labienus
+  path: characters/char-labienus.md
+- id: char-procillus
+  name: Procillus
+  path: characters/char-procillus.md
+- id: char-metius
+  name: Metius
+  path: characters/char-metius.md
+- id: char-publius-crassus
+  name: Publius Crassus
+  path: characters/char-publius-crassus.md
+- id: char-considius
+  name: Considius
+  path: characters/char-considius.md
+- id: char-catamantalondes
+  name: Catamantalondes
+  path: characters/char-catamantalondes.md
+- id: char-nasua
+  name: Nasua
+  path: characters/char-nasua.md
+- id: char-cimberius
+  name: Cimberius
+  path: characters/char-cimberius.md
+- id: char-vocio
+  name: Vocio
+  path: characters/char-vocio.md
+- id: char-iccius
+  name: Iccius
+  path: characters/char-iccius.md
+- id: char-andocumborius
+  name: Andocumborius
+  path: characters/char-andocumborius.md
+- id: char-quintus-pedius
+  name: Quintus Pedius
+  path: characters/char-quintus-pedius.md
+- id: char-titurius-sabinus
+  name: Titurius Sabinus
+  path: characters/char-titurius-sabinus.md
+- id: char-lucius-aurunculejus-cotta
+  name: Lucius Aurunculejus Cotta
+  path: characters/char-lucius-aurunculejus-cotta.md
+- id: char-galba-belgier
+  name: Galba (Belgier)
+  path: characters/char-galba-belgier.md
+- id: char-boduognatus
+  name: Boduognatus
+  path: characters/char-boduognatus.md
+- id: char-publius-sextius-baculus
+  name: Publius Sextius Baculus
+  path: characters/char-publius-sextius-baculus.md
+- id: char-servius-galba
+  name: Servius Galba
+  path: characters/char-servius-galba.md
+- id: char-viridovix
+  name: Viridovix
+  path: characters/char-viridovix.md
+- id: char-adiatunnus
+  name: Adiatunnus
+  path: characters/char-adiatunnus.md
+- id: char-decimus-brutus
+  name: Decimus Brutus
+  path: characters/char-decimus-brutus.md
+- id: char-cajus-volusenus
+  name: Cajus Volusenus
+  path: characters/char-cajus-volusenus.md
+- id: char-titus-terrasidius
+  name: Titus Terrasidius
+  path: characters/char-titus-terrasidius.md
+- id: char-marcus-trebius-gallus
+  name: Marcus Trebius Gallus
+  path: characters/char-marcus-trebius-gallus.md
+- id: char-quintus-velanius
+  name: Quintus Velanius
+  path: characters/char-quintus-velanius.md
+- id: char-titus-silius
+  name: Titus Silius
+  path: characters/char-titus-silius.md
+- id: char-lucius-valerius-praeconinus
+  name: Lucius Valerius Präconinus
+  path: characters/char-lucius-valerius-praeconinus.md
+- id: char-lucius-mallius
+  name: Lucius Mallius
+  path: characters/char-lucius-mallius.md
+- id: char-commius
+  name: Commius
+  path: characters/char-commius.md
+- id: char-publius-sulpicius-rufus
+  name: Publius Sulpicius Rufus
+  path: characters/char-publius-sulpicius-rufus.md
+- id: char-piso-aquitanier
+  name: Piso (Aquitanier)
+  path: characters/char-piso-aquitanier.md
+- id: char-quintus-cicero
+  name: Quintus Cicero
+  path: characters/char-quintus-cicero.md
+- id: char-indutiomarus
+  name: Indutiomarus
+  path: characters/char-indutiomarus.md
+- id: char-cingetorix
+  name: Cingetorix
+  path: characters/char-cingetorix.md
+- id: char-ambiorix
+  name: Ambiorix
+  path: characters/char-ambiorix.md
+- id: char-catuvolcus
+  name: Catuvolcus
+  path: characters/char-catuvolcus.md
+- id: char-cassivellaunus
+  name: Cassivellaunus
+  path: characters/char-cassivellaunus.md
+- id: char-mandubracius
+  name: Mandubracius
+  path: characters/char-mandubracius.md
+- id: char-imanuentius
+  name: Imanuentius
+  path: characters/char-imanuentius.md
+- id: char-titus-pulio
+  name: Titus Pulio
+  path: characters/char-titus-pulio.md
+- id: char-lucius-vorenus
+  name: Lucius Vorenus
+  path: characters/char-lucius-vorenus.md
+- id: char-cajus-fabius
+  name: Cajus Fabius
+  path: characters/char-cajus-fabius.md
+- id: char-lucius-roscius
+  name: Lucius Roscius
+  path: characters/char-lucius-roscius.md
+- id: char-cajus-trebonius
+  name: Cajus Trebonius
+  path: characters/char-cajus-trebonius.md
+- id: char-lucius-munatius-plancus
+  name: Lucius Munatius Plancus
+  path: characters/char-lucius-munatius-plancus.md
+- id: char-cajus-arpinejus
+  name: Cajus Arpinejus
+  path: characters/char-cajus-arpinejus.md
+- id: char-quintus-junius
+  name: Quintus Junius
+  path: characters/char-quintus-junius.md
+- id: char-cavarinus
+  name: Cavarinus
+  path: characters/char-cavarinus.md
+- id: char-quintus-laberius-durus
+  name: Quintus Laberius Durus
+  path: characters/char-quintus-laberius-durus.md
+- id: char-quintus-atrius
+  name: Quintus Atrius
+  path: characters/char-quintus-atrius.md
+- id: char-vertico
+  name: Vertico
+  path: characters/char-vertico.md
+- id: char-tasgetius
+  name: Tasgetius
+  path: characters/char-tasgetius.md
+- id: char-marcus-crassus
+  name: Marcus Crassus
+  path: characters/char-marcus-crassus.md
+- id: char-minucius-basilus
+  name: Minucius Basilus
+  path: characters/char-minucius-basilus.md
+- id: char-acco
+  name: Acco
+  path: characters/char-acco.md
+- id: char-marcus-silanus
+  name: Marcus Silanus
+  path: characters/char-marcus-silanus.md
+- id: char-antistius-reginus
+  name: Antistius Reginus
+  path: characters/char-antistius-reginus.md
+- id: char-titus-sextius
+  name: Titus Sextius
+  path: characters/char-titus-sextius.md
+- id: char-cajus-volcatius-tullus
+  name: Cajus Volcatius Tullus
+  path: characters/char-cajus-volcatius-tullus.md
+- id: char-vercingetorix
+  name: Vercingetorix
+  path: characters/char-vercingetorix.md
+- id: char-litavicus
+  name: Litavicus
+  path: characters/char-litavicus.md
+- id: char-eporedorix
+  name: Eporedorix
+  path: characters/char-eporedorix.md
+- id: char-viridomarus
+  name: Viridomarus
+  path: characters/char-viridomarus.md
+- id: char-cotus
+  name: Cotus
+  path: characters/char-cotus.md
+- id: char-convictolitavis
+  name: Convictolitavis
+  path: characters/char-convictolitavis.md
+- id: char-camulogenus
+  name: Camulogenus
+  path: characters/char-camulogenus.md
+- id: char-vercassivellaunus
+  name: Vercassivellaunus
+  path: characters/char-vercassivellaunus.md
+- id: char-lucterius
+  name: Lucterius
+  path: characters/char-lucterius.md
+- id: char-teutomatus
+  name: Teutomatus
+  path: characters/char-teutomatus.md
+- id: char-critognatus
+  name: Critognatus
+  path: characters/char-critognatus.md
+- id: char-marcus-aristius
+  name: Marcus Aristius
+  path: characters/char-marcus-aristius.md
+- id: char-marcus-petronius
+  name: Marcus Petronius
+  path: characters/char-marcus-petronius.md
+- id: char-cajus-caninius-rebilus
+  name: Cajus Caninius Rebilus
+  path: characters/char-cajus-caninius-rebilus.md
+- id: char-cajus-fufius-cita
+  name: Cajus Fufius Cita
+  path: characters/char-cajus-fufius-cita.md
+- id: char-marcus-sempronius-rutilus
+  name: Marcus Sempronius Rutilus
+  path: characters/char-marcus-sempronius-rutilus.md
+- id: char-cajus-valerius-donnotaurus
+  name: Cajus Valerius Donnotaurus
+  path: characters/char-cajus-valerius-donnotaurus.md
+- id: char-lucius-caesar
+  name: Lucius Caesar
+  path: characters/char-lucius-caesar.md
+- id: char-correus
+  name: Correus
+  path: characters/char-correus.md
+- id: char-drappes
+  name: Drappes
+  path: characters/char-drappes.md
+- id: char-dumnacus
+  name: Dumnacus
+  path: characters/char-dumnacus.md
+- id: char-duratius
+  name: Duratius
+  path: characters/char-duratius.md
+- id: char-gutruatus
+  name: Gutruatus
+  path: characters/char-gutruatus.md
+- id: char-quintus-calenus
+  name: Quintus Calenus
+  path: characters/char-quintus-calenus.md
+- id: char-quintus-atius-varus
+  name: Quintus Atius Varus
+  path: characters/char-quintus-atius-varus.md
+- id: char-publius-vatinius
+  name: Publius Vatinius
+  path: characters/char-publius-vatinius.md
+- id: char-cnejus-pompejus
+  name: Cnejus Pompejus
+  path: characters/char-cnejus-pompejus.md
+- id: char-cajus-curio
+  name: Cajus Curio
+  path: characters/char-cajus-curio.md
 structure:
   chapters:
   - id: ch-01-buch-i

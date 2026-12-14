@@ -4,6 +4,7 @@ number: '3.1'
 title: Buch III
 status: approved
 fact_check: requested
+characters: [char-titurius-sabinus, char-publius-sextius-baculus, char-servius-galba, char-viridovix, char-adiatunnus, char-decimus-brutus, char-cajus-volusenus, char-titus-terrasidius, char-marcus-trebius-gallus, char-quintus-velanius, char-titus-silius, char-lucius-valerius-praeconinus, char-lucius-mallius, char-caesar, char-labienus, char-publius-crassus]
 approvals:
   writing: true
   section: true

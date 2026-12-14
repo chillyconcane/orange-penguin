@@ -4,6 +4,7 @@ number: '7.1'
 title: Buch VII
 status: approved
 fact_check: requested
+characters: [char-decimus-brutus, char-commius, char-cajus-fabius, char-marcus-crassus, char-minucius-basilus, char-antistius-reginus, char-titus-sextius, char-vercingetorix, char-litavicus, char-eporedorix, char-viridomarus, char-cotus, char-convictolitavis, char-camulogenus, char-vercassivellaunus, char-lucterius, char-teutomatus, char-critognatus, char-marcus-aristius, char-marcus-petronius, char-cajus-caninius-rebilus, char-cajus-fufius-cita, char-marcus-sempronius-rutilus, char-cajus-valerius-donnotaurus, char-lucius-caesar, char-caesar, char-labienus]
 approvals:
   writing: true
   section: true
