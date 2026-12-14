@@ -4,7 +4,7 @@ number: "8.25"
 title: "Kapitel 25"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-ambiorix]
 approvals:
   writing: true
   section: true

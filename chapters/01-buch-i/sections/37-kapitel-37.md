@@ -4,7 +4,7 @@ number: "1.37"
 title: "Kapitel 37"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-ariovistus, char-nasua, char-cimberius]
 approvals:
   writing: true
   section: true

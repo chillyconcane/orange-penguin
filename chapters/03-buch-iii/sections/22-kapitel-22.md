@@ -4,7 +4,7 @@ number: "3.22"
 title: "Kapitel 22"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-publius-crassus, char-adiatunnus]
 approvals:
   writing: true
   section: true

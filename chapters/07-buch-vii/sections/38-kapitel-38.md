@@ -4,7 +4,7 @@ number: "7.38"
 title: "Kapitel 38"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-litavicus, char-eporedorix, char-viridomarus]
 approvals:
   writing: true
   section: true

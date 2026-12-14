@@ -4,7 +4,7 @@ number: "8.27"
 title: "Kapitel 27"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-cajus-fabius, char-cajus-caninius-rebilus, char-dumnacus, char-duratius]
 approvals:
   writing: true
   section: true

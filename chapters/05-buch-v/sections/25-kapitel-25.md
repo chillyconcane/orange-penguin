@@ -4,7 +4,7 @@ number: "5.25"
 title: "Kapitel 25"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-lucius-munatius-plancus, char-tasgetius]
 approvals:
   writing: true
   section: true

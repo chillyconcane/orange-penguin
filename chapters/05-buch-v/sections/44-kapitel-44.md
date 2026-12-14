@@ -4,7 +4,7 @@ number: "5.44"
 title: "Kapitel 44"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-titus-pulio, char-lucius-vorenus]
 approvals:
   writing: true
   section: true

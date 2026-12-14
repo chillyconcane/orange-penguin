@@ -4,7 +4,7 @@ number: "8.24"
 title: "Kapitel 24"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-ambiorix, char-cajus-fabius, char-cajus-caninius-rebilus]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "4.14"
 title: "Kapitel 14"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar]
 approvals:
   writing: true
   section: true

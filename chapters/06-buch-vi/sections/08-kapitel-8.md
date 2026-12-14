@@ -4,7 +4,7 @@ number: "6.8"
 title: "Kapitel 8"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-labienus, char-indutiomarus, char-cingetorix]
 approvals:
   writing: true
   section: true

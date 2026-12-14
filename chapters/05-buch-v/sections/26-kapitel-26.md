@@ -4,7 +4,7 @@ number: "5.26"
 title: "Kapitel 26"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-indutiomarus, char-ambiorix, char-catuvolcus]
 approvals:
   writing: true
   section: true

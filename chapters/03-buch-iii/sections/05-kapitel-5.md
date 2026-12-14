@@ -4,7 +4,7 @@ number: "3.5"
 title: "Kapitel 5"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-publius-sextius-baculus, char-servius-galba, char-cajus-volusenus]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "7.77"
 title: "Kapitel 77"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-critognatus]
 approvals:
   writing: true
   section: true

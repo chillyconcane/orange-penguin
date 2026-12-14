@@ -4,7 +4,7 @@ number: "8.47"
 title: "Kapitel 47"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-commius]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "5.36"
 title: "Kapitel 36"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-lucius-aurunculejus-cotta, char-ambiorix, char-cnejus-pompejus]
 approvals:
   writing: true
   section: true

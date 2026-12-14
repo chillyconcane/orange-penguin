@@ -4,7 +4,7 @@ number: "8.11"
 title: "Kapitel 11"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-cajus-trebonius, char-titus-sextius]
 approvals:
   writing: true
   section: true

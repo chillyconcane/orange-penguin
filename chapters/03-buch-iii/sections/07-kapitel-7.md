@@ -4,7 +4,7 @@ number: "3.7"
 title: "Kapitel 7"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-publius-crassus, char-titus-terrasidius, char-marcus-trebius-gallus, char-quintus-velanius, char-titus-silius]
 approvals:
   writing: true
   section: true

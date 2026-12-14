@@ -4,7 +4,7 @@ number: "8.31"
 title: "Kapitel 31"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-cajus-fabius, char-dumnacus]
 approvals:
   writing: true
   section: true

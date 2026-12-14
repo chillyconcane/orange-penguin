@@ -4,7 +4,7 @@ number: "6.33"
 title: "Kapitel 33"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-ambiorix, char-cajus-trebonius]
 approvals:
   writing: true
   section: true

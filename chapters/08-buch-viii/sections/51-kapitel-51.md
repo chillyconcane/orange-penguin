@@ -4,7 +4,7 @@ number: "8.51"
 title: "Kapitel 51"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar]
 approvals:
   writing: true
   section: true

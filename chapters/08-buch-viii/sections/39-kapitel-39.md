@@ -4,7 +4,7 @@ number: "8.39"
 title: "Kapitel 39"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-lucterius, char-cajus-caninius-rebilus, char-drappes, char-quintus-calenus]
 approvals:
   writing: true
   section: true

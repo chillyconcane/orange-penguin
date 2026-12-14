@@ -4,7 +4,7 @@ number: "8.26"
 title: "Kapitel 26"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-cajus-caninius-rebilus, char-dumnacus, char-duratius]
 approvals:
   writing: true
   section: true

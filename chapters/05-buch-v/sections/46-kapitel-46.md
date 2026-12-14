@@ -4,7 +4,7 @@ number: "5.46"
 title: "Kapitel 46"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-cajus-fabius, char-marcus-crassus]
 approvals:
   writing: true
   section: true

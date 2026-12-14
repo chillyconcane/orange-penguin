@@ -4,7 +4,7 @@ number: "2.11"
 title: "Kapitel 11"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-quintus-pedius, char-lucius-aurunculejus-cotta]
 approvals:
   writing: true
   section: true

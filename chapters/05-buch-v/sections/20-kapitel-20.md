@@ -4,7 +4,7 @@ number: "5.20"
 title: "Kapitel 20"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-cassivellaunus, char-mandubracius, char-imanuentius]
 approvals:
   writing: true
   section: true

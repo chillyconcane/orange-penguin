@@ -4,7 +4,7 @@ number: "7.87"
 title: "Kapitel 87"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-decimus-brutus, char-cajus-fabius]
 approvals:
   writing: true
   section: true

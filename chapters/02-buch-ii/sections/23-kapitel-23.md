@@ -4,7 +4,7 @@ number: "2.23"
 title: "Kapitel 23"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-boduognatus, char-publius-sextius-baculus]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "1.5"
 title: "Kapitel 5"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-orgetorix]
 approvals:
   writing: true
   section: true

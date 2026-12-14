@@ -4,7 +4,7 @@ number: "2.5"
 title: "Kapitel 5"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-divitiacus, char-titurius-sabinus]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "2.4"
 title: "Kapitel 4"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-divitiacus, char-galba-belgier]
 approvals:
   writing: true
   section: true

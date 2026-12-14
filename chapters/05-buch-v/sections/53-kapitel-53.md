@@ -4,7 +4,7 @@ number: "5.53"
 title: "Kapitel 53"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-quintus-cicero, char-indutiomarus, char-cajus-fabius, char-lucius-roscius]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "1.21"
 title: "Kapitel 21"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-publius-crassus, char-considius, char-marcus-crassus]
 approvals:
   writing: true
   section: true

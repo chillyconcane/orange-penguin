@@ -4,7 +4,7 @@ number: "6.30"
 title: "Kapitel 30"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-ambiorix, char-minucius-basilus]
 approvals:
   writing: true
   section: true

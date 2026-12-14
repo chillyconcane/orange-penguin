@@ -4,7 +4,7 @@ number: "7.28"
 title: "Kapitel 28"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-vercingetorix]
 approvals:
   writing: true
   section: true

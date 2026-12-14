@@ -4,7 +4,7 @@ number: "6.1"
 title: "Kapitel 1"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-titurius-sabinus, char-marcus-silanus, char-antistius-reginus, char-titus-sextius, char-cnejus-pompejus]
 approvals:
   writing: true
   section: true

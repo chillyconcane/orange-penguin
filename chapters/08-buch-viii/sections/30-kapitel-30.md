@@ -4,7 +4,7 @@ number: "8.30"
 title: "Kapitel 30"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-lucterius, char-cajus-caninius-rebilus, char-drappes]
 approvals:
   writing: true
   section: true

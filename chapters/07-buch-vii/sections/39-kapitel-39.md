@@ -4,7 +4,7 @@ number: "7.39"
 title: "Kapitel 39"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-divitiacus, char-litavicus, char-eporedorix, char-viridomarus, char-cotus, char-convictolitavis]
 approvals:
   writing: true
   section: true

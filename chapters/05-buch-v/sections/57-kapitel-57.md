@@ -4,7 +4,7 @@ number: "5.57"
 title: "Kapitel 57"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-labienus, char-indutiomarus, char-cingetorix]
 approvals:
   writing: true
   section: true

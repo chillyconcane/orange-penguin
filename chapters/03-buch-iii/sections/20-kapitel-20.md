@@ -4,7 +4,7 @@ number: "3.20"
 title: "Kapitel 20"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-publius-crassus, char-lucius-valerius-praeconinus, char-lucius-mallius]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "6.29"
 title: "Kapitel 29"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-ambiorix, char-minucius-basilus, char-cajus-volcatius-tullus]
 approvals:
   writing: true
   section: true

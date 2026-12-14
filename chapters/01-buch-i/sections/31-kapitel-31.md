@@ -4,7 +4,7 @@ number: "1.31"
 title: "Kapitel 31"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-ariovistus, char-divitiacus]
 approvals:
   writing: true
   section: true

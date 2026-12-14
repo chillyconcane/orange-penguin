@@ -4,7 +4,7 @@ number: "3.2"
 title: "Kapitel 2"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-servius-galba]
 approvals:
   writing: true
   section: true

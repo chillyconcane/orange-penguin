@@ -4,7 +4,7 @@ number: "8.44"
 title: "Kapitel 44"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-lucterius, char-cajus-caninius-rebilus, char-drappes]
 approvals:
   writing: true
   section: true

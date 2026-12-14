@@ -4,7 +4,7 @@ number: "7.63"
 title: "Kapitel 63"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-vercingetorix, char-eporedorix, char-viridomarus]
 approvals:
   writing: true
   section: true

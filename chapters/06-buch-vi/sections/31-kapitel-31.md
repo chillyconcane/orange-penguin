@@ -4,7 +4,7 @@ number: "6.31"
 title: "Kapitel 31"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-ambiorix, char-catuvolcus]
 approvals:
   writing: true
   section: true

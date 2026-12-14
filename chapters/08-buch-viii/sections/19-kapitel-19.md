@@ -4,7 +4,7 @@ number: "8.19"
 title: "Kapitel 19"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-correus]
 approvals:
   writing: true
   section: true

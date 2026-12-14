@@ -4,7 +4,7 @@ number: "5.24"
 title: "Kapitel 24"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-quintus-cicero, char-ambiorix, char-catuvolcus, char-cajus-fabius, char-lucius-roscius, char-cajus-trebonius, char-lucius-munatius-plancus, char-marcus-crassus]
 approvals:
   writing: true
   section: true

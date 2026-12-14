@@ -4,7 +4,7 @@ number: "1.3"
 title: "Kapitel 3"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-orgetorix, char-divitiacus, char-dumnorix, char-casticus, char-catamantalondes]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "7.42"
 title: "Kapitel 42"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-litavicus, char-convictolitavis, char-marcus-aristius]
 approvals:
   writing: true
   section: true

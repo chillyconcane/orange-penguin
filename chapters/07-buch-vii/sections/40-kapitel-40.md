@@ -4,7 +4,7 @@ number: "7.40"
 title: "Kapitel 40"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-cajus-fabius, char-litavicus, char-eporedorix, char-viridomarus]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "7.83"
 title: "Kapitel 83"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-antistius-reginus, char-vercingetorix, char-vercassivellaunus, char-cajus-caninius-rebilus]
 approvals:
   writing: true
   section: true

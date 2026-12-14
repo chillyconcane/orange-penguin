@@ -4,7 +4,7 @@ number: "1.53"
 title: "Kapitel 53"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-ariovistus, char-procillus, char-metius, char-vocio]
 approvals:
   writing: true
   section: true

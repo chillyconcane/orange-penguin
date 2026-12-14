@@ -4,7 +4,7 @@ number: "4.38"
 title: "Kapitel 38"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-lucius-aurunculejus-cotta]
 approvals:
   writing: true
   section: true

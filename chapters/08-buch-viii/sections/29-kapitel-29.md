@@ -4,7 +4,7 @@ number: "8.29"
 title: "Kapitel 29"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-dumnacus]
 approvals:
   writing: true
   section: true

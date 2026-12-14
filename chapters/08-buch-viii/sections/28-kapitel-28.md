@@ -4,7 +4,7 @@ number: "8.28"
 title: "Kapitel 28"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-cajus-fabius, char-quintus-atius-varus]
 approvals:
   writing: true
   section: true

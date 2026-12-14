@@ -4,7 +4,7 @@ number: "5.27"
 title: "Kapitel 27"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-quintus-cicero, char-ambiorix, char-cajus-arpinejus, char-quintus-junius]
 approvals:
   writing: true
   section: true

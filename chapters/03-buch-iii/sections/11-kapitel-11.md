@@ -4,7 +4,7 @@ number: "3.11"
 title: "Kapitel 11"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-publius-crassus, char-titurius-sabinus, char-decimus-brutus]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "4.22"
 title: "Kapitel 22"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-publius-sulpicius-rufus]
 approvals:
   writing: true
   section: true

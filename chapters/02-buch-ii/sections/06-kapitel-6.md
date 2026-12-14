@@ -4,7 +4,7 @@ number: "2.6"
 title: "Kapitel 6"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-iccius]
 approvals:
   writing: true
   section: true

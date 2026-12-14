@@ -4,7 +4,7 @@ number: "5.32"
 title: "Kapitel 32"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-titurius-sabinus, char-lucius-aurunculejus-cotta]
 approvals:
   writing: true
   section: true

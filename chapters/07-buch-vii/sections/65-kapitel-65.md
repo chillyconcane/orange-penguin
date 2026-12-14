@@ -4,7 +4,7 @@ number: "7.65"
 title: "Kapitel 65"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-cajus-valerius-donnotaurus, char-lucius-caesar]
 approvals:
   writing: true
   section: true

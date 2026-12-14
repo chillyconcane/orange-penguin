@@ -4,7 +4,7 @@ number: "5.37"
 title: "Kapitel 37"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-labienus, char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-ambiorix]
 approvals:
   writing: true
   section: true

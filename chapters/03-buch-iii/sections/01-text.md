@@ -4,7 +4,7 @@ number: "3.1"
 title: "Kapitel 1"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-publius-sextius-baculus, char-servius-galba, char-cajus-volusenus]
 approvals:
   writing: true
   section: true

@@ -4,7 +4,7 @@ number: "7.68"
 title: "Kapitel 68"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-commius, char-vercingetorix, char-vercassivellaunus]
 approvals:
   writing: true
   section: true

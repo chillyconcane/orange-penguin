@@ -4,7 +4,7 @@ number: "7.90"
 title: "Kapitel 90"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-caesar, char-labienus, char-quintus-cicero, char-cajus-fabius, char-minucius-basilus, char-antistius-reginus, char-titus-sextius, char-cajus-caninius-rebilus, char-marcus-sempronius-rutilus]
 approvals:
   writing: true
   section: true

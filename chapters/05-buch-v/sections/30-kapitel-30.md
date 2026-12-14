@@ -4,7 +4,7 @@ number: "5.30"
 title: "Kapitel 30"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-lucius-aurunculejus-cotta]
 approvals:
   writing: true
   section: true

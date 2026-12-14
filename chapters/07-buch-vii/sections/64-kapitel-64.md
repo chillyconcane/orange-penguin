@@ -4,7 +4,7 @@ number: "7.64"
 title: "Kapitel 64"
 status: approved
 fact_check: requested
-characters: []
+characters: [char-eporedorix]
 approvals:
   writing: true
   section: true
