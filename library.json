@@ -237,15 +237,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T11:35:55Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.11 (c7b6e5e)",
+      "updated_at": "2026-12-15T22:13:27+01:00",
+      "last_commit": "Merge pull request #161 from chillyconcane/claude/project-thread-ygdqzm",
       "editions": [],
       "last_edition": null
     },
