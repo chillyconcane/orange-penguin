@@ -1,0 +1,17 @@
+id: ref-img-portraet-caesar-2
+file: ref-img-portraet-caesar-2.png
+caption: Porträt Caesar (zweite Pose)
+description: KI-erzeugte künstlerische Rekonstruktion im Aquarellstil des Buchcovers, an antiken Büsten (Tusculum-Porträt) orientiert. Kein gesichertes historisches Bildnis.
+purpose: Ausgewähltes Personen-/Profilbild für Der gallische Krieg. Keine Freigabe als Eingabe für weitere KI-Bildaufträge.
+roles:
+- book_image
+status: approved
+origin: generated
+license: KI-generiert über ImagineArt (imagine-art-2.0); kein recherchiertes Fremdbild.
+consent: 'Auswahl im Auftrag des Benutzers (15.12.2026); Übernahme erst mit Merge des Pull Requests.'
+created_at: '2026-12-15T21:03:00+00:00'
+links:
+- kind: person
+  id: char-caesar
+width_px: 1024
+height_px: 1024
