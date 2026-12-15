@@ -1,8 +1,0 @@
-id: ser-kleine-abenteuer
-title: "Kleine Abenteuer"
-kind: standalone
-description: "Spannende Geschichten für Kinder und Jugendliche – von wundersamen Begegnungen, mutigen Entscheidungen und unerwarteten Abenteuern."
-volumes:
-- buch/der-kleine-muck
-- buch/der-zwerg-nase
-- buch/pole-poppenspaeler
