@@ -286,7 +286,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-15T22:49:39Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.14 (ca0b9db)",
       "editions": [],
