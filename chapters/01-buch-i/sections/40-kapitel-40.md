@@ -1,0 +1,21 @@
+---
+id: sec-01-40
+number: "1.40"
+title: "Kapitel 40"
+status: approved
+fact_check: requested
+characters: [char-caesar, char-ariovistus]
+approvals:
+  writing: true
+  section: true
+---
+
+# 1.40 Kapitel 40
+
+## Ziel des Abschnitts
+
+Den Werktext dieses Kapitels übernehmen und mit den dokumentierten Quellen abgleichen.
+
+## Manuskript
+
+**40.** Als Caesar dieß wahrnahm berief er eine Versammlung, in welcher auch die Hauptleute jeden Ranges erscheinen mußten. Den Versammelten gab er zuerst darüber einen starken Verweis daß sie glaubten, sie hätten zu untersuchen oder zu überlegen wohin oder zu welcher Absicht man sie aufbrechen lasse. „Als ich Consul war,“ sprach er, „bewarb sich Ariovistus sehr angelegentlich um die Freundschaft des römischen Volkes; wie kann Jemand meinen, er werde nun ohne Grund solchem Pflichtverhältnisse untreu werden? Ich für meine Person bin fest überzeugt, Ariovistus wird weder meine noch des römischen Volkes Freundschaft von der Hand stoßen, wenn er meine Forderungen vernimmt und die Billigkeit meiner Vorschläge kennen lernt. Sollte er aber, von Wuth und Tollheit getrieben, einen Krieg anfangen, was fürchtet ihr dann? Warum wollt ihr an eurer Tapferkeit und an meiner Pflichterfüllung verzweifeln? Man hat in den Tagen unserer Väter diesen Feind kennen gelernt, als, bei Besiegung der Kimbern und Teutonen durch Cajus Marius, Heer wie Feldherr der Römer gleichen Ruhm erwarb. Man hat ihn vor wenigen Jahren kennen gelernt; bei der Unterdrückung des Aufstandes der Sklaven, denen doch die bei den Römern gemachte Erfahrung und angewöhnte Kriegszucht einigermaßen zu Statten kam. Ein Beweis wie viel Vortheil feste Entschlossenheit gewährt. Denn unser Heer hat zuletzt denselben Feind, als er, die Waffen in der Hand, bereits einen Sieg errungen hatte, bewältigt, während es vorher den unbewaffneten eine Zeit lang ohne Grund gefürchtet. Endlich sind dieß die Feinde mit denen die Helvetier in eigenem und in Feindes Land häufig Krieg geführt und meist den Sieg errungen haben; und dennoch waren diese Helvetier euch ja nicht gewachsen. Wenn aber Einige die Niederlage und Flucht der Gallier beunruhigen sollte, so können diese bei näherer Untersuchung finden daß Ariovistus jene mehr durch schlaue Berechnung und listige Klugheit besiegte als durch Tapferkeit. Die Gallier waren durch die lange Dauer des Krieges ermüdet, verzweifelten bereits an der Gelegenheit zu einer Schlacht, und hielten nicht mehr fest zusammen, als Ariovistus, der viele Monate in seinem Lager und zwischen Sümpfen ruhig gestanden und einer Schlacht stets ausgewichen war, plötzlich über sie herfiel. Gewiß, Ariovistus selbst hofft nicht unser Heer durch denselben Kriegsplan berücken zu können den er gegen rohe und unerfahrene Leute anwenden mochte. Diejenigen von Euch die ihre Furcht unter den Besorgnissen wegen der Lebensmittel und unter der Schwierigkeit der Wege zu verhüllen suchen handeln vermessen, da sie, wie es scheint, in das Pflichtgefühl ihres Feldherrn Mißtrauen setzen oder ihm Vorschriften ertheilen wollen. Für dieses Alles muß ich sorgen: Getreide werden die Sequaner, Leuken und Lingonen herbeischaffen; auch steht dasselbe schon reif auf den Feldern; über die Wege werdet Ihr bald selbst urtheilen können. Wenn man mir aber sagt, meine Soldaten würden mir keinen Gehorsam leisten und auf meinen Befehl nicht aufbrechen, so beunruhigt mich dieß nicht. Denn ich weiß daß in allen Fällen wo ein Heer seinem Feldherrn den Gehorsam aufkündigte, dieser selbst entweder seine Sache schlecht gemacht und kein Glück gehabt hat, oder in Folge einer unleugbaren Thatsache der Habgier überwiesen war. Meine Uneigennützigkeit ist durch mein ganzes Leben, mein Glück durch die Niederlage der Helvetier erprobt. Ich werde deßhalb die Ausführung meines Planes, den ich verschieben wollte, beschleunigen und in der kommenden Nacht gegen Morgen aufbrechen, um mich recht bald zu überzeugen was bei Euch mehr vermag, Furcht oder pflichttreues Ehrgefühl. Will mir außerdem Niemand folgen, so werde ich bloß an der Spitze der zehnten Legion ziehen, an deren Ergebenheit ich nicht zweifle; sie wird meine Leibwache sein.“ Dieser Legion hatte nämlich Caesar immer die meiste Aufmerksamkeit und wegen ihrer Tapferkeit das größte Vertrauen geschenkt.

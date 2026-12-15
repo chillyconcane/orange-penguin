@@ -358,67 +358,1252 @@ structure:
   - id: ch-01-buch-i
     title: Buch I
     path: chapters/01-buch-i
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-text
-      title: Buch I
+      title: Kapitel 1
       path: chapters/01-buch-i/sections/01-text.md
+    - id: sec-01-02
+      title: Kapitel 2
+      path: chapters/01-buch-i/sections/02-kapitel-2.md
+    - id: sec-01-03
+      title: Kapitel 3
+      path: chapters/01-buch-i/sections/03-kapitel-3.md
+    - id: sec-01-04
+      title: Kapitel 4
+      path: chapters/01-buch-i/sections/04-kapitel-4.md
+    - id: sec-01-05
+      title: Kapitel 5
+      path: chapters/01-buch-i/sections/05-kapitel-5.md
+    - id: sec-01-06
+      title: Kapitel 6
+      path: chapters/01-buch-i/sections/06-kapitel-6.md
+    - id: sec-01-07
+      title: Kapitel 7
+      path: chapters/01-buch-i/sections/07-kapitel-7.md
+    - id: sec-01-08
+      title: Kapitel 8
+      path: chapters/01-buch-i/sections/08-kapitel-8.md
+    - id: sec-01-09
+      title: Kapitel 9
+      path: chapters/01-buch-i/sections/09-kapitel-9.md
+    - id: sec-01-10
+      title: Kapitel 10
+      path: chapters/01-buch-i/sections/10-kapitel-10.md
+    - id: sec-01-11
+      title: Kapitel 11
+      path: chapters/01-buch-i/sections/11-kapitel-11.md
+    - id: sec-01-12
+      title: Kapitel 12
+      path: chapters/01-buch-i/sections/12-kapitel-12.md
+    - id: sec-01-13
+      title: Kapitel 13
+      path: chapters/01-buch-i/sections/13-kapitel-13.md
+    - id: sec-01-14
+      title: Kapitel 14
+      path: chapters/01-buch-i/sections/14-kapitel-14.md
+    - id: sec-01-15
+      title: Kapitel 15
+      path: chapters/01-buch-i/sections/15-kapitel-15.md
+    - id: sec-01-16
+      title: Kapitel 16
+      path: chapters/01-buch-i/sections/16-kapitel-16.md
+    - id: sec-01-17
+      title: Kapitel 17
+      path: chapters/01-buch-i/sections/17-kapitel-17.md
+    - id: sec-01-18
+      title: Kapitel 18
+      path: chapters/01-buch-i/sections/18-kapitel-18.md
+    - id: sec-01-19
+      title: Kapitel 19
+      path: chapters/01-buch-i/sections/19-kapitel-19.md
+    - id: sec-01-20
+      title: Kapitel 20
+      path: chapters/01-buch-i/sections/20-kapitel-20.md
+    - id: sec-01-21
+      title: Kapitel 21
+      path: chapters/01-buch-i/sections/21-kapitel-21.md
+    - id: sec-01-22
+      title: Kapitel 22
+      path: chapters/01-buch-i/sections/22-kapitel-22.md
+    - id: sec-01-23
+      title: Kapitel 23
+      path: chapters/01-buch-i/sections/23-kapitel-23.md
+    - id: sec-01-24
+      title: Kapitel 24
+      path: chapters/01-buch-i/sections/24-kapitel-24.md
+    - id: sec-01-25
+      title: Kapitel 25
+      path: chapters/01-buch-i/sections/25-kapitel-25.md
+    - id: sec-01-26
+      title: Kapitel 26
+      path: chapters/01-buch-i/sections/26-kapitel-26.md
+    - id: sec-01-27
+      title: Kapitel 27
+      path: chapters/01-buch-i/sections/27-kapitel-27.md
+    - id: sec-01-28
+      title: Kapitel 28
+      path: chapters/01-buch-i/sections/28-kapitel-28.md
+    - id: sec-01-29
+      title: Kapitel 29
+      path: chapters/01-buch-i/sections/29-kapitel-29.md
+    - id: sec-01-30
+      title: Kapitel 30
+      path: chapters/01-buch-i/sections/30-kapitel-30.md
+    - id: sec-01-31
+      title: Kapitel 31
+      path: chapters/01-buch-i/sections/31-kapitel-31.md
+    - id: sec-01-32
+      title: Kapitel 32
+      path: chapters/01-buch-i/sections/32-kapitel-32.md
+    - id: sec-01-33
+      title: Kapitel 33
+      path: chapters/01-buch-i/sections/33-kapitel-33.md
+    - id: sec-01-34
+      title: Kapitel 34
+      path: chapters/01-buch-i/sections/34-kapitel-34.md
+    - id: sec-01-35
+      title: Kapitel 35
+      path: chapters/01-buch-i/sections/35-kapitel-35.md
+    - id: sec-01-36
+      title: Kapitel 36
+      path: chapters/01-buch-i/sections/36-kapitel-36.md
+    - id: sec-01-37
+      title: Kapitel 37
+      path: chapters/01-buch-i/sections/37-kapitel-37.md
+    - id: sec-01-38
+      title: Kapitel 38
+      path: chapters/01-buch-i/sections/38-kapitel-38.md
+    - id: sec-01-39
+      title: Kapitel 39
+      path: chapters/01-buch-i/sections/39-kapitel-39.md
+    - id: sec-01-40
+      title: Kapitel 40
+      path: chapters/01-buch-i/sections/40-kapitel-40.md
+    - id: sec-01-41
+      title: Kapitel 41
+      path: chapters/01-buch-i/sections/41-kapitel-41.md
+    - id: sec-01-42
+      title: Kapitel 42
+      path: chapters/01-buch-i/sections/42-kapitel-42.md
+    - id: sec-01-43
+      title: Kapitel 43
+      path: chapters/01-buch-i/sections/43-kapitel-43.md
+    - id: sec-01-44
+      title: Kapitel 44
+      path: chapters/01-buch-i/sections/44-kapitel-44.md
+    - id: sec-01-45
+      title: Kapitel 45
+      path: chapters/01-buch-i/sections/45-kapitel-45.md
+    - id: sec-01-46
+      title: Kapitel 46
+      path: chapters/01-buch-i/sections/46-kapitel-46.md
+    - id: sec-01-47
+      title: Kapitel 47
+      path: chapters/01-buch-i/sections/47-kapitel-47.md
+    - id: sec-01-48
+      title: Kapitel 48
+      path: chapters/01-buch-i/sections/48-kapitel-48.md
+    - id: sec-01-49
+      title: Kapitel 49
+      path: chapters/01-buch-i/sections/49-kapitel-49.md
+    - id: sec-01-50
+      title: Kapitel 50
+      path: chapters/01-buch-i/sections/50-kapitel-50.md
+    - id: sec-01-51
+      title: Kapitel 51
+      path: chapters/01-buch-i/sections/51-kapitel-51.md
+    - id: sec-01-52
+      title: Kapitel 52
+      path: chapters/01-buch-i/sections/52-kapitel-52.md
+    - id: sec-01-53
+      title: Kapitel 53
+      path: chapters/01-buch-i/sections/53-kapitel-53.md
+    - id: sec-01-54
+      title: Kapitel 54
+      path: chapters/01-buch-i/sections/54-kapitel-54.md
   - id: ch-02-buch-ii
     title: Buch II
     path: chapters/02-buch-ii
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-text
-      title: Buch II
+      title: Kapitel 1
       path: chapters/02-buch-ii/sections/01-text.md
+    - id: sec-02-02
+      title: Kapitel 2
+      path: chapters/02-buch-ii/sections/02-kapitel-2.md
+    - id: sec-02-03
+      title: Kapitel 3
+      path: chapters/02-buch-ii/sections/03-kapitel-3.md
+    - id: sec-02-04
+      title: Kapitel 4
+      path: chapters/02-buch-ii/sections/04-kapitel-4.md
+    - id: sec-02-05
+      title: Kapitel 5
+      path: chapters/02-buch-ii/sections/05-kapitel-5.md
+    - id: sec-02-06
+      title: Kapitel 6
+      path: chapters/02-buch-ii/sections/06-kapitel-6.md
+    - id: sec-02-07
+      title: Kapitel 7
+      path: chapters/02-buch-ii/sections/07-kapitel-7.md
+    - id: sec-02-08
+      title: Kapitel 8
+      path: chapters/02-buch-ii/sections/08-kapitel-8.md
+    - id: sec-02-09
+      title: Kapitel 9
+      path: chapters/02-buch-ii/sections/09-kapitel-9.md
+    - id: sec-02-10
+      title: Kapitel 10
+      path: chapters/02-buch-ii/sections/10-kapitel-10.md
+    - id: sec-02-11
+      title: Kapitel 11
+      path: chapters/02-buch-ii/sections/11-kapitel-11.md
+    - id: sec-02-12
+      title: Kapitel 12
+      path: chapters/02-buch-ii/sections/12-kapitel-12.md
+    - id: sec-02-13
+      title: Kapitel 13
+      path: chapters/02-buch-ii/sections/13-kapitel-13.md
+    - id: sec-02-14
+      title: Kapitel 14
+      path: chapters/02-buch-ii/sections/14-kapitel-14.md
+    - id: sec-02-15
+      title: Kapitel 15
+      path: chapters/02-buch-ii/sections/15-kapitel-15.md
+    - id: sec-02-16
+      title: Kapitel 16
+      path: chapters/02-buch-ii/sections/16-kapitel-16.md
+    - id: sec-02-17
+      title: Kapitel 17
+      path: chapters/02-buch-ii/sections/17-kapitel-17.md
+    - id: sec-02-18
+      title: Kapitel 18
+      path: chapters/02-buch-ii/sections/18-kapitel-18.md
+    - id: sec-02-19
+      title: Kapitel 19
+      path: chapters/02-buch-ii/sections/19-kapitel-19.md
+    - id: sec-02-20
+      title: Kapitel 20
+      path: chapters/02-buch-ii/sections/20-kapitel-20.md
+    - id: sec-02-21
+      title: Kapitel 21
+      path: chapters/02-buch-ii/sections/21-kapitel-21.md
+    - id: sec-02-22
+      title: Kapitel 22
+      path: chapters/02-buch-ii/sections/22-kapitel-22.md
+    - id: sec-02-23
+      title: Kapitel 23
+      path: chapters/02-buch-ii/sections/23-kapitel-23.md
+    - id: sec-02-24
+      title: Kapitel 24
+      path: chapters/02-buch-ii/sections/24-kapitel-24.md
+    - id: sec-02-25
+      title: Kapitel 25
+      path: chapters/02-buch-ii/sections/25-kapitel-25.md
+    - id: sec-02-26
+      title: Kapitel 26
+      path: chapters/02-buch-ii/sections/26-kapitel-26.md
+    - id: sec-02-27
+      title: Kapitel 27
+      path: chapters/02-buch-ii/sections/27-kapitel-27.md
+    - id: sec-02-28
+      title: Kapitel 28
+      path: chapters/02-buch-ii/sections/28-kapitel-28.md
+    - id: sec-02-29
+      title: Kapitel 29
+      path: chapters/02-buch-ii/sections/29-kapitel-29.md
+    - id: sec-02-30
+      title: Kapitel 30
+      path: chapters/02-buch-ii/sections/30-kapitel-30.md
+    - id: sec-02-31
+      title: Kapitel 31
+      path: chapters/02-buch-ii/sections/31-kapitel-31.md
+    - id: sec-02-32
+      title: Kapitel 32
+      path: chapters/02-buch-ii/sections/32-kapitel-32.md
+    - id: sec-02-33
+      title: Kapitel 33
+      path: chapters/02-buch-ii/sections/33-kapitel-33.md
+    - id: sec-02-34
+      title: Kapitel 34
+      path: chapters/02-buch-ii/sections/34-kapitel-34.md
+    - id: sec-02-35
+      title: Kapitel 35
+      path: chapters/02-buch-ii/sections/35-kapitel-35.md
   - id: ch-03-buch-iii
     title: Buch III
     path: chapters/03-buch-iii
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-text
-      title: Buch III
+      title: Kapitel 1
       path: chapters/03-buch-iii/sections/01-text.md
+    - id: sec-03-02
+      title: Kapitel 2
+      path: chapters/03-buch-iii/sections/02-kapitel-2.md
+    - id: sec-03-03
+      title: Kapitel 3
+      path: chapters/03-buch-iii/sections/03-kapitel-3.md
+    - id: sec-03-04
+      title: Kapitel 4
+      path: chapters/03-buch-iii/sections/04-kapitel-4.md
+    - id: sec-03-05
+      title: Kapitel 5
+      path: chapters/03-buch-iii/sections/05-kapitel-5.md
+    - id: sec-03-06
+      title: Kapitel 6
+      path: chapters/03-buch-iii/sections/06-kapitel-6.md
+    - id: sec-03-07
+      title: Kapitel 7
+      path: chapters/03-buch-iii/sections/07-kapitel-7.md
+    - id: sec-03-08
+      title: Kapitel 8
+      path: chapters/03-buch-iii/sections/08-kapitel-8.md
+    - id: sec-03-09
+      title: Kapitel 9
+      path: chapters/03-buch-iii/sections/09-kapitel-9.md
+    - id: sec-03-10
+      title: Kapitel 10
+      path: chapters/03-buch-iii/sections/10-kapitel-10.md
+    - id: sec-03-11
+      title: Kapitel 11
+      path: chapters/03-buch-iii/sections/11-kapitel-11.md
+    - id: sec-03-12
+      title: Kapitel 12
+      path: chapters/03-buch-iii/sections/12-kapitel-12.md
+    - id: sec-03-13
+      title: Kapitel 13
+      path: chapters/03-buch-iii/sections/13-kapitel-13.md
+    - id: sec-03-14
+      title: Kapitel 14
+      path: chapters/03-buch-iii/sections/14-kapitel-14.md
+    - id: sec-03-15
+      title: Kapitel 15
+      path: chapters/03-buch-iii/sections/15-kapitel-15.md
+    - id: sec-03-16
+      title: Kapitel 16
+      path: chapters/03-buch-iii/sections/16-kapitel-16.md
+    - id: sec-03-17
+      title: Kapitel 17
+      path: chapters/03-buch-iii/sections/17-kapitel-17.md
+    - id: sec-03-18
+      title: Kapitel 18
+      path: chapters/03-buch-iii/sections/18-kapitel-18.md
+    - id: sec-03-19
+      title: Kapitel 19
+      path: chapters/03-buch-iii/sections/19-kapitel-19.md
+    - id: sec-03-20
+      title: Kapitel 20
+      path: chapters/03-buch-iii/sections/20-kapitel-20.md
+    - id: sec-03-21
+      title: Kapitel 21
+      path: chapters/03-buch-iii/sections/21-kapitel-21.md
+    - id: sec-03-22
+      title: Kapitel 22
+      path: chapters/03-buch-iii/sections/22-kapitel-22.md
+    - id: sec-03-23
+      title: Kapitel 23
+      path: chapters/03-buch-iii/sections/23-kapitel-23.md
+    - id: sec-03-24
+      title: Kapitel 24
+      path: chapters/03-buch-iii/sections/24-kapitel-24.md
+    - id: sec-03-25
+      title: Kapitel 25
+      path: chapters/03-buch-iii/sections/25-kapitel-25.md
+    - id: sec-03-26
+      title: Kapitel 26
+      path: chapters/03-buch-iii/sections/26-kapitel-26.md
+    - id: sec-03-27
+      title: Kapitel 27
+      path: chapters/03-buch-iii/sections/27-kapitel-27.md
+    - id: sec-03-28
+      title: Kapitel 28
+      path: chapters/03-buch-iii/sections/28-kapitel-28.md
+    - id: sec-03-29
+      title: Kapitel 29
+      path: chapters/03-buch-iii/sections/29-kapitel-29.md
   - id: ch-04-buch-iv
     title: Buch IV
     path: chapters/04-buch-iv
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-text
-      title: Buch IV
+      title: Kapitel 1
       path: chapters/04-buch-iv/sections/01-text.md
+    - id: sec-04-02
+      title: Kapitel 2
+      path: chapters/04-buch-iv/sections/02-kapitel-2.md
+    - id: sec-04-03
+      title: Kapitel 3
+      path: chapters/04-buch-iv/sections/03-kapitel-3.md
+    - id: sec-04-04
+      title: Kapitel 4
+      path: chapters/04-buch-iv/sections/04-kapitel-4.md
+    - id: sec-04-05
+      title: Kapitel 5
+      path: chapters/04-buch-iv/sections/05-kapitel-5.md
+    - id: sec-04-06
+      title: Kapitel 6
+      path: chapters/04-buch-iv/sections/06-kapitel-6.md
+    - id: sec-04-07
+      title: Kapitel 7
+      path: chapters/04-buch-iv/sections/07-kapitel-7.md
+    - id: sec-04-08
+      title: Kapitel 8
+      path: chapters/04-buch-iv/sections/08-kapitel-8.md
+    - id: sec-04-09
+      title: Kapitel 9
+      path: chapters/04-buch-iv/sections/09-kapitel-9.md
+    - id: sec-04-10
+      title: Kapitel 10
+      path: chapters/04-buch-iv/sections/10-kapitel-10.md
+    - id: sec-04-11
+      title: Kapitel 11
+      path: chapters/04-buch-iv/sections/11-kapitel-11.md
+    - id: sec-04-12
+      title: Kapitel 12
+      path: chapters/04-buch-iv/sections/12-kapitel-12.md
+    - id: sec-04-13
+      title: Kapitel 13
+      path: chapters/04-buch-iv/sections/13-kapitel-13.md
+    - id: sec-04-14
+      title: Kapitel 14
+      path: chapters/04-buch-iv/sections/14-kapitel-14.md
+    - id: sec-04-15
+      title: Kapitel 15
+      path: chapters/04-buch-iv/sections/15-kapitel-15.md
+    - id: sec-04-16
+      title: Kapitel 16
+      path: chapters/04-buch-iv/sections/16-kapitel-16.md
+    - id: sec-04-17
+      title: Kapitel 17
+      path: chapters/04-buch-iv/sections/17-kapitel-17.md
+    - id: sec-04-18
+      title: Kapitel 18
+      path: chapters/04-buch-iv/sections/18-kapitel-18.md
+    - id: sec-04-19
+      title: Kapitel 19
+      path: chapters/04-buch-iv/sections/19-kapitel-19.md
+    - id: sec-04-20
+      title: Kapitel 20
+      path: chapters/04-buch-iv/sections/20-kapitel-20.md
+    - id: sec-04-21
+      title: Kapitel 21
+      path: chapters/04-buch-iv/sections/21-kapitel-21.md
+    - id: sec-04-22
+      title: Kapitel 22
+      path: chapters/04-buch-iv/sections/22-kapitel-22.md
+    - id: sec-04-23
+      title: Kapitel 23
+      path: chapters/04-buch-iv/sections/23-kapitel-23.md
+    - id: sec-04-24
+      title: Kapitel 24
+      path: chapters/04-buch-iv/sections/24-kapitel-24.md
+    - id: sec-04-25
+      title: Kapitel 25
+      path: chapters/04-buch-iv/sections/25-kapitel-25.md
+    - id: sec-04-26
+      title: Kapitel 26
+      path: chapters/04-buch-iv/sections/26-kapitel-26.md
+    - id: sec-04-27
+      title: Kapitel 27
+      path: chapters/04-buch-iv/sections/27-kapitel-27.md
+    - id: sec-04-28
+      title: Kapitel 28
+      path: chapters/04-buch-iv/sections/28-kapitel-28.md
+    - id: sec-04-29
+      title: Kapitel 29
+      path: chapters/04-buch-iv/sections/29-kapitel-29.md
+    - id: sec-04-30
+      title: Kapitel 30
+      path: chapters/04-buch-iv/sections/30-kapitel-30.md
+    - id: sec-04-31
+      title: Kapitel 31
+      path: chapters/04-buch-iv/sections/31-kapitel-31.md
+    - id: sec-04-32
+      title: Kapitel 32
+      path: chapters/04-buch-iv/sections/32-kapitel-32.md
+    - id: sec-04-33
+      title: Kapitel 33
+      path: chapters/04-buch-iv/sections/33-kapitel-33.md
+    - id: sec-04-34
+      title: Kapitel 34
+      path: chapters/04-buch-iv/sections/34-kapitel-34.md
+    - id: sec-04-35
+      title: Kapitel 35
+      path: chapters/04-buch-iv/sections/35-kapitel-35.md
+    - id: sec-04-36
+      title: Kapitel 36
+      path: chapters/04-buch-iv/sections/36-kapitel-36.md
+    - id: sec-04-37
+      title: Kapitel 37
+      path: chapters/04-buch-iv/sections/37-kapitel-37.md
+    - id: sec-04-38
+      title: Kapitel 38
+      path: chapters/04-buch-iv/sections/38-kapitel-38.md
   - id: ch-05-buch-v
     title: Buch V
     path: chapters/05-buch-v
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-text
-      title: Buch V
+      title: Kapitel 1
       path: chapters/05-buch-v/sections/01-text.md
+    - id: sec-05-02
+      title: Kapitel 2
+      path: chapters/05-buch-v/sections/02-kapitel-2.md
+    - id: sec-05-03
+      title: Kapitel 3
+      path: chapters/05-buch-v/sections/03-kapitel-3.md
+    - id: sec-05-04
+      title: Kapitel 4
+      path: chapters/05-buch-v/sections/04-kapitel-4.md
+    - id: sec-05-05
+      title: Kapitel 5
+      path: chapters/05-buch-v/sections/05-kapitel-5.md
+    - id: sec-05-06
+      title: Kapitel 6
+      path: chapters/05-buch-v/sections/06-kapitel-6.md
+    - id: sec-05-07
+      title: Kapitel 7
+      path: chapters/05-buch-v/sections/07-kapitel-7.md
+    - id: sec-05-08
+      title: Kapitel 8
+      path: chapters/05-buch-v/sections/08-kapitel-8.md
+    - id: sec-05-09
+      title: Kapitel 9
+      path: chapters/05-buch-v/sections/09-kapitel-9.md
+    - id: sec-05-10
+      title: Kapitel 10
+      path: chapters/05-buch-v/sections/10-kapitel-10.md
+    - id: sec-05-11
+      title: Kapitel 11
+      path: chapters/05-buch-v/sections/11-kapitel-11.md
+    - id: sec-05-12
+      title: Kapitel 12
+      path: chapters/05-buch-v/sections/12-kapitel-12.md
+    - id: sec-05-13
+      title: Kapitel 13
+      path: chapters/05-buch-v/sections/13-kapitel-13.md
+    - id: sec-05-14
+      title: Kapitel 14
+      path: chapters/05-buch-v/sections/14-kapitel-14.md
+    - id: sec-05-15
+      title: Kapitel 15
+      path: chapters/05-buch-v/sections/15-kapitel-15.md
+    - id: sec-05-16
+      title: Kapitel 16
+      path: chapters/05-buch-v/sections/16-kapitel-16.md
+    - id: sec-05-17
+      title: Kapitel 17
+      path: chapters/05-buch-v/sections/17-kapitel-17.md
+    - id: sec-05-18
+      title: Kapitel 18
+      path: chapters/05-buch-v/sections/18-kapitel-18.md
+    - id: sec-05-19
+      title: Kapitel 19
+      path: chapters/05-buch-v/sections/19-kapitel-19.md
+    - id: sec-05-20
+      title: Kapitel 20
+      path: chapters/05-buch-v/sections/20-kapitel-20.md
+    - id: sec-05-21
+      title: Kapitel 21
+      path: chapters/05-buch-v/sections/21-kapitel-21.md
+    - id: sec-05-22
+      title: Kapitel 22
+      path: chapters/05-buch-v/sections/22-kapitel-22.md
+    - id: sec-05-23
+      title: Kapitel 23
+      path: chapters/05-buch-v/sections/23-kapitel-23.md
+    - id: sec-05-24
+      title: Kapitel 24
+      path: chapters/05-buch-v/sections/24-kapitel-24.md
+    - id: sec-05-25
+      title: Kapitel 25
+      path: chapters/05-buch-v/sections/25-kapitel-25.md
+    - id: sec-05-26
+      title: Kapitel 26
+      path: chapters/05-buch-v/sections/26-kapitel-26.md
+    - id: sec-05-27
+      title: Kapitel 27
+      path: chapters/05-buch-v/sections/27-kapitel-27.md
+    - id: sec-05-28
+      title: Kapitel 28
+      path: chapters/05-buch-v/sections/28-kapitel-28.md
+    - id: sec-05-29
+      title: Kapitel 29
+      path: chapters/05-buch-v/sections/29-kapitel-29.md
+    - id: sec-05-30
+      title: Kapitel 30
+      path: chapters/05-buch-v/sections/30-kapitel-30.md
+    - id: sec-05-31
+      title: Kapitel 31
+      path: chapters/05-buch-v/sections/31-kapitel-31.md
+    - id: sec-05-32
+      title: Kapitel 32
+      path: chapters/05-buch-v/sections/32-kapitel-32.md
+    - id: sec-05-33
+      title: Kapitel 33
+      path: chapters/05-buch-v/sections/33-kapitel-33.md
+    - id: sec-05-34
+      title: Kapitel 34
+      path: chapters/05-buch-v/sections/34-kapitel-34.md
+    - id: sec-05-35
+      title: Kapitel 35
+      path: chapters/05-buch-v/sections/35-kapitel-35.md
+    - id: sec-05-36
+      title: Kapitel 36
+      path: chapters/05-buch-v/sections/36-kapitel-36.md
+    - id: sec-05-37
+      title: Kapitel 37
+      path: chapters/05-buch-v/sections/37-kapitel-37.md
+    - id: sec-05-38
+      title: Kapitel 38
+      path: chapters/05-buch-v/sections/38-kapitel-38.md
+    - id: sec-05-39
+      title: Kapitel 39
+      path: chapters/05-buch-v/sections/39-kapitel-39.md
+    - id: sec-05-40
+      title: Kapitel 40
+      path: chapters/05-buch-v/sections/40-kapitel-40.md
+    - id: sec-05-41
+      title: Kapitel 41
+      path: chapters/05-buch-v/sections/41-kapitel-41.md
+    - id: sec-05-42
+      title: Kapitel 42
+      path: chapters/05-buch-v/sections/42-kapitel-42.md
+    - id: sec-05-43
+      title: Kapitel 43
+      path: chapters/05-buch-v/sections/43-kapitel-43.md
+    - id: sec-05-44
+      title: Kapitel 44
+      path: chapters/05-buch-v/sections/44-kapitel-44.md
+    - id: sec-05-45
+      title: Kapitel 45
+      path: chapters/05-buch-v/sections/45-kapitel-45.md
+    - id: sec-05-46
+      title: Kapitel 46
+      path: chapters/05-buch-v/sections/46-kapitel-46.md
+    - id: sec-05-47
+      title: Kapitel 47
+      path: chapters/05-buch-v/sections/47-kapitel-47.md
+    - id: sec-05-48
+      title: Kapitel 48
+      path: chapters/05-buch-v/sections/48-kapitel-48.md
+    - id: sec-05-49
+      title: Kapitel 49
+      path: chapters/05-buch-v/sections/49-kapitel-49.md
+    - id: sec-05-50
+      title: Kapitel 50
+      path: chapters/05-buch-v/sections/50-kapitel-50.md
+    - id: sec-05-51
+      title: Kapitel 51
+      path: chapters/05-buch-v/sections/51-kapitel-51.md
+    - id: sec-05-52
+      title: Kapitel 52
+      path: chapters/05-buch-v/sections/52-kapitel-52.md
+    - id: sec-05-53
+      title: Kapitel 53
+      path: chapters/05-buch-v/sections/53-kapitel-53.md
+    - id: sec-05-54
+      title: Kapitel 54
+      path: chapters/05-buch-v/sections/54-kapitel-54.md
+    - id: sec-05-55
+      title: Kapitel 55
+      path: chapters/05-buch-v/sections/55-kapitel-55.md
+    - id: sec-05-56
+      title: Kapitel 56
+      path: chapters/05-buch-v/sections/56-kapitel-56.md
+    - id: sec-05-57
+      title: Kapitel 57
+      path: chapters/05-buch-v/sections/57-kapitel-57.md
+    - id: sec-05-58
+      title: Kapitel 58
+      path: chapters/05-buch-v/sections/58-kapitel-58.md
   - id: ch-06-buch-vi
     title: Buch VI
     path: chapters/06-buch-vi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-text
-      title: Buch VI
+      title: Kapitel 1
       path: chapters/06-buch-vi/sections/01-text.md
+    - id: sec-06-02
+      title: Kapitel 2
+      path: chapters/06-buch-vi/sections/02-kapitel-2.md
+    - id: sec-06-03
+      title: Kapitel 3
+      path: chapters/06-buch-vi/sections/03-kapitel-3.md
+    - id: sec-06-04
+      title: Kapitel 4
+      path: chapters/06-buch-vi/sections/04-kapitel-4.md
+    - id: sec-06-05
+      title: Kapitel 5
+      path: chapters/06-buch-vi/sections/05-kapitel-5.md
+    - id: sec-06-06
+      title: Kapitel 6
+      path: chapters/06-buch-vi/sections/06-kapitel-6.md
+    - id: sec-06-07
+      title: Kapitel 7
+      path: chapters/06-buch-vi/sections/07-kapitel-7.md
+    - id: sec-06-08
+      title: Kapitel 8
+      path: chapters/06-buch-vi/sections/08-kapitel-8.md
+    - id: sec-06-09
+      title: Kapitel 9
+      path: chapters/06-buch-vi/sections/09-kapitel-9.md
+    - id: sec-06-10
+      title: Kapitel 10
+      path: chapters/06-buch-vi/sections/10-kapitel-10.md
+    - id: sec-06-11
+      title: Kapitel 11
+      path: chapters/06-buch-vi/sections/11-kapitel-11.md
+    - id: sec-06-12
+      title: Kapitel 12
+      path: chapters/06-buch-vi/sections/12-kapitel-12.md
+    - id: sec-06-13
+      title: Kapitel 13
+      path: chapters/06-buch-vi/sections/13-kapitel-13.md
+    - id: sec-06-14
+      title: Kapitel 14
+      path: chapters/06-buch-vi/sections/14-kapitel-14.md
+    - id: sec-06-15
+      title: Kapitel 15
+      path: chapters/06-buch-vi/sections/15-kapitel-15.md
+    - id: sec-06-16
+      title: Kapitel 16
+      path: chapters/06-buch-vi/sections/16-kapitel-16.md
+    - id: sec-06-17
+      title: Kapitel 17
+      path: chapters/06-buch-vi/sections/17-kapitel-17.md
+    - id: sec-06-18
+      title: Kapitel 18
+      path: chapters/06-buch-vi/sections/18-kapitel-18.md
+    - id: sec-06-19
+      title: Kapitel 19
+      path: chapters/06-buch-vi/sections/19-kapitel-19.md
+    - id: sec-06-20
+      title: Kapitel 20
+      path: chapters/06-buch-vi/sections/20-kapitel-20.md
+    - id: sec-06-21
+      title: Kapitel 21
+      path: chapters/06-buch-vi/sections/21-kapitel-21.md
+    - id: sec-06-22
+      title: Kapitel 22
+      path: chapters/06-buch-vi/sections/22-kapitel-22.md
+    - id: sec-06-23
+      title: Kapitel 23
+      path: chapters/06-buch-vi/sections/23-kapitel-23.md
+    - id: sec-06-24
+      title: Kapitel 24
+      path: chapters/06-buch-vi/sections/24-kapitel-24.md
+    - id: sec-06-25
+      title: Kapitel 25
+      path: chapters/06-buch-vi/sections/25-kapitel-25.md
+    - id: sec-06-26
+      title: Kapitel 26
+      path: chapters/06-buch-vi/sections/26-kapitel-26.md
+    - id: sec-06-27
+      title: Kapitel 27
+      path: chapters/06-buch-vi/sections/27-kapitel-27.md
+    - id: sec-06-28
+      title: Kapitel 28
+      path: chapters/06-buch-vi/sections/28-kapitel-28.md
+    - id: sec-06-29
+      title: Kapitel 29
+      path: chapters/06-buch-vi/sections/29-kapitel-29.md
+    - id: sec-06-30
+      title: Kapitel 30
+      path: chapters/06-buch-vi/sections/30-kapitel-30.md
+    - id: sec-06-31
+      title: Kapitel 31
+      path: chapters/06-buch-vi/sections/31-kapitel-31.md
+    - id: sec-06-32
+      title: Kapitel 32
+      path: chapters/06-buch-vi/sections/32-kapitel-32.md
+    - id: sec-06-33
+      title: Kapitel 33
+      path: chapters/06-buch-vi/sections/33-kapitel-33.md
+    - id: sec-06-34
+      title: Kapitel 34
+      path: chapters/06-buch-vi/sections/34-kapitel-34.md
+    - id: sec-06-35
+      title: Kapitel 35
+      path: chapters/06-buch-vi/sections/35-kapitel-35.md
+    - id: sec-06-36
+      title: Kapitel 36
+      path: chapters/06-buch-vi/sections/36-kapitel-36.md
+    - id: sec-06-37
+      title: Kapitel 37
+      path: chapters/06-buch-vi/sections/37-kapitel-37.md
+    - id: sec-06-38
+      title: Kapitel 38
+      path: chapters/06-buch-vi/sections/38-kapitel-38.md
+    - id: sec-06-39
+      title: Kapitel 39
+      path: chapters/06-buch-vi/sections/39-kapitel-39.md
+    - id: sec-06-40
+      title: Kapitel 40
+      path: chapters/06-buch-vi/sections/40-kapitel-40.md
+    - id: sec-06-41
+      title: Kapitel 41
+      path: chapters/06-buch-vi/sections/41-kapitel-41.md
+    - id: sec-06-42
+      title: Kapitel 42
+      path: chapters/06-buch-vi/sections/42-kapitel-42.md
+    - id: sec-06-43
+      title: Kapitel 43
+      path: chapters/06-buch-vi/sections/43-kapitel-43.md
+    - id: sec-06-44
+      title: Kapitel 44
+      path: chapters/06-buch-vi/sections/44-kapitel-44.md
   - id: ch-07-buch-vii
     title: Buch VII
     path: chapters/07-buch-vii
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-text
-      title: Buch VII
+      title: Kapitel 1
       path: chapters/07-buch-vii/sections/01-text.md
+    - id: sec-07-02
+      title: Kapitel 2
+      path: chapters/07-buch-vii/sections/02-kapitel-2.md
+    - id: sec-07-03
+      title: Kapitel 3
+      path: chapters/07-buch-vii/sections/03-kapitel-3.md
+    - id: sec-07-04
+      title: Kapitel 4
+      path: chapters/07-buch-vii/sections/04-kapitel-4.md
+    - id: sec-07-05
+      title: Kapitel 5
+      path: chapters/07-buch-vii/sections/05-kapitel-5.md
+    - id: sec-07-06
+      title: Kapitel 6
+      path: chapters/07-buch-vii/sections/06-kapitel-6.md
+    - id: sec-07-07
+      title: Kapitel 7
+      path: chapters/07-buch-vii/sections/07-kapitel-7.md
+    - id: sec-07-08
+      title: Kapitel 8
+      path: chapters/07-buch-vii/sections/08-kapitel-8.md
+    - id: sec-07-09
+      title: Kapitel 9
+      path: chapters/07-buch-vii/sections/09-kapitel-9.md
+    - id: sec-07-10
+      title: Kapitel 10
+      path: chapters/07-buch-vii/sections/10-kapitel-10.md
+    - id: sec-07-11
+      title: Kapitel 11
+      path: chapters/07-buch-vii/sections/11-kapitel-11.md
+    - id: sec-07-12
+      title: Kapitel 12
+      path: chapters/07-buch-vii/sections/12-kapitel-12.md
+    - id: sec-07-13
+      title: Kapitel 13
+      path: chapters/07-buch-vii/sections/13-kapitel-13.md
+    - id: sec-07-14
+      title: Kapitel 14
+      path: chapters/07-buch-vii/sections/14-kapitel-14.md
+    - id: sec-07-15
+      title: Kapitel 15
+      path: chapters/07-buch-vii/sections/15-kapitel-15.md
+    - id: sec-07-16
+      title: Kapitel 16
+      path: chapters/07-buch-vii/sections/16-kapitel-16.md
+    - id: sec-07-17
+      title: Kapitel 17
+      path: chapters/07-buch-vii/sections/17-kapitel-17.md
+    - id: sec-07-18
+      title: Kapitel 18
+      path: chapters/07-buch-vii/sections/18-kapitel-18.md
+    - id: sec-07-19
+      title: Kapitel 19
+      path: chapters/07-buch-vii/sections/19-kapitel-19.md
+    - id: sec-07-20
+      title: Kapitel 20
+      path: chapters/07-buch-vii/sections/20-kapitel-20.md
+    - id: sec-07-21
+      title: Kapitel 21
+      path: chapters/07-buch-vii/sections/21-kapitel-21.md
+    - id: sec-07-22
+      title: Kapitel 22
+      path: chapters/07-buch-vii/sections/22-kapitel-22.md
+    - id: sec-07-23
+      title: Kapitel 23
+      path: chapters/07-buch-vii/sections/23-kapitel-23.md
+    - id: sec-07-24
+      title: Kapitel 24
+      path: chapters/07-buch-vii/sections/24-kapitel-24.md
+    - id: sec-07-25
+      title: Kapitel 25
+      path: chapters/07-buch-vii/sections/25-kapitel-25.md
+    - id: sec-07-26
+      title: Kapitel 26
+      path: chapters/07-buch-vii/sections/26-kapitel-26.md
+    - id: sec-07-27
+      title: Kapitel 27
+      path: chapters/07-buch-vii/sections/27-kapitel-27.md
+    - id: sec-07-28
+      title: Kapitel 28
+      path: chapters/07-buch-vii/sections/28-kapitel-28.md
+    - id: sec-07-29
+      title: Kapitel 29
+      path: chapters/07-buch-vii/sections/29-kapitel-29.md
+    - id: sec-07-30
+      title: Kapitel 30
+      path: chapters/07-buch-vii/sections/30-kapitel-30.md
+    - id: sec-07-31
+      title: Kapitel 31
+      path: chapters/07-buch-vii/sections/31-kapitel-31.md
+    - id: sec-07-32
+      title: Kapitel 32
+      path: chapters/07-buch-vii/sections/32-kapitel-32.md
+    - id: sec-07-33
+      title: Kapitel 33
+      path: chapters/07-buch-vii/sections/33-kapitel-33.md
+    - id: sec-07-34
+      title: Kapitel 34
+      path: chapters/07-buch-vii/sections/34-kapitel-34.md
+    - id: sec-07-35
+      title: Kapitel 35
+      path: chapters/07-buch-vii/sections/35-kapitel-35.md
+    - id: sec-07-36
+      title: Kapitel 36
+      path: chapters/07-buch-vii/sections/36-kapitel-36.md
+    - id: sec-07-37
+      title: Kapitel 37
+      path: chapters/07-buch-vii/sections/37-kapitel-37.md
+    - id: sec-07-38
+      title: Kapitel 38
+      path: chapters/07-buch-vii/sections/38-kapitel-38.md
+    - id: sec-07-39
+      title: Kapitel 39
+      path: chapters/07-buch-vii/sections/39-kapitel-39.md
+    - id: sec-07-40
+      title: Kapitel 40
+      path: chapters/07-buch-vii/sections/40-kapitel-40.md
+    - id: sec-07-41
+      title: Kapitel 41
+      path: chapters/07-buch-vii/sections/41-kapitel-41.md
+    - id: sec-07-42
+      title: Kapitel 42
+      path: chapters/07-buch-vii/sections/42-kapitel-42.md
+    - id: sec-07-43
+      title: Kapitel 43
+      path: chapters/07-buch-vii/sections/43-kapitel-43.md
+    - id: sec-07-44
+      title: Kapitel 44
+      path: chapters/07-buch-vii/sections/44-kapitel-44.md
+    - id: sec-07-45
+      title: Kapitel 45
+      path: chapters/07-buch-vii/sections/45-kapitel-45.md
+    - id: sec-07-46
+      title: Kapitel 46
+      path: chapters/07-buch-vii/sections/46-kapitel-46.md
+    - id: sec-07-47
+      title: Kapitel 47
+      path: chapters/07-buch-vii/sections/47-kapitel-47.md
+    - id: sec-07-48
+      title: Kapitel 48
+      path: chapters/07-buch-vii/sections/48-kapitel-48.md
+    - id: sec-07-49
+      title: Kapitel 49
+      path: chapters/07-buch-vii/sections/49-kapitel-49.md
+    - id: sec-07-50
+      title: Kapitel 50
+      path: chapters/07-buch-vii/sections/50-kapitel-50.md
+    - id: sec-07-51
+      title: Kapitel 51
+      path: chapters/07-buch-vii/sections/51-kapitel-51.md
+    - id: sec-07-52
+      title: Kapitel 52
+      path: chapters/07-buch-vii/sections/52-kapitel-52.md
+    - id: sec-07-53
+      title: Kapitel 53
+      path: chapters/07-buch-vii/sections/53-kapitel-53.md
+    - id: sec-07-54
+      title: Kapitel 54
+      path: chapters/07-buch-vii/sections/54-kapitel-54.md
+    - id: sec-07-55
+      title: Kapitel 55
+      path: chapters/07-buch-vii/sections/55-kapitel-55.md
+    - id: sec-07-56
+      title: Kapitel 56
+      path: chapters/07-buch-vii/sections/56-kapitel-56.md
+    - id: sec-07-57
+      title: Kapitel 57
+      path: chapters/07-buch-vii/sections/57-kapitel-57.md
+    - id: sec-07-58
+      title: Kapitel 58
+      path: chapters/07-buch-vii/sections/58-kapitel-58.md
+    - id: sec-07-59
+      title: Kapitel 59
+      path: chapters/07-buch-vii/sections/59-kapitel-59.md
+    - id: sec-07-60
+      title: Kapitel 60
+      path: chapters/07-buch-vii/sections/60-kapitel-60.md
+    - id: sec-07-61
+      title: Kapitel 61
+      path: chapters/07-buch-vii/sections/61-kapitel-61.md
+    - id: sec-07-62
+      title: Kapitel 62
+      path: chapters/07-buch-vii/sections/62-kapitel-62.md
+    - id: sec-07-63
+      title: Kapitel 63
+      path: chapters/07-buch-vii/sections/63-kapitel-63.md
+    - id: sec-07-64
+      title: Kapitel 64
+      path: chapters/07-buch-vii/sections/64-kapitel-64.md
+    - id: sec-07-65
+      title: Kapitel 65
+      path: chapters/07-buch-vii/sections/65-kapitel-65.md
+    - id: sec-07-66
+      title: Kapitel 66
+      path: chapters/07-buch-vii/sections/66-kapitel-66.md
+    - id: sec-07-67
+      title: Kapitel 67
+      path: chapters/07-buch-vii/sections/67-kapitel-67.md
+    - id: sec-07-68
+      title: Kapitel 68
+      path: chapters/07-buch-vii/sections/68-kapitel-68.md
+    - id: sec-07-69
+      title: Kapitel 69
+      path: chapters/07-buch-vii/sections/69-kapitel-69.md
+    - id: sec-07-70
+      title: Kapitel 70
+      path: chapters/07-buch-vii/sections/70-kapitel-70.md
+    - id: sec-07-71
+      title: Kapitel 71
+      path: chapters/07-buch-vii/sections/71-kapitel-71.md
+    - id: sec-07-72
+      title: Kapitel 72
+      path: chapters/07-buch-vii/sections/72-kapitel-72.md
+    - id: sec-07-73
+      title: Kapitel 73
+      path: chapters/07-buch-vii/sections/73-kapitel-73.md
+    - id: sec-07-74
+      title: Kapitel 74
+      path: chapters/07-buch-vii/sections/74-kapitel-74.md
+    - id: sec-07-75
+      title: Kapitel 75
+      path: chapters/07-buch-vii/sections/75-kapitel-75.md
+    - id: sec-07-76
+      title: Kapitel 76
+      path: chapters/07-buch-vii/sections/76-kapitel-76.md
+    - id: sec-07-77
+      title: Kapitel 77
+      path: chapters/07-buch-vii/sections/77-kapitel-77.md
+    - id: sec-07-78
+      title: Kapitel 78
+      path: chapters/07-buch-vii/sections/78-kapitel-78.md
+    - id: sec-07-79
+      title: Kapitel 79
+      path: chapters/07-buch-vii/sections/79-kapitel-79.md
+    - id: sec-07-80
+      title: Kapitel 80
+      path: chapters/07-buch-vii/sections/80-kapitel-80.md
+    - id: sec-07-81
+      title: Kapitel 81
+      path: chapters/07-buch-vii/sections/81-kapitel-81.md
+    - id: sec-07-82
+      title: Kapitel 82
+      path: chapters/07-buch-vii/sections/82-kapitel-82.md
+    - id: sec-07-83
+      title: Kapitel 83
+      path: chapters/07-buch-vii/sections/83-kapitel-83.md
+    - id: sec-07-84
+      title: Kapitel 84
+      path: chapters/07-buch-vii/sections/84-kapitel-84.md
+    - id: sec-07-85
+      title: Kapitel 85
+      path: chapters/07-buch-vii/sections/85-kapitel-85.md
+    - id: sec-07-86
+      title: Kapitel 86
+      path: chapters/07-buch-vii/sections/86-kapitel-86.md
+    - id: sec-07-87
+      title: Kapitel 87
+      path: chapters/07-buch-vii/sections/87-kapitel-87.md
+    - id: sec-07-88
+      title: Kapitel 88
+      path: chapters/07-buch-vii/sections/88-kapitel-88.md
+    - id: sec-07-89
+      title: Kapitel 89
+      path: chapters/07-buch-vii/sections/89-kapitel-89.md
+    - id: sec-07-90
+      title: Kapitel 90
+      path: chapters/07-buch-vii/sections/90-kapitel-90.md
   - id: ch-08-buch-viii
     title: Buch VIII
     path: chapters/08-buch-viii
-    status: in_progress
+    status: approved
     sections:
     - id: sec-08-01-text
-      title: Buch VIII · Aulus Hirtius
+      title: Sendschreiben und Kapitel 1
       path: chapters/08-buch-viii/sections/01-text.md
+    - id: sec-08-02
+      title: Kapitel 2
+      path: chapters/08-buch-viii/sections/02-kapitel-2.md
+    - id: sec-08-03
+      title: Kapitel 3
+      path: chapters/08-buch-viii/sections/03-kapitel-3.md
+    - id: sec-08-04
+      title: Kapitel 4
+      path: chapters/08-buch-viii/sections/04-kapitel-4.md
+    - id: sec-08-05
+      title: Kapitel 5
+      path: chapters/08-buch-viii/sections/05-kapitel-5.md
+    - id: sec-08-06
+      title: Kapitel 6
+      path: chapters/08-buch-viii/sections/06-kapitel-6.md
+    - id: sec-08-07
+      title: Kapitel 7
+      path: chapters/08-buch-viii/sections/07-kapitel-7.md
+    - id: sec-08-08
+      title: Kapitel 8
+      path: chapters/08-buch-viii/sections/08-kapitel-8.md
+    - id: sec-08-09
+      title: Kapitel 9
+      path: chapters/08-buch-viii/sections/09-kapitel-9.md
+    - id: sec-08-10
+      title: Kapitel 10
+      path: chapters/08-buch-viii/sections/10-kapitel-10.md
+    - id: sec-08-11
+      title: Kapitel 11
+      path: chapters/08-buch-viii/sections/11-kapitel-11.md
+    - id: sec-08-12
+      title: Kapitel 12
+      path: chapters/08-buch-viii/sections/12-kapitel-12.md
+    - id: sec-08-13
+      title: Kapitel 13
+      path: chapters/08-buch-viii/sections/13-kapitel-13.md
+    - id: sec-08-14
+      title: Kapitel 14
+      path: chapters/08-buch-viii/sections/14-kapitel-14.md
+    - id: sec-08-15
+      title: Kapitel 15
+      path: chapters/08-buch-viii/sections/15-kapitel-15.md
+    - id: sec-08-16
+      title: Kapitel 16
+      path: chapters/08-buch-viii/sections/16-kapitel-16.md
+    - id: sec-08-17
+      title: Kapitel 17
+      path: chapters/08-buch-viii/sections/17-kapitel-17.md
+    - id: sec-08-18
+      title: Kapitel 18
+      path: chapters/08-buch-viii/sections/18-kapitel-18.md
+    - id: sec-08-19
+      title: Kapitel 19
+      path: chapters/08-buch-viii/sections/19-kapitel-19.md
+    - id: sec-08-20
+      title: Kapitel 20
+      path: chapters/08-buch-viii/sections/20-kapitel-20.md
+    - id: sec-08-21
+      title: Kapitel 21
+      path: chapters/08-buch-viii/sections/21-kapitel-21.md
+    - id: sec-08-22
+      title: Kapitel 22
+      path: chapters/08-buch-viii/sections/22-kapitel-22.md
+    - id: sec-08-23
+      title: Kapitel 23
+      path: chapters/08-buch-viii/sections/23-kapitel-23.md
+    - id: sec-08-24
+      title: Kapitel 24
+      path: chapters/08-buch-viii/sections/24-kapitel-24.md
+    - id: sec-08-25
+      title: Kapitel 25
+      path: chapters/08-buch-viii/sections/25-kapitel-25.md
+    - id: sec-08-26
+      title: Kapitel 26
+      path: chapters/08-buch-viii/sections/26-kapitel-26.md
+    - id: sec-08-27
+      title: Kapitel 27
+      path: chapters/08-buch-viii/sections/27-kapitel-27.md
+    - id: sec-08-28
+      title: Kapitel 28
+      path: chapters/08-buch-viii/sections/28-kapitel-28.md
+    - id: sec-08-29
+      title: Kapitel 29
+      path: chapters/08-buch-viii/sections/29-kapitel-29.md
+    - id: sec-08-30
+      title: Kapitel 30
+      path: chapters/08-buch-viii/sections/30-kapitel-30.md
+    - id: sec-08-31
+      title: Kapitel 31
+      path: chapters/08-buch-viii/sections/31-kapitel-31.md
+    - id: sec-08-32
+      title: Kapitel 32
+      path: chapters/08-buch-viii/sections/32-kapitel-32.md
+    - id: sec-08-33
+      title: Kapitel 33
+      path: chapters/08-buch-viii/sections/33-kapitel-33.md
+    - id: sec-08-34
+      title: Kapitel 34
+      path: chapters/08-buch-viii/sections/34-kapitel-34.md
+    - id: sec-08-35
+      title: Kapitel 35
+      path: chapters/08-buch-viii/sections/35-kapitel-35.md
+    - id: sec-08-36
+      title: Kapitel 36
+      path: chapters/08-buch-viii/sections/36-kapitel-36.md
+    - id: sec-08-37
+      title: Kapitel 37
+      path: chapters/08-buch-viii/sections/37-kapitel-37.md
+    - id: sec-08-38
+      title: Kapitel 38
+      path: chapters/08-buch-viii/sections/38-kapitel-38.md
+    - id: sec-08-39
+      title: Kapitel 39
+      path: chapters/08-buch-viii/sections/39-kapitel-39.md
+    - id: sec-08-40
+      title: Kapitel 40
+      path: chapters/08-buch-viii/sections/40-kapitel-40.md
+    - id: sec-08-41
+      title: Kapitel 41
+      path: chapters/08-buch-viii/sections/41-kapitel-41.md
+    - id: sec-08-42
+      title: Kapitel 42
+      path: chapters/08-buch-viii/sections/42-kapitel-42.md
+    - id: sec-08-43
+      title: Kapitel 43
+      path: chapters/08-buch-viii/sections/43-kapitel-43.md
+    - id: sec-08-44
+      title: Kapitel 44
+      path: chapters/08-buch-viii/sections/44-kapitel-44.md
+    - id: sec-08-45
+      title: Kapitel 45
+      path: chapters/08-buch-viii/sections/45-kapitel-45.md
+    - id: sec-08-46
+      title: Kapitel 46
+      path: chapters/08-buch-viii/sections/46-kapitel-46.md
+    - id: sec-08-47
+      title: Kapitel 47
+      path: chapters/08-buch-viii/sections/47-kapitel-47.md
+    - id: sec-08-48
+      title: Kapitel 48
+      path: chapters/08-buch-viii/sections/48-kapitel-48.md
+    - id: sec-08-49
+      title: Kapitel 49
+      path: chapters/08-buch-viii/sections/49-kapitel-49.md
+    - id: sec-08-50
+      title: Kapitel 50
+      path: chapters/08-buch-viii/sections/50-kapitel-50.md
+    - id: sec-08-51
+      title: Kapitel 51
+      path: chapters/08-buch-viii/sections/51-kapitel-51.md
+    - id: sec-08-52
+      title: Kapitel 52
+      path: chapters/08-buch-viii/sections/52-kapitel-52.md
+    - id: sec-08-53
+      title: Kapitel 53
+      path: chapters/08-buch-viii/sections/53-kapitel-53.md
+    - id: sec-08-54
+      title: Kapitel 54
+      path: chapters/08-buch-viii/sections/54-kapitel-54.md
+    - id: sec-08-55
+      title: Kapitel 55
+      path: chapters/08-buch-viii/sections/55-kapitel-55.md
 public:
   show: true
   content: listing
