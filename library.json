@@ -248,32 +248,47 @@
       "title_short": "Der Gallische Krieg – modern erzählt",
       "slug": "der-gallische-krieg-modern-erzaehlt",
       "language": "de",
-      "status": "setup",
+      "status": "ready",
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/der-gallische-krieg-modern-erzaehlt",
       "author": "OrangePenguin",
-      "chapters_total": 0,
+      "chapters_total": 9,
       "chapters_approved": 0,
-      "sections_total": 0,
+      "sections_total": 28,
       "sections_approved": 0,
       "cost": {
-        "amount": 0.0,
+        "amount": null,
         "estimated": false,
-        "text": "0,00 €"
+        "text": "–"
       },
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
+      "progress": {
+        "words": 9226,
+        "sections": {
+          "total": 28,
+          "open": 0,
+          "written": 28,
+          "approved": 0
+        },
+        "history": [
+          {
+            "date": "2026-12-15",
+            "words": 9226,
+            "sections": {
+              "total": 28,
+              "open": 0,
+              "written": 28,
+              "approved": 0
+            }
+          }
+        ],
+        "goals": {}
       },
-      "updated_at": "2026-12-15T21:30:37Z",
-      "last_commit": "Neues Buch angelegt: Der Gallische Krieg – modern erzählt",
+      "pending": 0,
+      "updated_at": "2026-12-15T22:50:09+01:00",
+      "last_commit": "Merge pull request #162 from chillyconcane/claude/project-thread-f99nir",
       "editions": [],
       "last_edition": null
     },
