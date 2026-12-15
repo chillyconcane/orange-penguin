@@ -30,6 +30,6 @@ Aussehen und Alter aus dem Bildprompt in characters/char-caesar/bilder.yml (Bild
 
 Historischer Hintergrund: geboren 100 v. Chr.; im Gallischen Krieg 58–50 v. Chr. etwa 42–50 Jahre alt. Aussehen nach Sueton, Divus Iulius 45.
 
-Hinweis: Die Bildgestaltung folgt dem Cover (schmales Gesicht, zurückweichendes Haar, Lorbeerkranz); Sueton überliefert ein eher volles Gesicht und frühe Kahlheit. Für Illustrationen gilt die Gestaltung, für den Text die Überlieferung.
+Hinweis: Das erste Porträt (bild-001) folgte dem Cover (schmales Gesicht, Lorbeerkranz). Das gewählte Porträt bild-002 (15.12.2026) orientiert sich stattdessen an antiken Bildnissen, vor allem am Tusculum-Porträt: volles, gefurchtes Gesicht, hohe Stirn, stark zurückweichender Haaransatz mit nach vorn gekämmtem dünnem Haar, kräftiger Hals, kein Lorbeerkranz. Das passt zu Suetons Angabe (volles Gesicht, frühe Kahlheit). bild-001 bleibt als Alternative erhalten.
 
 Quellen: Sueton, Divus Iulius 45 (https://en.wikisource.org/wiki/The_Lives_of_the_Twelve_Caesars/Julius_Caesar); Lebensdaten nach https://de.wikipedia.org/wiki/Gaius_Iulius_Caesar.
