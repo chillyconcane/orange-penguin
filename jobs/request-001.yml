@@ -1,0 +1,6 @@
+type: analysis
+requested_at: '2026-12-15T23:07:35+00:00'
+requested_by: workflow_dispatch
+analysis:
+  kind: characters,summaries,style,places,timeline,continuity,language,tension,chronology
+  scope: '1'
