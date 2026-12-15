@@ -21,7 +21,9 @@ ai_settings:
   creativity: balanced
   web_research: research
 ai_providers:
-  available: []
+  available:
+    - anthropic
+    - wikipedia
   default:
     provider: anthropic
     model: ''
@@ -47,6 +49,11 @@ ai_providers:
   rules:
     fact_check_independent_of_writing: recommended
     require_web_research_for_research_role: true
+  services:
+    anthropic:
+      access: api
+    wikipedia:
+      access: web
 workflow:
   current_phase: revision
   current_chapter_id: ch-01-buch-i
