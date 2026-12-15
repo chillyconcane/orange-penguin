@@ -1,16 +1,16 @@
 data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
 project:
-  title: ""
+  title: "Der Gallische Krieg – modern erzählt"
   title_short: "Der Gallische Krieg – modern erzählt"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Der Gallische Krieg – modern erzählt"
-  subtitle: ""
+  subtitle: "Caesars Feldzug, frei und modern nacherzählt"
   author: "OrangePenguin"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  description_short: "Caesars Krieg in Gallien, erzählt von einem Außenstehenden mit österreichischem Ton, trockenem Humor und ohne Pathos."   # ein Satz
+  description: "Eigene, frei nacherzählte Fassung des Gallischen Kriegs (58 bis 50 vor Christus) in neun Kapiteln. Entwurf, nicht freigegeben, Fakten noch nicht gegen eine Ausgabe geprüft."          # ausführliche Beschreibung
+  target_audience: "Erwachsene Leserinnen und Leser, die Geschichte unterhaltsam erzählt bekommen wollen"
+  book_type: "Erzählung · Geschichte"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -89,8 +89,147 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-jahr-der-helvetier
+    title: "Das Jahr der Helvetier"
+    path: chapters/01-das-jahr-der-helvetier
+    status: ready_for_approval
+    sections:
+    - id: sec-01-01-ein-volk-uebersiedelt
+      title: "Ein Volk übersiedelt"
+      path: chapters/01-das-jahr-der-helvetier/sections/01-ein-volk-uebersiedelt.md
+    - id: sec-01-02-die-bruecke-bei-genf
+      title: "Die Brücke bei Genf"
+      path: chapters/01-das-jahr-der-helvetier/sections/02-die-bruecke-bei-genf.md
+    - id: sec-01-03-die-zehnte-und-die-wagenburg
+      title: "Die Zehnte und die Wagenburg"
+      path: chapters/01-das-jahr-der-helvetier/sections/03-die-zehnte-und-die-wagenburg.md
+  - id: ch-02-ariovist-und-die-panik-von-besancon
+    title: "Ariovist und die Panik von Besançon"
+    path: chapters/02-ariovist-und-die-panik-von-besancon
+    status: ready_for_approval
+    sections:
+    - id: sec-02-01-der-koenig-an-der-falschen-adresse
+      title: "Der König an der falschen Adresse"
+      path: chapters/02-ariovist-und-die-panik-von-besancon/sections/01-der-koenig-an-der-falschen-adresse.md
+    - id: sec-02-02-besancon
+      title: "Besançon"
+      path: chapters/02-ariovist-und-die-panik-von-besancon/sections/02-besancon.md
+    - id: sec-02-03-ein-gespraech-auf-einem-huegel
+      title: "Ein Gespräch auf einem Hügel"
+      path: chapters/02-ariovist-und-die-panik-von-besancon/sections/03-ein-gespraech-auf-einem-huegel.md
+  - id: ch-03-belger-nervier-und-eine-stunde-angst
+    title: "Belger, Nervier und eine Stunde Angst"
+    path: chapters/03-belger-nervier-und-eine-stunde-angst
+    status: ready_for_approval
+    sections:
+    - id: sec-03-01-die-belger
+      title: "Die Belger"
+      path: chapters/03-belger-nervier-und-eine-stunde-angst/sections/01-die-belger.md
+    - id: sec-03-02-der-rueckzug
+      title: "Der Rückzug"
+      path: chapters/03-belger-nervier-und-eine-stunde-angst/sections/02-der-rueckzug.md
+    - id: sec-03-03-am-fluss-sabis
+      title: "Am Fluss Sabis"
+      path: chapters/03-belger-nervier-und-eine-stunde-angst/sections/03-am-fluss-sabis.md
+    - id: sec-03-04-die-aduatuker
+      title: "Die Aduatuker"
+      path: chapters/03-belger-nervier-und-eine-stunde-angst/sections/04-die-aduatuker.md
+  - id: ch-04-das-jahr-56-schiffe-nebel-und-wein
+    title: "Das Jahr 56: Die Alpen, die Veneter und die Sümpfe"
+    path: chapters/04-das-jahr-56-schiffe-nebel-und-wein
+    status: ready_for_approval
+    sections:
+    - id: sec-04-01-aerger-in-den-alpen
+      title: "Ärger in den Alpen"
+      path: chapters/04-das-jahr-56-schiffe-nebel-und-wein/sections/01-aerger-in-den-alpen.md
+    - id: sec-04-02-eine-flotte-aus-eichenholz
+      title: "Eine Flotte aus Eichenholz"
+      path: chapters/04-das-jahr-56-schiffe-nebel-und-wein/sections/02-eine-flotte-aus-eichenholz.md
+    - id: sec-04-03-sicheln-an-stangen
+      title: "Sicheln an Stangen"
+      path: chapters/04-das-jahr-56-schiffe-nebel-und-wein/sections/03-sicheln-an-stangen.md
+  - id: ch-05-das-jahr-55-ueber-den-rhein-und-ueber-de
+    title: "Das Jahr 55: Über den Rhein und über den Kanal"
+    path: chapters/05-das-jahr-55-ueber-den-rhein-und-ueber-de
+    status: ready_for_approval
+    sections:
+    - id: sec-05-01-verhandlungen-mit-folgen
+      title: "Verhandlungen mit Folgen"
+      path: chapters/05-das-jahr-55-ueber-den-rhein-und-ueber-de/sections/01-verhandlungen-mit-folgen.md
+    - id: sec-05-02-die-bruecke
+      title: "Die Brücke"
+      path: chapters/05-das-jahr-55-ueber-den-rhein-und-ueber-de/sections/02-die-bruecke.md
+    - id: sec-05-03-der-adlertraeger
+      title: "Der Adlerträger"
+      path: chapters/05-das-jahr-55-ueber-den-rhein-und-ueber-de/sections/03-der-adlertraeger.md
+  - id: ch-06-das-jahr-54-zum-zweiten-mal-nach-britann
+    title: "Das Jahr 54: Zum zweiten Mal nach Britannien"
+    path: chapters/06-das-jahr-54-zum-zweiten-mal-nach-britann
+    status: ready_for_approval
+    sections:
+    - id: sec-06-01-fuenfhundert-schiffe
+      title: "Fünfhundert Schiffe"
+      path: chapters/06-das-jahr-54-zum-zweiten-mal-nach-britann/sections/01-fuenfhundert-schiffe.md
+    - id: sec-06-02-cassivellaunus
+      title: "Cassivellaunus"
+      path: chapters/06-das-jahr-54-zum-zweiten-mal-nach-britann/sections/02-cassivellaunus.md
+    - id: sec-06-03-der-winter-des-ambiorix
+      title: "Der Winter des Ambiorix"
+      path: chapters/06-das-jahr-54-zum-zweiten-mal-nach-britann/sections/03-der-winter-des-ambiorix.md
+  - id: ch-07-cicero-die-rache-und-ein-paar-gedanken-u
+    title: "Cicero, die Rache und ein paar Gedanken über Gallier und Germanen"
+    path: chapters/07-cicero-die-rache-und-ein-paar-gedanken-u
+    status: ready_for_approval
+    sections:
+    - id: sec-07-01-ein-brief-in-griechischer-schrift
+      title: "Ein Brief in griechischer Schrift"
+      path: chapters/07-cicero-die-rache-und-ein-paar-gedanken-u/sections/01-ein-brief-in-griechischer-schrift.md
+    - id: sec-07-02-siebentausend-gegen-sechzigtausend
+      title: "Siebentausend gegen sechzigtausend"
+      path: chapters/07-cicero-die-rache-und-ein-paar-gedanken-u/sections/02-siebentausend-gegen-sechzigtausend.md
+    - id: sec-07-03-wer-sind-diese-leute-eigentlich
+      title: "Wer sind diese Leute eigentlich?"
+      path: chapters/07-cicero-die-rache-und-ein-paar-gedanken-u/sections/03-wer-sind-diese-leute-eigentlich.md
+  - id: ch-08-vercingetorix
+    title: "Vercingetorix"
+    path: chapters/08-vercingetorix
+    status: ready_for_approval
+    sections:
+    - id: sec-08-01-verbrannte-erde
+      title: "Verbrannte Erde"
+      path: chapters/08-vercingetorix/sections/01-verbrannte-erde.md
+    - id: sec-08-02-gergovia
+      title: "Gergovia"
+      path: chapters/08-vercingetorix/sections/02-gergovia.md
+    - id: sec-08-03-alesia
+      title: "Alesia"
+      path: chapters/08-vercingetorix/sections/03-alesia.md
+  - id: ch-09-das-letzte-kapitel
+    title: "Das letzte Kapitel"
+    path: chapters/09-das-letzte-kapitel
+    status: ready_for_approval
+    sections:
+    - id: sec-09-01-der-mitarbeiter
+      title: "Der Mitarbeiter"
+      path: chapters/09-das-letzte-kapitel/sections/01-der-mitarbeiter.md
+    - id: sec-09-02-uxellodunum
+      title: "Uxellodunum"
+      path: chapters/09-das-letzte-kapitel/sections/02-uxellodunum.md
+    - id: sec-09-03-alle-rechnungen
+      title: "Alle Rechnungen"
+      path: chapters/09-das-letzte-kapitel/sections/03-alle-rechnungen.md
 
 public:
   site: true
   theme: modern
+
+style:
+  perspective: "er/sie (nicht involvierter Außenstehender, kommentiert aus heutiger Sicht)"
+  tense: "Präteritum, gelegentlich Perfekt"
+  address: "gelegentlich direkte Leseransprache („Man muss sich das so vorstellen …“)"
+  register: "österreichisches Deutsch, plaudernd, trocken, selbstironisch"
+  tone: ["trockener Humor", "österreichisch", "kein Pathos"]
+  features: ["Bilder aus Technik, Wirtschaft und Bürokratie", "lange Sätze im Wechsel mit sehr kurzen", "knappe, schnoddrige Dialoge", "Running Gag: der Sekretär und die Rechnung", "Kapitelende mit Bild oder Dialog"]
+  avoid: ["tauchen wir ein", "begeben wir uns auf eine Reise", "es ist wichtig zu beachten", "letztendlich", "schmieden", "Meilenstein", "Leuchtturm", "Herzschlag", "Symphonie", "revolutionieren", "Zusammenfassend lässt sich sagen", "Im Großen und Ganzen", "Ein weiterer wichtiger Aspekt ist", "In der heutigen Welt"]
+  source: editorial/ERZAEHLSTIMME.md
