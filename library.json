@@ -114,9 +114,9 @@
       "work_branch": "ghostwriter/buch/der-gallische-krieg",
       "author": "Gaius Julius Caesar; Aulus Hirtius · Übersetzung Anton Baumstark",
       "chapters_total": 8,
-      "chapters_approved": 0,
-      "sections_total": 8,
-      "sections_approved": 8,
+      "chapters_approved": 8,
+      "sections_total": 403,
+      "sections_approved": 403,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -125,16 +125,9 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 2,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-14T10:15:31Z",
-      "last_commit": "Zeitleiste aus dem Werktext übernommen (46 Ereignisse)",
+      "pending": 0,
+      "updated_at": "2026-12-15T00:02:51Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null
     },
