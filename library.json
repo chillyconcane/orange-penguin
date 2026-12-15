@@ -128,15 +128,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 0,
-        "other": 1
-      },
-      "updated_at": "2026-12-15T00:38:56Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-15T02:40:22+01:00",
+      "last_commit": "Personenprofile: Aussehen, Alter und Bildmerkmale ergänzen (#158)",
       "editions": [],
       "last_edition": null
     },
