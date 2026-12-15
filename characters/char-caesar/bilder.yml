@@ -16,9 +16,39 @@ bilder:
   werkzeug: FAL MCP
   modell: google/nano-banana-3/edit
   quelle_profil: d9b80d13628f62b0
-  status: gewaehlt
+  status: idee
   herkunft:
     figur: profil
     stil: autor
     aussehen: bildgestaltung
     kleidung: bildgestaltung
+- id: bild-002
+  datei: bilder/bild-002.png
+  sha256: e215a5d3a68eda7857096e096323f0578932653347767026e20c29b3719d2570
+  angelegt: '2026-12-15T20:52:00+00:00'
+  art: erzeugung
+  prompt: 'Warm, softly realistic historical WATERCOLOR illustration on textured cream parchment, translucent ochre and sienna washes, muted terracotta red and olive green, fine restrained facial detail, diffuse natural daylight, soft painted edges fading into blank parchment. Handmade watercolor, not photography, not CGI. Chest-up portrait of Gaius Julius Caesar, about 50 years old, modeled on the Tusculum portrait bust: broad, full face with a high forehead and deeply receding hairline, thin short hair combed forward over the forehead, prominent cheekbones, strong nose, deep nasolabial folds, thin firm lips, lined weathered skin, thick muscular neck, clean shaven, dark alert eyes, serious calculating gaze. NO laurel wreath. Bronze muscle cuirass with pteryges and a subdued terracotta-red military cloak. Gentle three-quarter turn, face fully visible, no hands in frame, faint unfocused hint of a Gallic hillside dissolving into parchment. Square 1:1, generous margin. No text, no lettering, no frame, no watermark. A painterly artistic reconstruction, not a historical photograph.'
+  eingabe: []
+  werkzeug: ImagineArt MCP
+  modell: imagine-art-2.0
+  status: gewaehlt
+  herkunft:
+    figur: profil
+    stil: autor
+    aussehen: autor
+    kleidung: autor
+- id: bild-003
+  datei: bilder/bild-003.png
+  sha256: 3ee2eb94c7e0877c4cb7038505dc8e82b16e08d3643ca0ab504e6d7b096dacf7
+  angelegt: '2026-12-15T21:03:00+00:00'
+  art: erzeugung
+  prompt: 'Warm, softly realistic historical WATERCOLOR illustration on textured cream parchment, translucent ochre and sienna washes, muted terracotta red and olive green, fine restrained facial detail, diffuse natural daylight, soft painted edges fading into blank parchment. Handmade watercolor, not photography, not CGI. Portrait of Gaius Julius Caesar, about 50 years old, modeled on the Tusculum portrait bust: broad, full, lined face, high forehead, deeply receding hairline, thin short hair combed forward, prominent cheekbones, strong nose, thin firm lips, thick neck, clean shaven, sharp dark eyes. NO laurel wreath. Different pose from a plain bust: half-length figure standing in profile view looking to the left toward the horizon, one arm resting on the pommel of a sheathed gladius at his belt, bronze muscle cuirass and a terracotta-red paludamentum cloak over the shoulder, a faint unfocused Gallic hillside and a few distant tents dissolving into parchment. Square 1:1, generous margin. No text, no lettering, no frame, no watermark. A painterly artistic reconstruction, not a historical photograph.'
+  eingabe: []
+  werkzeug: ImagineArt MCP
+  modell: imagine-art-2.0
+  status: gewaehlt
+  herkunft:
+    figur: profil
+    stil: autor
+    aussehen: autor
+    kleidung: autor
