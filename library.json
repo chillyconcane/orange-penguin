@@ -2,12 +2,12 @@
   "format": 1,
   "repo": "chillyconcane/orange-penguin",
   "program": {
-    "version": "1.9.9",
+    "version": "1.9.10",
     "upstream": "ploeffler/GhostWriter:main",
-    "ui_version": "1.9.9",
-    "ui_commit": "2348f45ccb922a1bf92ef86372ea010496151dc0",
-    "skills_version": "1.9.9",
-    "last_update": "2026-12-15T00:12:17Z",
+    "ui_version": "1.9.10",
+    "ui_commit": "8dec914d12b591c8ed797636b945960c161d341c",
+    "skills_version": "1.9.10",
+    "last_update": "2026-12-15T04:32:41Z",
     "skipped_workflows": []
   },
   "secret_names": [
@@ -38,9 +38,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 653,
+        "sections": {
+          "total": 4,
+          "open": 0,
+          "written": 4,
+          "approved": 4
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 653,
+            "sections": {
+              "total": 4,
+              "open": 0,
+              "written": 4,
+              "approved": 4
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:12:22Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:32:48Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-kurze-geschichten-fuer-erwachsene",
@@ -68,9 +90,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1381,
+        "sections": {
+          "total": 7,
+          "open": 0,
+          "written": 7,
+          "approved": 7
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1381,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 7
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:12:28Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:32:54Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-erwachsene",
@@ -98,9 +142,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1381,
+        "sections": {
+          "total": 7,
+          "open": 0,
+          "written": 7,
+          "approved": 7
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1381,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 7
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:12:34Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:33:00Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-erwachsene",
@@ -128,9 +194,51 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
+      "progress": {
+        "words": 77051,
+        "sections": {
+          "total": 403,
+          "open": 0,
+          "written": 403,
+          "approved": 403
+        },
+        "history": [
+          {
+            "date": "2026-12-05",
+            "words": 77733,
+            "sections": {
+              "total": 403,
+              "open": 395,
+              "written": 8,
+              "approved": 0
+            }
+          },
+          {
+            "date": "2026-12-08",
+            "words": 77051,
+            "sections": {
+              "total": 403,
+              "open": 395,
+              "written": 8,
+              "approved": 8
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "words": 77051,
+            "sections": {
+              "total": 403,
+              "open": 0,
+              "written": 403,
+              "approved": 403
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 0,
-      "updated_at": "2026-12-15T02:45:11+01:00",
-      "last_commit": "Merge pull request #160 from chillyconcane/ghostwriter/buch/der-gallische-krieg",
+      "updated_at": "2026-12-15T04:33:09Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null
     },
@@ -156,9 +264,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 617,
+        "sections": {
+          "total": 4,
+          "open": 0,
+          "written": 4,
+          "approved": 4
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 617,
+            "sections": {
+              "total": 4,
+              "open": 0,
+              "written": 4,
+              "approved": 4
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:12:49Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:33:15Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-zum-schmunzeln",
@@ -186,9 +316,51 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 953,
+        "sections": {
+          "total": 7,
+          "open": 0,
+          "written": 7,
+          "approved": 7
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 950,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 7
+            }
+          },
+          {
+            "date": "2026-12-05",
+            "words": 951,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 7
+            }
+          },
+          {
+            "date": "2026-12-08",
+            "words": 953,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 7
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:12:55Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:33:21Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-kleine-abenteuer",
@@ -216,9 +388,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 393,
+        "sections": {
+          "total": 3,
+          "open": 0,
+          "written": 3,
+          "approved": 3
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 393,
+            "sections": {
+              "total": 3,
+              "open": 0,
+              "written": 3,
+              "approved": 3
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:13:01Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:33:27Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-zum-schmunzeln",
@@ -246,9 +440,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 400,
+        "sections": {
+          "total": 2,
+          "open": 0,
+          "written": 2,
+          "approved": 2
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 400,
+            "sections": {
+              "total": 2,
+              "open": 0,
+              "written": 2,
+              "approved": 2
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:13:07Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:33:33Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-tierisch-erzaehlt",
@@ -276,9 +492,51 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 400,
+        "sections": {
+          "total": 9,
+          "open": 0,
+          "written": 9,
+          "approved": 9
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 392,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 9
+            }
+          },
+          {
+            "date": "2026-12-06",
+            "words": 400,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 7
+            }
+          },
+          {
+            "date": "2026-12-08",
+            "words": 400,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 9
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 0,
-      "updated_at": "2026-12-15T00:13:13Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:33:39Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-kinder",
@@ -306,9 +564,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 441,
+        "sections": {
+          "total": 3,
+          "open": 0,
+          "written": 3,
+          "approved": 3
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 441,
+            "sections": {
+              "total": 3,
+              "open": 0,
+              "written": 3,
+              "approved": 3
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:13:18Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:33:44Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-zum-schmunzeln",
@@ -336,9 +616,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 570,
+        "sections": {
+          "total": 2,
+          "open": 0,
+          "written": 2,
+          "approved": 2
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 570,
+            "sections": {
+              "total": 2,
+              "open": 0,
+              "written": 2,
+              "approved": 2
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 0,
-      "updated_at": "2026-12-15T00:13:24Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:33:50Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-worte-zum-klingen",
@@ -366,9 +668,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 556,
+        "sections": {
+          "total": 4,
+          "open": 0,
+          "written": 4,
+          "approved": 4
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 556,
+            "sections": {
+              "total": 4,
+              "open": 0,
+              "written": 4,
+              "approved": 4
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:13:29Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:33:55Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-tierisch-erzaehlt",
@@ -396,9 +720,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1065,
+        "sections": {
+          "total": 6,
+          "open": 0,
+          "written": 6,
+          "approved": 6
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1065,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 6
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:13:34Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:01Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-kleine-abenteuer",
@@ -426,9 +772,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 470,
+        "sections": {
+          "total": 4,
+          "open": 0,
+          "written": 4,
+          "approved": 4
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 470,
+            "sections": {
+              "total": 4,
+              "open": 0,
+              "written": 4,
+              "approved": 4
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:13:40Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:07Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-tierisch-erzaehlt",
@@ -456,9 +824,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 838,
+        "sections": {
+          "total": 9,
+          "open": 0,
+          "written": 9,
+          "approved": 9
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 838,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 9
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:13:46Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:13Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-kinder",
@@ -486,9 +876,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1542,
+        "sections": {
+          "total": 6,
+          "open": 0,
+          "written": 6,
+          "approved": 6
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1542,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 6
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:13:52Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:19Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-zum-schmunzeln",
@@ -516,9 +928,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 225,
+        "sections": {
+          "total": 2,
+          "open": 0,
+          "written": 2,
+          "approved": 2
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 225,
+            "sections": {
+              "total": 2,
+              "open": 0,
+              "written": 2,
+              "approved": 2
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 0,
-      "updated_at": "2026-12-15T00:13:58Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:25Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-worte-zum-klingen",
@@ -546,9 +980,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1303,
+        "sections": {
+          "total": 7,
+          "open": 0,
+          "written": 7,
+          "approved": 7
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1303,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 7
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:14:03Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:30Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-erwachsene",
@@ -576,9 +1032,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 308,
+        "sections": {
+          "total": 2,
+          "open": 0,
+          "written": 2,
+          "approved": 2
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 308,
+            "sections": {
+              "total": 2,
+              "open": 0,
+              "written": 2,
+              "approved": 2
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 0,
-      "updated_at": "2026-12-15T00:14:10Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:36Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-worte-zum-klingen",
@@ -606,9 +1084,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1122,
+        "sections": {
+          "total": 9,
+          "open": 0,
+          "written": 9,
+          "approved": 9
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1122,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 9
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:14:15Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:42Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-kinder",
@@ -636,9 +1136,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 466,
+        "sections": {
+          "total": 2,
+          "open": 0,
+          "written": 2,
+          "approved": 2
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 466,
+            "sections": {
+              "total": 2,
+              "open": 0,
+              "written": 2,
+              "approved": 2
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 0,
-      "updated_at": "2026-12-15T00:14:21Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:48Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-worte-zum-klingen",
@@ -666,9 +1188,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1613,
+        "sections": {
+          "total": 9,
+          "open": 0,
+          "written": 9,
+          "approved": 9
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1613,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 9
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:14:26Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:53Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-kurze-geschichten-fuer-erwachsene",
@@ -696,9 +1240,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 593,
+        "sections": {
+          "total": 4,
+          "open": 0,
+          "written": 4,
+          "approved": 4
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 593,
+            "sections": {
+              "total": 4,
+              "open": 0,
+              "written": 4,
+              "approved": 4
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:14:31Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:34:59Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-zum-schmunzeln",
@@ -726,9 +1292,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1364,
+        "sections": {
+          "total": 6,
+          "open": 0,
+          "written": 6,
+          "approved": 6
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1364,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 6
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:14:37Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:35:05Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-zum-schmunzeln",
@@ -756,9 +1344,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 184,
+        "sections": {
+          "total": 2,
+          "open": 0,
+          "written": 2,
+          "approved": 2
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 184,
+            "sections": {
+              "total": 2,
+              "open": 0,
+              "written": 2,
+              "approved": 2
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 0,
-      "updated_at": "2026-12-15T00:14:43Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:35:11Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-tierisch-erzaehlt",
@@ -786,9 +1396,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1756,
+        "sections": {
+          "total": 10,
+          "open": 0,
+          "written": 10,
+          "approved": 10
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1756,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 10
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:14:48Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:35:16Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-maerchen-fuer-erwachsene",
@@ -816,9 +1448,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 1696,
+        "sections": {
+          "total": 10,
+          "open": 0,
+          "written": 10,
+          "approved": 10
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 1696,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 10
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:14:54Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:35:22Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-kleine-abenteuer",
@@ -846,9 +1500,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 737,
+        "sections": {
+          "total": 4,
+          "open": 0,
+          "written": 4,
+          "approved": 4
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 737,
+            "sections": {
+              "total": 4,
+              "open": 0,
+              "written": 4,
+              "approved": 4
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:15:00Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:35:28Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-kurze-geschichten-fuer-erwachsene",
@@ -876,9 +1552,31 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": true,
+      "progress": {
+        "words": 564,
+        "sections": {
+          "total": 4,
+          "open": 0,
+          "written": 4,
+          "approved": 4
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 564,
+            "sections": {
+              "total": 4,
+              "open": 0,
+              "written": 4,
+              "approved": 4
+            }
+          }
+        ],
+        "goals": {}
+      },
       "pending": 1,
-      "updated_at": "2026-12-15T00:15:06Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "updated_at": "2026-12-15T04:35:34Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.9.10 (3f31d8e)",
       "editions": [],
       "last_edition": null,
       "series": "ser-kurze-geschichten-fuer-erwachsene",
