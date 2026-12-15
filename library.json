@@ -126,16 +126,9 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T00:12:43Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.9 (a7daceb)",
+      "pending": 0,
+      "updated_at": "2026-12-15T01:32:25+01:00",
+      "last_commit": "Merge pull request #155 from chillyconcane/ghostwriter/buch/der-gallische-krieg",
       "editions": [],
       "last_edition": null
     },
