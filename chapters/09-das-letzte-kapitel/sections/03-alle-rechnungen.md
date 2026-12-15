@@ -21,11 +21,11 @@ Im Jahr 50 ritt Caesar noch einmal durch das Land, von Stadt zu Stadt, als hätt
 
 In Rom war die Lage unübersichtlich geworden. Pompeius, sein ehemaliger Schwiegersohn, stand nicht mehr auf seiner Seite. Der Senat verlangte, dass Caesar sein Kommando abgebe. Die Frist für sein Amt in Gallien lief ab, und man wollte ihn als Privatmann sehen, ohne Truppen und ohne Schutz, vor einem Gericht. Er hatte acht Jahre Zeit gehabt, sich Feinde zu machen, und die meisten hatte er gut gepflegt.
 
-Er verbrachte den Winter in Oberitalien, in Ravenna, und die Städte der Gegend bereiteten ihm einen Empfang, wie man ihn sonst nur Göttern bereitet. Es gab Zeremonien, Gebete, Feiern, die alle Rechnungen vergessen ließen. Plutarch rechnet ihm später vor, er habe in diesen acht Jahren achthundert Städte erobert, dreihundert Stämme unterworfen und drei Millionen Gegner bekämpft, von denen eine Million gefallen und eine Million versklavt worden sei. Die Zahlen sind jedem Zahlenfreund verdächtig. Widersprochen hat Caesar nicht.
+Er verbrachte den Winter in Oberitalien, in Ravenna, und die Städte der Gegend bereiteten ihm einen Empfang, wie man ihn sonst nur Göttern bereitet. Es gab Feiern, die alle Rechnungen vergessen ließen. Plutarch rechnet ihm später vor, er habe in diesen acht Jahren achthundert Städte erobert, dreihundert Stämme unterworfen und drei Millionen Gegner bekämpft, von denen eine Million gefallen und eine Million versklavt worden sei. Die Zahlen sind jedem Zahlenfreund verdächtig. Widersprochen hat Caesar nicht.
 
-Seine Schulden waren verschwunden. Das Gold aus Gallien hatte sie beglichen, so, wie es auch die Schulden von allen anderen beglichen hatte, die ihn begleitet hatten. Der Sekretär stellte fest, dass er nichts mehr auszurechnen hatte, und fragte sich, wozu man ihn nun noch brauchte.
+Seine Schulden waren bezahlt, mit gallischem Gold. Der Sekretär stellte fest, dass er nichts mehr auszurechnen hatte, und fragte sich, wozu man ihn nun noch brauchte.
 
-Es war der Winter des Jahres 50. Nur ein Fluss in Oberitalien, der Rubikon, wusste schon, was im Frühjahr kommen würde.
+Es war der Winter des Jahres 50. Nur ein Fluss in Oberitalien, der Rubikon, wusste schon, was im Winter darauf kommen würde.
 
 An einem Abend, in Ravenna, saß Caesar am Tisch und las einen Brief aus Rom. Er las ihn langsam zu Ende.
 

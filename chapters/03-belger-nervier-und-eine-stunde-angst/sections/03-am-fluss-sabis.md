@@ -25,7 +25,7 @@ Er lief die Linie ab. Bei der Zehnten sprach er ein paar Worte, bei den anderen 
 
 Das war der Wendepunkt. Wer zugesehen hätte, hätte ihn nur als Mann gesehen, der in eine Menge läuft. Gesehen haben ihn die Legionäre, und die hielten.
 
-Die Nervier fochten weiter, bis ihre Toten so hoch lagen, dass die Nachrückenden auf ihnen standen und von dort aus Speere zurückwarfen. Am Ende, so schreibt Caesar, seien von sechshundert Ratsherren drei übrig geblieben, und von sechzigtausend Kämpfern fünfhundert. Er schreibt es ohne Zorn und ohne Mitleid, wie jemand, der sich eine Ziffer notiert. Zahlen, die zu genau stimmen, soll man misstrauisch betrachten. Das war das einzige Mal, dass der Sekretär sich getraut hat, das auszusprechen.
+Die Nervier fochten weiter, bis ihre Toten so hoch lagen, dass die Nachrückenden auf ihnen standen und von dort aus Speere zurückwarfen. Am Ende, so schreibt Caesar, seien von sechshundert Ratsherren drei übrig geblieben, und von sechzigtausend Kämpfern fünfhundert. Er schreibt es ohne Zorn und ohne Mitleid, wie jemand, der sich eine Ziffer notiert. Der Sekretär hob an dieser Stelle zum einzigen Mal die Augenbraue. Drei von sechshundert, sagte er, so genau zähle man nur, wenn man ein Ergebnis braucht.
 
 „Was soll ich schreiben?“, fragte er am Abend.
 

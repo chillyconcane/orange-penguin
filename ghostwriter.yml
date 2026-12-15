@@ -104,20 +104,20 @@ structure:
     - id: sec-01-03-die-zehnte-und-die-wagenburg
       title: "Die Zehnte und die Wagenburg"
       path: chapters/01-das-jahr-der-helvetier/sections/03-die-zehnte-und-die-wagenburg.md
-  - id: ch-02-ariovist-und-die-panik-von-besan-on
+  - id: ch-02-ariovist-und-die-panik-von-besancon
     title: "Ariovist und die Panik von Besançon"
-    path: chapters/02-ariovist-und-die-panik-von-besan-on
+    path: chapters/02-ariovist-und-die-panik-von-besancon
     status: ready_for_approval
     sections:
     - id: sec-02-01-der-koenig-an-der-falschen-adresse
       title: "Der König an der falschen Adresse"
-      path: chapters/02-ariovist-und-die-panik-von-besan-on/sections/01-der-koenig-an-der-falschen-adresse.md
-    - id: sec-02-02-besan-on
+      path: chapters/02-ariovist-und-die-panik-von-besancon/sections/01-der-koenig-an-der-falschen-adresse.md
+    - id: sec-02-02-besancon
       title: "Besançon"
-      path: chapters/02-ariovist-und-die-panik-von-besan-on/sections/02-besan-on.md
+      path: chapters/02-ariovist-und-die-panik-von-besancon/sections/02-besancon.md
     - id: sec-02-03-ein-gespraech-auf-einem-huegel
       title: "Ein Gespräch auf einem Hügel"
-      path: chapters/02-ariovist-und-die-panik-von-besan-on/sections/03-ein-gespraech-auf-einem-huegel.md
+      path: chapters/02-ariovist-und-die-panik-von-besancon/sections/03-ein-gespraech-auf-einem-huegel.md
   - id: ch-03-belger-nervier-und-eine-stunde-angst
     title: "Belger, Nervier und eine Stunde Angst"
     path: chapters/03-belger-nervier-und-eine-stunde-angst
@@ -136,7 +136,7 @@ structure:
       title: "Die Aduatuker"
       path: chapters/03-belger-nervier-und-eine-stunde-angst/sections/04-die-aduatuker.md
   - id: ch-04-das-jahr-56-schiffe-nebel-und-wein
-    title: "Das Jahr 56: Schiffe, Nebel und Wein"
+    title: "Das Jahr 56: Die Alpen, die Veneter und die Sümpfe"
     path: chapters/04-das-jahr-56-schiffe-nebel-und-wein
     status: ready_for_approval
     sections:

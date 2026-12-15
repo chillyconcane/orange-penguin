@@ -27,6 +27,6 @@ Da sprang der Adlerträger der Zehnten Legion über Bord. „Springt, Kameraden�
 
 Die Legionäre folgten. Die Briten wichen zurück. Es wäre ein Sieg geworden, hätten die Reiterschiffe die Insel erreicht. Aber ein Sturm trieb sie zurück, und in der Nacht kam Vollmond, mit Springflut, die Caesar nicht kannte. Die römischen Kriegsschiffe, die man an den Strand gezogen hatte, füllten sich mit Wasser, die Lastschiffe zerrissen sich an den Ankern. Einige Boote waren gesunken, die anderen unbrauchbar. Es gab kein Material zur Reparatur, keinen Proviant für den Winter, und die Briten merkten es.
 
-Sie warteten und griffen die siebte Legion an, die beim Getreideschneiden war. Die Römer schlugen zurück. Es regnete, die Briten baten um Frieden und gaben Geiseln, die niemals ankamen. Caesar ließ die schlimmsten Schiffe ausschlachten, flickte die anderen und fuhr zurück, noch vor der Tagundnachtgleiche, und er schrieb: Ein Mann müsse sich nicht für Jahreszeiten schämen.
+Sie warteten und griffen die siebte Legion an, die beim Getreideschneiden war. Die Römer schlugen zurück. Es regnete, die Briten baten um Frieden und gaben Geiseln, die zum größten Teil nie ankamen. Caesar ließ die schlimmsten Schiffe ausschlachten, flickte die anderen und fuhr zurück, noch vor der Tagundnachtgleiche, denn danach kamen die Stürme.
 
 Der Senat in Rom dankte ihm zwanzig Tage lang. Es war die längste Dankfeier, die es je gab.
