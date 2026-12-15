@@ -11,6 +11,7 @@
     "skipped_workflows": []
   },
   "secret_names": [
+    "ANTHROPIC_API_KEY",
     "GHOSTWRITER_UPDATE_TOKEN"
   ],
   "books": [
@@ -127,8 +128,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-15T01:32:25+01:00",
-      "last_commit": "Merge pull request #155 from chillyconcane/ghostwriter/buch/der-gallische-krieg",
+      "updated_at": "2026-12-15T00:38:56Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null
     },
@@ -986,6 +987,7 @@
     }
   ],
   "secrets": {
+    "ANTHROPIC_API_KEY": false,
     "GHOSTWRITER_UPDATE_TOKEN": true
   }
 }
