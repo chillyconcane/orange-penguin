@@ -30,8 +30,8 @@ ai_settings:
 ai_providers:
   available: []
   default:
-    provider: "chat"
-    model: ""
+    provider: openhands
+    model: ''
   research:
     provider: ""
     model: ""
