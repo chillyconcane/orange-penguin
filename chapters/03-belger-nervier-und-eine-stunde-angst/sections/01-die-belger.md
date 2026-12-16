@@ -17,7 +17,7 @@ Das Jahr 57 vor Christus: Caesar zieht gegen die Belger. Am Fluss Sabis steht er
 
 ## Manuskript
 
-Im Norden Galliens, hinter der Seine und der Marne, lebten die Belger, und nach Caesars Urteil waren sie die Tapfersten unter den Galliern. Er begründete das hübsch: Sie wohnten am weitesten von der römischen Provinz weg, kein Händler brachte ihnen Wein oder Salben, und Leute, die nichts Weiches kennen, bleiben hart. Man kann das als Lob lesen oder als Warnhinweis auf Weinkarten.
+Weiter im Norden, hinter der Seine und der Marne, lebten die Belger, und nach Caesars Urteil waren sie die Tapfersten unter den Galliern. Er begründete das anschaulich: Sie wohnten am weitesten von der römischen Provinz weg, kein Händler brachte ihnen Wein oder Salben, und Leute, die nichts Weiches kennen, bleiben hart. Man kann das als Lob lesen oder als Warnhinweis auf Weinkarten.
 
 Die Belger hörten, dass Caesar in Gallien überwinterte, und kamen zum Schluss, dass das nur eines bedeuten konnte: Er wollte bleiben. Sie schlossen sich zusammen, schworen einander, tauschten Geiseln und stellten eine Armee auf, die sich nach Caesars Zahlen auf knapp dreihunderttausend Mann belief. Ob die Zahl stimmt, kann man bezweifeln. Es war jedenfalls eine Menge, bei der man nicht mehr an einzelne Gesichter dachte.
 

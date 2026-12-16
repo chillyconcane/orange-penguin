@@ -19,7 +19,7 @@ Die Häduer und Sequaner rufen Caesar gegen den Suebenkönig Ariovist zu Hilfe. 
 
 Kaum waren die Helvetier verabschiedet, standen die Gesandten fast ganz Galliens bei Caesar auf der Matte. Sie gratulierten höflich und fügten an, sie hätten noch ein kleines Anliegen.
 
-Das kleine Anliegen hieß Ariovist. Er war König der Sueben, ein Germane mit Ellbogen, und man hatte ihn vor Jahren als Söldner ins Land geholt, um den Sequanern gegen die Häduer zu helfen. Er hatte gewonnen, und zwar gründlich. Dann hatte er beschlossen zu bleiben. Ein Drittel des Sequanerlandes hatte er sich genommen, und jetzt wollte er ein zweites Drittel, weil sich inzwischen weitere hunderttausend Landsleute über den Rhein gedrängt hatten und auch Platz brauchten.
+Das kleine Anliegen hieß Ariovist. Er war König der Sueben, ein Germane mit Ellbogen, und man hatte ihn vor Jahren als Söldner ins Land geholt, um den Sequanern gegen die Häduer zu helfen. Er hatte gewonnen, und zwar restlos. Dann hatte er beschlossen zu bleiben. Ein Drittel des Sequanerlandes hatte er sich genommen, und jetzt wollte er ein zweites Drittel, weil sich inzwischen weitere hunderttausend Landsleute über den Rhein gedrängt hatten und auch Platz brauchten.
 
 Das ist, im kleinen Maßstab, ein bekanntes Muster. Man lädt einen Handwerker ein, um die Dachrinne zu richten, und drei Jahre später wohnt seine ganze Verwandtschaft im ersten Stock.
 

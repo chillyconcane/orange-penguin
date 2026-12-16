@@ -23,7 +23,7 @@ Hier legt er im Buch einen Exkurs ein, den man wie einen Fremdenverkehrsprospekt
 
 Die Germanen, so geht es weiter, hätten keine Druiden und keine Opfer, aber viel Jagd und Krieg. Sie schätzten es, wenn ihr Land ringsum verödet war, denn das zeige, dass keiner wage, ihnen nahezukommen. Sie hielten sich an Milch, Käse und Fleisch und bauten kaum Getreide. Ein junger Mann, der lange keine Frau berührt habe, gelte als besonders kräftig, schreibt er, was Caesar nach dem Stand seiner eigenen Biografie wahrscheinlich nicht selbst überprüft hat.
 
-Es folgt der Herkynische Wald, ein Wald, so groß, dass man ihn in sechzig Tagen nicht durchwandern könne, und mit Tieren, die es sonst nirgends gebe: einem Ochsen mit einem Horn auf der Stirn und Elchen ohne Kniegelenke, die schlafend an Bäumen lehnten und mit den Bäumen umfielen, wenn man sie ansägte. Der Sekretär verzog beim Abschreiben nur kurz das Gesicht. „Das mit den Elchen“, sagte er, „sollten wir streichen.“
+Es folgt der Herkynische Wald. Er sei so groß, dass man ihn in sechzig Tagen nicht durchwandern könne. Dazu kämen Tiere, die es sonst nirgends gebe: ein Ochse mit einem Horn auf der Stirn und Elche ohne Kniegelenke. Die lehnten sich zum Schlafen an Bäume und fielen mit ihnen um, wenn man sie ansägte. Der Sekretär verzog beim Abschreiben nur kurz das Gesicht. „Das mit den Elchen“, sagte er, „sollten wir streichen.“
 
 „Warum? Es ist plausibel.“
 

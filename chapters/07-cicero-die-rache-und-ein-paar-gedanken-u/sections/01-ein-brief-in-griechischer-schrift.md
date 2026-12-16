@@ -23,6 +23,6 @@ Die Gallier belagerten das Lager nach den Regeln, die sie bei den Römern gelern
 
 Quintus war am Ende. Er war krank, wollte aber nicht schlafen, und seine Männer hatten kaum zwei Tage Ruhe. Es kamen mehrere Boten, die Caesar erreichen sollten. Die Gallier fingen sie alle ab und folterten sie vor dem Lager. Dann meldete sich ein Nervier namens Vertico, ein Adeliger, der zu den Römern übergelaufen war. Er überredete einen seiner Sklaven, der als Gallier unter Galliern nicht auffiel, und versprach ihm die Freiheit. Man band einen Brief an einen Speer, der Sklave ging aus dem Lager und kam bis zu Caesar.
 
-Der Brief war in griechischer Schrift verfasst. Caesar sagt, damit ihn niemand lesen könne, falls er abgefangen werde. Als Geheimcode taugte das nur begrenzt, denn auch die Gallier schrieben gern griechisch. Zum Amüsieren blieb aber keine Zeit. Der Sekretär, der als Einziger nicht erschrak, notierte lakonisch: „Eingang: Hilferuf. Absender: Quintus. Kein Datum, kein Betreff.“
+Der Brief war in griechischer Schrift verfasst. Caesar sagt, damit ihn niemand lesen könne, falls er abgefangen werde. Als Geheimcode taugte das nur begrenzt, denn auch die Gallier schrieben gern griechisch. Zum Amüsieren blieb aber keine Zeit. Der Sekretär, der als Einziger nicht erschrak, vermerkte trocken: „Eingang: Hilferuf. Absender: Quintus. Kein Datum, kein Betreff.“
 
 Caesar brach auf. Er hatte zwei Legionen bei sich, siebentausend Mann, und noch am gleichen Abend einen Plan.
