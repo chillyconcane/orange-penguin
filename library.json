@@ -244,9 +244,9 @@
     },
     {
       "branch": "buch/der-gallische-krieg-modern-erzaehlt",
-      "title": "Der Gallische Krieg – modern erzählt",
-      "title_short": "Der Gallische Krieg – modern erzählt",
-      "slug": "der-gallische-krieg-modern-erzaehlt",
+      "title": "Von Flucht und Eroberung",
+      "title_short": "Von Flucht und Eroberung",
+      "slug": "von-flucht-und-eroberung",
       "language": "de",
       "status": "ready",
       "current_edition": 0,
@@ -297,15 +297,8 @@
         "goals": {}
       },
       "pending": 2,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-16T10:05:14Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.15 (d289ed5)",
+      "updated_at": "2026-12-16T13:10:34+01:00",
+      "last_commit": "Merge pull request #165 from chillyconcane/claude/project-thread-f99nir",
       "editions": [],
       "last_edition": null,
       "jobs": {
