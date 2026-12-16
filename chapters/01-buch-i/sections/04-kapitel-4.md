@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.4 Anklage gegen Orgetorix
+# Anklage gegen Orgetorix
 
 ## Ziel des Abschnitts
 

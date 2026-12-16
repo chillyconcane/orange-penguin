@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.34 Die zerstreuten Feinde
+# Die zerstreuten Feinde
 
 ## Ziel des Abschnitts
 

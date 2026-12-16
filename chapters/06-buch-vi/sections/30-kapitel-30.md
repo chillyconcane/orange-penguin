@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.30 Basilus überfällt Ambiorix
+# Basilus überfällt Ambiorix
 
 ## Ziel des Abschnitts
 

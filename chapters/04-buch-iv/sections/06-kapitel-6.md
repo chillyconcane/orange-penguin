@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.6 Die Einladung der Gallier
+# Die Einladung der Gallier
 
 ## Ziel des Abschnitts
 

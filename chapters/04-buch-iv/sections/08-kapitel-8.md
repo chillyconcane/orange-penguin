@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.8 Caesars Antwort
+# Caesars Antwort
 
 ## Ziel des Abschnitts
 

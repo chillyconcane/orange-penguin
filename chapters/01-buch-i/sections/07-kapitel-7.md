@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.7 Caesars Ankunft bei Genf
+# Caesars Ankunft bei Genf
 
 ## Ziel des Abschnitts
 

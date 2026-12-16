@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.24 Winterlager in Samarobriva
+# Winterlager in Samarobriva
 
 ## Ziel des Abschnitts
 

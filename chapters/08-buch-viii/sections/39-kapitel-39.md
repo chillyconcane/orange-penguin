@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.39 Nachricht von Uxellodunum
+# Nachricht von Uxellodunum
 
 ## Ziel des Abschnitts
 

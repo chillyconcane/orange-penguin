@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.11 Sitten Galliens und Germaniens
+# Sitten Galliens und Germaniens
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.7 Zug gegen die Bellovaken
+# Zug gegen die Bellovaken
 
 ## Ziel des Abschnitts
 

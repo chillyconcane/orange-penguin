@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.46 Caesars Bote an Crassus
+# Caesars Bote an Crassus
 
 ## Ziel des Abschnitts
 

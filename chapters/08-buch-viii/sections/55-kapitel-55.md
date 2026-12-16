@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.55 Die Legionen bei Marcellus
+# Die Legionen bei Marcellus
 
 ## Ziel des Abschnitts
 

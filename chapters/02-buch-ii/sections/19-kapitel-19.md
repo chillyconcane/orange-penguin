@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.19 Der Zug der Legionen
+# Der Zug der Legionen
 
 ## Ziel des Abschnitts
 

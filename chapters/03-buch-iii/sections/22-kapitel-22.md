@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.22 Adiatunnus und die Soldurier
+# Adiatunnus und die Soldurier
 
 ## Ziel des Abschnitts
 

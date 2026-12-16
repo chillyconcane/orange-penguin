@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.26 Die Wache greift ein
+# Die Wache greift ein
 
 ## Ziel des Abschnitts
 

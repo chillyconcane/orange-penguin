@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.54 Die Häuptlinge bei Caesar
+# Die Häuptlinge bei Caesar
 
 ## Ziel des Abschnitts
 

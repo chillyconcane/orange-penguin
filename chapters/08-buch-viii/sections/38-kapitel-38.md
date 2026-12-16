@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.38 Antonius bei den Bellovaken
+# Antonius bei den Bellovaken
 
 ## Ziel des Abschnitts
 

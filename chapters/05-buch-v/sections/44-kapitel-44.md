@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.44 Pulio und Vorenus
+# Pulio und Vorenus
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.53 Caesars Trost
+# Caesars Trost
 
 ## Ziel des Abschnitts
 

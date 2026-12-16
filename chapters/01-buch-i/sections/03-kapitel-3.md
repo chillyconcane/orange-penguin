@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.3 Vorbereitung des Auszugs
+# Vorbereitung des Auszugs
 
 ## Ziel des Abschnitts
 

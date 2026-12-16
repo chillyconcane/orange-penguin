@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.4 Vorrang für Britannien
+# Vorrang für Britannien
 
 ## Ziel des Abschnitts
 

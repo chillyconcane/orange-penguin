@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.35 Der Getreidevorrat
+# Der Getreidevorrat
 
 ## Ziel des Abschnitts
 

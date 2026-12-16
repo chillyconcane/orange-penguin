@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.19 Brandschatzung bei den Sigambren
+# Brandschatzung bei den Sigambren
 
 ## Ziel des Abschnitts
 

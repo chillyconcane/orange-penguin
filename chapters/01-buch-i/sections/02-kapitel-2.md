@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.2 Orgetorix und die Alleinherrschaft
+# Orgetorix und die Alleinherrschaft
 
 ## Ziel des Abschnitts
 

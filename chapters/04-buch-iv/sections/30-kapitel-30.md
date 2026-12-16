@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.30 Die Britannier fassen Mut
+# Die Britannier fassen Mut
 
 ## Ziel des Abschnitts
 

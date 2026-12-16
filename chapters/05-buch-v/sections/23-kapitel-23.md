@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.23 Rückkehr nach Gallien
+# Rückkehr nach Gallien
 
 ## Ziel des Abschnitts
 

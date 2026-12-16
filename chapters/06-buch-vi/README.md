@@ -1,4 +1,4 @@
-# Buch VI – Gallier, Germanen und Ambiorix
+# Gallier, Germanen und Ambiorix
 
 ## Kurzbeschreibung
 

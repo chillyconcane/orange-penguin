@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.21 Caesars Weg zur zehnten Legion
+# Caesars Weg zur zehnten Legion
 
 ## Ziel des Abschnitts
 

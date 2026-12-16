@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.26 Caninius bei den Pictonen
+# Caninius bei den Pictonen
 
 ## Ziel des Abschnitts
 

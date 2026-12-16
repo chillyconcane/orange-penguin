@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.1 Sendschreiben des Hirtius
+# Sendschreiben des Hirtius
 
 ## Ziel des Abschnitts
 

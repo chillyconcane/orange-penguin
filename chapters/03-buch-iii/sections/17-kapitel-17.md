@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.17 Sabinus bei den Unellern
+# Sabinus bei den Unellern
 
 ## Ziel des Abschnitts
 

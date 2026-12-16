@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.19 Der Sturm auf den Hügel
+# Der Sturm auf den Hügel
 
 ## Ziel des Abschnitts
 

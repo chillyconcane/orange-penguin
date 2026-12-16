@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.22 Die Kunstgriffe der Belagerten
+# Die Kunstgriffe der Belagerten
 
 ## Ziel des Abschnitts
 

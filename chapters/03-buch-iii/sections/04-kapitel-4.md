@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.4 Angriff auf das Lager
+# Angriff auf das Lager
 
 ## Ziel des Abschnitts
 

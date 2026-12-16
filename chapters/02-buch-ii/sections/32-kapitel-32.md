@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.32 Caesars Bedingungen
+# Caesars Bedingungen
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.41 Begnadigung der Aeduer
+# Begnadigung der Aeduer
 
 ## Ziel des Abschnitts
 

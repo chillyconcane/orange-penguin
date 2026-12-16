@@ -1,4 +1,4 @@
-# Buch VII – Vercingetorix
+# Vercingetorix
 
 ## Kurzbeschreibung
 

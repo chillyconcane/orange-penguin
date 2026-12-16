@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.17 Die Rede des Liscus
+# Die Rede des Liscus
 
 ## Ziel des Abschnitts
 

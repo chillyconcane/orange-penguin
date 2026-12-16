@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.56 Labienus' Lage
+# Labienus' Lage
 
 ## Ziel des Abschnitts
 

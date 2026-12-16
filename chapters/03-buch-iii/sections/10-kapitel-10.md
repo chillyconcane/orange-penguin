@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.10 Gründe für den Krieg
+# Gründe für den Krieg
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.30 Vercingetorix' Ansehen
+# Vercingetorix' Ansehen
 
 ## Ziel des Abschnitts
 

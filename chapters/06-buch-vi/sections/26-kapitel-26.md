@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.26 Das einhörnige Tier
+# Das einhörnige Tier
 
 ## Ziel des Abschnitts
 

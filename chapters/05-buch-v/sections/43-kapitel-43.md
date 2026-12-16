@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.43 Brand der Hütten
+# Brand der Hütten
 
 ## Ziel des Abschnitts
 

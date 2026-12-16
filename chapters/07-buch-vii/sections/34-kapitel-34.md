@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.34 Caesars Vermittlung
+# Caesars Vermittlung
 
 ## Ziel des Abschnitts
 

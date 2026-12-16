@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.19 Die Anhöhe im Sumpf
+# Die Anhöhe im Sumpf
 
 ## Ziel des Abschnitts
 

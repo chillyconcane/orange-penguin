@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.20 Überfall im Lagerbau
+# Überfall im Lagerbau
 
 ## Ziel des Abschnitts
 

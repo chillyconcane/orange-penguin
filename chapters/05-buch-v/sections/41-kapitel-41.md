@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.41 Die Nervier verhandeln
+# Die Nervier verhandeln
 
 ## Ziel des Abschnitts
 

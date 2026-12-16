@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.42 Caesars Tadel
+# Caesars Tadel
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.1 Nachricht von Clodius' Ermordung
+# Nachricht von Clodius' Ermordung
 
 ## Ziel des Abschnitts
 

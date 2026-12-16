@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.36 Die Bitte um Schonung
+# Die Bitte um Schonung
 
 ## Ziel des Abschnitts
 

@@ -1,4 +1,4 @@
-# Buch I – Helvetier und Ariovist
+# Helvetier und Ariovist
 
 ## Kurzbeschreibung
 

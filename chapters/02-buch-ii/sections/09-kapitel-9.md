@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.9 Der Sumpf zwischen den Heeren
+# Der Sumpf zwischen den Heeren
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.33 Die Streitwagen der Britannier
+# Die Streitwagen der Britannier
 
 ## Ziel des Abschnitts
 

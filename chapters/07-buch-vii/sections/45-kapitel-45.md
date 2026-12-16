@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.45 Täuschung in der Nacht
+# Täuschung in der Nacht
 
 ## Ziel des Abschnitts
 

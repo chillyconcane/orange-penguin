@@ -1,4 +1,4 @@
-# Buch V – Britannien und der Aufstand des Ambiorix
+# Britannien und der Aufstand des Ambiorix
 
 ## Kurzbeschreibung
 

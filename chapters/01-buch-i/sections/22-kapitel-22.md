@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.22 Die Meldung des Considius
+# Die Meldung des Considius
 
 ## Ziel des Abschnitts
 

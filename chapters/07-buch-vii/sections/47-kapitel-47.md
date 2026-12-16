@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.47 Der Rückzugsbefehl
+# Der Rückzugsbefehl
 
 ## Ziel des Abschnitts
 

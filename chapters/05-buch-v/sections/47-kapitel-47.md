@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.47 Crassus' Ankunft
+# Crassus' Ankunft
 
 ## Ziel des Abschnitts
 

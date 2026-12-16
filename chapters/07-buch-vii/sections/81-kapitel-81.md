@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.81 Der nächtliche Angriff
+# Der nächtliche Angriff
 
 ## Ziel des Abschnitts
 

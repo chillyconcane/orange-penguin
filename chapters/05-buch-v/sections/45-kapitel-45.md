@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.45 Die Belagerung dauert an
+# Die Belagerung dauert an
 
 ## Ziel des Abschnitts
 

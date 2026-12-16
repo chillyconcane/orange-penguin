@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.42 Aufruhr bei den Aeduern
+# Aufruhr bei den Aeduern
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.7 Labienus und die Treverer
+# Labienus und die Treverer
 
 ## Ziel des Abschnitts
 

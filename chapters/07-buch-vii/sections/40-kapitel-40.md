@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.40 Zug gegen Litavicus
+# Zug gegen Litavicus
 
 ## Ziel des Abschnitts
 

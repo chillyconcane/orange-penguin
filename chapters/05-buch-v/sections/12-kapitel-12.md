@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.12 Die Bewohner Britanniens
+# Die Bewohner Britanniens
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.37 Das Ende des Titurius
+# Das Ende des Titurius
 
 ## Ziel des Abschnitts
 

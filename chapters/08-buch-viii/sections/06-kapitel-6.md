@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.6 Winterquartiere im Aufstandsgebiet
+# Winterquartiere im Aufstandsgebiet
 
 ## Ziel des Abschnitts
 

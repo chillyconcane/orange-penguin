@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.54 Viridomarus und Eporedorix
+# Viridomarus und Eporedorix
 
 ## Ziel des Abschnitts
 

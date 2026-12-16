@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.43 Die Untersuchung
+# Die Untersuchung
 
 ## Ziel des Abschnitts
 

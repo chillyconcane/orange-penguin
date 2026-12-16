@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.38 Marsch auf Vesontio
+# Marsch auf Vesontio
 
 ## Ziel des Abschnitts
 

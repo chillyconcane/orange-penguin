@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.47 Commius' Gefecht
+# Commius' Gefecht
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.5 Aufbruch der Helvetier
+# Aufbruch der Helvetier
 
 ## Ziel des Abschnitts
 

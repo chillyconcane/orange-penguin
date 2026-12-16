@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.31 Ambiorix' Flucht
+# Ambiorix' Flucht
 
 ## Ziel des Abschnitts
 

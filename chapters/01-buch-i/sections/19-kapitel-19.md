@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.19 Beweise gegen Dumnorix
+# Beweise gegen Dumnorix
 
 ## Ziel des Abschnitts
 

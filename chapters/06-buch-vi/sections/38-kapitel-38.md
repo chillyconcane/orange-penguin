@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.38 Sextius Baculus
+# Sextius Baculus
 
 ## Ziel des Abschnitts
 

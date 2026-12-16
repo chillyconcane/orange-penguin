@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.75 Der Landtag der Gallier
+# Der Landtag der Gallier
 
 ## Ziel des Abschnitts
 

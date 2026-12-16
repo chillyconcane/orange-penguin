@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.15 Die verbrannten Städte
+# Die verbrannten Städte
 
 ## Ziel des Abschnitts
 

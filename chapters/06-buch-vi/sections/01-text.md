@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.1 Truppenaushebung
+# Truppenaushebung
 
 ## Ziel des Abschnitts
 

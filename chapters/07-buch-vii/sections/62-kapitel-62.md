@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.62 Das Treffen am Ufer
+# Das Treffen am Ufer
 
 ## Ziel des Abschnitts
 

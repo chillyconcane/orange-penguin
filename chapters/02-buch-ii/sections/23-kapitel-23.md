@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.23 Angriff der neunten und zehnten Legion
+# Angriff der neunten und zehnten Legion
 
 ## Ziel des Abschnitts
 

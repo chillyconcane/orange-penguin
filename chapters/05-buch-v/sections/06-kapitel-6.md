@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.6 Dumnorix unter den Gesandten
+# Dumnorix unter den Gesandten
 
 ## Ziel des Abschnitts
 

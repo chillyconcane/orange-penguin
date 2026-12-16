@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.8 Die Pläne der Bellovaken
+# Die Pläne der Bellovaken
 
 ## Ziel des Abschnitts
 

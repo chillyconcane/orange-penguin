@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.64 Vercingetorix' Forderungen
+# Vercingetorix' Forderungen
 
 ## Ziel des Abschnitts
 

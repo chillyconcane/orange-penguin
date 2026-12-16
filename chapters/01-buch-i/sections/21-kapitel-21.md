@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.21 Der Nachtmarsch
+# Der Nachtmarsch
 
 ## Ziel des Abschnitts
 

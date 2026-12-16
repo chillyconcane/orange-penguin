@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.74 Die äußere Linie
+# Die äußere Linie
 
 ## Ziel des Abschnitts
 

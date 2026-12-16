@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.8 Labienus bleibt zurück
+# Labienus bleibt zurück
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.58 Labienus' Abbruch
+# Labienus' Abbruch
 
 ## Ziel des Abschnitts
 

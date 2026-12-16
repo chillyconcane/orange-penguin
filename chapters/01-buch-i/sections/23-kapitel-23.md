@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.23 Zug gegen Bibrakte
+# Zug gegen Bibrakte
 
 ## Ziel des Abschnitts
 

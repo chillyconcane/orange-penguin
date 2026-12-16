@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.38 Ambiorix bei den Aduatukern
+# Ambiorix bei den Aduatukern
 
 ## Ziel des Abschnitts
 

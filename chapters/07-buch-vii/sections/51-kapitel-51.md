@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.51 Der Verlust der Stellung
+# Der Verlust der Stellung
 
 ## Ziel des Abschnitts
 

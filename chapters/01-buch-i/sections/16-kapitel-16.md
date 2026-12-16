@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.16 Getreidemangel
+# Getreidemangel
 
 ## Ziel des Abschnitts
 

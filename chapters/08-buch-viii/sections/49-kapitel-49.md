@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.49 Winter in Belgien
+# Winter in Belgien
 
 ## Ziel des Abschnitts
 

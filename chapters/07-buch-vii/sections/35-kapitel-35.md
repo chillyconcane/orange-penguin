@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.35 Das Hindernis des Elaver
+# Das Hindernis des Elaver
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.29 Vercingetorix' Trostrede
+# Vercingetorix' Trostrede
 
 ## Ziel des Abschnitts
 

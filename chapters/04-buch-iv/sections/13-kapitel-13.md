@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.13 Ende der Verhandlungen
+# Ende der Verhandlungen
 
 ## Ziel des Abschnitts
 

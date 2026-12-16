@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.28 Der Ur
+# Der Ur
 
 ## Ziel des Abschnitts
 

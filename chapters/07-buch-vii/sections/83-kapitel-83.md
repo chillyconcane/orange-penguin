@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.83 Der Rat der Gallier
+# Der Rat der Gallier
 
 ## Ziel des Abschnitts
 

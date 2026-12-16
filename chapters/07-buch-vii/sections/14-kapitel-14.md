@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.14 Vercingetorix' neue Kriegführung
+# Vercingetorix' neue Kriegführung
 
 ## Ziel des Abschnitts
 

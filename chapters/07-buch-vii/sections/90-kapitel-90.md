@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.90 Caesars Winterquartiere
+# Caesars Winterquartiere
 
 ## Ziel des Abschnitts
 

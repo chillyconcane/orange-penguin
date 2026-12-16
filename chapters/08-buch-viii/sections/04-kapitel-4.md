@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.4 Belohnung der Soldaten
+# Belohnung der Soldaten
 
 ## Ziel des Abschnitts
 

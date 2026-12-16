@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.10 Verfolgung der Feinde
+# Verfolgung der Feinde
 
 ## Ziel des Abschnitts
 

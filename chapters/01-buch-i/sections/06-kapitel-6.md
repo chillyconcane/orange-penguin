@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.6 Die zwei Wege
+# Die zwei Wege
 
 ## Ziel des Abschnitts
 

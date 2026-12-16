@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.39 Panik im Heer
+# Panik im Heer
 
 ## Ziel des Abschnitts
 

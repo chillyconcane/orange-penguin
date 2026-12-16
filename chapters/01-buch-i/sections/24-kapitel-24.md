@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.24 Aufstellung auf dem Hügel
+# Aufstellung auf dem Hügel
 
 ## Ziel des Abschnitts
 

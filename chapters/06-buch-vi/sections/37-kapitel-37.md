@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.37 Germanische Reiter am Hintertor
+# Germanische Reiter am Hintertor
 
 ## Ziel des Abschnitts
 

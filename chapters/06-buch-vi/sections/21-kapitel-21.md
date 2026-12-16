@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.21 Die Götter der Germanen
+# Die Götter der Germanen
 
 ## Ziel des Abschnitts
 

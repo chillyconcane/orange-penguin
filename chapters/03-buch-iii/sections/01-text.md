@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.1 Galba in den Alpen
+# Galba in den Alpen
 
 ## Ziel des Abschnitts
 

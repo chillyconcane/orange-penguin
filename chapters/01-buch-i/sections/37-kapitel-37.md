@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.37 Beschwerden der Aeduer und Treverer
+# Beschwerden der Aeduer und Treverer
 
 ## Ziel des Abschnitts
 

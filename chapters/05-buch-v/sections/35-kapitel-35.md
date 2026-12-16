@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.35 Der Kreis der Eburonen
+# Der Kreis der Eburonen
 
 ## Ziel des Abschnitts
 

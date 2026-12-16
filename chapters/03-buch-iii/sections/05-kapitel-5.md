@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.5 Sechs Stunden Kampf
+# Sechs Stunden Kampf
 
 ## Ziel des Abschnitts
 

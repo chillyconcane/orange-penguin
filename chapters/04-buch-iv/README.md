@@ -1,4 +1,4 @@
-# Buch IV – Germanen und Britannien
+# Germanen und Britannien
 
 ## Kurzbeschreibung
 

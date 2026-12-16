@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.3 Überfall auf das offene Land
+# Überfall auf das offene Land
 
 ## Ziel des Abschnitts
 

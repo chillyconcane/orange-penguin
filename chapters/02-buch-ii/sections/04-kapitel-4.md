@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.4 Die Stämme der Belgier
+# Die Stämme der Belgier
 
 ## Ziel des Abschnitts
 

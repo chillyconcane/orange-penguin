@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.28 Die Greise der Nervier
+# Die Greise der Nervier
 
 ## Ziel des Abschnitts
 

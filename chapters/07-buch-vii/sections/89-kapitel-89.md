@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.89 Vercingetorix' Rede
+# Vercingetorix' Rede
 
 ## Ziel des Abschnitts
 

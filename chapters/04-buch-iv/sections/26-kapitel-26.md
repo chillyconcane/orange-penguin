@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.26 Kampf am Ufer
+# Kampf am Ufer
 
 ## Ziel des Abschnitts
 

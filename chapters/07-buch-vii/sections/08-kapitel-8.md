@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.8 Zug durch die Cevennen
+# Zug durch die Cevennen
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.12 Übergang über den Arar
+# Übergang über den Arar
 
 ## Ziel des Abschnitts
 

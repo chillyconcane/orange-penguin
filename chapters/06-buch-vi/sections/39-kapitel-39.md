@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.39 Die Cohorten kehren zurück
+# Die Cohorten kehren zurück
 
 ## Ziel des Abschnitts
 

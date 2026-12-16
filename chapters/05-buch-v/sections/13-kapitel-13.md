@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.13 Die Gestalt der Insel
+# Die Gestalt der Insel
 
 ## Ziel des Abschnitts
 

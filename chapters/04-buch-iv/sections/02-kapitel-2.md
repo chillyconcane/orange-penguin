@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.2 Germanische Sitten
+# Germanische Sitten
 
 ## Ziel des Abschnitts
 

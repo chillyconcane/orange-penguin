@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.40 Caesars Ansprache
+# Caesars Ansprache
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.16 Die Nervier am Sabis
+# Die Nervier am Sabis
 
 ## Ziel des Abschnitts
 

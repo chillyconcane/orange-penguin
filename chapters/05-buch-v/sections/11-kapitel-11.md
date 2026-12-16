@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.11 Beschädigte Schiffe
+# Beschädigte Schiffe
 
 ## Ziel des Abschnitts
 

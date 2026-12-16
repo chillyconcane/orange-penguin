@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.27 Das Elentier
+# Das Elentier
 
 ## Ziel des Abschnitts
 

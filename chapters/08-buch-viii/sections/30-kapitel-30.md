@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.30 Drappes
+# Drappes
 
 ## Ziel des Abschnitts
 

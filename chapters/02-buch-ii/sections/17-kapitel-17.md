@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.17 Vorbereitung des Lagers
+# Vorbereitung des Lagers
 
 ## Ziel des Abschnitts
 

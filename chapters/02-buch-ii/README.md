@@ -1,4 +1,4 @@
-# Buch II – Die Belgier
+# Die Belgier
 
 ## Kurzbeschreibung
 

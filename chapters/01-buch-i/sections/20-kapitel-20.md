@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.20 Divitiacus' Fürbitte
+# Divitiacus' Fürbitte
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.13 Germanen im Sumpfgefecht
+# Germanen im Sumpfgefecht
 
 ## Ziel des Abschnitts
 

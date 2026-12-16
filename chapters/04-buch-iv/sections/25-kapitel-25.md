@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.25 Die Kriegsschiffe greifen ein
+# Die Kriegsschiffe greifen ein
 
 ## Ziel des Abschnitts
 

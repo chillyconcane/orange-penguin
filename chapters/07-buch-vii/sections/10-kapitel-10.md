@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.10 Caesars Lage im Winter
+# Caesars Lage im Winter
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.38 Litavicus' Rede
+# Litavicus' Rede
 
 ## Ziel des Abschnitts
 

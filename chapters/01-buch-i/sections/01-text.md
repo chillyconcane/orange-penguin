@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.1 Gallien in drei Teilen
+# Gallien in drei Teilen
 
 ## Ziel des Abschnitts
 

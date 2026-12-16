@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.14 Divitiacus und die Bellovaken
+# Divitiacus und die Bellovaken
 
 ## Ziel des Abschnitts
 

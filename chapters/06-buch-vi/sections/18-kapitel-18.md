@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.18 Zeitrechnung nach Nächten
+# Zeitrechnung nach Nächten
 
 ## Ziel des Abschnitts
 

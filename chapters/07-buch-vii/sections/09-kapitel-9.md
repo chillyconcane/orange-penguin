@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.9 Caesar verlässt das Heer
+# Caesar verlässt das Heer
 
 ## Ziel des Abschnitts
 

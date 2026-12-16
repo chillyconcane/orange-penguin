@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.5 Die Carnuten fliehen
+# Die Carnuten fliehen
 
 ## Ziel des Abschnitts
 

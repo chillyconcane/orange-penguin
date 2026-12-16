@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.22 Angriff auf das Schiffslager
+# Angriff auf das Schiffslager
 
 ## Ziel des Abschnitts
 

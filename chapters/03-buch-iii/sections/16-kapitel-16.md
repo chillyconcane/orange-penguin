@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.16 Ende des Aufstands
+# Ende des Aufstands
 
 ## Ziel des Abschnitts
 

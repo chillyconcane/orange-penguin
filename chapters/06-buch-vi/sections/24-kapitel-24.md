@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.24 Frühere Auswanderungen
+# Frühere Auswanderungen
 
 ## Ziel des Abschnitts
 

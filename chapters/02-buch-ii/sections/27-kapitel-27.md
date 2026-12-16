@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.27 Wende der Schlacht
+# Wende der Schlacht
 
 ## Ziel des Abschnitts
 

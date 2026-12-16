@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.35 Die Verfolgung
+# Die Verfolgung
 
 ## Ziel des Abschnitts
 

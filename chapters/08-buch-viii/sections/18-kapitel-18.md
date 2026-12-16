@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.18 Der Hinterhalt im Wald
+# Der Hinterhalt im Wald
 
 ## Ziel des Abschnitts
 

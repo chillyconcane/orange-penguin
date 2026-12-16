@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.48 Abschneiden der Zufuhr
+# Abschneiden der Zufuhr
 
 ## Ziel des Abschnitts
 

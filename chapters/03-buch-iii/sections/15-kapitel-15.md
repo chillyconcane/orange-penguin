@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.15 Enterkampf zur See
+# Enterkampf zur See
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.80 Caesars Aufstellung
+# Caesars Aufstellung
 
 ## Ziel des Abschnitts
 

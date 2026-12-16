@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.1 Bündnis der Belgier
+# Bündnis der Belgier
 
 ## Ziel des Abschnitts
 

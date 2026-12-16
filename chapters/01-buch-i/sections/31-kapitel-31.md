@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.31 Die Klage der Häuptlinge
+# Die Klage der Häuptlinge
 
 ## Ziel des Abschnitts
 

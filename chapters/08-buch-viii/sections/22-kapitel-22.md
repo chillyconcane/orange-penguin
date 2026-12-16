@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.22 Caesars Antwort an die Bellovaken
+# Caesars Antwort an die Bellovaken
 
 ## Ziel des Abschnitts
 

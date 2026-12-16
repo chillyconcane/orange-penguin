@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.31 Fabius bei den Carnuten
+# Fabius bei den Carnuten
 
 ## Ziel des Abschnitts
 

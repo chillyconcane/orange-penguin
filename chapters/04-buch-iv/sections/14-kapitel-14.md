@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.14 Überfall auf das Germanenlager
+# Überfall auf das Germanenlager
 
 ## Ziel des Abschnitts
 

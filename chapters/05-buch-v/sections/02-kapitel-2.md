@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.2 Besuch der Winterlager
+# Besuch der Winterlager
 
 ## Ziel des Abschnitts
 

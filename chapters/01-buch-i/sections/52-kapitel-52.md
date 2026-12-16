@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.52 Schlacht gegen Ariovist
+# Schlacht gegen Ariovist
 
 ## Ziel des Abschnitts
 

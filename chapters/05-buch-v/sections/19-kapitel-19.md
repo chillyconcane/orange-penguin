@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.19 Cassivellaunus' Kriegführung
+# Cassivellaunus' Kriegführung
 
 ## Ziel des Abschnitts
 

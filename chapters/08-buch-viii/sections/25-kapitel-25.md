@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.25 Ambiorix' verwüstetes Land
+# Ambiorix' verwüstetes Land
 
 ## Ziel des Abschnitts
 

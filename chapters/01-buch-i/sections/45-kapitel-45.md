@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.45 Caesars Erwiderung
+# Caesars Erwiderung
 
 ## Ziel des Abschnitts
 

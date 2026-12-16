@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.9 Die Aufstellung der Bellovaken
+# Die Aufstellung der Bellovaken
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.50 Reise nach Oberitalien
+# Reise nach Oberitalien
 
 ## Ziel des Abschnitts
 

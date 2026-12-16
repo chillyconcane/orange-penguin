@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.61 Die Späher am Ufer
+# Die Späher am Ufer
 
 ## Ziel des Abschnitts
 

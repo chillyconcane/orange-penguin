@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.42 Der Wall um das Lager
+# Der Wall um das Lager
 
 ## Ziel des Abschnitts
 

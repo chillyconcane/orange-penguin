@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.55 Die Treverer rüsten
+# Die Treverer rüsten
 
 ## Ziel des Abschnitts
 

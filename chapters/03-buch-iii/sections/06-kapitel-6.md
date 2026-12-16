@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.6 Der Ausfall
+# Der Ausfall
 
 ## Ziel des Abschnitts
 

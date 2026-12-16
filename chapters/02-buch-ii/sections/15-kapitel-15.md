@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.15 Begnadigung der Bellovaken
+# Begnadigung der Bellovaken
 
 ## Ziel des Abschnitts
 

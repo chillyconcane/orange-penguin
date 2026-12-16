@@ -1,4 +1,4 @@
-# Buch III – Alpen, Veneter und Aquitanien
+# Alpen, Veneter und Aquitanien
 
 ## Kurzbeschreibung
 

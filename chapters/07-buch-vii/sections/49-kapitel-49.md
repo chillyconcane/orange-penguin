@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.49 Caesars Sorge
+# Caesars Sorge
 
 ## Ziel des Abschnitts
 

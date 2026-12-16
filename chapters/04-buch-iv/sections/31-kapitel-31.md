@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.31 Vorsorge im Lager
+# Vorsorge im Lager
 
 ## Ziel des Abschnitts
 

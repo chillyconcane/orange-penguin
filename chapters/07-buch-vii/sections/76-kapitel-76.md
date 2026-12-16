@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.76 Commius
+# Commius
 
 ## Ziel des Abschnitts
 

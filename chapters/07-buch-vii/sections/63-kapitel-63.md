@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.63 Der Krieg wächst
+# Der Krieg wächst
 
 ## Ziel des Abschnitts
 

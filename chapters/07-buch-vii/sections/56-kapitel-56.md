@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.56 Caesars Eile
+# Caesars Eile
 
 ## Ziel des Abschnitts
 

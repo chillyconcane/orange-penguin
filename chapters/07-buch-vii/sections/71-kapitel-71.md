@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.71 Die Reiter werden fortgeschickt
+# Die Reiter werden fortgeschickt
 
 ## Ziel des Abschnitts
 

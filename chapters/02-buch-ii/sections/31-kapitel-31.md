@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.31 Der Turm vor der Mauer
+# Der Turm vor der Mauer
 
 ## Ziel des Abschnitts
 

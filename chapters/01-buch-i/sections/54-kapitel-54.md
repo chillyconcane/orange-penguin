@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.54 Rückzug der Sueven
+# Rückzug der Sueven
 
 ## Ziel des Abschnitts
 

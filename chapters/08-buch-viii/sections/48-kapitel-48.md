@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.48 Volusenus Quadratus
+# Volusenus Quadratus
 
 ## Ziel des Abschnitts
 

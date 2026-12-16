@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.25 Die zwölfte Legion
+# Die zwölfte Legion
 
 ## Ziel des Abschnitts
 

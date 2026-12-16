@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.23 Zug gegen Vocaten und Tarusaten
+# Zug gegen Vocaten und Tarusaten
 
 ## Ziel des Abschnitts
 

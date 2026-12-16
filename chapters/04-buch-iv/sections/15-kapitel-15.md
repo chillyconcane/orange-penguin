@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.15 Flucht der Germanen
+# Flucht der Germanen
 
 ## Ziel des Abschnitts
 

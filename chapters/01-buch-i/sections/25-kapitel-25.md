@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.25 Beginn der Schlacht
+# Beginn der Schlacht
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.39 Aufstand der Nervier
+# Aufstand der Nervier
 
 ## Ziel des Abschnitts
 

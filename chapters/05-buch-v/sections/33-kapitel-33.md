@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.33 Titurius' Angst
+# Titurius' Angst
 
 ## Ziel des Abschnitts
 

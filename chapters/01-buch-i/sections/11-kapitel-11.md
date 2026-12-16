@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.11 Hilferuf der Aeduer
+# Hilferuf der Aeduer
 
 ## Ziel des Abschnitts
 

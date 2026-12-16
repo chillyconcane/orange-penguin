@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.3 Überfall auf Genabum
+# Überfall auf Genabum
 
 ## Ziel des Abschnitts
 

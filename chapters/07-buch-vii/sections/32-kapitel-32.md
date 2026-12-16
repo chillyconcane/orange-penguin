@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.32 Rast in Avaricum
+# Rast in Avaricum
 
 ## Ziel des Abschnitts
 

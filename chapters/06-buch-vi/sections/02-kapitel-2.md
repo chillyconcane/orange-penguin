@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.2 Die Treverer nach Indutiomarus
+# Die Treverer nach Indutiomarus
 
 ## Ziel des Abschnitts
 

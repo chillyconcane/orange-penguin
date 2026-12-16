@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.3 Die Einöde um das Suevenland
+# Die Einöde um das Suevenland
 
 ## Ziel des Abschnitts
 

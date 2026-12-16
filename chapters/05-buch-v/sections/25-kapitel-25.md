@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.25 Tasgetius und die Carnuten
+# Tasgetius und die Carnuten
 
 ## Ziel des Abschnitts
 

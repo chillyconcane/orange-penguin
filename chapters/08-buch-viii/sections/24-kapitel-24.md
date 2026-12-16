@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.24 Verstecke in Wäldern und Sümpfen
+# Verstecke in Wäldern und Sümpfen
 
 ## Ziel des Abschnitts
 

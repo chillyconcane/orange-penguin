@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.26 Die Doppelschlacht
+# Die Doppelschlacht
 
 ## Ziel des Abschnitts
 

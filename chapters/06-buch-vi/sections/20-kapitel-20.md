@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.20 Gerüchte und Obrigkeit
+# Gerüchte und Obrigkeit
 
 ## Ziel des Abschnitts
 

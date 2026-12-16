@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.31 Der Streit im Kriegsrat
+# Der Streit im Kriegsrat
 
 ## Ziel des Abschnitts
 

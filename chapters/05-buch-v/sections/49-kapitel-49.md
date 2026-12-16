@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.49 Die Gallier wenden sich gegen Caesar
+# Die Gallier wenden sich gegen Caesar
 
 ## Ziel des Abschnitts
 

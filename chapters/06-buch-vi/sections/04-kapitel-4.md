@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.4 Acco
+# Acco
 
 ## Ziel des Abschnitts
 

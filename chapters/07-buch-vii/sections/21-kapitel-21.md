@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.21 Vercingetorix' Rechtfertigung
+# Vercingetorix' Rechtfertigung
 
 ## Ziel des Abschnitts
 

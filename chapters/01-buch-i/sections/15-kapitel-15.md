@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.15 Reitergefecht
+# Reitergefecht
 
 ## Ziel des Abschnitts
 

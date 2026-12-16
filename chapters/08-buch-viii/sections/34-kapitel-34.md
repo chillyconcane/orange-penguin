@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.34 Die Einwohner und Lucterius
+# Die Einwohner und Lucterius
 
 ## Ziel des Abschnitts
 

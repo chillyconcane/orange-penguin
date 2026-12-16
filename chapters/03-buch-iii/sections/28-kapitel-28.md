@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.28 Feldzug gegen Menapier und Moriner
+# Feldzug gegen Menapier und Moriner
 
 ## Ziel des Abschnitts
 

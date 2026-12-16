@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.34 Crassus an der Atlantikküste
+# Crassus an der Atlantikküste
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.51 Empfang in den Municipien
+# Empfang in den Municipien
 
 ## Ziel des Abschnitts
 

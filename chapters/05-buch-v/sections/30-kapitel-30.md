@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.30 Cottas Widerspruch
+# Cottas Widerspruch
 
 ## Ziel des Abschnitts
 

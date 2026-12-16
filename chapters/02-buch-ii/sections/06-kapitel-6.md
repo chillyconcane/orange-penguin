@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.6 Belagerung von Bibrax
+# Belagerung von Bibrax
 
 ## Ziel des Abschnitts
 

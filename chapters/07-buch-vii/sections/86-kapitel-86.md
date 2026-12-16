@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.86 Labienus' Befehl
+# Labienus' Befehl
 
 ## Ziel des Abschnitts
 

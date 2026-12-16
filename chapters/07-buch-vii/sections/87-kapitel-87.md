@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.87 Brutus und Fabius
+# Brutus und Fabius
 
 ## Ziel des Abschnitts
 

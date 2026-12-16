@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.36 Neuer Frieden mit den Britanniern
+# Neuer Frieden mit den Britanniern
 
 ## Ziel des Abschnitts
 

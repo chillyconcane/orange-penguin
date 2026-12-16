@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.20 Crassus in Aquitanien
+# Crassus in Aquitanien
 
 ## Ziel des Abschnitts
 

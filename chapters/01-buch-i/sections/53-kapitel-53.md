@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.53 Flucht zum Rhein
+# Flucht zum Rhein
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.52 Rückkehr zum Heer
+# Rückkehr zum Heer
 
 ## Ziel des Abschnitts
 

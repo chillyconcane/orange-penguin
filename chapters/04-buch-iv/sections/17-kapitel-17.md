@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.17 Vorbereitung der Brücke
+# Vorbereitung der Brücke
 
 ## Ziel des Abschnitts
 

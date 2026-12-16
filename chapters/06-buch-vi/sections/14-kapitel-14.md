@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.14 Die Druiden
+# Die Druiden
 
 ## Ziel des Abschnitts
 

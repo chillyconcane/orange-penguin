@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.12 Die festen Plätze der Veneter
+# Die festen Plätze der Veneter
 
 ## Ziel des Abschnitts
 

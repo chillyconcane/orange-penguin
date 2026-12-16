@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.54 Die Legionen für den Partherkrieg
+# Die Legionen für den Partherkrieg
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.12 Der Hinterhalt der Bellovaken
+# Der Hinterhalt der Bellovaken
 
 ## Ziel des Abschnitts
 

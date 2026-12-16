@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.29 Die Sueven weichen zurück
+# Die Sueven weichen zurück
 
 ## Ziel des Abschnitts
 

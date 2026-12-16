@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.29 Rückkehr der Aduatuker
+# Rückkehr der Aduatuker
 
 ## Ziel des Abschnitts
 

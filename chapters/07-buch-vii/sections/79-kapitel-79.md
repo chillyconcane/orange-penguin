@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.79 Das Entsatzheer erscheint
+# Das Entsatzheer erscheint
 
 ## Ziel des Abschnitts
 

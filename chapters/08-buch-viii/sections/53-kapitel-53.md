@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.53 Der Beschluss des Senats
+# Der Beschluss des Senats
 
 ## Ziel des Abschnitts
 

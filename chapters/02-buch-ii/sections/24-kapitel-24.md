@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.24 Die Reiter und das Lager
+# Die Reiter und das Lager
 
 ## Ziel des Abschnitts
 

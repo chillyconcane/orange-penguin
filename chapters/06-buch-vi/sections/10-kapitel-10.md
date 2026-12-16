@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.10 Die Sueven sammeln sich
+# Die Sueven sammeln sich
 
 ## Ziel des Abschnitts
 

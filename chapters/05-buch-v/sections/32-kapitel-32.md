@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.32 Der Hinterhalt
+# Der Hinterhalt
 
 ## Ziel des Abschnitts
 

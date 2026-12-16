@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.2 Aufbruch zur dreizehnten Legion
+# Aufbruch zur dreizehnten Legion
 
 ## Ziel des Abschnitts
 

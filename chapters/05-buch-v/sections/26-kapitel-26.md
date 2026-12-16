@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.26 Aufstand des Ambiorix
+# Aufstand des Ambiorix
 
 ## Ziel des Abschnitts
 

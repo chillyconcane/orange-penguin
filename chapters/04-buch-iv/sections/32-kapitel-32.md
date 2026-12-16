@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.32 Überfall auf die Siebente
+# Überfall auf die Siebente
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.12 Die Parteien in Gallien
+# Die Parteien in Gallien
 
 ## Ziel des Abschnitts
 

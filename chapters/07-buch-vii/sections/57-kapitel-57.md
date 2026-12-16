@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.57 Labienus gegen Lutetia
+# Labienus gegen Lutetia
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.41 Wirkung der Ansprache
+# Wirkung der Ansprache
 
 ## Ziel des Abschnitts
 

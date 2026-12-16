@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.41 Die Quelle
+# Die Quelle
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.3 Kriegsrat im Winterlager
+# Kriegsrat im Winterlager
 
 ## Ziel des Abschnitts
 

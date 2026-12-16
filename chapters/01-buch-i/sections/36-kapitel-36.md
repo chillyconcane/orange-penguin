@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.36 Ariovists Rechtfertigung
+# Ariovists Rechtfertigung
 
 ## Ziel des Abschnitts
 

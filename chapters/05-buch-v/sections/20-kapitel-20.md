@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.20 Mandubracius und die Trinobanten
+# Mandubracius und die Trinobanten
 
 ## Ziel des Abschnitts
 

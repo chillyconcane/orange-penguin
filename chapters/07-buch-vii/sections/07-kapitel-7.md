@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.7 Lucterius' Erfolge
+# Lucterius' Erfolge
 
 ## Ziel des Abschnitts
 

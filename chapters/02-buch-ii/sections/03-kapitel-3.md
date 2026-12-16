@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.3 Gesandte der Remer
+# Gesandte der Remer
 
 ## Ziel des Abschnitts
 

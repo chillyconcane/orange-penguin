@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.5 Caesars Misstrauen
+# Caesars Misstrauen
 
 ## Ziel des Abschnitts
 

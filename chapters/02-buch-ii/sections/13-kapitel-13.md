@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.13 Unterwerfung der Suessionen
+# Unterwerfung der Suessionen
 
 ## Ziel des Abschnitts
 

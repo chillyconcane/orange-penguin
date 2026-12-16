@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.20 Verfolgung der Bellovaken
+# Verfolgung der Bellovaken
 
 ## Ziel des Abschnitts
 

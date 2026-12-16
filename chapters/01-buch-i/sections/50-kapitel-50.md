@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.50 Das Treffenangebot
+# Das Treffenangebot
 
 ## Ziel des Abschnitts
 

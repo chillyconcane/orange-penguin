@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.7 Aufbruch nach Illyrien
+# Aufbruch nach Illyrien
 
 ## Ziel des Abschnitts
 

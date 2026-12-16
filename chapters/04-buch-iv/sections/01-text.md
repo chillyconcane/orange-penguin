@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.1 Usipeter und Tenchtherer
+# Usipeter und Tenchtherer
 
 ## Ziel des Abschnitts
 

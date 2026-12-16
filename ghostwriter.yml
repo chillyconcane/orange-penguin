@@ -366,7 +366,7 @@ characters:
 structure:
   chapters:
   - id: ch-01-buch-i
-    title: "Buch I – Helvetier und Ariovist"
+    title: "Helvetier und Ariovist"
     path: chapters/01-buch-i
     status: approved
     sections:
@@ -533,7 +533,7 @@ structure:
       title: "Rückzug der Sueven"
       path: chapters/01-buch-i/sections/54-kapitel-54.md
   - id: ch-02-buch-ii
-    title: "Buch II – Die Belgier"
+    title: "Die Belgier"
     path: chapters/02-buch-ii
     status: approved
     sections:
@@ -643,7 +643,7 @@ structure:
       title: "Befriedung Galliens"
       path: chapters/02-buch-ii/sections/35-kapitel-35.md
   - id: ch-03-buch-iii
-    title: "Buch III – Alpen, Veneter und Aquitanien"
+    title: "Alpen, Veneter und Aquitanien"
     path: chapters/03-buch-iii
     status: approved
     sections:
@@ -735,7 +735,7 @@ structure:
       title: "Der Wald als Wall"
       path: chapters/03-buch-iii/sections/29-kapitel-29.md
   - id: ch-04-buch-iv
-    title: "Buch IV – Germanen und Britannien"
+    title: "Germanen und Britannien"
     path: chapters/04-buch-iv
     status: approved
     sections:
@@ -854,7 +854,7 @@ structure:
       title: "Labienus gegen die Moriner"
       path: chapters/04-buch-iv/sections/38-kapitel-38.md
   - id: ch-05-buch-v
-    title: "Buch V – Britannien und der Aufstand des Ambiorix"
+    title: "Britannien und der Aufstand des Ambiorix"
     path: chapters/05-buch-v
     status: approved
     sections:
@@ -1033,7 +1033,7 @@ structure:
       title: "Der Tod des Indutiomarus"
       path: chapters/05-buch-v/sections/58-kapitel-58.md
   - id: ch-06-buch-vi
-    title: "Buch VI – Gallier, Germanen und Ambiorix"
+    title: "Gallier, Germanen und Ambiorix"
     path: chapters/06-buch-vi
     status: approved
     sections:
@@ -1170,7 +1170,7 @@ structure:
       title: "Versammlung in Durocortorum"
       path: chapters/06-buch-vi/sections/44-kapitel-44.md
   - id: ch-07-buch-vii
-    title: "Buch VII – Vercingetorix"
+    title: "Vercingetorix"
     path: chapters/07-buch-vii
     status: approved
     sections:
@@ -1445,7 +1445,7 @@ structure:
       title: "Caesars Winterquartiere"
       path: chapters/07-buch-vii/sections/90-kapitel-90.md
   - id: ch-08-buch-viii
-    title: "Buch VIII – Die letzten Feldzüge"
+    title: "Die letzten Feldzüge"
     path: chapters/08-buch-viii
     status: approved
     sections:

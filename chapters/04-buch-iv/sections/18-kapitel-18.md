@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.18 Die Brücke steht
+# Die Brücke steht
 
 ## Ziel des Abschnitts
 

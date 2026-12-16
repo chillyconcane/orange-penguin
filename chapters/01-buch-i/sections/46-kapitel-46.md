@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.46 Überfall der Reiterei
+# Überfall der Reiterei
 
 ## Ziel des Abschnitts
 

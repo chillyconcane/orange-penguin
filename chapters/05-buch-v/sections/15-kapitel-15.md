@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.15 Reitergefecht in Britannien
+# Reitergefecht in Britannien
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.35 Befriedung Galliens
+# Befriedung Galliens
 
 ## Ziel des Abschnitts
 

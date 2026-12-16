@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.24 Der Damm im Regen
+# Der Damm im Regen
 
 ## Ziel des Abschnitts
 

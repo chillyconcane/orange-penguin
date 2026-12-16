@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.18 Der Überläufer
+# Der Überläufer
 
 ## Ziel des Abschnitts
 

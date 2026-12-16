@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.24 Die doppelte Schlachtlinie
+# Die doppelte Schlachtlinie
 
 ## Ziel des Abschnitts
 

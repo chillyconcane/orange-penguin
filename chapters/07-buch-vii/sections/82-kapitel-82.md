@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.82 Die Fußangeln
+# Die Fußangeln
 
 ## Ziel des Abschnitts
 

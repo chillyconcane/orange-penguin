@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.30 Einschließung der Aduatuker
+# Einschließung der Aduatuker
 
 ## Ziel des Abschnitts
 

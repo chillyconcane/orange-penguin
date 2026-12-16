@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.35 Der siebente Tag
+# Der siebente Tag
 
 ## Ziel des Abschnitts
 

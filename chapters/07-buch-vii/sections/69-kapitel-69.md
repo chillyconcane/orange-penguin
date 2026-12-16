@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.69 Alesia
+# Alesia
 
 ## Ziel des Abschnitts
 

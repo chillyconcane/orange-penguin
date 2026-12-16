@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.18 Verdacht gegen Dumnorix
+# Verdacht gegen Dumnorix
 
 ## Ziel des Abschnitts
 

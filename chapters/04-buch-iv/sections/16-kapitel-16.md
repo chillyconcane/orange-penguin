@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.16 Der Plan des Rheinübergangs
+# Der Plan des Rheinübergangs
 
 ## Ziel des Abschnitts
 

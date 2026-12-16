@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.33 Caninius vor Uxellodunum
+# Caninius vor Uxellodunum
 
 ## Ziel des Abschnitts
 

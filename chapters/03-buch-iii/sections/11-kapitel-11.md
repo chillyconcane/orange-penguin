@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.11 Labienus bei den Treverern
+# Labienus bei den Treverern
 
 ## Ziel des Abschnitts
 

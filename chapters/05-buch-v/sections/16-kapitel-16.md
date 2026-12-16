@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.16 Die Streitwagen
+# Die Streitwagen
 
 ## Ziel des Abschnitts
 

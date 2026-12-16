@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.18 Vercingetorix nähert sich
+# Vercingetorix nähert sich
 
 ## Ziel des Abschnitts
 

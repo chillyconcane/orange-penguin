@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.25 Der Hercynische Wald
+# Der Hercynische Wald
 
 ## Ziel des Abschnitts
 

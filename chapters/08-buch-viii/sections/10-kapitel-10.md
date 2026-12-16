@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.10 Der doppelte Zweck der Befestigung
+# Der doppelte Zweck der Befestigung
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.3 Die Treverer
+# Die Treverer
 
 ## Ziel des Abschnitts
 

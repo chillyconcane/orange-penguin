@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.50 Reitergefechte am Wasser
+# Reitergefechte am Wasser
 
 ## Ziel des Abschnitts
 

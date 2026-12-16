@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.44 Die Höhe beim kleinen Lager
+# Die Höhe beim kleinen Lager
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.5 Der Hafen Itius
+# Der Hafen Itius
 
 ## Ziel des Abschnitts
 

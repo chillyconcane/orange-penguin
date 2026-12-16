@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.21 Volusenus erkundet
+# Volusenus erkundet
 
 ## Ziel des Abschnitts
 

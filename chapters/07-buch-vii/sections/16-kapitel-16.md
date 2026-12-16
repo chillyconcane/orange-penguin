@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.16 Vercingetorix folgt Caesar
+# Vercingetorix folgt Caesar
 
 ## Ziel des Abschnitts
 

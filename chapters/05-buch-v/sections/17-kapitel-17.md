@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.17 Angriff auf die Erntetrupps
+# Angriff auf die Erntetrupps
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.34 Ambiorix' Befehl
+# Ambiorix' Befehl
 
 ## Ziel des Abschnitts
 

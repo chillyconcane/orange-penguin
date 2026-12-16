@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.72 Die Belagerungswerke
+# Die Belagerungswerke
 
 ## Ziel des Abschnitts
 

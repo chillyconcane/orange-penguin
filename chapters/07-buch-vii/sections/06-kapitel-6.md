@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.6 Caesars Aufbruch nach Gallien
+# Caesars Aufbruch nach Gallien
 
 ## Ziel des Abschnitts
 

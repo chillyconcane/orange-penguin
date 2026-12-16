@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.19 Ehe und Mitgift
+# Ehe und Mitgift
 
 ## Ziel des Abschnitts
 

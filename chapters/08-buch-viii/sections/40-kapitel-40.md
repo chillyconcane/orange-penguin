@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.40 Caesars Ankunft
+# Caesars Ankunft
 
 ## Ziel des Abschnitts
 

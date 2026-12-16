@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.88 Caesars Erscheinen
+# Caesars Erscheinen
 
 ## Ziel des Abschnitts
 

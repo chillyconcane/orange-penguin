@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.78 Die Schwachen verlassen die Stadt
+# Die Schwachen verlassen die Stadt
 
 ## Ziel des Abschnitts
 

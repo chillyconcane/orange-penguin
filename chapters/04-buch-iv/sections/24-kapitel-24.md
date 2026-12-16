@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.24 Die Landung
+# Die Landung
 
 ## Ziel des Abschnitts
 

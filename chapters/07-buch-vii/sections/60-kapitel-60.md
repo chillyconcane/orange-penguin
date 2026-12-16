@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.60 Labienus' Kriegsrat
+# Labienus' Kriegsrat
 
 ## Ziel des Abschnitts
 

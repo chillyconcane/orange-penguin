@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.14 Der nächtliche Abzug der Führer
+# Der nächtliche Abzug der Führer
 
 ## Ziel des Abschnitts
 

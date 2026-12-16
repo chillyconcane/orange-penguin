@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.10 Der Lauf der Maas
+# Der Lauf der Maas
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.2 Die Berge über dem Lager
+# Die Berge über dem Lager
 
 ## Ziel des Abschnitts
 

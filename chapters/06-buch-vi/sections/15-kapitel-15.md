@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.15 Die Ritter
+# Die Ritter
 
 ## Ziel des Abschnitts
 

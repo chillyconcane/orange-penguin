@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.10 Kampf um die Zufuhr
+# Kampf um die Zufuhr
 
 ## Ziel des Abschnitts
 

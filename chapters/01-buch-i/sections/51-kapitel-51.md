@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.51 Das Scheinheer
+# Das Scheinheer
 
 ## Ziel des Abschnitts
 

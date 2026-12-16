@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.9 Dumnorix und die Sequaner
+# Dumnorix und die Sequaner
 
 ## Ziel des Abschnitts
 

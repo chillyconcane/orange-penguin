@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.55 Noviodunum am Liger
+# Noviodunum am Liger
 
 ## Ziel des Abschnitts
 

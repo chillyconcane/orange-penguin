@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.11 Das feste Lager
+# Das feste Lager
 
 ## Ziel des Abschnitts
 

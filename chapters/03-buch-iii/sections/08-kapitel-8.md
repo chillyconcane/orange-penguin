@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.8 Die Veneter
+# Die Veneter
 
 ## Ziel des Abschnitts
 

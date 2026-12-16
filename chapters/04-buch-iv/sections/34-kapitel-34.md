@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.34 Caesars Eingreifen
+# Caesars Eingreifen
 
 ## Ziel des Abschnitts
 

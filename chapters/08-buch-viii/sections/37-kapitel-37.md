@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.37 Caninius' Rückkehr zur Belagerung
+# Caninius' Rückkehr zur Belagerung
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.18 Das Gelände am Sabis
+# Das Gelände am Sabis
 
 ## Ziel des Abschnitts
 

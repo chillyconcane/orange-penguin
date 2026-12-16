@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.49 Das zweite Lager
+# Das zweite Lager
 
 ## Ziel des Abschnitts
 

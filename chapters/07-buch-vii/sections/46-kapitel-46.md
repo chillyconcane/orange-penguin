@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.46 Der Weg zur Mauer
+# Der Weg zur Mauer
 
 ## Ziel des Abschnitts
 

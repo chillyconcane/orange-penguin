@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.19 Der Kampf mit Correus
+# Der Kampf mit Correus
 
 ## Ziel des Abschnitts
 

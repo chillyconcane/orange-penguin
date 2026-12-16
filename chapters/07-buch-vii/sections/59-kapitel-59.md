@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.59 Das Gerücht vom Abfall
+# Das Gerücht vom Abfall
 
 ## Ziel des Abschnitts
 

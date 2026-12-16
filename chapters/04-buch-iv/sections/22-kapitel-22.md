@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.22 Gesandte der Moriner
+# Gesandte der Moriner
 
 ## Ziel des Abschnitts
 

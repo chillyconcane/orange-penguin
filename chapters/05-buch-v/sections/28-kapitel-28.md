@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.28 Kriegsrat der Legaten
+# Kriegsrat der Legaten
 
 ## Ziel des Abschnitts
 

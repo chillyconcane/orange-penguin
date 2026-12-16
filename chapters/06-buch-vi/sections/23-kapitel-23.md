@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.23 Die Einöden an den Grenzen
+# Die Einöden an den Grenzen
 
 ## Ziel des Abschnitts
 

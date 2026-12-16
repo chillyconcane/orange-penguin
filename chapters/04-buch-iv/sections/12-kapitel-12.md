@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.12 Überfall der germanischen Reiter
+# Überfall der germanischen Reiter
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.27 Der Überfall im Regen
+# Der Überfall im Regen
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.47 Gefangene Gesandte
+# Gefangene Gesandte
 
 ## Ziel des Abschnitts
 

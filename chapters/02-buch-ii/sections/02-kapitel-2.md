@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.2 Neue Legionen
+# Neue Legionen
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.85 Der Entscheidungskampf
+# Der Entscheidungskampf
 
 ## Ziel des Abschnitts
 

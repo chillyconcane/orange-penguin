@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.70 Das Reitertreffen vor Alesia
+# Das Reitertreffen vor Alesia
 
 ## Ziel des Abschnitts
 

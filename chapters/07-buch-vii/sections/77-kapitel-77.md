@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.77 Die Versammlung in Alesia
+# Die Versammlung in Alesia
 
 ## Ziel des Abschnitts
 

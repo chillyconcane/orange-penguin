@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.14 Antwort an die Helvetier
+# Antwort an die Helvetier
 
 ## Ziel des Abschnitts
 

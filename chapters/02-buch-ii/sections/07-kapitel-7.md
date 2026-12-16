@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.7 Entsatz für Bibrax
+# Entsatz für Bibrax
 
 ## Ziel des Abschnitts
 

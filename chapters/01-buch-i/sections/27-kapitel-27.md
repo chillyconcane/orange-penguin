@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.27 Unterwerfung der Helvetier
+# Unterwerfung der Helvetier
 
 ## Ziel des Abschnitts
 

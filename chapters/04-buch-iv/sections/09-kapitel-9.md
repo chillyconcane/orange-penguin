@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.9 Die Bitte um Aufschub
+# Die Bitte um Aufschub
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.28 Sturm und Schiffbruch
+# Sturm und Schiffbruch
 
 ## Ziel des Abschnitts
 

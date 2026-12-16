@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.20 Der Vorwurf des Verrats
+# Der Vorwurf des Verrats
 
 ## Ziel des Abschnitts
 

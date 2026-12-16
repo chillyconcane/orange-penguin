@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.42 Die brennenden Fässer
+# Die brennenden Fässer
 
 ## Ziel des Abschnitts
 

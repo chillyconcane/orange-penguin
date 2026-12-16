@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.43 Die Unterredung auf dem Hügel
+# Die Unterredung auf dem Hügel
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.21 Unterwerfung der Nachbarstämme
+# Unterwerfung der Nachbarstämme
 
 ## Ziel des Abschnitts
 

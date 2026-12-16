@@ -1,4 +1,4 @@
-# Buch VIII – Die letzten Feldzüge
+# Die letzten Feldzüge
 
 ## Kurzbeschreibung
 

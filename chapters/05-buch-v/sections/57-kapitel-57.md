@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.57 Labienus' Plan
+# Labienus' Plan
 
 ## Ziel des Abschnitts
 

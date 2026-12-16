@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.29 Die Berechnung der Helvetier
+# Die Berechnung der Helvetier
 
 ## Ziel des Abschnitts
 

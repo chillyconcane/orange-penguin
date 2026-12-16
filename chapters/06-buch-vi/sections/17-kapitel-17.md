@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.17 Die Götter der Gallier
+# Die Götter der Gallier
 
 ## Ziel des Abschnitts
 

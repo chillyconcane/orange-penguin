@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.67 Der Schwur der Reiter
+# Der Schwur der Reiter
 
 ## Ziel des Abschnitts
 

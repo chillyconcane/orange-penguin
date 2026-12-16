@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.37 Überfall der Moriner
+# Überfall der Moriner
 
 ## Ziel des Abschnitts
 

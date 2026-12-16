@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.53 Labienus erfährt vom Sieg
+# Labienus erfährt vom Sieg
 
 ## Ziel des Abschnitts
 

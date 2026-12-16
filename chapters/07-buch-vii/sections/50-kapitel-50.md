@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.50 Die Aeduer erscheinen
+# Die Aeduer erscheinen
 
 ## Ziel des Abschnitts
 

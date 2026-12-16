@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.23 Die Überfahrt
+# Die Überfahrt
 
 ## Ziel des Abschnitts
 

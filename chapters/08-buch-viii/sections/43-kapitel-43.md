@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.43 Caesars Scheinangriff
+# Caesars Scheinangriff
 
 ## Ziel des Abschnitts
 

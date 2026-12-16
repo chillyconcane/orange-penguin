@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.16 Die Flammen im Weg
+# Die Flammen im Weg
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.36 Drappes' Lager
+# Drappes' Lager
 
 ## Ziel des Abschnitts
 

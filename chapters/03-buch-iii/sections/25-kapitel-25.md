@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.25 Die Erstürmung
+# Die Erstürmung
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.3 Überfall auf die Nervier
+# Überfall auf die Nervier
 
 ## Ziel des Abschnitts
 

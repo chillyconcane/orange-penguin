@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.4 Der Zug der Usipeter
+# Der Zug der Usipeter
 
 ## Ziel des Abschnitts
 

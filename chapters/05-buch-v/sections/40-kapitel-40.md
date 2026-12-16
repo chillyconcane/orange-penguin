@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.40 Ciceros Brief
+# Ciceros Brief
 
 ## Ziel des Abschnitts
 

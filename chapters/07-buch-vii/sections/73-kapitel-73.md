@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.73 Arbeit und Zufuhr
+# Arbeit und Zufuhr
 
 ## Ziel des Abschnitts
 

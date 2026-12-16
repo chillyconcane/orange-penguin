@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.1 Winterlager und Abreise
+# Winterlager und Abreise
 
 ## Ziel des Abschnitts
 

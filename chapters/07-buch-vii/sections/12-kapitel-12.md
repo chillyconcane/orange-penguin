@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.12 Belagerung von Noviodunum
+# Belagerung von Noviodunum
 
 ## Ziel des Abschnitts
 

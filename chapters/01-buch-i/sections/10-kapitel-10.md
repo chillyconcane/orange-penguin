@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.10 Gefahr für die Provinz
+# Gefahr für die Provinz
 
 ## Ziel des Abschnitts
 

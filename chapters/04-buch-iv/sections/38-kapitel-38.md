@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.38 Labienus gegen die Moriner
+# Labienus gegen die Moriner
 
 ## Ziel des Abschnitts
 

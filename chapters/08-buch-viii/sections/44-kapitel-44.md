@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.44 Das Strafgericht
+# Das Strafgericht
 
 ## Ziel des Abschnitts
 

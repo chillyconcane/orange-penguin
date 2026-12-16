@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.21 Kampf bei den Sontiaten
+# Kampf bei den Sontiaten
 
 ## Ziel des Abschnitts
 

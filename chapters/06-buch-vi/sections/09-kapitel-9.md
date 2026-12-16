@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.9 Caesars Plan am Rhein
+# Caesars Plan am Rhein
 
 ## Ziel des Abschnitts
 

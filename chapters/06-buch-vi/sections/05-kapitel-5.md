@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.5 Zug gegen Treverer und Ambiorix
+# Zug gegen Treverer und Ambiorix
 
 ## Ziel des Abschnitts
 

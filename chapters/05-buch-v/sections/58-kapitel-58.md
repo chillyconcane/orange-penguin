@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.58 Der Tod des Indutiomarus
+# Der Tod des Indutiomarus
 
 ## Ziel des Abschnitts
 

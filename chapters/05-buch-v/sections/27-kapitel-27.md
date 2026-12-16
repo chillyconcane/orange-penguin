@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.27 Ambiorix' Botschaft
+# Ambiorix' Botschaft
 
 ## Ziel des Abschnitts
 

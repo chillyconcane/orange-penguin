@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.15 Der Abzug in Abteilungen
+# Der Abzug in Abteilungen
 
 ## Ziel des Abschnitts
 

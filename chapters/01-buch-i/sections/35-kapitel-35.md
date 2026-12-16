@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.35 Neue Gesandtschaft an Ariovist
+# Neue Gesandtschaft an Ariovist
 
 ## Ziel des Abschnitts
 

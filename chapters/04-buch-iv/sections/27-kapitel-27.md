@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.27 Frieden und Geiseln
+# Frieden und Geiseln
 
 ## Ziel des Abschnitts
 

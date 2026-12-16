@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.11 Nächtlicher Abzug der Belgier
+# Nächtlicher Abzug der Belgier
 
 ## Ziel des Abschnitts
 

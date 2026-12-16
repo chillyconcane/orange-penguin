@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.2 Die Carnuten beschließen den Krieg
+# Die Carnuten beschließen den Krieg
 
 ## Ziel des Abschnitts
 

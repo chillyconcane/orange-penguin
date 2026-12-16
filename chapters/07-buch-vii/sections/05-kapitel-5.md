@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.5 Lucterius bei den Rutenern
+# Lucterius bei den Rutenern
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.8 Angriff auf die Nachhut
+# Angriff auf die Nachhut
 
 ## Ziel des Abschnitts
 

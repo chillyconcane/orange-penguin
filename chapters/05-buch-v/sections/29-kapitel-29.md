@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.29 Titurius drängt zum Aufbruch
+# Titurius drängt zum Aufbruch
 
 ## Ziel des Abschnitts
 

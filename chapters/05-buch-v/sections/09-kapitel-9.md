@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.9 Die Landung in Britannien
+# Die Landung in Britannien
 
 ## Ziel des Abschnitts
 

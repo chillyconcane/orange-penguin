@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.84 Vercingetorix' Ausfall
+# Vercingetorix' Ausfall
 
 ## Ziel des Abschnitts
 

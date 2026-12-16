@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.46 Aufbruch nach Aquitanien
+# Aufbruch nach Aquitanien
 
 ## Ziel des Abschnitts
 

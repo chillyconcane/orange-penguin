@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.32 Segner und Condruser
+# Segner und Condruser
 
 ## Ziel des Abschnitts
 

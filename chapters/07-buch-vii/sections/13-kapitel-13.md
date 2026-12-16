@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.13 Germanische Reiter
+# Germanische Reiter
 
 ## Ziel des Abschnitts
 

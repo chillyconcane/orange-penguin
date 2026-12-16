@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.25 Der nächtliche Sturm
+# Der nächtliche Sturm
 
 ## Ziel des Abschnitts
 

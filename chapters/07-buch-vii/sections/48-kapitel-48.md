@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.48 Die Gallier kommen herbei
+# Die Gallier kommen herbei
 
 ## Ziel des Abschnitts
 

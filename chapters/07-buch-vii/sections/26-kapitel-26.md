@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.26 Der Ausbruchsplan
+# Der Ausbruchsplan
 
 ## Ziel des Abschnitts
 

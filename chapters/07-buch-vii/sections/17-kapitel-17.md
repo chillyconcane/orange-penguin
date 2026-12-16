@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.17 Die Belagerung von Avaricum
+# Die Belagerung von Avaricum
 
 ## Ziel des Abschnitts
 

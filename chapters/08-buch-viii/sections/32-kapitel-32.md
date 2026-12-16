@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.32 Drappes und Lucterius
+# Drappes und Lucterius
 
 ## Ziel des Abschnitts
 

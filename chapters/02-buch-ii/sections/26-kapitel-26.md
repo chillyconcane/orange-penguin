@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.26 Die siebente Legion
+# Die siebente Legion
 
 ## Ziel des Abschnitts
 

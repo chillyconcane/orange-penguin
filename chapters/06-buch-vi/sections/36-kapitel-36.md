@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.36 Ciceros Sorge
+# Ciceros Sorge
 
 ## Ziel des Abschnitts
 

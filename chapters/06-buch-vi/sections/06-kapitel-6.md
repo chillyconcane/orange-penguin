@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.6 Verwüstung des Eburonenlandes
+# Verwüstung des Eburonenlandes
 
 ## Ziel des Abschnitts
 

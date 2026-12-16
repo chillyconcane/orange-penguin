@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.37 Convictolitavis' Verrat
+# Convictolitavis' Verrat
 
 ## Ziel des Abschnitts
 

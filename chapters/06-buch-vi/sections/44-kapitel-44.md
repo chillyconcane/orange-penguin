@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.44 Versammlung in Durocortorum
+# Versammlung in Durocortorum
 
 ## Ziel des Abschnitts
 

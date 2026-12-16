@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.23 Die gallische Mauer
+# Die gallische Mauer
 
 ## Ziel des Abschnitts
 

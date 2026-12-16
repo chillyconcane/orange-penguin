@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.44 Ariovists Antwort
+# Ariovists Antwort
 
 ## Ziel des Abschnitts
 

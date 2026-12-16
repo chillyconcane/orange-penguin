@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.42 Neue Einladung des Ariovist
+# Neue Einladung des Ariovist
 
 ## Ziel des Abschnitts
 

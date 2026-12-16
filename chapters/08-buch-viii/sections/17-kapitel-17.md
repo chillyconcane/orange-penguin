@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.17 Correus' Plan
+# Correus' Plan
 
 ## Ziel des Abschnitts
 

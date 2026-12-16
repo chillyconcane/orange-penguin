@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.28 Die Reiterei wird vorausgeschickt
+# Die Reiterei wird vorausgeschickt
 
 ## Ziel des Abschnitts
 

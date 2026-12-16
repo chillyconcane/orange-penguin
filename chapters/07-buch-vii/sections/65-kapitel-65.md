@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.65 Die zweiundzwanzig Cohorten
+# Die zweiundzwanzig Cohorten
 
 ## Ziel des Abschnitts
 

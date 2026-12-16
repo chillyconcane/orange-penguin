@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.14 Belagerung der Küstenplätze
+# Belagerung der Küstenplätze
 
 ## Ziel des Abschnitts
 

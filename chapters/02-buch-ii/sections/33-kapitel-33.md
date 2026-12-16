@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.33 Nachtangriff der Aduatuker
+# Nachtangriff der Aduatuker
 
 ## Ziel des Abschnitts
 

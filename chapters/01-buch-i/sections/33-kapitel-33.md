@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.33 Caesars Zusage
+# Caesars Zusage
 
 ## Ziel des Abschnitts
 

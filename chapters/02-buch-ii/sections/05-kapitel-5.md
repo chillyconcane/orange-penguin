@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.5 Geiseln der Remer
+# Geiseln der Remer
 
 ## Ziel des Abschnitts
 

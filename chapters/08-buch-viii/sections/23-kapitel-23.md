@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.23 Die Geiseln werden gebracht
+# Die Geiseln werden gebracht
 
 ## Ziel des Abschnitts
 

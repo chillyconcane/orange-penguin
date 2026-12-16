@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.13 Die zwei Klassen
+# Die zwei Klassen
 
 ## Ziel des Abschnitts
 

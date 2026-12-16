@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.22 Die Schlachtordnung
+# Die Schlachtordnung
 
 ## Ziel des Abschnitts
 

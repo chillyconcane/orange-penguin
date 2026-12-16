@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.27 Unterwerfung Aquitaniens
+# Unterwerfung Aquitaniens
 
 ## Ziel des Abschnitts
 

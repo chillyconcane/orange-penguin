@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.18 Übergang über den Tamesis
+# Übergang über den Tamesis
 
 ## Ziel des Abschnitts
 

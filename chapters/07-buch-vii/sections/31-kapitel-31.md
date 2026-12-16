@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.31 Gesandte zu den Völkern
+# Gesandte zu den Völkern
 
 ## Ziel des Abschnitts
 

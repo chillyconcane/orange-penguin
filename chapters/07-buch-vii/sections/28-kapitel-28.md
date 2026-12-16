@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.28 Die Gallier auf dem Markt
+# Die Gallier auf dem Markt
 
 ## Ziel des Abschnitts
 

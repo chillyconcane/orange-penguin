@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.14 Sitten der Britannier
+# Sitten der Britannier
 
 ## Ziel des Abschnitts
 

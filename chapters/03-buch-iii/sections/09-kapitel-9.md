@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.9 Crassus baut Schiffe
+# Crassus baut Schiffe
 
 ## Ziel des Abschnitts
 

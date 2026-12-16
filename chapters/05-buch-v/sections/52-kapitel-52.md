@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.52 Caesars Verzicht auf Verfolgung
+# Caesars Verzicht auf Verfolgung
 
 ## Ziel des Abschnitts
 

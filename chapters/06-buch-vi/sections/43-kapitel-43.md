@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.43 Die Züchtigung der Eburonen
+# Die Züchtigung der Eburonen
 
 ## Ziel des Abschnitts
 

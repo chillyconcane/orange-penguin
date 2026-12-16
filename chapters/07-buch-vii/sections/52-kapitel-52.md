@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.52 Der Tadel nach Gergovia
+# Der Tadel nach Gergovia
 
 ## Ziel des Abschnitts
 

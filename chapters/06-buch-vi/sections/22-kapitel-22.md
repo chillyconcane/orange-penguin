@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.22 Landwirtschaft und Landverteilung
+# Landwirtschaft und Landverteilung
 
 ## Ziel des Abschnitts
 

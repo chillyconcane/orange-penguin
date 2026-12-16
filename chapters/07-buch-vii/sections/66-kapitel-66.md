@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.66 Vercingetorix' Lager
+# Vercingetorix' Lager
 
 ## Ziel des Abschnitts
 

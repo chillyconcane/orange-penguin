@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.30 Dank der gallischen Häuptlinge
+# Dank der gallischen Häuptlinge
 
 ## Ziel des Abschnitts
 

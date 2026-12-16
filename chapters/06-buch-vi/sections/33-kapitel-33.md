@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.33 Die Legionen ziehen aus
+# Die Legionen ziehen aus
 
 ## Ziel des Abschnitts
 

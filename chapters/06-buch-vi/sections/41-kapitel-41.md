@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.41 Rückzug der Germanen
+# Rückzug der Germanen
 
 ## Ziel des Abschnitts
 

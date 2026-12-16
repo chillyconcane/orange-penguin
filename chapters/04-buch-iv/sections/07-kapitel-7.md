@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.7 Gesandte der Germanen
+# Gesandte der Germanen
 
 ## Ziel des Abschnitts
 

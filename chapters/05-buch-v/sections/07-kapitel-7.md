@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.7 Dumnorix' Widerstand
+# Dumnorix' Widerstand
 
 ## Ziel des Abschnitts
 

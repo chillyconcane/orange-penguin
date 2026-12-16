@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.8 Reitergefechte
+# Reitergefechte
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.68 Die Flucht der gallischen Reiterei
+# Die Flucht der gallischen Reiterei
 
 ## Ziel des Abschnitts
 

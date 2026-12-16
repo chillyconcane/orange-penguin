@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.33 Streit bei den Aeduern
+# Streit bei den Aeduern
 
 ## Ziel des Abschnitts
 

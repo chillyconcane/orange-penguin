@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.11 Die Gesandten kehren zurück
+# Die Gesandten kehren zurück
 
 ## Ziel des Abschnitts
 

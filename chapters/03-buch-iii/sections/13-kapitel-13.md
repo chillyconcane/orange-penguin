@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.13 Die Schiffe der Veneter
+# Die Schiffe der Veneter
 
 ## Ziel des Abschnitts
 

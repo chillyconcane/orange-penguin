@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.29 Dumnacus' Fußvolk
+# Dumnacus' Fußvolk
 
 ## Ziel des Abschnitts
 

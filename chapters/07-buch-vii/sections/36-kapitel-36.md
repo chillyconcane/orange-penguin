@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.36 Ankunft vor Gergovia
+# Ankunft vor Gergovia
 
 ## Ziel des Abschnitts
 

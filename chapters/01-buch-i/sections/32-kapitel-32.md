@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.32 Der Bericht des Divitiacus
+# Der Bericht des Divitiacus
 
 ## Ziel des Abschnitts
 

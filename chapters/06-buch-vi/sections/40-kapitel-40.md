@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.40 Die Troßknechte
+# Die Troßknechte
 
 ## Ziel des Abschnitts
 

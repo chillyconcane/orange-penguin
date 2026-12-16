@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.8 Befestigung am Leman-See
+# Befestigung am Leman-See
 
 ## Ziel des Abschnitts
 

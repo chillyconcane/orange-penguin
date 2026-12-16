@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.20 Vorbereitung der Britannienfahrt
+# Vorbereitung der Britannienfahrt
 
 ## Ziel des Abschnitts
 

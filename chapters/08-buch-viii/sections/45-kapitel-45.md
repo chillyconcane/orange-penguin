@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.45 Labienus' Sieg über die Treverer
+# Labienus' Sieg über die Treverer
 
 ## Ziel des Abschnitts
 

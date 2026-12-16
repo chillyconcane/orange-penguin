@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.29 Der Wald als Wall
+# Der Wald als Wall
 
 ## Ziel des Abschnitts
 

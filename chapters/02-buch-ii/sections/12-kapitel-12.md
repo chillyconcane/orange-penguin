@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.12 Vorstoß gegen die Suessionen
+# Vorstoß gegen die Suessionen
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.51 Die Schlacht vor dem Lager
+# Die Schlacht vor dem Lager
 
 ## Ziel des Abschnitts
 

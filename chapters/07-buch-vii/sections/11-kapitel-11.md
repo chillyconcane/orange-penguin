@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.11 Belagerung von Vellaunodunum
+# Belagerung von Vellaunodunum
 
 ## Ziel des Abschnitts
 

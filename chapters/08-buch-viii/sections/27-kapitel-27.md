@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.27 Fabius und Caninius
+# Fabius und Caninius
 
 ## Ziel des Abschnitts
 

@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.13 Gesandte der Helvetier
+# Gesandte der Helvetier
 
 ## Ziel des Abschnitts
 

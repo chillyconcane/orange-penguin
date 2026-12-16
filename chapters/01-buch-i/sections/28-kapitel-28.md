@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.28 Rückführung der Entflohenen
+# Rückführung der Entflohenen
 
 ## Ziel des Abschnitts
 
