@@ -1,2 +1,29 @@
 ai:
   default_provider: openhands
+  accesses:
+    openhands:
+      enabled: true
+      model: deepseek-v4.1-flash
+      key_name: OPENHANDS_API_KEY
+      boss: true
+    anthropic:
+      enabled: false
+      model: claude-sonnet-5-5
+      key_name: ANTHROPIC_API_KEY
+    google:
+      enabled: false
+      model: gemini-3.8-flash
+      key_name: GEMINI_API_KEY
+    openai:
+      enabled: false
+      model: gpt-6.1-sol
+      key_name: OPENAI_API_KEY
+    local:
+      enabled: false
+      model: ''
+      key_name: LOCAL_API_KEY
+      base_url: http://127.0.0.1:3000/api
+  default_model: deepseek-v4.1-flash
+  local_server:
+    url: http://127.0.0.1:3000/api
+    model: ''
