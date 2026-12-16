@@ -13,6 +13,7 @@ Erzeugt aus `assistant.yml` mit `python scripts/assistant.py . skill` (#136). Ni
 - Schreibzugriff prüfen, ohne etwas zu ändern: `gh api repos/chillyconcane/orange-penguin --jq .permissions.push`, mit Klon `git push --dry-run origin HEAD`.
 - Git-Benutzer für Commits: `git config user.name "chillyconcane"` und `git config user.email "351102904+chillyconcane@users.noreply.github.com"` im Klon, damit Commits dem Benutzer zugeordnet sind.
 - Darstellungsmodus in Claude: Widget (`render_view.py` ohne `--text`).
+- Antwortstil „Kurz und klar“ (#698, #921) ist der Standard dieses Repositorys: den Skill `ghostwriter-kurz-und-klar` vor der ersten Antwort laden und jede Chat-Antwort vor dem Senden daran messen (Ergebnis zuerst, höchstens fünf Punkte, eine Frage); „Kurz und klar an/aus“ im Chat geht vor. Er regelt die Form, der Antwortmodus die Detailtiefe; Fehler, Risiken, Kosten und Freigaben fallen nie weg.
 
 ## Autor und Stimme
 
