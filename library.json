@@ -265,7 +265,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 9226,
+        "words": 9222,
         "sections": {
           "total": 28,
           "open": 0,
@@ -282,20 +282,23 @@
               "written": 28,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-16",
+            "words": 9222,
+            "sections": {
+              "total": 28,
+              "open": 0,
+              "written": 28,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 2,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-15T23:07:56Z",
-      "last_commit": "Warteschlange: jobs/request-001.yml fehlgeschlagen",
+      "updated_at": "2026-12-16T09:03:18+01:00",
+      "last_commit": "Merge pull request #164 from chillyconcane/claude/project-thread-f99nir",
       "editions": [],
       "last_edition": null,
       "jobs": {
