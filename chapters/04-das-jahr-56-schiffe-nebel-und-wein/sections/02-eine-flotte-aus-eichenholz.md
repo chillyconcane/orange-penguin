@@ -17,7 +17,7 @@ Die Alpen, die Veneter an der Atlantikküste, Aquitanien und die Menapier im Wal
 
 ## Manuskript
 
-Im Winter darauf lag der junge Publius Crassus mit einer Legion an der Loire und schickte Offiziere los, um Getreide zu besorgen. Die Veneter, ein Seefahrerstamm in der heutigen Bretagne, behielten die Offiziere als Geiseln, um ihre eigenen Leute zurückzubekommen. Caesar hatte sich bis dahin wie ein Mensch gefühlt, der ein Mietshaus ordentlich verwaltet. Jetzt bekam er die Nachricht in Oberitalien.
+Im Winter darauf lag der junge Publius Crassus mit einer Legion an der Loire und schickte Offiziere los, um Getreide zu besorgen. Die Veneter, ein Seefahrerstamm in der heutigen Bretagne, behielten die Offiziere als Geiseln, um ihre eigenen Leute zurückzubekommen. Caesar hatte sich bis dahin wie ein Mensch gefühlt, der ein Zinshaus zur allgemeinen Zufriedenheit verwaltet. Jetzt bekam er die Nachricht in Oberitalien.
 
 Er gab Anweisung, an der Loire Schiffe zu bauen. Das war ein Gedankensprung, wenn man bedenkt, dass seine Legionäre bisher in Schlachtreihen gedacht hatten. Er rief Ruderer und Steuerleute aus der Provinz zusammen, ließ Kriegsschiffe zimmern und setzte einen jungen Mann namens Decimus Brutus an ihre Spitze.
 

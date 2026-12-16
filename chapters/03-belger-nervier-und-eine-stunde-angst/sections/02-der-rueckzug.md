@@ -19,7 +19,7 @@ Das Jahr 57 vor Christus: Caesar zieht gegen die Belger. Am Fluss Sabis steht er
 
 Der Stempel kam, wie immer, von woanders. Die Bellovaker erfuhren, dass die Häduer, ihre Feinde, in ihr Gebiet eingefallen waren, und beschlossen, nach Hause zu gehen. Das war vernünftig. Es war auch das Ende der belgischen Gemeinschaft, denn die Belger konnten sich nur darauf einigen, nicht lange einig zu sein.
 
-Sie zogen ab, in der Nacht, mit Lärm, ohne Ordnung, jeder hatte Eile, jeder wollte als Erster daheim sein. Caesar schickte seine Reiter hinterher, die den Nachzüglern die Köpfe kosteten, und hörte sich an, wie Leute klingen, die sich im Dunkeln verlaufen. Man kann sich das ungefähr so denken wie das Ende einer Faschingsveranstaltung auf dem Land, nur dass am Ende Tote lagen.
+Sie zogen ab, in der Nacht, mit Lärm, ohne Ordnung, jeder hatte Eile, jeder wollte als Erster daheim sein. Caesar schickte seine Reiter hinterher, die den Nachzüglern die Köpfe kosteten, und hörte sich an, wie Leute klingen, die sich im Dunkeln verlaufen. Man kann sich das ungefähr so denken wie das Ende eines Faschingsgschnas auf dem Land, nur dass am Ende Tote lagen.
 
 In den nächsten Tagen nahm er die Städte der Suessionen, der Bellovaker und der Ambianer. Die Städte öffneten die Tore, sobald er mit Belagerungsgerät und Sturmdach ankam. Ein Sturmdach ist ein Schutzbau aus Holz, den man auf Rädern vor die Mauer schiebt, und die Gallier hatten noch nie ein solches Ding gesehen und fanden es beängstigend. Das ist eine Eigenheit jeder neuen Technik: Sie schreckt am meisten, solange sie noch keiner kennt.
 

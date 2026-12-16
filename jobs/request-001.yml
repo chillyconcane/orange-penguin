@@ -1,0 +1,9 @@
+type: analysis
+requested_at: '2026-12-15T23:07:35+00:00'
+requested_by: workflow_dispatch
+analysis:
+  kind: characters,summaries,style,places,timeline,continuity,language,tension,chronology
+  scope: '1'
+error: 'Kein Schlüssel für die Analyse: Secret ANTHROPIC_API_KEY, OPENAI_API_KEY hinterlegen
+  (docs/DIENSTE-NUTZEN.md, „API-Schlüssel als GitHub-Secret“)'
+failed_at: '2026-12-15T23:07:56+00:00'

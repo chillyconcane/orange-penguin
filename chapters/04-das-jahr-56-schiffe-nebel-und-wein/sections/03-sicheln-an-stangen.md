@@ -23,7 +23,7 @@ Ein Schiff nach dem anderen blieb ohne Antrieb liegen, und die römischen Rudere
 
 Der Rat der Veneter ergab sich. Caesar hatte beschlossen, an ihnen ein Beispiel zu statuieren, damit künftig kein Gallier mehr einen römischen Gesandten festsetze. Er ließ den Rat hinrichten und das Volk verkaufen. Das ist in seinem Bericht der Satz, über den man als Leser stolpert: Die Rechnung hatte ein ethisches Loch. Er ließ es stehen.
 
-Im selben Sommer wurde der Rest erledigt, wie eine Liste. Sabinus schlug im Westen die Unellier mit einem hübschen Trick: Er ließ sich vom feindlichen Heerführer Viridovix beobachten, wie er im Lager Angst zeigte. Die Gallier, die sich ohnehin kampfeslustig gaben, kamen den Berg hinauf, außer Atem und in der Mittagshitze, und wurden von frischen Römern empfangen. Crassus nahm Aquitanien ein, im Südwesten, mit dem Stamm der Sotiaten, die ihm Reiterei entgegenstellten und Tunnel gruben. Er gewann trotzdem.
+Im selben Sommer wurde der Rest erledigt, wie eine Liste. Sabinus schlug im Westen die Unellier mit einem einfachen Trick: Er ließ sich vom feindlichen Heerführer Viridovix beobachten, wie er im Lager Angst zeigte. Die Gallier, die sich ohnehin kampfeslustig gaben, kamen den Berg hinauf, außer Atem und in der Mittagshitze, und wurden von frischen Römern empfangen. Crassus nahm Aquitanien ein, im Südwesten, mit dem Stamm der Sotiaten, die ihm Reiterei entgegenstellten und Tunnel gruben. Er gewann trotzdem.
 
 Nur die Moriner und Menapier, Waldvölker im Norden, ließen sich nicht stellen. Sie zogen sich in ihre Sümpfe zurück, und Caesar, der Wälder hasste, ließ Bäume fällen, Wälle bauen, Gräben ziehen. Dann kam der Herbstregen. Er hatte Zelte, aber keine Dächer, und die Truppen mussten abziehen.
 

@@ -17,7 +17,7 @@ Die Jahre 51 und 50 vor Christus: Aufräumarbeiten, die Hirtius, ein Mitarbeiter
 
 ## Manuskript
 
-Im Jahr 50 ritt Caesar noch einmal durch das Land, von Stadt zu Stadt, als hätte er etwas verloren. Er sprach freundlich mit den Anführern, ließ die Gallier ihre Steuern bezahlen, die er mäßig hielt, bedachte Fürsten mit Geschenken und verschonte Städte, die zuvor Aufstände unterstützt hatten. Das war kein Mitleid. Es war Ruhe, und er brauchte sie, weil sein Blick inzwischen woanders war.
+Im Jahr 50 ritt Caesar noch einmal von Stadt zu Stadt, als hätte er etwas verloren. Er sprach freundlich mit den Anführern und hielt die Steuern niedrig. Fürsten bekamen Geschenke, aufständische Städte bekamen Nachsicht. Mitleid war das keines. Er wollte Ruhe, denn sein Blick ging längst nach Rom.
 
 In Rom war die Lage unübersichtlich geworden. Pompeius, sein ehemaliger Schwiegersohn, stand nicht mehr auf seiner Seite. Der Senat verlangte, dass Caesar sein Kommando abgebe. Die Frist für sein Amt in Gallien lief ab, und man wollte ihn als Privatmann sehen, ohne Truppen und ohne Schutz, vor einem Gericht. Er hatte acht Jahre Zeit gehabt, sich Feinde zu machen, und die meisten hatte er gut gepflegt.
 
