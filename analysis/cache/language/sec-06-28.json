@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "f5dad2fe09c8ffd950685fdd2379550dd8e601fb38dda21bef739956e09ab948",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Man gibt sich deßhalb viele Mühe sie in Gruben zu fangen und zu tödten,",
+   "where": "6.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Der Auerochs wird übrigens nie zahm und gewöhnt sich nicht an die Menschen, auch",
+   "where": "6.28"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "87b852faab5af1b8bad866a345ac850a8c7eb126dd529237a80f5a05bf25ad1d",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Als aber Caesar das feindliche Lager leer sah mußten die Seinigen alle Auszeichnungen verhüllen",
+   "where": "7.45"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Den Legaten, die an der Spitze der einzelnen Legionen standen, theilte er nun seinen",
+   "where": "7.45"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiter“ 3× innerhalb von 80 Wörtern",
+   "quote": "**45.** In Folge dieser Aufschlüsse schickte Caesar um Mitternacht einige Abtheilungen Reiter dorthin, mit",
+   "where": "7.45"
+  }
+ ]
+}

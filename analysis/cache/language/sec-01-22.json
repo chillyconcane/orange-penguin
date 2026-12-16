@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "fingerprint": "7de346272b0d73698f32d7773de788eca4abb0ea6ac7be4c9c8f974eedec1f69",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Labienus, welcher die Anhöhe wirklich besetzt hatte, wartete auf die Römer und ließ sich",
+   "where": "1.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Endlich, als es schon längst Tag war, berichteten die Kundschafter dem Caesar daß nicht",
+   "where": "1.22"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Labienus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Labienus hielt die Anhöhe des Berges besetzt: Caesar selbst war vom Lager der Feinde",
+   "where": "1.22"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Labienus hielt die Anhöhe des Berges besetzt: Caesar selbst war vom Lager der Feinde",
+   "where": "1.22"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Labienus hielt die Anhöhe des Berges besetzt: Caesar selbst war vom Lager der Feinde",
+   "where": "1.22"
+  }
+ ]
+}

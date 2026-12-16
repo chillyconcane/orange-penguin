@@ -1,0 +1,43 @@
+{
+ "version": 2,
+ "fingerprint": "d4c00135efb4c47824951a5fcad51137ec86e641b5cc98eeef0a10f3fc080380",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 106 Wörtern",
+   "quote": "Es waren sechstausend Reiter und eben so viele äußerst behende und tapfere Fußgänger, indem",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**48.** Noch am nämlichen Tage rückte Ariovistus vor, und schlug sein Lager am Fuße",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "**48.** Noch am nämlichen Tage rückte Ariovistus vor, und schlug sein Lager am Fuße",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiter“ 4× innerhalb von 80 Wörtern",
+   "quote": "Es waren sechstausend Reiter und eben so viele äußerst behende und tapfere Fußgänger, indem",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Pferde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Pferde",
+   "where": "1.48"
+  }
+ ]
+}

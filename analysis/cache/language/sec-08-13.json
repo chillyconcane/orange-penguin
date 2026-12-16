@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "331b0f62eb738e6421bd5d63de1502d33b4d8a54db4670a1fb8991f32a2ace34",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 77 Wörtern",
+   "quote": "Als nun einmal die Germanen welche Caesar über den Rhein hatte kommen lassen, um",
+   "where": "8.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Alle ergriefen schmählich die Flucht, von der sie sich, indem sie eine Anhöhe nach",
+   "where": "8.13"
+  }
+ ]
+}

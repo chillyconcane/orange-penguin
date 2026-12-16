@@ -1,0 +1,43 @@
+{
+ "version": 2,
+ "fingerprint": "44304f1014779ca423e34424a075b9c2b3108fb0c7d9b04bdb7f32d2558a1f51",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Im letzten Jahre nämlich hatte, während Caesar in Oberitalien die Rechtspflege besorgte, Titus Labienus",
+   "where": "8.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Weil Labienus aber zugleich vermuthete daß Commius auf eine Einladung nicht im Lager erscheinen",
+   "where": "8.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Als man zusammengekommen war, und Volusenus nach der getroffenen Verabredung die Hand des Commius",
+   "where": "8.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Auf beiden Seiten zog man nun das Schwert, dachte aber nicht sowohl an den",
+   "where": "8.23"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Commius“ 3× innerhalb von 80 Wörtern",
+   "quote": "Commius allein machte eine Ausnahme, der sich Niemanden anvertrauen wollte, eingeschüchtert durch einen früheren",
+   "where": "8.23"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Römer",
+   "where": "8.23"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "version": 2,
+ "fingerprint": "8c73cff370607284aabe10f6f23e1b68796413b2b048dd4dd17de05f59be0406",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 72 Wörtern",
+   "quote": "**16.** Der Krieg mit den Germanen war vorüber, und Caesar gedachte aus vielen Gründen",
+   "where": "4.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Ueberdieß hatte sich jener Theil der Reiterei der Usipeter und Tenchtherer welcher, wie oben",
+   "where": "4.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Als Caesar diesen eine Botschaft sandte, um die Auslieferung jener Leute, die ihn und",
+   "where": "4.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Endlich baten die Ubier, die unter allen Völkerschaften auf dem rechten Rheinufer die Einzigen",
+   "where": "4.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 94 Wörtern",
+   "quote": "Sollte jedoch Caesar durch ununterbrochene Beschäftigung mit den römischen Staatsabsichten gehindert sein ihnen in",
+   "where": "4.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Rhein“ 3× innerhalb von 80 Wörtern",
+   "quote": "Rhein",
+   "where": "4.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**16.** Der Krieg mit den Germanen war vorüber, und Caesar gedachte aus vielen Gründen",
+   "where": "4.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„römischen“ 3× innerhalb von 80 Wörtern",
+   "quote": "römischen",
+   "where": "4.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Heeres“ 3× innerhalb von 80 Wörtern",
+   "quote": "Heeres",
+   "where": "4.16"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "c17b77f7d1be0dc8702b92c47e0c781dbb06edc20a2fc53ea3af3cd42804bdab",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Denn wie es ein ganz besonderer Zufall war daß Basilus, dessen Ankunft man erst",
+   "where": "6.30"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ambiorix“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ambiorix",
+   "where": "6.30"
+  }
+ ]
+}

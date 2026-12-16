@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "ab48324eb234604a700ee349b4efd1abd65c9f5878f97bb20b5dc87115aa49f4",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**32.** Während dieser Beschäftigung zog einmal, wie gewöhnlich, eine Legion auf Lebensmittel aus (es",
+   "where": "4.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Als dann die Römer ihre Waffen weggelegt und sich zerstreut hatten, um die Frucht",
+   "where": "4.32"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "4.32"
+  }
+ ]
+}

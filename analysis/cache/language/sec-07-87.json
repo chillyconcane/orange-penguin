@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "a66850c03dc040ed9ea0ef9f814526eb14492e53352085ce3417fad766467e68",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Er selbst strebte dann dorthin wohin er früher den Labienus gesandt hatte, und zwar",
+   "where": "7.87"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cohorten“ 3× innerhalb von 80 Wörtern",
+   "quote": "**87.** Caesar schickte zuerst den jungen Brutus mit sechs Cohorten, später auch den Legaten",
+   "where": "7.87"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feinde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Das Treffen stellte sich so wieder her, und die Feinde zogen sich zurück.",
+   "where": "7.87"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "461f533255b811edc3ab4650f8c30ef2acb876348339428fbcfdafa150e7f9bd",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "**1.** Als Caesar nach Italien gieng, schickte er den Servius Galba mit der zwölften",
+   "where": "3.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Da die Feinde nunmehr von allen Seiten Gesandte schickten, Geisel stellten und Frieden schloßen,",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cohorten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Cohorten",
+   "where": "3.1"
+  }
+ ]
+}

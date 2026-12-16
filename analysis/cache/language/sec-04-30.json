@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "bf077c00b4aec6ce05e578b94320a3b7d35c153f8adcb3bdcd46478f53c1d46b",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "**30.** Die britannischen Häuptlinge, welche sich nach dem Treffen versammelt hatten um Caesars Forderungen",
+   "where": "4.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Sie beredeten sich also unter einander und beschloßen den Frieden zu brechen, den Römern",
+   "where": "4.30"
+  }
+ ]
+}

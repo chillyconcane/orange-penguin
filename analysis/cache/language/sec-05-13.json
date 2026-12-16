@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "a259e6a9e69c4f2a30c7e14eae556416a930e81e22309c043ee083bd47dae0c9",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Seite“ 4× innerhalb von 80 Wörtern",
+   "quote": "**13.** Die Insel ist ihrer natürlichen Gestalt nach ein Dreieck, dessen eine Seite gegen",
+   "where": "5.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„liegt“ 3× innerhalb von 80 Wörtern",
+   "quote": "liegt",
+   "where": "5.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Britannien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Britannien",
+   "where": "5.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Millien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Diese ganze Seite ist etwa fünfhundert Millien lang.",
+   "where": "5.13"
+  }
+ ]
+}

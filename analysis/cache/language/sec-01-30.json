@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "75f32af27da958c4fe0bd34f9936ff3004cb1a7af9b5b20c96c567c8d412f42c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Denn die Helvetier hätten ihre Heimat, wo es ihnen so gut gieng, nur deßwegen",
+   "where": "1.30"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallien",
+   "where": "1.30"
+  }
+ ]
+}

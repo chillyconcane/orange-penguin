@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "58ad3215ae03f62cd3d24467bfe57942eddc1fbcfe176256a5ddb6344ec5fe67",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "**50.** Es fielen diesen Tag zwar kleine Reitergefechte am Wasser vor, beide Heere aber",
+   "where": "5.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "5.50"
+  }
+ ]
+}

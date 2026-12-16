@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "fingerprint": "f54661180679bf466e66b7112fafb5884f0fcc3918382632262a0f5a3b654813",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Da er bei übereinstimmender Aussage Mehrerer überzeugt war man könne, nachdem der eine Anführer",
+   "where": "8.36"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Weil er übrigens keine Gefahr bei einem Versuch erblickte schickte er seine ganze Reiterei",
+   "where": "8.36"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Als er dem Feinde nahe war berichteten ihm vorausgesandte Späher, die Gallier hätten ihrer",
+   "where": "8.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "8.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legion",
+   "where": "8.36"
+  }
+ ]
+}

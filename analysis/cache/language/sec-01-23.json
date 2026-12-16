@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "20363907e745af0fd02c9b401cd8da9f6e93d9f369754f198e3d1aae0596d843",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**23.** Folgenden Tages wendete er sich von den Helvetiern weg und zog gegen Bibrakte,",
+   "where": "1.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Sie gaben ihren Plan auf, nahmen gleich einen anderen Weg, und verfolgten und neckten",
+   "where": "1.23"
+  }
+ ]
+}

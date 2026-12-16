@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "333a68ed943776071065084c08286b4627c9e2a9934d652b92ea2617426d9793",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 72 Wörtern",
+   "quote": "Als Eporedorix und Viridomarus dort ankamen und in Betreff der Dinge in ihrem Vaterlande",
+   "where": "7.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Es wurden also die römischen Handelsleute und Reisenden zu Noviodunum nebst der von Caesar",
+   "where": "7.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Hierauf begannen sie aus der Umgegend Truppen zusammenzuziehen, längs des Flusses Wachen und kleinere",
+   "where": "7.55"
+  }
+ ]
+}

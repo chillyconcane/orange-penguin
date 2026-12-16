@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "bf271cdfcdb8b2c7656885821892c4e39789dfd48d0afc4b0e84f4adfe74dcd7",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Solche Punkte kannten die in der Nähe Wohnenden genau, und dieser Umstand machte auf",
+   "where": "6.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Wollte Caesar der Sache schnell ein Ende machen und den ganzen Stamm dieses frevelhaften",
+   "where": "6.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Caesar ließ also durch Botschafter und die Aussicht auf Beute alle Nachbarn der Eburonen",
+   "where": "6.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„nirgends“ 3× innerhalb von 80 Wörtern",
+   "quote": "**34.** Wie wir früher bemerkten, hatten die Feinde nirgends ein ordentliches Heer, nirgends einen",
+   "where": "6.34"
+  }
+ ]
+}

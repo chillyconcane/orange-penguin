@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "33e050d68236c27a146acfa1db0ec5b400abe99583f3474614b0210da9e4b706",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "**22.** Während Caesar, mit der Ausrüstung seiner Flotte beschäftigt, in jenen Gegenden zubrachte, kamen",
+   "where": "4.22"
+  },
+  {
+   "kind": "repetition",
+   "text": "„wegen“ 3× innerhalb von 80 Wörtern",
+   "quote": "wegen",
+   "where": "4.22"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "e7e634ccf1e74210fe47a1d17a426e47e43a3d2fc75c44737e9577d93e08c976",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Mit diesen beobachtete er den Zug der Römer, hielt sich von der Hauptstraße etwas",
+   "where": "5.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "So oft hiermit Caesars Reiterei, der Beute wegen und um zu verheeren, sich zu",
+   "where": "5.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Nun blieb nichts übrig als daß Caesar fürder kein zu großes Abgehen vom Zuge",
+   "where": "5.19"
+  }
+ ]
+}

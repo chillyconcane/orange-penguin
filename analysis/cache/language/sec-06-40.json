@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "fb2ec1b42e7473c71962a6e4a6ddc3446a6171a7a55a3dc790dbac913b9c5310",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Den römischen Ritter Cajus Trebonius an ihrer Spitze brachen sie nach wechselseitiger Ermunterung mitten",
+   "where": "6.40"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Noch ohne alle Erfahrung im Kriege waren sie zu schwach um den einmal gefaßten",
+   "where": "6.40"
+  }
+ ]
+}

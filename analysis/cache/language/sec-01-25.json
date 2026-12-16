@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "7a97d8e56f9651448e2593e9b0d674f8734f9b58eaf484b41963369188a5fc05",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Als sie den Berg besetzt hatten und die Römer ihnen nachrückten, so fielen die",
+   "where": "1.25"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "9cea198851024175e91518aeb1d9dada7c0230b6c640cfe73abc5c194c193c84",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**5.** Der Kampf hatte schon über sechs Stunden ohne Unterbrechung gedauert; den Römern mangelten",
+   "where": "3.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Da eilte Publius Sextius Baculus, der erste Hauptmann in seiner Cohorte, dessen mehrfache schwere",
+   "where": "3.5"
+  }
+ ]
+}

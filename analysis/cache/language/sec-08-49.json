@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "e0161cf2f636a72be15c46c6ccbfae4978bc79667b552869c743bbebbe0943ab",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Denn nichts wünschte er weniger als sich, bei seinem bevorstehenden Abgange, in der Nothwendigkeit",
+   "where": "8.49"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Er wendete sich also auf eine ehrenvolle Weise an die Völkerschaften, zeichnete die Häuptlinge",
+   "where": "8.49"
+  }
+ ]
+}

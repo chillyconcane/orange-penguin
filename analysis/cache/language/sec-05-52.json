@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "344915a9a3aa050cec75bd0d1f5eb59e98782d7f46ce15e7a301c55a2e2ea5ca",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Man müsse, sprach er, den durch die Schuld und Unbesonnenheit eines Legaten erlittenen Nachtheil",
+   "where": "5.52"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cicero“ 3× innerhalb von 80 Wörtern",
+   "quote": "Cicero",
+   "where": "5.52"
+  }
+ ]
+}

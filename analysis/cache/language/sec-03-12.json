@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "42bd2c620c71de94545b4a7148ddf4ac9ac0de7270a1d72a17ebbf0c4fe5454c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 78 Wörtern",
+   "quote": "Wenn man aber dennoch das Meer durch Wälle und Dämme zurückdrängte, und diese fast",
+   "where": "3.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Diese Maßregeln konnten sie den größten Theil des Sommers hindurch um so leichter fortsetzen",
+   "where": "3.12"
+  }
+ ]
+}

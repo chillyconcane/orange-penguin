@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "d37d113b09666a76f062549762b551bfc0af6486e9b1c591460d51c5621812b6",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Als Caesar durch seine Kundschafter die Nachricht erhielt, die Helvetier seien bereits mit drei",
+   "where": "1.12"
+  }
+ ]
+}

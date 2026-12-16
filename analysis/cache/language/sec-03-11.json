@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "8b9341ef825afbd081422bc2e6cef085ee3968e4135b0304ef939639557b1ee2",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**11.** Zu dem Ende schickte er den Legaten Titus Labienus mit einer Abtheilung seiner",
+   "where": "3.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Dem jungen Decimus Brutus gab er den Befehl über die Flotte und die gallischen",
+   "where": "3.11"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "3110557aabb121e67ba52e8f3b24456c793d5ca82a8ae1cfb3c54f9a15816f41",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Als die Uebrigen mit der größten Furchtlosigkeit zwischen den Leichnamen der Ihrigen hindurch zu",
+   "where": "2.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 102 Wörtern",
+   "quote": "Da sich die Feinde in der Hoffnung die Festung zu erobern und über den",
+   "where": "2.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Zu diesem Entschlusse bewog sie nebst den übrigen Rücksichten auch der Umstand daß sie",
+   "where": "2.10"
+  }
+ ]
+}

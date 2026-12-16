@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "c1de412f17fb6425fa0a605db6187e7fc9e528405f9b4641b26a200f5139acf0",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Es setzte ihnen zwar das Feuer von allen Seiten zu; sie wurden mit einer",
+   "where": "5.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 73 Wörtern",
+   "quote": "Als das Feuer etwas nachließ und an einer Stelle ein Thurm der Feinde so",
+   "where": "5.43"
+  }
+ ]
+}

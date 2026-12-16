@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "97acc7fdcec3963f683f8e5195bf89508f95fc1649865b8cb4827c69bad4ac48",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 74 Wörtern",
+   "quote": "Da indessen die Remer wiederholt Nachricht gaben, die Bellovaken, welche an Kriegsruhm alle Kelten",
+   "where": "8.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er setzte also den Cajus Trebonius mit zwei bei ihm befindlichen Legionen zu Genabum",
+   "where": "8.6"
+  }
+ ]
+}

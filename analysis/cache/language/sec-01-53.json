@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "88ee5e06d061f3ef55ad613b7c3cb12ae5211d46835600060d993a1ddd739150",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Dieser Zufall machte ihm keine geringere Freude als der Sieg selbst, weil er den",
+   "where": "1.53"
+  }
+ ]
+}

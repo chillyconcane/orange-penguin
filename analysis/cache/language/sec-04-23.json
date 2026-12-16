@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "27b997693adf87c06acf4a4c12cf6dcc6aa3a67ccdaeab7145af79c6edd8634e",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Während die Reiterei etwas langsam zu Werke gieng kam Caesar selbst ungefähr um zehn",
+   "where": "4.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Inzwischen berief er die Legaten und Tribunen zu sich, theilte ihnen den Bericht des",
+   "where": "4.23"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "17a1620c4c11425e87649de4ee446eee749cd49e2409734c4f51f8ef742f6718",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Daselbst angekommen, traf er bereits zahlreichere britannische Truppen, die sich von allen Seiten zusammengezogen",
+   "where": "5.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schiffe“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schiffe",
+   "where": "5.11"
+  }
+ ]
+}

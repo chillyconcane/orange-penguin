@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "aab88586b0c4d467681600c63a466b5d572975c8ee8d52b8370d8b12adbdbcf3",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Als sie aber Niemanden auf den ebenen Stadtplatz herabrücken, sondern vielmehr die Mauer ringsherum",
+   "where": "7.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Er hatte ferne von seinem Lager an der Straße seine Getreuen und die Häuptlinge",
+   "where": "7.28"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Stadt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Stadt",
+   "where": "7.28"
+  }
+ ]
+}

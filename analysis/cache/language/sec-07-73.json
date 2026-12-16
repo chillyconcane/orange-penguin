@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "93edc378a8300b76e5812cc0291893b7e175c76243ca8eeb48d895af58b918bc",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Es wurden daher Baumstämme mit recht starken Aesten abgehauen, diese am Ende abgeschält und",
+   "where": "7.73"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gräben“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gräben",
+   "where": "7.73"
+  },
+  {
+   "kind": "repetition",
+   "text": "„einander“ 3× innerhalb von 80 Wörtern",
+   "quote": "einander",
+   "where": "7.73"
+  }
+ ]
+}

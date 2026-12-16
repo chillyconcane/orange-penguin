@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "20a4d55717daad083ee8843bb2dfb5de1ad8aba0e2d228aec3d2ac4f51006180",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**8.** Hierauf ließ Caesar den Labienus mit drei Legionen und zweitausend Reitern auf dem",
+   "where": "5.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Obgleich nämlich eine große feindliche Streitmacht zusammengekommen war, so hatte sich dieselbe doch, wie",
+   "where": "5.8"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Er“",
+   "quote": "Er selbst, an der Spitze von fünf Legionen und einer gleichen Zahl Reiter als",
+   "where": "5.8"
+  }
+ ]
+}

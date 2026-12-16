@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "c983e983c4fa0b35fc5024750c4386f4113534ce9ce44a751c9fdbb706b4f9ca",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Dieß geschieht, wie ich glaube, aus zwei Gründen: einmal weil sie verhindern wollen daß",
+   "where": "6.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Ueberdieß lehren sie noch Vieles über die Gestirne und ihren Lauf, über die Größe",
+   "where": "6.14"
+  }
+ ]
+}

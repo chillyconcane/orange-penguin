@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "2ffa9c19454f6c2e322e625fec328e06a0d7cbcd42ec4f8ac12dba7aaa13ce99",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Indessen, ob sie gleich von so vielen Nachtheilen bedrängt wurden und viele Wunden erhielten,",
+   "where": "5.35"
+  },
+  {
+   "kind": "repetition",
+   "text": "„theils“ 3× innerhalb von 80 Wörtern",
+   "quote": "theils",
+   "where": "5.35"
+  }
+ ]
+}

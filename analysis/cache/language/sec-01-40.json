@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "c072abd1b092adb5b4de5dc6e18842144328a2231cd5fb1d532da4b57c83fd7c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Die Gallier waren durch die lange Dauer des Krieges ermüdet, verzweifelten bereits an der",
+   "where": "1.40"
+  },
+  {
+   "kind": "repetition",
+   "text": "„kennen“ 3× innerhalb von 80 Wörtern",
+   "quote": "kennen",
+   "where": "1.40"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "„Als ich Consul war,“ sprach er, „bewarb sich Ariovistus sehr angelegentlich um die Freundschaft",
+   "where": "1.40"
+  }
+ ]
+}

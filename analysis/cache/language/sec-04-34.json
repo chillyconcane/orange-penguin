@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "e5ddae8d6fc6b1c9a27a6401462c46a85ad1c7e55eb210a1c894577ca16ce167",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Die Britannier schickten unterdessen Boten nach allen Gegenden des Landes, hoben die geringe Anzahl",
+   "where": "4.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "**34.** Als unter solchen Umständen die Römer durch den ganz ungewohnten Kampf in Bestürzung",
+   "where": "4.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "4.34"
+  }
+ ]
+}

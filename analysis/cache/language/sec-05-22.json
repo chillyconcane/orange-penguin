@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "962888e674f9a2e1dea51b19cf25f6fe3e2b56d81db98085324695ecc2274f51",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Bei der Nachricht von diesem Treffen schickte Cassivellaunus, indem er die vielen erlittenen Nachtheile",
+   "where": "5.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Weil nun Caesar wegen der häufig unerwarteten Empörungen der Gallier den Winter auf dem",
+   "where": "5.22"
+  }
+ ]
+}

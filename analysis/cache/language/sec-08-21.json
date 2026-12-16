@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "aad62f30e5f73523f0e1d4fb86d5f8445e676df8f3b9672d25da10bb057cc67a",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Die Uebrigen dagegen sandten ohne alles Zögern eine Botschaft zu Caesar und baten ihn,",
+   "where": "8.21"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Ihre Macht sei in dem Reitertreffen gebrochen worden, sie hätten viele tausend Mann auserlesenen",
+   "where": "8.21"
+  }
+ ]
+}

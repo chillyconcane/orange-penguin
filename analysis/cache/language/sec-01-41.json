@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "ca96b73024a57133f62dadf22e55220802425e95787493b2b34f752f26189876",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Hierauf thaten auch die übrigen Legionen durch die Kriegstribunen und die Hauptleute ersten Ranges",
+   "where": "1.41"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Caesar nahm ihre Entschuldigung an, und ließ durch Divitiacus, welcher bei ihm unter den",
+   "where": "1.41"
+  }
+ ]
+}

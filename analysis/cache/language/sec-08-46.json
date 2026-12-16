@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "f7c93b608909ed14e0504c96964e7629ff57a843faf3356e00e956bf2ae63f0e",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "**46.** Weil Caesar demnach in allen Theilen des eigentlichen Gallien günstige Verhältnisse hatte und",
+   "where": "8.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 80 Wörtern",
+   "quote": "Vier Legionen, mit den Legaten Marcus Antonius, Cajus Trebonius, Publius Vatinius und Quintus Tullius,",
+   "where": "8.46"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 4× innerhalb von 80 Wörtern",
+   "quote": "Legionen",
+   "where": "8.46"
+  }
+ ]
+}

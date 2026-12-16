@@ -1,0 +1,49 @@
+{
+ "version": 2,
+ "fingerprint": "8abba3a1cd79b1ce5b894dfd72e1af4eb1023f54817f3fa59430714ef075d39c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Ich habe diesen kurzen Abriß der Kriegsthaten unsers Caesar in Gallien verfaßt, weil sonst",
+   "where": "8.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Möchten doch meine Leser eine Vorstellung davon haben wie ungern ich an diese Arbeit",
+   "where": "8.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Denn so viel Mühe sich auch andre Geschichtschreiber in ihren Werken gaben, so übertrifft",
+   "where": "8.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Wenn uns diese Kriege zum Theil auch selbst aus Caesars Munde bekannt sind, so",
+   "where": "8.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Als wahrscheinlicher Grund wurde angeführt daß alle Gallier in Folge ihrer Erfahrungen überzeugt seien,",
+   "where": "8.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Geschichtschreiber“ 3× innerhalb von 80 Wörtern",
+   "quote": "Denn so viel Mühe sich auch andre Geschichtschreiber in ihren Werken gaben, so übertrifft",
+   "where": "8.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ich habe diesen kurzen Abriß der Kriegsthaten unsers Caesar in Gallien verfaßt, weil sonst",
+   "where": "8.1"
+  }
+ ]
+}

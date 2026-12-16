@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "2a13e3387b6eeec4c9e990895fbfd9c47d7fa75220d1f9fde001897ac8f1b206",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "**29.** Am folgenden Tage suchte Vercingetorix sie Alle in einer allgemeinen Versammlung zu trösten",
+   "where": "7.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Sie selbst würden ihm das Zeugniß geben daß er nie für die Vertheidigung von",
+   "where": "7.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Er werde nämlich auch die gallischen Stämme die bisher nicht zum Ganzen gehalten durch",
+   "where": "7.29"
+  }
+ ]
+}

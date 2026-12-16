@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "dc1e2c7e0d8c34de811bd1e772b33e7e23e9930ccfc3b67998bf6d98b78e1b69",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Allein in ganz Gallien herrschte damals eine so große Uebereinstimmung in dem Streben der",
+   "where": "7.76"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Alle aber brachen voll Leben und Zuversicht gen Alesia auf; denn Keiner glaubte daß",
+   "where": "7.76"
+  }
+ ]
+}

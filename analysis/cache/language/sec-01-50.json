@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "0bb5fa436382b2b00ec2af6a33f01fa9030010d5f2fade9f5ab8275d6cf82750",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Als Caesar die Gefangenen fragte, warum Ariovistus keine Schlacht liefere, so erfuhr er als",
+   "where": "1.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„beiden“ 3× innerhalb von 80 Wörtern",
+   "quote": "**50.** Am folgenden Tage führte Caesar seinem Plane gemäß die Truppen aus beiden Lagern,",
+   "where": "1.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "1.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Nun endlich schickte Ariovistus einen Theil seiner Schaaren ab, das kleine Lager anzugreifen, und",
+   "where": "1.50"
+  }
+ ]
+}

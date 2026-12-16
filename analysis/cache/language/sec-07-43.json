@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "3106983e92315ec73273a9f5a8e25cbb39e4f1857565930cbdef803b854a9f9e",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "**43.** Kaum lief unterdessen die Nachricht ein, alle ihre Soldaten wären in Caesars Gewalt,",
+   "where": "7.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Alles dieses thaten sie übrigens nur um die Ihrigen wieder zu bekommen, während sie",
+   "where": "7.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Aus Furcht vor einem größeren Aufstande Galliens und um nicht von allen Völkerschaften auf",
+   "where": "7.43"
+  }
+ ]
+}

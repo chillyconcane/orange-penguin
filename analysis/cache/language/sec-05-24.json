@@ -1,0 +1,43 @@
+{
+ "version": 2,
+ "fingerprint": "44e0188d392c583e68a622518afa6be31b91c5dfe63fa8250e24016a22394d74",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Demnach mußte der Legate Cajus Fabius eine Legion zu den Morinern führen, Quintus Cicero",
+   "where": "5.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Eine Legion die er erst kürzlich jenseits des Padus ausgehoben, nebst fünf weiteren Cohorten,",
+   "where": "5.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Durch solche Vertheilung der Legionen glaubte er am besten dem Mangel der Lebensmittel abhelfen",
+   "where": "5.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lucius“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lucius",
+   "where": "5.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Befehle“ 3× innerhalb von 80 Wörtern",
+   "quote": "Befehle",
+   "where": "5.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legionen",
+   "where": "5.24"
+  }
+ ]
+}

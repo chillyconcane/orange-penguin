@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "7564ec79b3d9a01b7ccdc9ec7fa6a6f7b8f3d30b5190456df2be0e672c1710ef",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Besonders wirkte auf ihn daß er sah wie die Aeduer, vom römischen Senate zu",
+   "where": "1.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Auch glaubte er nicht daß diese wilden und rohen Menschen sich mäßigen, sondern nach",
+   "where": "1.33"
+  }
+ ]
+}

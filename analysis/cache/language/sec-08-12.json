@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "03383e67c54c01c2825f9ce6b3e29d72a1ce5281dd9f0c2b8067e46302046eaa",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Der Fall dieses Häuptlings und Anführers und das übrige Glück in diesem Treffen, machte",
+   "where": "8.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiterei“ 3× innerhalb von 80 Wörtern",
+   "quote": "Da legten die Bellovaken, welche die täglichen Posten von Caesars Reiterei kannten, auserlesenes Fußvolk",
+   "where": "8.12"
+  }
+ ]
+}

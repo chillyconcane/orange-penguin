@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "9bd458d5ac6433597165d8dcd627dd2bf841af56535c4ec5ee28a9e06cfdaa8b",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Der Fluß Dubis zieht sich nämlich wie in einem Kreise um die Stadt herum",
+   "where": "1.38"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Stadt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Stadt",
+   "where": "1.38"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "d8116cf395f52f8ae009d4005abee6a363c2b1d725c06aeb00d0dd4ed8888e0d",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Titurius“ 4× innerhalb von 80 Wörtern",
+   "quote": "**36.** Durch diese Lage ward Quintus Titurius bewogen den Ambiorix, welchen er aus der",
+   "where": "5.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Soldaten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Soldaten",
+   "where": "5.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„werde“ 4× innerhalb von 80 Wörtern",
+   "quote": "Die Schonung der römischen Soldaten werde sich, wie er hoffe, von seinen Leuten auswirken",
+   "where": "5.36"
+  }
+ ]
+}

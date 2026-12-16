@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "70c10c12d5cede2ecbaca476906d52056ae85b74d77d8824546be24cbab95d10",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Er selbst zog um die dritte Nachtwache gegen den Feind, der Flotte wegen um",
+   "where": "5.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Von Caesars Reiterei zurückgeschlagen, versteckten sie sich in dichte Wälder, wo sie einen von",
+   "where": "5.9"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schiffe“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schiffe",
+   "where": "5.9"
+  }
+ ]
+}

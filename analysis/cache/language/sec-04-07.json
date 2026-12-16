@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "8211dce351b6d104f6ec9bbf32d37f2094758203b821fd1080c813d7ff9d755f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Zwischen Beiden war nur noch ein Weg von wenig Tagen; da kamen Gesandte der",
+   "where": "4.7"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Germanen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Germanen",
+   "where": "4.7"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 3× innerhalb von 80 Wörtern",
+   "quote": "ihnen",
+   "where": "4.7"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "08cd546dae7f4b09d26f115ca40b332cd539142a2325010dbd0f88868b30cf06",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Helvetier“ 3× innerhalb von 80 Wörtern",
+   "quote": "**13.** Um nach diesem Treffen die übrigen Schaaren der Helvetier einholen zu können ließ",
+   "where": "1.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "1.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Tapferkeit“ 3× innerhalb von 80 Wörtern",
+   "quote": "Tapferkeit",
+   "where": "1.13"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "d3c3ac6d273b609feef2d0461ab094058aa068111a6bb5c6aed5c7a26422984b",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "**83.** Auf diese Weise zweimal mit großem Verluste zurückgeschlagen beriethen sich nun die Gallier,",
+   "where": "7.83"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Die feindlichen Anführer, durch Kundschafter hievon unterrichtet, wählten nun aus der Menge ihrer gesammten",
+   "where": "7.83"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "257dc84ee203a13876e4e2e84adad657a8e1c67762cf1b342611b8ddcf5065de",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 78 Wörtern",
+   "quote": "Nur erinnerte er sie bei ihrem Abschiede kurz an die Beweise seines Wohlwollens gegen",
+   "where": "7.54"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Aeduer",
+   "where": "7.54"
+  }
+ ]
+}

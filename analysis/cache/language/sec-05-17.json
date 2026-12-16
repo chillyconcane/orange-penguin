@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "9de6b50491477c890fb26b75381221c6393f631bca0a458f96728486ff8da676",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Zur Mittagszeit aber, da Caesar drei Legionen und die gesammte Reiterei unter dem Befehle",
+   "where": "5.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Die Römer aber warfen sie in einem hitzigen Angriffe zurück, und verfolgten sie so",
+   "where": "5.17"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Zur Mittagszeit aber, da Caesar drei Legionen und die gesammte Reiterei unter dem Befehle",
+   "where": "5.17"
+  }
+ ]
+}

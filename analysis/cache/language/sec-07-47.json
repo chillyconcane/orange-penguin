@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "c447050c6e45bd77be92c23ea6034216ed751285ed40adf1e08ec559e8fe46b0",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Allein ihre Leute ließen sich durch die Hoffnung eines schnellen Sieges, durch die Flucht",
+   "where": "7.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Die Frauen warfen Kleider und Silber die Mauer hinab, ragten mit bloßer Brust darüber",
+   "where": "7.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Lucius Fabius, Centurio in der achten Legion, welcher, angefeuert durch Caesars Belohnungen bei Avaricum,",
+   "where": "7.47"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Mauer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Frauen warfen Kleider und Silber die Mauer hinab, ragten mit bloßer Brust darüber",
+   "where": "7.47"
+  }
+ ]
+}

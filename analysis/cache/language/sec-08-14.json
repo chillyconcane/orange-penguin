@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "26c0e8b33551e44434997218a0065433a9ec89579417d922557b5cba8b444e64",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**14.** Als der Feind, nun schon mehrere Tage in demselben Lager aufgestellt, das Anrücken",
+   "where": "8.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Während sie jedoch diesen Zug voll Unordnung und Verwirrung entwickelten (denn selbst den leichter",
+   "where": "8.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 76 Wörtern",
+   "quote": "Da sich aber der Sumpf zwischen beiden Lagern befand, durch dessen schwierigen Uebergang die",
+   "where": "8.14"
+  }
+ ]
+}

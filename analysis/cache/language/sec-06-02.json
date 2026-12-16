@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "a18969a082a55d3481b4bd9d236bc761e58619f68c729fa5db20eaac7e20d295",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Caesar sah also überall Vorbereitung zu Feindseligkeiten: die Nervier, Aduatuker, Menapier, nebst den verbündeten",
+   "where": "6.2"
+  }
+ ]
+}

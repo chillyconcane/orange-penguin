@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "5c0cf8c6246265fcdab7af7230878127af5fb7f2ce4f49fb603c539ea5aca275",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**17.** Während dieser Vorfälle im Lande der Veneter gelangte Quintus Titurius Sabinus mit den",
+   "where": "3.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Durch diese Ruhe zog sich der römische Anführer nicht blos die Verachtung der Feinde",
+   "where": "3.17"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feinde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Durch diese Ruhe zog sich der römische Anführer nicht blos die Verachtung der Feinde",
+   "where": "3.17"
+  }
+ ]
+}

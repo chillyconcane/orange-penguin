@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "39a59f65237433a1a37cb9900fe963e8c2af7e9ef4e5de010bfdb6a58a92e713",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Derselbe wußte aber wohl daß er in Gegenden im Felde stehe wo erst vor",
+   "where": "3.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Daher wurde nicht blos für hinlänglichen Getreidevorrath gesorgt und gallisches Hülfsvolk zu Fuß und",
+   "where": "3.20"
+  }
+ ]
+}

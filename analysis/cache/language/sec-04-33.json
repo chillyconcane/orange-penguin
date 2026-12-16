@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "f6f2a587490a730d232cbbaea0392d9dfaad74c02cdaacf649c5529780410cc1",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "So entwickeln sie in ihren Treffen die leichte Beweglichkeit der Reiterei und das feste",
+   "where": "4.33"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wagen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wagen",
+   "where": "4.33"
+  }
+ ]
+}

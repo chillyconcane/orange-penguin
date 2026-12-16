@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "152259f3b77cab9c377b8b6d0ad85ebd126e2a653cfc95391f9ca8d57a3e9606",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Dumnorix vermochte bei den Sequanern durch Verbindung und Freigebigkeit sehr viel, und war zugleich",
+   "where": "1.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Er übernahm daher die Sache und bewirkte bei den Sequanern daß die Helvetier durch",
+   "where": "1.9"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sequanern“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sequanern",
+   "where": "1.9"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Helvetier“ 3× innerhalb von 80 Wörtern",
+   "quote": "Helvetier",
+   "where": "1.9"
+  }
+ ]
+}

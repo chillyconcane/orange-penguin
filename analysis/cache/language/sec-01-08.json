@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "54824bdae719d564b11655111dfa7f93fa297265f42904fbf02b202e454776e1",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**8.** Mit Hülfe der Legion welche er in Gallien hatte, und unterstützt von den",
+   "where": "1.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Als die Gesandten der Helvetier am bestimmten Tage wieder zu ihm kamen, so erklärte",
+   "where": "1.8"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "ece45ccd0ac59c1bf7390abb6b4c1a951b497d1edc9a76eea1d234ecba8c33fc",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**25.** Schon war der übrige Theil der Nacht vorüber, und der Kampf dauerte an",
+   "where": "7.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Ein Gallier der vor dem Stadtthore stand und einem der Thürme gegenüber die ihm",
+   "where": "7.25"
+  }
+ ]
+}

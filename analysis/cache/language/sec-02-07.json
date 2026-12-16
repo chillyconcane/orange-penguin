@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "552d3af3909b1ec920247391483ddf90b304cbfb52c48aea987bd4f288794c32",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "**7.** Caesar schickte mitten in der Nacht, unter dem Geleite der Boten des Iccius,",
+   "where": "2.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Sie blieben also nur noch kurze Zeit vor der Stadt, verwüsteten die Felder der",
+   "where": "2.7"
+  }
+ ]
+}

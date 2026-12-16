@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "1b463eec5717fcc1114c10c5ec6eaddf4156ea26c746f3aa58727521cd507331",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "**16.** Da dieses Gefecht im Angesicht des ganzen Heeres und vor dem Lager vorfiel,",
+   "where": "5.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Auch die Reiterei konnte nur mit großer Gefahr den Kampf bestehen, weil die Britannier",
+   "where": "5.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Ueberdieß kämpften die Britannier nie in geschlossenen Haufen, sondern zerstreut und weit von einander,",
+   "where": "5.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiterei“ 4× innerhalb von 80 Wörtern",
+   "quote": "Auch die Reiterei konnte nur mit großer Gefahr den Kampf bestehen, weil die Britannier",
+   "where": "5.16"
+  }
+ ]
+}

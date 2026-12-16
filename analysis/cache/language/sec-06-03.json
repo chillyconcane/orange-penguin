@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "b938dbe49215b12ea153a281dc0e0afbb33f2a6e3e6a9551e77f9185e1104d55",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "**3.** Noch vor Ende des Winters brach er darum mit den vier nächsten Legionen,",
+   "where": "6.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Als aber bei dem Landtage ganz Galliens, den er jetzt wie gewöhnlich zu Anfang",
+   "where": "6.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Senonen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Senonen",
+   "where": "6.3"
+  }
+ ]
+}

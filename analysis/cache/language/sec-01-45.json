@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "1c85be223c194c6312e079d7fa5e11019e4875eb9b5a5104f625836b892aa4a7",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "**45.** Caesar erklärte sich ausführlich darüber warum er diese Angelegenheit nicht fallen lassen könne,",
+   "where": "1.45"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Käme es also auf das möglichst hohe Alter an, so habe das römische Volk",
+   "where": "1.45"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallien",
+   "where": "1.45"
+  }
+ ]
+}

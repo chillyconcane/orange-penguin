@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "ca7049cd991030925e7651b1cab8371388a9ed83307e0cb46d5dc4913a812a68",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**20.** Aus dem Lande der Trinobanten, welche in jenen Gegenden wohl die Kräftigsten sind,",
+   "where": "5.20"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "5.20"
+  }
+ ]
+}

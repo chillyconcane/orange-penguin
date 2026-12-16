@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "665e28a5f686ef82c0aa1c75478166f92240d3350120dd7216133479f21cd43e",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 76 Wörtern",
+   "quote": "**12.** Die Feinde, die blos achthundert Reiter hatten, weil die so über die Maas",
+   "where": "4.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Da sich indessen die römische Reiterei wieder ordnete und von Neuem Stand hielt, so",
+   "where": "4.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Als dieser Mann seinem Bruder, den die Feinde umringten, zu Hülfe kam, befreite er",
+   "where": "4.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiter“ 3× innerhalb von 80 Wörtern",
+   "quote": "**12.** Die Feinde, die blos achthundert Reiter hatten, weil die so über die Maas",
+   "where": "4.12"
+  }
+ ]
+}

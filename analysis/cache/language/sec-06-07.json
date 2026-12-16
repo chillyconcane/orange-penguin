@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "3438b885a89874c1d5921320352e5c16cff7b09eef0297403a2c9f569c49b308",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Labienus, der diesen Plan der Feinde durchschaute, ließ zur Bedeckung des Gepäckes fünf Cohorten",
+   "where": "6.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Während derselben Nacht entdeckte dann Labienus den versammelten Kriegstribunen und Hauptleuten seinen wahren Plan,",
+   "where": "6.7"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Labienus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Labienus",
+   "where": "6.7"
+  }
+ ]
+}

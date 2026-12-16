@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "32f28c55bd7e7f7a4f1c6597fa6d72dc4cf278aaa198432f1328ae5dcf3a86ba",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Zugleich ersuchte er den Proconsul Cnejus Pompejus, die Truppen die dieser als Consul in",
+   "where": "6.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Caesar glaubte nämlich es sei auch für die Zukunft wichtig in Gallien die Meinung",
+   "where": "6.1"
+  }
+ ]
+}

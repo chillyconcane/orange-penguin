@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "b5827c3fa996350d53e8850b53b60189d17ecf560200bfda185ff9019c6f5206",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "In mehreren Treffen glücklich bekamen sie, da der gesammte Adel der Aeduer umgebracht war,",
+   "where": "6.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Weil man nämlich sah daß diese bei Caesar in gleicher Gunst wie die Aeduer",
+   "where": "6.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 5× innerhalb von 80 Wörtern",
+   "quote": "Aeduer",
+   "where": "6.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Remer“ 3× innerhalb von 80 Wörtern",
+   "quote": "An ihre Stelle traten die Remer.",
+   "where": "6.12"
+  }
+ ]
+}

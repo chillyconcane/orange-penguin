@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "fd588cd6d9d123eaea21a02e246f76f3dc1bfdabda503b5393af91e648df5617",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "**51.** Am folgenden Tage ließ Caesar in beiden Lagern so viel Besatzung zurück als",
+   "where": "1.51"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Nun endlich waren die Germanen genöthigt mit ihren Streitkräften hervorzurücken; sie stellten sich nach",
+   "where": "1.51"
+  }
+ ]
+}

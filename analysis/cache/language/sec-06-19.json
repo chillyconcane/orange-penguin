@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "3de9b8ee181ab2eb2ee7e92a234cbaf0ec803afe0bbce9f67f6b99b092db5ac8",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Die Männer haben Gewalt über Leben und Tod ihrer Weiber wie ihrer Kinder; und",
+   "where": "6.19"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Männer haben Gewalt über Leben und Tod ihrer Weiber wie ihrer Kinder; und",
+   "where": "6.19"
+  }
+ ]
+}

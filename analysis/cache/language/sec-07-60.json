@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "bd6dbce4fdd343b28a4318b7616880757c7ae418e94d55d13ef570c8c3297a17",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**60.** Er hielt also gegen Abend Kriegsrath und foderte seine Leute auf pünktlich und",
+   "where": "7.60"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Fünf Cohorten, die er für zu schwach zum eigentlichen Kampfe ansah, ließ er zum",
+   "where": "7.60"
+  }
+ ]
+}

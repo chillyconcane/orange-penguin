@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "1a52e632b2843d3866e6a85d6cc18d6d509e2d79bd7968fab6017193728c4586",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Er wisse wohl daß Jenes wahr sei, und Niemandem falle es schwerer als ihm;",
+   "where": "1.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Als Divitiacus so unter Thränen und mit vielen Worten bat nahm ihn Caesar bei",
+   "where": "1.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Dann ließ er Dumnorix vor sich rufen, und erklärte ihm in Gegenwart seines Bruders",
+   "where": "1.20"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Bruder“ 3× innerhalb von 80 Wörtern",
+   "quote": "Bruder",
+   "where": "1.20"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "version": 2,
+ "fingerprint": "a4943ad5ddd76452bf69a4da2c7ed5b753b2409732101081a1695d1de338473e",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Als ihnen dieß bewilligt wurde, so warfen sie sich insgesammt unter Thränen dem Caesar",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Von diesen seien Anfangs etwa fünfzehntausend Mann über den Rhein gekommen; nachdem aber die",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 79 Wörtern",
+   "quote": "Durch diese höchst unglücklichen Treffen entkräftet, habe sich die Völkerschaft der Aeduer, durch eigene",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Indessen sei es schlechter den siegreichen Sequanern als den besiegten Aeduern ergangen; denn der",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "In wenigen Jahren werde es dahinkommen daß sie Alle aus Gallien verjagt würden, und",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Ariovistus aber herrsche, seitdem er einmal die gallischen Völker in der Schlacht bei Magetobria",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Wofern nicht bei Caesar und dem römischen Volke einige Hülfe sei, so müßten alle",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Caesar könne entweder durch das Ansehen seiner Person und seines Heeres, oder durch den",
+   "where": "1.31"
+  },
+  {
+   "kind": "repetition",
+   "text": "„hätten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Während zwischen Beiden viele Jahre lang der heftigste Wettkampf um die Oberherrschaft stattgefunden, hätten",
+   "where": "1.31"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Geisel“ 3× innerhalb von 80 Wörtern",
+   "quote": "Geisel",
+   "where": "1.31"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallien",
+   "where": "1.31"
+  }
+ ]
+}

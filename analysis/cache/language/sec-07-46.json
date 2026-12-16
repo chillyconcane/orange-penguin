@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "c821990fd845fcf9a52e90652fc43b3fd9498c630a84687389f5f7d863554d87",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Die Gallier aber hatten von der Mitte der Höhe, indem sie sich nach der",
+   "where": "7.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Und diese Einnahme geschah so rasch daß der Fürst der Nitiobrigen, Teutomatus, bei der",
+   "where": "7.46"
+  }
+ ]
+}

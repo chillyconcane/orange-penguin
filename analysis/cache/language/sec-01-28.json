@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "1576abeb6ea4729fe19d5a64ed7fa21c0fb8c40391172345d81f6d4ce0440ee1",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Weil sie aber dort nach dem Verluste aller Früchte nichts zur Stillung des Hungers",
+   "where": "1.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Dieß verfügte Caesar vorzüglich deßhalb weil er nicht wollte daß der von den Helvetiern",
+   "where": "1.28"
+  }
+ ]
+}

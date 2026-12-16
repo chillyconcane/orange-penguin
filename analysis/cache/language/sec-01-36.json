@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "d80efe268178418af36209cf5695fda5449363f315457338264b5ae3a8db419c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Die Geisel werde er den Aeduern nicht zurückgeben, jedoch weder sie noch ihre Bundesgenossen",
+   "where": "1.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„werde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Geisel werde er den Aeduern nicht zurückgeben, jedoch weder sie noch ihre Bundesgenossen",
+   "where": "1.36"
+  }
+ ]
+}

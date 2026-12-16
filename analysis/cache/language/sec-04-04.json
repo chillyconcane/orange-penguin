@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "93b4e1818615b32f92eaf27baada34fb8015b8d3addde0f1dbf764996776d7ce",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Sie hatten einige Jahre hindurch die Stürme des Suevenbundes ausgehalten; endlich aber mußten sie",
+   "where": "4.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Als diese, nach allen Versuchen, aus Mangel an Schiffen den Uebergang nicht erzwingen und",
+   "where": "4.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Sie wurden niedergemacht, und mit Hülfe ihrer Schiffe erschienen die Germanen, noch bevor die",
+   "where": "4.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Menapier“ 3× innerhalb von 80 Wörtern",
+   "quote": "Menapier",
+   "where": "4.4"
+  }
+ ]
+}

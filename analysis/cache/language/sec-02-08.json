@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "fingerprint": "704b5018e6f125ae28ad577a93c926058e788f5620ae8049247bd6468855503a",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "**8.** Wegen der Menge der Feinde und des ausgezeichneten Rufes ihrer Tapferkeit wollte Caesar",
+   "where": "2.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Zugleich war auch der Platz vor Caesars Lager von Natur bequem und geeignet um",
+   "where": "2.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Caesar zog von beiden Seiten dieses Hügels quer laufende Gräben, etwa vierhundert Fuß lang;",
+   "where": "2.8"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feinde“ 3× innerhalb von 80 Wörtern",
+   "quote": "**8.** Wegen der Menge der Feinde und des ausgezeichneten Rufes ihrer Tapferkeit wollte Caesar",
+   "where": "2.8"
+  },
+  {
+   "kind": "repetition",
+   "text": "„beiden“ 3× innerhalb von 80 Wörtern",
+   "quote": "Auch hatte der Hügel zu beiden Seiten abschüssige Nebenwände, während er sich vorn sanft",
+   "where": "2.8"
+  }
+ ]
+}

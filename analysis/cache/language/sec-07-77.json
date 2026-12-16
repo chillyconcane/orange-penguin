@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "cedfc91fe441050e2b1b349f1025998c2a68395413270afccf72e1e78245e63b",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "**77.** Die Belagerten in Alesia hatten, da der Tag wo die erwarteten Hülfsvölker kommen",
+   "where": "7.77"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Die Römer hingegen — was wollen sie denn anders als, von Neid getrieben, in",
+   "where": "7.77"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Denn wenn euch auch das unbekannt ist was bei entfernten Nationen durch sie geschieht,",
+   "where": "7.77"
+  },
+  {
+   "kind": "repetition",
+   "text": "„unsern“ 3× innerhalb von 80 Wörtern",
+   "quote": "unsern",
+   "where": "7.77"
+  }
+ ]
+}

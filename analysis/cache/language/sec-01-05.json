@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "c768f80a3af069164a1b446c938da6700c01d2cb24e339cd98849ad4f6dd34b6",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Sobald sie also die nöthigen Vorbereitungen getroffen glaubten steckten sie alle ihre Städte, etwa",
+   "where": "1.5"
+  }
+ ]
+}

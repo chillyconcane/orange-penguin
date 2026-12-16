@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "4856683226cc1f678f1e046412aeda7322155d1604119eea0522cbf5c79a152d",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 112 Wörtern",
+   "quote": "**35.** Auf diese Antwort schickte Caesar wiederum Gesandte an ihn, mit der Erklärung: „Weil",
+   "where": "1.35"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 76 Wörtern",
+   "quote": "Wenn er diesen Forderungen Genüge leiste, so werde er selbst und das römische Volk",
+   "where": "1.35"
+  }
+ ]
+}

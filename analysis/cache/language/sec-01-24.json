@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "a64f7c929f95fc3ef97940db71d5efe426499a779c102bcaf68f1137af1a4a79",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Er selbst bildete an der Mitte des Hügels aus den vier alten Legionen eine",
+   "where": "1.24"
+  }
+ ]
+}

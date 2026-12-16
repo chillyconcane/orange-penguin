@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "d491965cd56a9d4230ea2199be7fda37b9a24f65c29af1a7a30cbe67526688b2",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Sie sehen es nämlich als einen besonderen Beweis der Tapferkeit an wenn ihre Nachbarn",
+   "where": "6.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Wenn einer der Häuptlinge in der allgemeinen Versammlung erklärt, er wolle sich an die",
+   "where": "6.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Den Gastfreund zu verletzen gilt für ein großes Verbrechen, und es mag Einer zu",
+   "where": "6.23"
+  }
+ ]
+}

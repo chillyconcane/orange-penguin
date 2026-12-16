@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "121064321b8236f2b28d9501ea16815ad6f1f7bcdd9716e4d4f5244b8734ac01",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "**13.** Nachdem die Suessionen ihm in der Person ihrer Vornehmsten und der zwei Söhne",
+   "where": "2.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Als Caesar mit seinem Heere noch etwa fünf Millien von der Stadt entfernt war",
+   "where": "2.13"
+  }
+ ]
+}

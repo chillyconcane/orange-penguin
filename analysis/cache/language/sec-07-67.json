@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "83ccb8ae1532bb7d7181a8129a9d89d2e822f6c3a1c5a905ca57fbb4a94858ec",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Wenn die Römer an Einem Punkte Noth litten und ihnen der Feind zu heftig",
+   "where": "7.67"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Drei der vornehmsten Aeduer wurden gefangen zu Caesar gebracht: Cotus, der Anführer der Reiterei,",
+   "where": "7.67"
+  }
+ ]
+}

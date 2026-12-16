@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "9fdbfd0266d4d50ab97720e4ebf105634c16f6fd65c4c6faa19d779f87b06abf",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Auf der anderen Seite standen die Feinde beim Anblick der in der Ferne erscheinenden",
+   "where": "6.39"
+  }
+ ]
+}

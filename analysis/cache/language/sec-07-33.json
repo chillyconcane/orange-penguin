@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "f82512b380effd86cbf692425f41199a406e936bc4a786fc9c5fb564394fdaba",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Um also zu verhindern daß eine so bedeutende und mit den Römern so eng",
+   "where": "7.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Da aber bei den Aeduern die obersten Beamten des Staates verfassungsmäßig nicht aus dem",
+   "where": "7.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 88 Wörtern",
+   "quote": "Als daselbst fast alle Staatsbürger erschienen und Caesar Aufklärung erhielt daß man zur Wahl",
+   "where": "7.33"
+  }
+ ]
+}

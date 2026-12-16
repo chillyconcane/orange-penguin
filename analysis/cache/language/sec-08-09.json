@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "94801fc07c96dfa4607be52d321e62b824df65edd96cde4702155e944d92abec",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "**9.** Als nun der Feind, dessen zuversichtliche Pläne Caesar kannte, sah wie die Legionen,",
+   "where": "8.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Dazu kam noch ein doppelter Graben, fünfzehn Fuß tief, mit senkrechten Wänden, viele Thürme,",
+   "where": "8.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Je höher und gesicherter die Einen dieser Vertheidiger standen, desto kühner und entfernter sendeten",
+   "where": "8.9"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "237185faeb52eb977d451d59dd1dbcf43c92b9bd6576965ef29f4200da010a0c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**15.** Der Feind vertraute auf seine Stellung und war zum Kampfe bereit, wenn es",
+   "where": "8.15"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Ohne deßhalb ihren Sitz zu verändern reichten sich damals diese gallischen Feinde Büschel Stroh",
+   "where": "8.15"
+  }
+ ]
+}

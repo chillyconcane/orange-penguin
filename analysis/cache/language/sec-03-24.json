@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "0902f911724054a432fb1d8ad84aa26a318a18d430397f3504e4281b8d24d04f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Diese hatten zwar, ob ihrer großen Masse und der geringen Zahl der Römer, im",
+   "where": "3.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Als demnach der Feind durch sein eigenes Zaudern und die dadurch bewirkte Täuschung in",
+   "where": "3.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 4× innerhalb von 80 Wörtern",
+   "quote": "Diese hatten zwar, ob ihrer großen Masse und der geringen Zahl der Römer, im",
+   "where": "3.24"
+  }
+ ]
+}

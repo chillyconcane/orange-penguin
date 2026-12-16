@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "6b62b5bd60931c4ffff56fb3adc47d1a222b900acce13e87b1bbf0b9379082ca",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Als die Aeduer sich und ihre Habe nicht mehr schützen konnten schickten sie Gesandte",
+   "where": "1.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 4× innerhalb von 80 Wörtern",
+   "quote": "Aeduer",
+   "where": "1.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Felder“ 3× innerhalb von 80 Wörtern",
+   "quote": "Felder",
+   "where": "1.11"
+  }
+ ]
+}

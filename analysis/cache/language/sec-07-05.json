@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "4acabcff051b6905628344da8f6c23731c380571c817d7472f0f01a01e6a0fde",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "**5.** Als er durch diese Schrecknisse in Kurzem ein Heer zusammengebracht schickte er den",
+   "where": "7.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Endlich kehrten sie wieder heim und meldeten den römischen Legaten, sie hätten aus Mißtrauen",
+   "where": "7.5"
+  }
+ ]
+}

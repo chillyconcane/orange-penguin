@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "2027d6d501d0f64b5702bbfc919130e7823981ccbbc387a36a7f3cb1ac2d7f5d",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Die Senonen, ein besonders mächtiger und angesehener gallischer Volksstamm, wollten in Folge eines gemeinsamen",
+   "where": "5.54"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "So viel vermochte bei diesen Leuten blos der einzige Umstand daß sich einige Urheber",
+   "where": "5.54"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Uebrigens weiß ich nicht ob man sich eben über diese Empörungen sehr wundern darf,",
+   "where": "5.54"
+  }
+ ]
+}

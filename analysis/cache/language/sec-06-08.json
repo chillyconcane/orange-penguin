@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "4925da666244b6c8a48d5daa8fd7a969ebd0e93a25dea1641d9a42aa1bc741a5",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "**8.** Kaum hatte die römische Nachhut das Lager verlassen, als die Gallier einander zuriefen,",
+   "where": "6.8"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feind“ 3× innerhalb von 80 Wörtern",
+   "quote": "Feind",
+   "where": "6.8"
+  }
+ ]
+}

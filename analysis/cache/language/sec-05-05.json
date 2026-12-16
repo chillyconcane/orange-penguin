@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "d0b6be8b8a24892bdfbf7a94a91b49c1975ec384965610f18b0521299ba073fd",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "**5.** Nach diesen Maßregeln erschien Caesar mit seinen Legionen beim Hafen Itius, wo er",
+   "where": "5.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Auch Reiterei von ganz Gallien kam daselbst zusammen, viertausend Mann stark; ebenso die Häuptlinge",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Auch Reiterei von ganz Gallien kam daselbst zusammen, viertausend Mann stark; ebenso die Häuptlinge",
+   "where": "5.5"
+  }
+ ]
+}

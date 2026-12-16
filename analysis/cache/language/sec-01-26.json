@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "b32d6cb160a9516f15df0360afcb3d53ffa44402234d64ab50bc80cc6fd2b780",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Als aber der Feind den Angriff der Römer nicht länger aushalten konnte zogen sich",
+   "where": "1.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Bis tief in die Nacht hielt auch der Kampf bei dem Gepäcke an, weil",
+   "where": "1.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Diese zogen in derselben Nacht unablässig weiter, machten in den folgenden Nächten nie längeren",
+   "where": "1.26"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wagen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wagen",
+   "where": "1.26"
+  }
+ ]
+}

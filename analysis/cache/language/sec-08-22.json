@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "c9776026f18247c6ad1a3ddf91c58949a35d8c68b7ed7bcc1f74a0786a2cc510",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**22.** Caesar erwähnte hierauf „daß die Bellovaken mit ihren Verbündeten das Jahr vorher zu",
+   "where": "8.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Er wisse gar wohl daß man ganz leicht die Schuld einer Pflichtverletzung auf die",
+   "where": "8.22"
+  }
+ ]
+}

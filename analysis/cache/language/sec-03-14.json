@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "fingerprint": "d479a20ef63e4eed86b0c0f178c19899c6057d2082a756bd54a37d066672f149",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**14.** Als Caesar mehrere feste Plätze der Veneter weggenommen, aber dabei die Einsicht gewonnen",
+   "where": "3.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 71 Wörtern",
+   "quote": "Sobald diese angekommen war und von den Feinden erblickt wurde liefen etwa zweihundert und",
+   "where": "3.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Daß sie mit den Schnäbeln ihrer Schiffe dem Feinde nicht schaden könnten, das wußten",
+   "where": "3.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Den übrigen Kampf hatte dann blos die persönliche Tapferkeit zu entscheiden, wobei die Römer",
+   "where": "3.14"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schiffe“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schiffe",
+   "where": "3.14"
+  }
+ ]
+}

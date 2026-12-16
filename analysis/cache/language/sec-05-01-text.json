@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "8813b33aabe603a3b536fc6d364d56b95fb2b77677b689568b979e7af85f6c77",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**1.** Mit dem Jahre da Lucius Domitius und Appius Claudius Consuln waren verließ Caesar",
+   "where": "5.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Den Maßstab und die Form dieser Fahrzeuge bestimmte er selbst: Um sie nämlich schneller",
+   "where": "5.1"
+  }
+ ]
+}

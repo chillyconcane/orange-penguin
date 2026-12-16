@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "f9a362026b0d357a29e558b74b17efeabf69cd61332fb363ce01bf49b57dbad5",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Weil er nämlich einerseits diesem Graben nothwendig einen so großen Umfang hatte geben müssen,",
+   "where": "7.72"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 87 Wörtern",
+   "quote": "In jener Entfernung von vierhundert Fuß zog er also ganz herum zwei fernere Gräben,",
+   "where": "7.72"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Graben“ 3× innerhalb von 80 Wörtern",
+   "quote": "Es wurde ein Graben zwanzig Schuh in die Breite und Tiefe mit senkrechten Seiten",
+   "where": "7.72"
+  }
+ ]
+}

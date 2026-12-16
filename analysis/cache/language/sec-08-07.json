@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "62ec80add6018784f98aaaba1793553c5a2e1a3cd5caabbc3451dd2499f9892f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Caesar, der sie befragte, wo die Heermasse der Bellovaken stände, und welchen Plan sie",
+   "where": "8.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Für den Fall daß Caesar, wie es heiße, nur mit drei Legionen anrücke, seien",
+   "where": "8.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Rücke aber Caesar mit größeren Streitkräften an, so wollten sie an dem erwählten Orte",
+   "where": "8.7"
+  }
+ ]
+}

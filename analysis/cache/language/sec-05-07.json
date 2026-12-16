@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "6aab98a116cf9dff9702ad5df919ebd9db0048e5123d14b4e6f328cf428539c2",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Während er daher etwa fünfundzwanzig Tage dort im Hafen verweilte, weil der Nordwest, der",
+   "where": "5.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 63 Wörtern",
+   "quote": "Caesar erfuhr Solches kaum, als er die Abfahrt einstellte, Alles bei Seite setzte und",
+   "where": "5.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Dumnorix widersetzte sich wirklich, als man ihn zurückführen wollte, vertheidigte sich mit dem Schwerte",
+   "where": "5.7"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Abfahrt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Abfahrt",
+   "where": "5.7"
+  }
+ ]
+}

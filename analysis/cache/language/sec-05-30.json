@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "4e688b01f2a18e9eb15b81a9c8340eeaad152c4bfa20292a574040987341760b",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "**30.** Nach dieser Verhandlung für und wider und bei der heftigen Hartnäckigkeit Cotta's und",
+   "where": "5.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Diese hier werden es empfinden, und von dir Genugthuung fordern, wenn sie unglücklich sind;",
+   "where": "5.30"
+  }
+ ]
+}

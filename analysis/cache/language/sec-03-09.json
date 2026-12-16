@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "a81e508bbc3b8f6a3ef9cbf45912b4cf1bfc3ff358f4f5541850d94ca3ff4e71",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Als sie deßwegen Caesars Rückkehr erfuhren machten sie, von der Größe der Gefahr überzeugt,",
+   "where": "3.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Sie wußten nämlich daß ihre Landstraßen durch sumpfige Stellen zerschnitten, und die Beschiffung ihres",
+   "where": "3.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Selbst für den Fall daß Alles gegen ihre Erwartung ausfallen sollte glaubten sie immerhin",
+   "where": "3.9"
+  }
+ ]
+}

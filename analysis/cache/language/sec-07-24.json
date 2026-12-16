@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "df273630d851cd55420c172c1785d7913f9d69f730cef8d68a5f86afec03c09a",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "**24.** Obgleich zu diesen vielen Schwierigkeiten der Belagerung noch der Umstand kam daß die",
+   "where": "7.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 72 Wörtern",
+   "quote": "Als derselbe beinahe die Mauer der Feinde erreichte und Caesar seiner Gewohnheit gemäß die",
+   "where": "7.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Weil jedoch nach getroffener Einrichtung stets zwei Legionen die Wache hatten und noch mehrere",
+   "where": "7.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Mauer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Als derselbe beinahe die Mauer der Feinde erreichte und Caesar seiner Gewohnheit gemäß die",
+   "where": "7.24"
+  }
+ ]
+}

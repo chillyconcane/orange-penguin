@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "c8a6b2daf8a6e2fa73e6aff16b29c329a6d18de63a93c8d06dd346ff29f0cc09",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**52.** Tags darauf versammelte Caesar seine Truppen und verwies ihnen ihre Vermessenheit und Hitze,",
+   "where": "7.52"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Er setzte ihnen auseinander, wie viel eine ungünstige Stellung vermöge, wie es ihm bei",
+   "where": "7.52"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Wie sehr er auch ihren großen Muth bewundere, da sie sich nicht durch die",
+   "where": "7.52"
+  }
+ ]
+}

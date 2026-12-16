@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "113d845514d00d1802bab1a5c557ca08e8e4e7fa5ea313080cbbb62cf726f6e0",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 74 Wörtern",
+   "quote": "**19.** Als zu diesen durch Erkundigung wahrgenommenen Verdachtsumständen noch unleugbare Thatsachen kamen, indem Dumnorix",
+   "where": "1.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Allen diesen Dingen hielt nur der eine Umstand ein Gegengewicht daß Caesar des Divitiacus,",
+   "where": "1.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Ohne Beisein der gewöhnlichen Dolmetscher besprach er sich mit ihm durch seinen Vertrauten, Cajus",
+   "where": "1.19"
+  }
+ ]
+}

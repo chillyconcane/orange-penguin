@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "02bb350a5db9ef28877d61e369ad43873cd2db6d6e2bd29676a8685d24dface0",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Wie nun die Geisel zum Theil schon übergeben waren und man sich noch mit",
+   "where": "7.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Waffen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Waffen",
+   "where": "7.12"
+  }
+ ]
+}

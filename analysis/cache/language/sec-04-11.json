@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "fad3ca75254b0f4bb2a671be2f2cf2754d4ecc4096bc92075eecc0287adb159b",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Unterdessen ließ er den Befehlshabern der gesammten Reiterei im Vortrab durch Boten den Befehl",
+   "where": "4.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**11.** Als Caesar noch zwölf Millien vom Feinde entfernt war, kamen die Gesandten der",
+   "where": "4.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 4× innerhalb von 80 Wörtern",
+   "quote": "ihnen",
+   "where": "4.11"
+  }
+ ]
+}

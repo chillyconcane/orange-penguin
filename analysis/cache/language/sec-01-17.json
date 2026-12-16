@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "7916ba4af45a546b9d4aaf8dcf577891c862aff019ce402fd048974fd365ac7a",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 76 Wörtern",
+   "quote": "Diese Menschen suchten durch aufwiegelnde und verbrecherische Reden das Volk von der schuldigen Getreidelieferung",
+   "where": "1.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Dieses seien die nämlichen Leute welche den Helvetiern die Pläne der Römer und Alles",
+   "where": "1.17"
+  }
+ ]
+}

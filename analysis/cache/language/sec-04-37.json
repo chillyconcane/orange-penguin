@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "3b7134625e3d8e02514f734eb3f8ec7a952e5eeffdbc25adc585adf5317f1544",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "**37.** Als die Soldaten, etwa dreihundert, aus diesen beiden Schiffen ans Land gestiegen und",
+   "where": "4.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Sobald Caesar im Lager hievon Nachricht erhielt schickte er den Bedrängten seine ganze Reiterei",
+   "where": "4.37"
+  }
+ ]
+}

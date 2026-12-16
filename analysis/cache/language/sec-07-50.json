@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "5a6b8b447c5abf2e5ae214862041ac56fb7b664d25786b0e751cee37bb90ba2e",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Jetzt setzte die Aehnlichkeit ihrer Bewaffnung mit der gallischen die Römer in großen Schrecken;",
+   "where": "7.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Römer",
+   "where": "7.50"
+  }
+ ]
+}

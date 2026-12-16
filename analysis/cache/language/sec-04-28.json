@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "035e4e7bf42eeadc29d4e730bbc5980605181055bd7a226eedc1c8ea53c6ea83",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Als sie schon nahe bei der britannischen Küste waren und vom römischen Lager aus",
+   "where": "4.28"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Küste“ 3× innerhalb von 80 Wörtern",
+   "quote": "Als sie schon nahe bei der britannischen Küste waren und vom römischen Lager aus",
+   "where": "4.28"
+  }
+ ]
+}

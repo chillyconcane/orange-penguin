@@ -1,0 +1,4617 @@
+{
+ "kind": "language",
+ "scope": "book",
+ "run": "run-001",
+ "created_at": "2026-12-16T15:57:07+00:00",
+ "result_digest": "b3a0ab7cb20eb6fbbfda0255df3cbbada4d117d7b1aef235fa5b40eeb33049e1",
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Die tapfersten unter Allen sind die Belgier, weil sie sich von der feineren Lebensweise",
+   "where": "1.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Jener eine Theil Galliens den nach unserer Angabe die Kelten inne haben fängt am",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sprache“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sprache",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Theil“ 3× innerhalb von 80 Wörtern",
+   "quote": "Jener eine Theil Galliens den nach unserer Angabe die Kelten inne haben fängt am",
+   "where": "1.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Piso (693) eine Verschwörung unter dem Adel zu Stande, und führte seine Mitbürger zu",
+   "where": "1.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 80 Wörtern",
+   "quote": "Zu diesem Entschlusse vermochte er sie um so leichter da die Helvetier durch die",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Seite“ 3× innerhalb von 80 Wörtern",
+   "quote": "Seite",
+   "where": "1.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "**3.** In Erwägung dieser Umstände und durch das Ansehen des Orgetorix entschieden faßten sie",
+   "where": "1.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Orgetorix besuchte nun die Nachbarvölker als Gesandter und bot Alles auf, den Sequaner Casticus,",
+   "where": "1.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Auch wußte er den Aeduer Dumnorix, des Divitiacus Bruder, zu dem gleichen Entschlusse zu",
+   "where": "1.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Durch solche Vorstellungen wußte er die zwei Männer in das Spiel zu ziehen; man",
+   "where": "1.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Darüber geriethen seine Mitbürger in Entrüstung, und suchten ihr Recht mit Gewalt geltend zu",
+   "where": "1.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Sobald sie also die nöthigen Vorbereitungen getroffen glaubten steckten sie alle ihre Städte, etwa",
+   "where": "1.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Der eine gieng durch das Land der Sequaner, zwischen dem Juragebirg und dem Rhodanus,",
+   "where": "1.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Der andere Weg gieng durch die römische Provinz in Gallien und war viel leichter",
+   "where": "1.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Helvetier“ 3× innerhalb von 80 Wörtern",
+   "quote": "**6.** Es gab im Ganzen zwei Wege auf welchen die Helvetier aus der Heimat",
+   "where": "1.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Allobroger“ 3× innerhalb von 80 Wörtern",
+   "quote": "Allobroger",
+   "where": "1.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**8.** Mit Hülfe der Legion welche er in Gallien hatte, und unterstützt von den",
+   "where": "1.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Als die Gesandten der Helvetier am bestimmten Tage wieder zu ihm kamen, so erklärte",
+   "where": "1.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Dumnorix vermochte bei den Sequanern durch Verbindung und Freigebigkeit sehr viel, und war zugleich",
+   "where": "1.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Er übernahm daher die Sache und bewirkte bei den Sequanern daß die Helvetier durch",
+   "where": "1.9"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sequanern“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sequanern",
+   "where": "1.9"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Helvetier“ 3× innerhalb von 80 Wörtern",
+   "quote": "Helvetier",
+   "where": "1.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Aus diesen Gründen gab er dem Legaten Titus Labienus den Oberbefehl über die von",
+   "where": "1.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 69 Wörtern",
+   "quote": "Er schlug sie jedoch in mehreren Gefechten, und kam nach sieben Tagen von Ocelum,",
+   "where": "1.10"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legionen",
+   "where": "1.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Als die Aeduer sich und ihre Habe nicht mehr schützen konnten schickten sie Gesandte",
+   "where": "1.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 4× innerhalb von 80 Wörtern",
+   "quote": "Aeduer",
+   "where": "1.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Felder“ 3× innerhalb von 80 Wörtern",
+   "quote": "Felder",
+   "where": "1.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Als Caesar durch seine Kundschafter die Nachricht erhielt, die Helvetier seien bereits mit drei",
+   "where": "1.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Helvetier“ 3× innerhalb von 80 Wörtern",
+   "quote": "**13.** Um nach diesem Treffen die übrigen Schaaren der Helvetier einholen zu können ließ",
+   "where": "1.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "1.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Tapferkeit“ 3× innerhalb von 80 Wörtern",
+   "quote": "Tapferkeit",
+   "where": "1.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "**14.** Hierauf erwiderte Caesar: „Es könne bei ihm von Unschlüssigkeit um so weniger die",
+   "where": "1.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Denn wäre sich das römische Volk irgend eines Unrechts bewußt gewesen, so hätte es",
+   "where": "1.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Wenn er nun auch jener frühern Schmach nicht mehr gedenken wollte, so müsse er",
+   "where": "1.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Wenn sie sich aber ihres Sieges übermüthig rühmten und sich wunderten, wie die Römer",
+   "where": "1.14"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiterei“ 3× innerhalb von 80 Wörtern",
+   "quote": "Dasselbe that Caesar, indem er seine Reiterei, gegen viertausend Mann, welche er aus der",
+   "where": "1.15"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 68 Wörtern",
+   "quote": "Als Caesar sah daß man ihn zu lange hinhielt, und die Zeit der Vertheilung",
+   "where": "1.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Getreide“ 3× innerhalb von 80 Wörtern",
+   "quote": "**16.** Unterdessen verlangte Caesar dringend Tag für Tag von den Aeduern das Getreide welches",
+   "where": "1.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**16.** Unterdessen verlangte Caesar dringend Tag für Tag von den Aeduern das Getreide welches",
+   "where": "1.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 76 Wörtern",
+   "quote": "Diese Menschen suchten durch aufwiegelnde und verbrecherische Reden das Volk von der schuldigen Getreidelieferung",
+   "where": "1.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Dieses seien die nämlichen Leute welche den Helvetiern die Pläne der Römer und Alles",
+   "where": "1.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 86 Wörtern",
+   "quote": "Zum Zweck solcher Uebermacht habe er seine Mutter bei den Biturigern an den dort",
+   "where": "1.18"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Stoße den Römern ein Unglück zu, so habe er die größte Hoffnung durch die",
+   "where": "1.18"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Bei weiterem Ausfragen erfuhr Caesar auch daß es Dumnorix sei der bei dem unglücklichen",
+   "where": "1.18"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Liscus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**18.** Caesar sah ein daß diese Rede des Liscus auf Dumnorix, des Divitiacus Bruder,",
+   "where": "1.18"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Römer",
+   "where": "1.18"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 74 Wörtern",
+   "quote": "**19.** Als zu diesen durch Erkundigung wahrgenommenen Verdachtsumständen noch unleugbare Thatsachen kamen, indem Dumnorix",
+   "where": "1.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Allen diesen Dingen hielt nur der eine Umstand ein Gegengewicht daß Caesar des Divitiacus,",
+   "where": "1.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Ohne Beisein der gewöhnlichen Dolmetscher besprach er sich mit ihm durch seinen Vertrauten, Cajus",
+   "where": "1.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Er wisse wohl daß Jenes wahr sei, und Niemandem falle es schwerer als ihm;",
+   "where": "1.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Als Divitiacus so unter Thränen und mit vielen Worten bat nahm ihn Caesar bei",
+   "where": "1.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Dann ließ er Dumnorix vor sich rufen, und erklärte ihm in Gegenwart seines Bruders",
+   "where": "1.20"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Bruder“ 3× innerhalb von 80 Wörtern",
+   "quote": "Bruder",
+   "where": "1.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Auf die Nachricht daß er leicht erstiegen werden könne gab er um die dritte",
+   "where": "1.21"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Labienus, welcher die Anhöhe wirklich besetzt hatte, wartete auf die Römer und ließ sich",
+   "where": "1.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Endlich, als es schon längst Tag war, berichteten die Kundschafter dem Caesar daß nicht",
+   "where": "1.22"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Labienus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Labienus hielt die Anhöhe des Berges besetzt: Caesar selbst war vom Lager der Feinde",
+   "where": "1.22"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Labienus hielt die Anhöhe des Berges besetzt: Caesar selbst war vom Lager der Feinde",
+   "where": "1.22"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Labienus hielt die Anhöhe des Berges besetzt: Caesar selbst war vom Lager der Feinde",
+   "where": "1.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**23.** Folgenden Tages wendete er sich von den Helvetiern weg und zog gegen Bibrakte,",
+   "where": "1.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Sie gaben ihren Plan auf, nahmen gleich einen anderen Weg, und verfolgten und neckten",
+   "where": "1.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Er selbst bildete an der Mitte des Hügels aus den vier alten Legionen eine",
+   "where": "1.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Als sie den Berg besetzt hatten und die Römer ihnen nachrückten, so fielen die",
+   "where": "1.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Als aber der Feind den Angriff der Römer nicht länger aushalten konnte zogen sich",
+   "where": "1.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Bis tief in die Nacht hielt auch der Kampf bei dem Gepäcke an, weil",
+   "where": "1.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Diese zogen in derselben Nacht unablässig weiter, machten in den folgenden Nächten nie längeren",
+   "where": "1.26"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wagen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wagen",
+   "where": "1.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Dieß thaten sie entweder aus Furcht nach der Auslieferung der Waffen von den Römern",
+   "where": "1.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Weil sie aber dort nach dem Verluste aller Früchte nichts zur Stillung des Hungers",
+   "where": "1.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Dieß verfügte Caesar vorzüglich deßhalb weil er nicht wollte daß der von den Helvetiern",
+   "where": "1.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Denn die Helvetier hätten ihre Heimat, wo es ihnen so gut gieng, nur deßwegen",
+   "where": "1.30"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallien",
+   "where": "1.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Als ihnen dieß bewilligt wurde, so warfen sie sich insgesammt unter Thränen dem Caesar",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Von diesen seien Anfangs etwa fünfzehntausend Mann über den Rhein gekommen; nachdem aber die",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 79 Wörtern",
+   "quote": "Durch diese höchst unglücklichen Treffen entkräftet, habe sich die Völkerschaft der Aeduer, durch eigene",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Indessen sei es schlechter den siegreichen Sequanern als den besiegten Aeduern ergangen; denn der",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "In wenigen Jahren werde es dahinkommen daß sie Alle aus Gallien verjagt würden, und",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Ariovistus aber herrsche, seitdem er einmal die gallischen Völker in der Schlacht bei Magetobria",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Wofern nicht bei Caesar und dem römischen Volke einige Hülfe sei, so müßten alle",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Caesar könne entweder durch das Ansehen seiner Person und seines Heeres, oder durch den",
+   "where": "1.31"
+  },
+  {
+   "kind": "repetition",
+   "text": "„hätten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Während zwischen Beiden viele Jahre lang der heftigste Wettkampf um die Oberherrschaft stattgefunden, hätten",
+   "where": "1.31"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Geisel“ 3× innerhalb von 80 Wörtern",
+   "quote": "Geisel",
+   "where": "1.31"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallien",
+   "where": "1.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Da er sie wiederholt aufforderte und ihnen kein Wort auspressen konnte, so antwortete der",
+   "where": "1.32"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sequaner“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar bemerkte daß die Sequaner allein sich nicht so benahmen wie die Uebrigen, sondern",
+   "where": "1.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Besonders wirkte auf ihn daß er sah wie die Aeduer, vom römischen Senate zu",
+   "where": "1.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Auch glaubte er nicht daß diese wilden und rohen Menschen sich mäßigen, sondern nach",
+   "where": "1.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**34.** Caesar beschloß deßhalb Gesandte an Diesen zu schicken und von ihm zu begehren,",
+   "where": "1.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**34.** Caesar beschloß deßhalb Gesandte an Diesen zu schicken und von ihm zu begehren,",
+   "where": "1.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 112 Wörtern",
+   "quote": "**35.** Auf diese Antwort schickte Caesar wiederum Gesandte an ihn, mit der Erklärung: „Weil",
+   "where": "1.35"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 76 Wörtern",
+   "quote": "Wenn er diesen Forderungen Genüge leiste, so werde er selbst und das römische Volk",
+   "where": "1.35"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Die Geisel werde er den Aeduern nicht zurückgeben, jedoch weder sie noch ihre Bundesgenossen",
+   "where": "1.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„werde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Geisel werde er den Aeduern nicht zurückgeben, jedoch weder sie noch ihre Bundesgenossen",
+   "where": "1.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ariovistus",
+   "where": "1.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Der Fluß Dubis zieht sich nämlich wie in einem Kreise um die Stadt herum",
+   "where": "1.38"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Stadt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Stadt",
+   "where": "1.38"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Dieß kam von den Erkundigungen der Römer selbst und von dem Gerede der Gallier",
+   "where": "1.39"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Diejenigen unter ihnen welche nicht für furchtsam gelten wollten erklärten, sie hätten zwar keine",
+   "where": "1.39"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Die Gallier waren durch die lange Dauer des Krieges ermüdet, verzweifelten bereits an der",
+   "where": "1.40"
+  },
+  {
+   "kind": "repetition",
+   "text": "„kennen“ 3× innerhalb von 80 Wörtern",
+   "quote": "kennen",
+   "where": "1.40"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "„Als ich Consul war,“ sprach er, „bewarb sich Ariovistus sehr angelegentlich um die Freundschaft",
+   "where": "1.40"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Hierauf thaten auch die übrigen Legionen durch die Kriegstribunen und die Hauptleute ersten Ranges",
+   "where": "1.41"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Caesar nahm ihre Entschuldigung an, und ließ durch Divitiacus, welcher bei ihm unter den",
+   "where": "1.41"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**42.** Auf die Nachricht von Caesars Ankunft schickte Ariovistus Gesandte zu ihm mit der",
+   "where": "1.42"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Während man indessen von beiden Seiten häufig Gesandte schickte verlangte Ariovistus, Caesar solle keinen",
+   "where": "1.42"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 69 Wörtern",
+   "quote": "Weil nun Caesar weder wünschte daß die Unterredung durch einen Vorwand rückgängig werde, noch",
+   "where": "1.42"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**42.** Auf die Nachricht von Caesars Ankunft schickte Ariovistus Gesandte zu ihm mit der",
+   "where": "1.42"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**42.** Auf die Nachricht von Caesars Ankunft schickte Ariovistus Gesandte zu ihm mit der",
+   "where": "1.42"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Unterredung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Unterredung",
+   "where": "1.42"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legion",
+   "where": "1.42"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 87 Wörtern",
+   "quote": "Als sie zusammengetreten waren, so erwähnte Caesar im Eingang seiner Rede die Beweise des",
+   "where": "1.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Zugleich machte ihn Caesar aufmerksam, welch alte und rechtmäßige Verhältnisse enger Freundschaft die Römer",
+   "where": "1.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Hierauf wiederholte er dem Ariovistus dieselben Forderungen die er bereits durch seine Gesandte an",
+   "where": "1.43"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ariovistus",
+   "where": "1.43"
+  },
+  {
+   "kind": "repetition",
+   "text": "„hätten“ 3× innerhalb von 80 Wörtern",
+   "quote": "hätten",
+   "where": "1.43"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Bundesgenossen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Römer hätten die Gewohnheit dahin zu streben daß ihre Bundesgenossen und Freunde nicht",
+   "where": "1.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "„Er sei über den Rhein gezogen, nicht aus eigenem Antriebe, sondern auf Bitten und",
+   "where": "1.44"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 68 Wörtern",
+   "quote": "Wenn Caesar bemerke, der römische Senat habe den Aeduern den Namen „Freunde des Römervolkes“",
+   "where": "1.44"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Ziehe sich daher derselbe nicht mit seiner Kriegsmacht aus diesen Gegenden zurück, so werde",
+   "where": "1.44"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallier“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallier",
+   "where": "1.44"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallien",
+   "where": "1.44"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Was Caesar denn suche?",
+   "where": "1.44"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "**45.** Caesar erklärte sich ausführlich darüber warum er diese Angelegenheit nicht fallen lassen könne,",
+   "where": "1.45"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Käme es also auf das möglichst hohe Alter an, so habe das römische Volk",
+   "where": "1.45"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallien",
+   "where": "1.45"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Obgleich er nämlich überzeugt war, seine vorzügliche Legion werde sich ohne alle Gefahr in",
+   "where": "1.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Nachdem aber unter den Soldaten bekannt wurde, mit welcher Anmaßung Ariovistus bei der Unterredung",
+   "where": "1.46"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Unterredung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar brach die Unterredung ab, und begab sich zu seinen Leuten zurück, denen er",
+   "where": "1.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**47.** Zwei Tage nachher schickte Ariovistus Gesandte an Caesar, mit der Erklärung, er wolle",
+   "where": "1.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Ihn wählte er theils aus Zutrauen zu seiner Ergebenheit, theils wegen seiner Kenntniß der",
+   "where": "1.47"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cajus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er hielt es für das Passendste den Cajus Valerius Procillus, des Cajus Valerius Caburus",
+   "where": "1.47"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Valerius“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er hielt es für das Passendste den Cajus Valerius Procillus, des Cajus Valerius Caburus",
+   "where": "1.47"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**47.** Zwei Tage nachher schickte Ariovistus Gesandte an Caesar, mit der Erklärung, er wolle",
+   "where": "1.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 106 Wörtern",
+   "quote": "Es waren sechstausend Reiter und eben so viele äußerst behende und tapfere Fußgänger, indem",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**48.** Noch am nämlichen Tage rückte Ariovistus vor, und schlug sein Lager am Fuße",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "**48.** Noch am nämlichen Tage rückte Ariovistus vor, und schlug sein Lager am Fuße",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiter“ 4× innerhalb von 80 Wörtern",
+   "quote": "Es waren sechstausend Reiter und eben so viele äußerst behende und tapfere Fußgänger, indem",
+   "where": "1.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Pferde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Pferde",
+   "where": "1.48"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "**49.** Als Caesar sah daß Ariovistus in seinem Lager blieb, so wählte er sich,",
+   "where": "1.49"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "**49.** Als Caesar sah daß Ariovistus in seinem Lager blieb, so wählte er sich,",
+   "where": "1.49"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Linie“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die erste und zweite Linie ließ er unter den Waffen stehen; die dritte Linie",
+   "where": "1.49"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Als Caesar die Gefangenen fragte, warum Ariovistus keine Schlacht liefere, so erfuhr er als",
+   "where": "1.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„beiden“ 3× innerhalb von 80 Wörtern",
+   "quote": "**50.** Am folgenden Tage führte Caesar seinem Plane gemäß die Truppen aus beiden Lagern,",
+   "where": "1.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "1.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Nun endlich schickte Ariovistus einen Theil seiner Schaaren ab, das kleine Lager anzugreifen, und",
+   "where": "1.50"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "**51.** Am folgenden Tage ließ Caesar in beiden Lagern so viel Besatzung zurück als",
+   "where": "1.51"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Nun endlich waren die Germanen genöthigt mit ihren Streitkräften hervorzurücken; sie stellten sich nach",
+   "where": "1.51"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Dieser Zufall machte ihm keine geringere Freude als der Sieg selbst, weil er den",
+   "where": "1.53"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Die Ubier, die zunächst am Rheine wohnen, setzten ihnen in ihrer Bestürzung nach, und",
+   "where": "1.54"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**1.** Während Caesar, wie oben bemerkt, den Winter im diesseitigen Gallien zubrachte, gelangte zu",
+   "where": "2.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Andere dachten auf Unruhen, weil es in Keltenland etwas Gewöhnliches war daß die mächtigeren",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Keltenland“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Gründe dazu wären folgende: zuerst befürchteten sie, die Römer möchten, wenn ganz Keltenland",
+   "where": "2.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Er selbst erschien bei dem Heere, sobald man Futter genug hatte, und gab den",
+   "where": "2.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "**3.** Als er daselbst unversehens und schneller als man je geglaubt hatte erschien, schickten",
+   "where": "2.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Sie seien mit den übrigen Belgiern nicht einverstanden, und überhaupt in keine feindliche Verbindung",
+   "where": "2.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Alle seien dermaßen in Wuth daß sie nicht einmal die Suessionen von diesem Bündnisse",
+   "where": "2.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„seien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sie seien mit den übrigen Belgiern nicht einverstanden, und überhaupt in keine feindliche Verbindung",
+   "where": "2.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Ebenso viel wollten die Nervier stellen, die für die wildesten gälten und bedeutend weit",
+   "where": "2.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„hätten“ 3× innerhalb von 80 Wörtern",
+   "quote": "**4.** Caesar fragte sie, welche Völkerschaften die Waffen ergriffen hätten, wie groß sie wären,",
+   "where": "2.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Er selbst stellte dem Aeduer Divitiacus nachdrücklich mahnend vor, wie sehr es im öffentlichen",
+   "where": "2.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 63 Wörtern",
+   "quote": "Nachdem jedoch Caesar vernommen daß die Belgier alle ihre Truppen auf Einen Punkt zusammengezogen",
+   "where": "2.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Auf diese Weise wurde nicht nur die eine Seite des Lagers durch das Ufer",
+   "where": "2.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Wenn sie die Masse ihrer Truppen um die ganze Mauer ausgebreitet haben, allenthalben Steine",
+   "where": "2.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Als die Nacht dem Kampfe ein Ende machte, schickte der Remer Iccius, der damalige",
+   "where": "2.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Mauer“ 4× innerhalb von 80 Wörtern",
+   "quote": "Wenn sie die Masse ihrer Truppen um die ganze Mauer ausgebreitet haben, allenthalben Steine",
+   "where": "2.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "**7.** Caesar schickte mitten in der Nacht, unter dem Geleite der Boten des Iccius,",
+   "where": "2.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Sie blieben also nur noch kurze Zeit vor der Stadt, verwüsteten die Felder der",
+   "where": "2.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "**8.** Wegen der Menge der Feinde und des ausgezeichneten Rufes ihrer Tapferkeit wollte Caesar",
+   "where": "2.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Zugleich war auch der Platz vor Caesars Lager von Natur bequem und geeignet um",
+   "where": "2.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Caesar zog von beiden Seiten dieses Hügels quer laufende Gräben, etwa vierhundert Fuß lang;",
+   "where": "2.8"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feinde“ 3× innerhalb von 80 Wörtern",
+   "quote": "**8.** Wegen der Menge der Feinde und des ausgezeichneten Rufes ihrer Tapferkeit wollte Caesar",
+   "where": "2.8"
+  },
+  {
+   "kind": "repetition",
+   "text": "„beiden“ 3× innerhalb von 80 Wörtern",
+   "quote": "Auch hatte der Hügel zu beiden Seiten abschüssige Nebenwände, während er sich vorn sanft",
+   "where": "2.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "**9.** Zwischen beiden Heeren lag ein nicht gar großer Sumpf, und die Feinde warteten,",
+   "where": "2.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Als die Uebrigen mit der größten Furchtlosigkeit zwischen den Leichnamen der Ihrigen hindurch zu",
+   "where": "2.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 102 Wörtern",
+   "quote": "Da sich die Feinde in der Hoffnung die Festung zu erobern und über den",
+   "where": "2.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Zu diesem Entschlusse bewog sie nebst den übrigen Rücksichten auch der Umstand daß sie",
+   "where": "2.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**11.** In Folge dieses Beschlusses brachen sie um die zweite Nachtwache unter vielem Getöse",
+   "where": "2.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Als die Kundschafter bei Tagesanbruch den Abzug der Feinde bestätigten, schickte er seine ganze",
+   "where": "2.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Während nämlich die Leute im feindlichen Nachtrab beim Angriffe der Römer Stand hielten und",
+   "where": "2.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Als die Sturmdächer schnell gegen die Mauer geschoben, ein Erdwall aufgeworfen, und Belagerungsthürme errichtet",
+   "where": "2.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Stadt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Stadt",
+   "where": "2.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "**13.** Nachdem die Suessionen ihm in der Person ihrer Vornehmsten und der zwei Söhne",
+   "where": "2.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Als Caesar mit seinem Heere noch etwa fünf Millien von der Stadt entfernt war",
+   "where": "2.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 77 Wörtern",
+   "quote": "**14.** Divitiacus, der nach dem Abzug der Belgier die Truppen der Aeduer entlassen und",
+   "where": "2.14"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 3× innerhalb von 80 Wörtern",
+   "quote": "**14.** Divitiacus, der nach dem Abzug der Belgier die Truppen der Aeduer entlassen und",
+   "where": "2.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Als sich Caesar nach deren Art und Sitten erkundigte, so erfuhr er: „Handelsleute hätten",
+   "where": "2.15"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "**16.** Als Caesar drei Tage durch ihr Gebiet gezogen war erfuhr er von Gefangenen,",
+   "where": "2.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 70 Wörtern",
+   "quote": "Einige dieser Leute hatten, wie man später von Gefangenen erfuhr, in den letzten Tagen",
+   "where": "2.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Um daher gegen räuberische Einfälle der Reiterei ihrer Nachbarn geschützt zu sein hatten sie",
+   "where": "2.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Während sich die letzteren wiederholt in die Wälder zu den Ihrigen zurückzogen, dann wieder",
+   "where": "2.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Kaum hatten die in den Wäldern versteckt lauernden Feinde die vorderste Abtheilung des römischen",
+   "where": "2.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 63 Wörtern",
+   "quote": "**20.** Jetzt mußte Caesar in Einem Augenblicke Alles thun: es mußte die rothe Fahne",
+   "where": "2.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "**23.** Die Soldaten der neunten und zehnten Legion, welche auf der linken Seite der",
+   "where": "2.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 82 Wörtern",
+   "quote": "Als jetzt das römische Lager auf diese Weise an der vorderen und an der",
+   "where": "2.23"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Seite“ 3× innerhalb von 80 Wörtern",
+   "quote": "**23.** Die Soldaten der neunten und zehnten Legion, welche auf der linken Seite der",
+   "where": "2.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**24.** Zur nämlichen Zeit stießen die römischen Reiter sammt dem leichten Fußvolke, welches, wie",
+   "where": "2.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 99 Wörtern",
+   "quote": "Als daher die Reiterei der Treverer, welche von ihrem Lande dem Caesar als Unterstützung",
+   "where": "2.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "2.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Bereits waren alle Hauptleute der vierten Cohorte nebst dem Fahnenträger gefallen, das Feldzeichen selbst",
+   "where": "2.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "So verloren auch die Uebrigen den Muth; Manche in den hintersten Reihen verließen geradezu",
+   "where": "2.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Da nahm er einem Soldaten aus dem Hintergliede den Schild, weil er selbst ohne",
+   "where": "2.25"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Soldaten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Hier sah er daß es seinen Leuten schlimm gieng und daß die Soldaten der",
+   "where": "2.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Als er deßhalb den Kämpfenden die zehnte Legion zu Hülfe schickte und die Soldaten",
+   "where": "2.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Man mußte gestehen daß Leute von so außerordentlicher Tapferkeit ein gewisses Recht hatten zu",
+   "where": "2.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "**28.** Als in dieser Schlacht beinahe der ganze Stamm der Nervier vertilgt ward schickten",
+   "where": "2.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Als nämlich diese den Zug in das römische Gallien und nach Italien machten ließen",
+   "where": "2.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Kaum nahmen sie jedoch wahr daß man die Sturmdächer vorwärts schob, einen Belagerungswall aufwarf,",
+   "where": "2.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 82 Wörtern",
+   "quote": "**31.** Als sie aber sahen wie sich der Thurm bewegte und gegen die Mauern",
+   "where": "2.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "**32.** Hierauf gab Caesar den Bescheid: „Er werde, wiewohl mehr seiner Gewohnheit gemäß als",
+   "where": "2.32"
+  },
+  {
+   "kind": "ai_pattern",
+   "text": "KI-Floskel",
+   "quote": "Sie hatten deßwegen schon früher ihren Plan geschmiedet, und machten um die dritte Nachtwache mit all ihrer Mannschaft,",
+   "where": "2.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Sie hatten deßwegen schon früher ihren Plan geschmiedet, und machten um die dritte Nachtwache",
+   "where": "2.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Als die Römer, Caesars Anordnungen gemäß, schleunig Feuerzeichen gaben, so eilte man aus den",
+   "where": "2.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**34.** Zu derselben Zeit erhielt er von Publius Crassus, den er mit einer Legion",
+   "where": "2.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "**35.** So war die Empörung in ganz Gallien gedämpft, und es verbreitete sich bei",
+   "where": "2.35"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "**1.** Als Caesar nach Italien gieng, schickte er den Servius Galba mit der zwölften",
+   "where": "3.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Da die Feinde nunmehr von allen Seiten Gesandte schickten, Geisel stellten und Frieden schloßen,",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cohorten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Cohorten",
+   "where": "3.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**2.** Als einige Tage des Aufenthaltes im Winterlager vorüber waren und Galba einen Befehl",
+   "where": "3.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "**3.** Weil nun beim Eintreffen dieser Nachricht das Winterlager mit seinen Verschanzungen noch nicht",
+   "where": "3.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 74 Wörtern",
+   "quote": "Da eine so gewaltige und drohende Gefahr wider Vermuthen eingetreten, und, wie man sah,",
+   "where": "3.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Darin aber waren sie im Nachtheil daß die Feinde das Treffen verlassen konnten, sobald",
+   "where": "3.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feinde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Feinde",
+   "where": "3.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**5.** Der Kampf hatte schon über sechs Stunden ohne Unterbrechung gedauert; den Römern mangelten",
+   "where": "3.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Da eilte Publius Sextius Baculus, der erste Hauptmann in seiner Cohorte, dessen mehrfache schwere",
+   "where": "3.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Die Römer schloßen die Feinde, welche das Lager bereits in ihren Händen zu haben",
+   "where": "3.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Römer schloßen die Feinde, welche das Lager bereits in ihren Händen zu haben",
+   "where": "3.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Als sie deßwegen Caesars Rückkehr erfuhren machten sie, von der Größe der Gefahr überzeugt,",
+   "where": "3.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Sie wußten nämlich daß ihre Landstraßen durch sumpfige Stellen zerschnitten, und die Beschiffung ihres",
+   "where": "3.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Selbst für den Fall daß Alles gegen ihre Erwartung ausfallen sollte glaubten sie immerhin",
+   "where": "3.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Diese waren: die beleidigende Festnahme römischer Ritter; die Empörung nach geschehener Unterwerfung; der Abfall",
+   "where": "3.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Weil er nun wußte daß die Gallier zu Unruhen geneigt wären und sich gar",
+   "where": "3.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**11.** Zu dem Ende schickte er den Legaten Titus Labienus mit einer Abtheilung seiner",
+   "where": "3.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Dem jungen Decimus Brutus gab er den Befehl über die Flotte und die gallischen",
+   "where": "3.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 78 Wörtern",
+   "quote": "Wenn man aber dennoch das Meer durch Wälle und Dämme zurückdrängte, und diese fast",
+   "where": "3.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Diese Maßregeln konnten sie den größten Theil des Sommers hindurch um so leichter fortsetzen",
+   "where": "3.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Als Segel bedienten sie sich der Felle und fein gearbeiteten Leders, entweder aus Mangel",
+   "where": "3.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Traf also Caesars Flotte mit solchen Schiffen zusammen, so hatte jene bloß eine größere",
+   "where": "3.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Sobald aber der Wind tobte und sie in die hohe See strebten, hatten sie",
+   "where": "3.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**14.** Als Caesar mehrere feste Plätze der Veneter weggenommen, aber dabei die Einsicht gewonnen",
+   "where": "3.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 71 Wörtern",
+   "quote": "Sobald diese angekommen war und von den Feinden erblickt wurde liefen etwa zweihundert und",
+   "where": "3.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Daß sie mit den Schnäbeln ihrer Schiffe dem Feinde nicht schaden könnten, das wußten",
+   "where": "3.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Den übrigen Kampf hatte dann blos die persönliche Tapferkeit zu entscheiden, wobei die Römer",
+   "where": "3.14"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schiffe“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schiffe",
+   "where": "3.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Dieses Ereigniß war den Römern zur Vollendung ihres Sieges überaus günstig; denn sie holten",
+   "where": "3.15"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schiffe“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schiffe",
+   "where": "3.15"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**17.** Während dieser Vorfälle im Lande der Veneter gelangte Quintus Titurius Sabinus mit den",
+   "where": "3.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Durch diese Ruhe zog sich der römische Anführer nicht blos die Verachtung der Feinde",
+   "where": "3.17"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feinde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Durch diese Ruhe zog sich der römische Anführer nicht blos die Verachtung der Feinde",
+   "where": "3.17"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feinde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Dorthin stürmten die Feinde in vollem Laufe, um den Römern alle Zeit zu rauben",
+   "where": "3.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Derselbe wußte aber wohl daß er in Gegenden im Felde stehe wo erst vor",
+   "where": "3.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Daher wurde nicht blos für hinlänglichen Getreidevorrath gesorgt und gallisches Hülfsvolk zu Fuß und",
+   "where": "3.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Denn auf der einen Seite glaubten die Sontiaten, stolz auf das Waffenglück in den",
+   "where": "3.21"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Leiden diese gewaltsamer Weise einen Unfall, so theilen sie mit ihnen entweder dasselbe Schicksal,",
+   "where": "3.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Diese hatten zwar, ob ihrer großen Masse und der geringen Zahl der Römer, im",
+   "where": "3.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Als demnach der Feind durch sein eigenes Zaudern und die dadurch bewirkte Täuschung in",
+   "where": "3.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 4× innerhalb von 80 Wörtern",
+   "quote": "Diese hatten zwar, ob ihrer großen Masse und der geringen Zahl der Römer, im",
+   "where": "3.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "**25.** Als man dasselbe erreicht hatte füllten die Soldaten theils die Gräben aus, theils",
+   "where": "3.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Während übrigens auch die Feinde unablässig und muthig kämpften und ihre Geschosse, weil sie",
+   "where": "3.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Diese führten also, seinen Befehlen gemäß, die Cohorten welche im römischen Lager als Wache",
+   "where": "3.26"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Diese führten also, seinen Befehlen gemäß, die Cohorten welche im römischen Lager als Wache",
+   "where": "3.26"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feind“ 3× innerhalb von 80 Wörtern",
+   "quote": "Feind",
+   "where": "3.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Weil sie überdieß von Jugend auf an kein zwingendes Geschäft, an keine Zucht gewöhnt",
+   "where": "4.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Nicht einmal ausländische Pferde, für die man in Gallien große Vorliebe hegt und große",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Germanen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Germanen",
+   "where": "4.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Sie hatten einige Jahre hindurch die Stürme des Suevenbundes ausgehalten; endlich aber mußten sie",
+   "where": "4.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Als diese, nach allen Versuchen, aus Mangel an Schiffen den Uebergang nicht erzwingen und",
+   "where": "4.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Sie wurden niedergemacht, und mit Hülfe ihrer Schiffe erschienen die Germanen, noch bevor die",
+   "where": "4.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Menapier“ 3× innerhalb von 80 Wörtern",
+   "quote": "Menapier",
+   "where": "4.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Auf solche Gerüchte und dergleichen Gerede fassen sie oft Entschlüsse über die wichtigsten Angelegenheiten,",
+   "where": "4.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Zwischen Beiden war nur noch ein Weg von wenig Tagen; da kamen Gesandte der",
+   "where": "4.7"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Germanen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Germanen",
+   "where": "4.7"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 3× innerhalb von 80 Wörtern",
+   "quote": "ihnen",
+   "where": "4.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Doch solle es ihnen, wenn sie wollten, gestattet sein sich im Gebiete der Ubier",
+   "where": "4.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**10.** Die Maas kommt von den Vogesen, die im Gebiete der Lingonen liegen, verbindet",
+   "where": "4.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "In der Nähe des Oceans, wohin er sich in vielen Mündungen ergießt, trennt sich",
+   "where": "4.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Unterdessen ließ er den Befehlshabern der gesammten Reiterei im Vortrab durch Boten den Befehl",
+   "where": "4.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**11.** Als Caesar noch zwölf Millien vom Feinde entfernt war, kamen die Gesandten der",
+   "where": "4.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 4× innerhalb von 80 Wörtern",
+   "quote": "ihnen",
+   "where": "4.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 76 Wörtern",
+   "quote": "**12.** Die Feinde, die blos achthundert Reiter hatten, weil die so über die Maas",
+   "where": "4.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Da sich indessen die römische Reiterei wieder ordnete und von Neuem Stand hielt, so",
+   "where": "4.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Als dieser Mann seinem Bruder, den die Feinde umringten, zu Hülfe kam, befreite er",
+   "where": "4.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiter“ 3× innerhalb von 80 Wörtern",
+   "quote": "**12.** Die Feinde, die blos achthundert Reiter hatten, weil die so über die Maas",
+   "where": "4.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Es kamen nämlich die Germanen in großer Anzahl, besonders alle ihre Häuptlinge und Aeltesten,",
+   "where": "4.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Sowohl durch die schnelle Ankunft der Römer als wegen der Abwesenheit der Ihrigen plötzlich",
+   "where": "4.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 72 Wörtern",
+   "quote": "**16.** Der Krieg mit den Germanen war vorüber, und Caesar gedachte aus vielen Gründen",
+   "where": "4.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Ueberdieß hatte sich jener Theil der Reiterei der Usipeter und Tenchtherer welcher, wie oben",
+   "where": "4.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Als Caesar diesen eine Botschaft sandte, um die Auslieferung jener Leute, die ihn und",
+   "where": "4.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Endlich baten die Ubier, die unter allen Völkerschaften auf dem rechten Rheinufer die Einzigen",
+   "where": "4.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 94 Wörtern",
+   "quote": "Sollte jedoch Caesar durch ununterbrochene Beschäftigung mit den römischen Staatsabsichten gehindert sein ihnen in",
+   "where": "4.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Rhein“ 3× innerhalb von 80 Wörtern",
+   "quote": "Rhein",
+   "where": "4.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**16.** Der Krieg mit den Germanen war vorüber, und Caesar gedachte aus vielen Gründen",
+   "where": "4.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„römischen“ 3× innerhalb von 80 Wörtern",
+   "quote": "römischen",
+   "where": "4.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Heeres“ 3× innerhalb von 80 Wörtern",
+   "quote": "Heeres",
+   "where": "4.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "Wenn diese mit Maschinen in den Fluß gesenkt, in den Grund eingefügt, und mit",
+   "where": "4.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Die beiden Balken der sich in der oberen und unteren Linie gegenüberstehenden Tragbalkenpaare wurden",
+   "where": "4.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Da diese Balken hierdurch auseinander und im Gegentheil auch wieder zusammengehalten wurden, so war",
+   "where": "4.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "Zu all diesem wurden überdieß an der unteren Seite noch andere Balken schief eingeschlagen,",
+   "where": "4.17"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Balken“ 3× innerhalb von 80 Wörtern",
+   "quote": "Zwei anderhalb Fuß dicke Balken, welche knapp unten ganz scharf zugespitzt und nach der",
+   "where": "4.17"
+  },
+  {
+   "kind": "repetition",
+   "text": "„auseinander“ 3× innerhalb von 80 Wörtern",
+   "quote": "auseinander",
+   "where": "4.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 82 Wörtern",
+   "quote": "Dagegen erfuhr er von diesen Folgendes: Nachdem die Sueven den Bau der Brücke durch",
+   "where": "4.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Caesar, der dieß vernahm, glaubte für Ruhm und Vortheil genug gethan zu haben, da",
+   "where": "4.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**20.** Obschon der Sommer zu Ende gieng und in ganz Gallien, das nördlich liegt,",
+   "where": "4.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Für den Fall übrigens daß die Jahreszeit zur Führung eines Krieges nicht ausreichen sollte,",
+   "where": "4.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Obgleich deßhalb Caesar überall her aus Gallien Handelsleute zu sich berufen hatte, konnte er",
+   "where": "4.20"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Insel“ 3× innerhalb von 80 Wörtern",
+   "quote": "Insel",
+   "where": "4.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Nachdem Volusenus die Gegenden Britanniens so gut kennen gelernt hatte als es ihm, der",
+   "where": "4.21"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar schenkte ihnen Gehör, eröffnete ihnen freundliche Aussichten für die Zukunft, und ermunterte sie",
+   "where": "4.21"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "**22.** Während Caesar, mit der Ausrüstung seiner Flotte beschäftigt, in jenen Gegenden zubrachte, kamen",
+   "where": "4.22"
+  },
+  {
+   "kind": "repetition",
+   "text": "„wegen“ 3× innerhalb von 80 Wörtern",
+   "quote": "wegen",
+   "where": "4.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Während die Reiterei etwas langsam zu Werke gieng kam Caesar selbst ungefähr um zehn",
+   "where": "4.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Inzwischen berief er die Legaten und Tribunen zu sich, theilte ihnen den Bericht des",
+   "where": "4.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Caesar befand sich in einer sehr mißlichen Lage, weil seine Schiffe ihrer Größe wegen",
+   "where": "4.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Als aber die römischen Soldaten besonders der Tiefe des Meeres wegen sich nicht rüstig",
+   "where": "4.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "**26.** Von beiden Seiten ward heftig gekämpft: die Römer geriethen aber in große Verwirrung,",
+   "where": "4.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Sobald dann die Römer auf dem Trockenen standen und Alle bei einander waren geschah",
+   "where": "4.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Als sie schon nahe bei der britannischen Küste waren und vom römischen Lager aus",
+   "where": "4.28"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Küste“ 3× innerhalb von 80 Wörtern",
+   "quote": "Als sie schon nahe bei der britannischen Küste waren und vom römischen Lager aus",
+   "where": "4.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Deßhalb wurden zu gleicher Zeit die Kriegsschiffe mit denen Caesar das Heer übergesetzt hatte,",
+   "where": "4.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "**30.** Die britannischen Häuptlinge, welche sich nach dem Treffen versammelt hatten um Caesars Forderungen",
+   "where": "4.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Sie beredeten sich also unter einander und beschloßen den Frieden zu brechen, den Römern",
+   "where": "4.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "So ließ er Tag für Tag aus der Umgegend Getreide in's Lager zusammenbringen, und",
+   "where": "4.31"
+  },
+  {
+   "kind": "repetition",
+   "text": "„übrigen“ 3× innerhalb von 80 Wörtern",
+   "quote": "übrigen",
+   "where": "4.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**32.** Während dieser Beschäftigung zog einmal, wie gewöhnlich, eine Legion auf Lebensmittel aus (es",
+   "where": "4.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Als dann die Römer ihre Waffen weggelegt und sich zerstreut hatten, um die Frucht",
+   "where": "4.32"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "4.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "So entwickeln sie in ihren Treffen die leichte Beweglichkeit der Reiterei und das feste",
+   "where": "4.33"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wagen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wagen",
+   "where": "4.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Die Britannier schickten unterdessen Boten nach allen Gegenden des Landes, hoben die geringe Anzahl",
+   "where": "4.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "**34.** Als unter solchen Umständen die Römer durch den ganz ungewohnten Kampf in Bestürzung",
+   "where": "4.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "4.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "**37.** Als die Soldaten, etwa dreihundert, aus diesen beiden Schiffen ans Land gestiegen und",
+   "where": "4.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Sobald Caesar im Lager hievon Nachricht erhielt schickte er den Bedrängten seine ganze Reiterei",
+   "where": "4.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Auf der anderen Seite hatten die Legaten Quintus Titurius und Lucius Cotta, welche mit",
+   "where": "4.38"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**1.** Mit dem Jahre da Lucius Domitius und Appius Claudius Consuln waren verließ Caesar",
+   "where": "5.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Den Maßstab und die Form dieser Fahrzeuge bestimmte er selbst: Um sie nämlich schneller",
+   "where": "5.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Sogleich bei seiner Ankunft besuchte er sämmtliche Winterlager, und fand daß durch den ganz",
+   "where": "5.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Zu diesem Ende ließ er so viel Soldaten zurück als nöthig schien; er selbst",
+   "where": "5.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Der Letztere begab sich sogleich bei der ersten Nachricht von Caesars und seiner Legionen",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Indutiomarus dagegen sammelte Reiterei und Fußvolk, und ließ Alle welchen die Jahre nicht erlaubten",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Als jedoch einige der Häuptlinge dieses Staates, theils aus Freundschaft mit Cingetorix, theils aus",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 79 Wörtern",
+   "quote": "Er schickte deßhalb Gesandte an Caesar, mit der Erklärung: „er habe sich blos aus",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "**4.** Obgleich Caesar einsah aus welchem Grunde diese Sprache geführt wurde und was den",
+   "where": "5.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Denn er war auf der einen Seite überzeugt, Cingetorix habe dieß verdient; auf der",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**4.** Obgleich Caesar einsah aus welchem Grunde diese Sprache geführt wurde und was den",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Indutiomarus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Indutiomarus",
+   "where": "5.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "**5.** Nach diesen Maßregeln erschien Caesar mit seinen Legionen beim Hafen Itius, wo er",
+   "where": "5.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Auch Reiterei von ganz Gallien kam daselbst zusammen, viertausend Mann stark; ebenso die Häuptlinge",
+   "where": "5.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Auch Reiterei von ganz Gallien kam daselbst zusammen, viertausend Mann stark; ebenso die Häuptlinge",
+   "where": "5.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Auch hatte Dumnorix in einer Versammlung der Aeduer erklärt, Caesar werde ihm die Herrschaft",
+   "where": "5.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Auch machte er ihnen bange, indem er merken ließ, man entblöße ihr Vaterland nicht",
+   "where": "5.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 3× innerhalb von 80 Wörtern",
+   "quote": "**6.** Unter diesen befand sich der Aeduer Dumnorix, von dem wir schon oben sprachen",
+   "where": "5.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 4× innerhalb von 80 Wörtern",
+   "quote": "Ihn vor allen Andern bei sich zu behalten hatte Caesar deßhalb beschlossen weil ihm",
+   "where": "5.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Während er daher etwa fünfundzwanzig Tage dort im Hafen verweilte, weil der Nordwest, der",
+   "where": "5.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 63 Wörtern",
+   "quote": "Caesar erfuhr Solches kaum, als er die Abfahrt einstellte, Alles bei Seite setzte und",
+   "where": "5.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Dumnorix widersetzte sich wirklich, als man ihn zurückführen wollte, vertheidigte sich mit dem Schwerte",
+   "where": "5.7"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Abfahrt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Abfahrt",
+   "where": "5.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**8.** Hierauf ließ Caesar den Labienus mit drei Legionen und zweitausend Reitern auf dem",
+   "where": "5.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Obgleich nämlich eine große feindliche Streitmacht zusammengekommen war, so hatte sich dieselbe doch, wie",
+   "where": "5.8"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Er“",
+   "quote": "Er selbst, an der Spitze von fünf Legionen und einer gleichen Zahl Reiter als",
+   "where": "5.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Er selbst zog um die dritte Nachtwache gegen den Feind, der Flotte wegen um",
+   "where": "5.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Von Caesars Reiterei zurückgeschlagen, versteckten sie sich in dichte Wälder, wo sie einen von",
+   "where": "5.9"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schiffe“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schiffe",
+   "where": "5.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 73 Wörtern",
+   "quote": "Als Diese nach einem ziemlich weiten Wege bereits deren Nachtrab im Gesicht hatten, erhielt",
+   "where": "5.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Daselbst angekommen, traf er bereits zahlreichere britannische Truppen, die sich von allen Seiten zusammengezogen",
+   "where": "5.11"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schiffe“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schiffe",
+   "where": "5.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "**12.** Der innere Theil Britanniens ist von Leuten bewohnt welche die Sage Eingeborene der",
+   "where": "5.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Seite“ 4× innerhalb von 80 Wörtern",
+   "quote": "**13.** Die Insel ist ihrer natürlichen Gestalt nach ein Dreieck, dessen eine Seite gegen",
+   "where": "5.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„liegt“ 3× innerhalb von 80 Wörtern",
+   "quote": "liegt",
+   "where": "5.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Britannien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Britannien",
+   "where": "5.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Millien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Diese ganze Seite ist etwa fünfhundert Millien lang.",
+   "where": "5.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "**15.** Die feindliche Reiterei sammt den Kämpfern der Streitwagen fiel die römische Reiterei auf",
+   "where": "5.15"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cohorten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar schickte den Seinigen zwei Cohorten zu Hülfe, und zwar die ersten Cohorten von",
+   "where": "5.15"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "**16.** Da dieses Gefecht im Angesicht des ganzen Heeres und vor dem Lager vorfiel,",
+   "where": "5.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Auch die Reiterei konnte nur mit großer Gefahr den Kampf bestehen, weil die Britannier",
+   "where": "5.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Ueberdieß kämpften die Britannier nie in geschlossenen Haufen, sondern zerstreut und weit von einander,",
+   "where": "5.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiterei“ 4× innerhalb von 80 Wörtern",
+   "quote": "Auch die Reiterei konnte nur mit großer Gefahr den Kampf bestehen, weil die Britannier",
+   "where": "5.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Zur Mittagszeit aber, da Caesar drei Legionen und die gesammte Reiterei unter dem Befehle",
+   "where": "5.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Die Römer aber warfen sie in einem hitzigen Angriffe zurück, und verfolgten sie so",
+   "where": "5.17"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Zur Mittagszeit aber, da Caesar drei Legionen und die gesammte Reiterei unter dem Befehle",
+   "where": "5.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Mit diesen beobachtete er den Zug der Römer, hielt sich von der Hauptstraße etwas",
+   "where": "5.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "So oft hiermit Caesars Reiterei, der Beute wegen und um zu verheeren, sich zu",
+   "where": "5.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Nun blieb nichts übrig als daß Caesar fürder kein zu großes Abgehen vom Zuge",
+   "where": "5.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**20.** Aus dem Lande der Trinobanten, welche in jenen Gegenden wohl die Kräftigsten sind,",
+   "where": "5.20"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "5.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Bei der Nachricht von diesem Treffen schickte Cassivellaunus, indem er die vielen erlittenen Nachtheile",
+   "where": "5.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Weil nun Caesar wegen der häufig unerwarteten Empörungen der Gallier den Winter auf dem",
+   "where": "5.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 74 Wörtern",
+   "quote": "Und dieß gelang ihm so gut daß von so vielen Schiffen, so vieler Fahrten",
+   "where": "5.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Demnach mußte der Legate Cajus Fabius eine Legion zu den Morinern führen, Quintus Cicero",
+   "where": "5.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Eine Legion die er erst kürzlich jenseits des Padus ausgehoben, nebst fünf weiteren Cohorten,",
+   "where": "5.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Durch solche Vertheilung der Legionen glaubte er am besten dem Mangel der Lebensmittel abhelfen",
+   "where": "5.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lucius“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lucius",
+   "where": "5.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Befehle“ 3× innerhalb von 80 Wörtern",
+   "quote": "Befehle",
+   "where": "5.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legionen",
+   "where": "5.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Als sie nämlich dem Sabinus und Cotta an der Grenze ihrer Herrschaft Ergebenheit bezeugt",
+   "where": "5.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Da jedoch die Römer schnell zu den Waffen griefen, den Wall bestiegen, und dadurch",
+   "where": "5.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Was den Angriff auf das römische Lager betreffe, so habe er nicht nach eigenem",
+   "where": "5.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Wie er nun auf dieser Seite der Schuldigkeit gegen das Vaterland Genüge geleistet, so",
+   "where": "5.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Es komme also blos auf ihren Entschluß an ob sie, ehe es die Nachbarn",
+   "where": "5.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Das verspreche und versichere er eidlich daß er ihnen durch sein Gebiet sicheren Durchzug",
+   "where": "5.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 83 Wörtern",
+   "quote": "Lucius Aurunculejus und mehrere Kriegstribunen nebst den Hauptleuten ersten Ranges hielten dafür, man dürfe",
+   "where": "5.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Er sehe nicht auf die Anregung durch den Feind, sondern auf die Sache selbst:",
+   "where": "5.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "**30.** Nach dieser Verhandlung für und wider und bei der heftigen Hartnäckigkeit Cotta's und",
+   "where": "5.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Diese hier werden es empfinden, und von dir Genugthuung fordern, wenn sie unglücklich sind;",
+   "where": "5.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "**32.** Die Feinde, welche aus dem nächtlichen Geräusche und Wachen den bevorstehenden Abzug der",
+   "where": "5.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Als nun der größere Theil des römischen Zuges in ein großes Thal hinabgestiegen war,",
+   "where": "5.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "**33.** Nun gerieth Titurius, der nicht weiter geblickt hatte, in Schrecken, lief hin und",
+   "where": "5.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**34.** Besonnener handelten die Feinde, deren Anführer nach allen Punkten bekannt machen ließen, Keiner",
+   "where": "5.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Kaum aber hatte Ambiorix dieß bemerkt, als er Befehl gab blos aus der Ferne",
+   "where": "5.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Römer",
+   "where": "5.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 3× innerhalb von 80 Wörtern",
+   "quote": "ihnen",
+   "where": "5.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Indessen, ob sie gleich von so vielen Nachtheilen bedrängt wurden und viele Wunden erhielten,",
+   "where": "5.35"
+  },
+  {
+   "kind": "repetition",
+   "text": "„theils“ 3× innerhalb von 80 Wörtern",
+   "quote": "theils",
+   "where": "5.35"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Titurius“ 4× innerhalb von 80 Wörtern",
+   "quote": "**36.** Durch diese Lage ward Quintus Titurius bewogen den Ambiorix, welchen er aus der",
+   "where": "5.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Soldaten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Soldaten",
+   "where": "5.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„werde“ 4× innerhalb von 80 Wörtern",
+   "quote": "Die Schonung der römischen Soldaten werde sich, wie er hoffe, von seinen Leuten auswirken",
+   "where": "5.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "5.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Er erzählte den Verlauf der Sache, brachte die Aduatuker zum Aufstand, und zog am",
+   "where": "5.38"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Sie schicken eilends zu den Ceutronen, Grudiern, Levakern, Pleumoriern und Geidunen, die Alle unter",
+   "where": "5.39"
+  },
+  {
+   "kind": "repetition",
+   "text": "„folgenden“ 3× innerhalb von 80 Wörtern",
+   "quote": "Den folgenden Tag bestürmten die Feinde, deren Truppen sich unterdessen sehr verstärkten, das Lager",
+   "where": "5.40"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cicero“ 3× innerhalb von 80 Wörtern",
+   "quote": "**41.** Jetzt erklärten dem Cicero die Führer und Vornehmsten der Nervier, welche einigen Zutritt",
+   "where": "5.41"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Es setzte ihnen zwar das Feuer von allen Seiten zu; sie wurden mit einer",
+   "where": "5.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 73 Wörtern",
+   "quote": "Als das Feuer etwas nachließ und an einer Stelle ein Thurm der Feinde so",
+   "where": "5.43"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Vorenus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Vorenus",
+   "where": "5.44"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "**46.** Caesar, welcher den Brief etwa um fünf Uhr Abends erhielt, schickte sogleich einen",
+   "where": "5.46"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**46.** Caesar, welcher den Brief etwa um fünf Uhr Abends erhielt, schickte sogleich einen",
+   "where": "5.46"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legion",
+   "where": "5.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Labienus, welcher Nachricht von dem Tode des Titurius und der Niederlage der Cohorten hatte,",
+   "where": "5.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Er schrieb also an Caesar zurück, mit welcher Gefahr er seine Legion aus dem",
+   "where": "5.47"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Brief“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er beredete hierauf einen gallischen Reiter durch große Belohnungen einen Brief an Cicero zu",
+   "where": "5.48"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Obgleich nun dasselbe schon an und für sich klein war, da er kaum siebentausend",
+   "where": "5.49"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 4× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "5.49"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "**50.** Es fielen diesen Tag zwar kleine Reitergefechte am Wasser vor, beide Heere aber",
+   "where": "5.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "5.50"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Dabei bewiesen sie eine solche Verachtung der Römer daß sie, im Glauben man könne",
+   "where": "5.51"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Man müsse, sprach er, den durch die Schuld und Unbesonnenheit eines Legaten erlittenen Nachtheil",
+   "where": "5.52"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cicero“ 3× innerhalb von 80 Wörtern",
+   "quote": "Cicero",
+   "where": "5.52"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "**53.** Unterdessen kam das Gerücht von Caesars Siege so unglaublich schnell zu Labienus daß",
+   "where": "5.53"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Unter Anderem wurde ihm von dem Legaten Lucius Roscius, den er an die Spitze",
+   "where": "5.53"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Labienus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**53.** Unterdessen kam das Gerücht von Caesars Siege so unglaublich schnell zu Labienus daß",
+   "where": "5.53"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Die Senonen, ein besonders mächtiger und angesehener gallischer Volksstamm, wollten in Folge eines gemeinsamen",
+   "where": "5.54"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "So viel vermochte bei diesen Leuten blos der einzige Umstand daß sich einige Urheber",
+   "where": "5.54"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Uebrigens weiß ich nicht ob man sich eben über diese Empörungen sehr wundern darf,",
+   "where": "5.54"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "**55.** Die Treverer, an ihrer Spitze Indutiomarus, schickten während des Winters ohne Unterlaß Gesandte",
+   "where": "5.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Es ließ sich aber dennoch keine germanische Völkerschaft bereden über den Rhein zu ziehen;",
+   "where": "5.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "**56.** Er sah daraus daß man ihn suche, und wußte daß auf der einen",
+   "where": "5.56"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Hierauf machte er den Versammelten bekannt daß ihn die Senonen, Carnuten und mehrere andere",
+   "where": "5.56"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Sobald er daher durch Cingetorix und dessen Verwandte von der Rede unterrichtet wurde welche",
+   "where": "5.57"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "**58.** Obgleich Indutiomarus mit täglich wachsender Geringschätzung sich immer näher an das Lager wagte,",
+   "where": "5.58"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Auf einmal ließ Labienus seine Reiterei aus zwei Thoren ausfallen, mit dem gemessensten Befehle,",
+   "where": "5.58"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "**58.** Obgleich Indutiomarus mit täglich wachsender Geringschätzung sich immer näher an das Lager wagte,",
+   "where": "5.58"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Zugleich ersuchte er den Proconsul Cnejus Pompejus, die Truppen die dieser als Consul in",
+   "where": "6.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Caesar glaubte nämlich es sei auch für die Zukunft wichtig in Gallien die Meinung",
+   "where": "6.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Caesar sah also überall Vorbereitung zu Feindseligkeiten: die Nervier, Aduatuker, Menapier, nebst den verbündeten",
+   "where": "6.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "**3.** Noch vor Ende des Winters brach er darum mit den vier nächsten Legionen,",
+   "where": "6.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Als aber bei dem Landtage ganz Galliens, den er jetzt wie gewöhnlich zu Anfang",
+   "where": "6.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Senonen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Senonen",
+   "where": "6.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "**4.** Bei der Nachricht von seiner Ankunft befahl das Haupt der ganzen Empörung, Acco,",
+   "where": "6.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "6.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Diesem Plane zufolge schickte Caesar das Gepäck seiner ganzen Armee zu Labienus in das",
+   "where": "6.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ambiorix“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ambiorix",
+   "where": "6.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 4× innerhalb von 80 Wörtern",
+   "quote": "Weil übrigens Caesar gewiß wußte daß Ambiorix kein entscheidendes Treffen liefern werde, so richtete",
+   "where": "6.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ließ“ 3× innerhalb von 80 Wörtern",
+   "quote": "ließ",
+   "where": "6.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Labienus, der diesen Plan der Feinde durchschaute, ließ zur Bedeckung des Gepäckes fünf Cohorten",
+   "where": "6.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Während derselben Nacht entdeckte dann Labienus den versammelten Kriegstribunen und Hauptleuten seinen wahren Plan,",
+   "where": "6.7"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Labienus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Labienus",
+   "where": "6.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "**8.** Kaum hatte die römische Nachhut das Lager verlassen, als die Gallier einander zuriefen,",
+   "where": "6.8"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feind“ 3× innerhalb von 80 Wörtern",
+   "quote": "Feind",
+   "where": "6.8"
+  },
+  {
+   "kind": "repetition",
+   "text": "„früher“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er ließ deßhalb etwas oberhalb der Stelle wo er früher sein Heer hinübergeführt hatte",
+   "where": "6.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Auf diese Nachricht hin sorgte Caesar für Lebensmittel, wählte sich einen vortheilhaften Platz zum",
+   "where": "6.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Ueberall in Gallien trifft man Parteiung, nicht nur in allen Staaten, Bezirken und Gemeinden,",
+   "where": "6.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "In mehreren Treffen glücklich bekamen sie, da der gesammte Adel der Aeduer umgebracht war,",
+   "where": "6.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Weil man nämlich sah daß diese bei Caesar in gleicher Gunst wie die Aeduer",
+   "where": "6.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 5× innerhalb von 80 Wörtern",
+   "quote": "Aeduer",
+   "where": "6.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Remer“ 3× innerhalb von 80 Wörtern",
+   "quote": "An ihre Stelle traten die Remer.",
+   "where": "6.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Wer so ausgeschlossen ist wird als Gottloser und Verbrecher behandelt; Alle gehen ihnen aus",
+   "where": "6.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Zu ihnen begibt sich des Unterrichts wegen eine Menge junger Leute, und sie stehen",
+   "where": "6.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Dieß geschieht, wie ich glaube, aus zwei Gründen: einmal weil sie verhindern wollen daß",
+   "where": "6.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Ueberdieß lehren sie noch Vieles über die Gestirne und ihren Lauf, über die Größe",
+   "where": "6.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Besonders angenehm, glaubt man, sei den unsterblichen Göttern die Opferung von solchen Menschen die",
+   "where": "6.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Nach dem Siege opfern sie die erbeuteten Thiere, die übrigen Gegenstände aber häufen sie",
+   "where": "6.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "In anderen Gewohnheiten des Lebens unterscheiden sie sich von den übrigen Völkern auch dadurch",
+   "where": "6.18"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Die Männer haben Gewalt über Leben und Tod ihrer Weiber wie ihrer Kinder; und",
+   "where": "6.19"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Männer haben Gewalt über Leben und Tod ihrer Weiber wie ihrer Kinder; und",
+   "where": "6.19"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "**20.** Die Staaten welche für wohlregiert gelten haben das strenge Gesetz daß Jeder der",
+   "where": "6.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 85 Wörtern",
+   "quote": "Unter Anderem: damit die Leute nicht, durch ununterbrochene Bewohnung und Bebauung derselben Gegend verlockt",
+   "where": "6.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Sie sehen es nämlich als einen besonderen Beweis der Tapferkeit an wenn ihre Nachbarn",
+   "where": "6.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Wenn einer der Häuptlinge in der allgemeinen Versammlung erklärt, er wolle sich an die",
+   "where": "6.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Den Gastfreund zu verletzen gilt für ein großes Verbrechen, und es mag Einer zu",
+   "where": "6.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Der Anfang ist im Gebiet der Helvetier, Nemeter und Rauraker; dann läuft das Gebirge",
+   "where": "6.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Man gibt sich deßhalb viele Mühe sie in Gruben zu fangen und zu tödten,",
+   "where": "6.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Der Auerochs wird übrigens nie zahm und gewöhnt sich nicht an die Menschen, auch",
+   "where": "6.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 69 Wörtern",
+   "quote": "Um aber dem Feinde dennoch nicht alle Besorgnisse vor einer Rückkehr zu benehmen, und",
+   "where": "6.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Denn wie es ein ganz besonderer Zufall war daß Basilus, dessen Ankunft man erst",
+   "where": "6.30"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ambiorix“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ambiorix",
+   "where": "6.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**31.** Es ist zweifelhaft ob Ambiorix seine Truppen aus Bedacht nicht zusammenzog, weil er",
+   "where": "6.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Die Einen flohen deßhalb in die Ardennen, Andere in weite Sumpfgegenden; die Bewohner der",
+   "where": "6.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Catuvolcus, König einer Hälfte des Eburonenlandes, Theilnehmer an der Empörung des Ambiorix, seines hohen",
+   "where": "6.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "**32.** Die Segner und Condruser, aus dem Volke der Germanen und dazuzählend, aber zwischen",
+   "where": "6.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**33.** Den einen Drittheil des römischen Heeres, aus drei Legionen bestehend, mußte hierauf Titus",
+   "where": "6.33"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "**33.** Den einen Drittheil des römischen Heeres, aus drei Legionen bestehend, mußte hierauf Titus",
+   "where": "6.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Solche Punkte kannten die in der Nähe Wohnenden genau, und dieser Umstand machte auf",
+   "where": "6.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Wollte Caesar der Sache schnell ein Ende machen und den ganzen Stamm dieses frevelhaften",
+   "where": "6.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Caesar ließ also durch Botschafter und die Aussicht auf Beute alle Nachbarn der Eburonen",
+   "where": "6.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„nirgends“ 3× innerhalb von 80 Wörtern",
+   "quote": "**34.** Wie wir früher bemerkten, hatten die Feinde nirgends ein ordentliches Heer, nirgends einen",
+   "where": "6.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Die Sugambrer, Nachbarn des Rheines, und, wie oben gemeldet wurde, Beschützer der Tenchtherer und",
+   "where": "6.35"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Er schickte also fünf Cohorten, Getreide zu holen, auf die nächsten Saatfelder, die vom",
+   "where": "6.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "6.36"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Der Eine schreit: das Lager ist verloren; ein Anderer behauptet, Heer und Feldherr seien",
+   "where": "6.37"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "6.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Auf der anderen Seite standen die Feinde beim Anblick der in der Ferne erscheinenden",
+   "where": "6.39"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Den römischen Ritter Cajus Trebonius an ihrer Spitze brachen sie nach wechselseitiger Ermunterung mitten",
+   "where": "6.40"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Noch ohne alle Erfahrung im Kriege waren sie zu schwach um den einmal gefaßten",
+   "where": "6.40"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "So sehr hatte die Furcht Alle ergriffen daß sie, fast ohne alle Besinnung, geradezu",
+   "where": "6.41"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 84 Wörtern",
+   "quote": "So entstand die Hoffnung ihn zu erhaschen, und die welche dadurch bei Caesar den",
+   "where": "6.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "In Wäldern und an abgelegenen Orten versammelten sich zahlreich ihre Häuptlinge und klagten über",
+   "where": "7.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Weil man aber in diesem Augenblick für die Geheimhaltung ihres Planes einander keine Bürgschaft",
+   "where": "7.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "**3.** Sobald der Tag erschien überfielen die Carnuten unter Anführung des Cotuatus und Conetodunus,",
+   "where": "7.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Allein Vercingetorix, welchen sein Oheim Gobannitio und die übrigen Häuptlinge zurückhielten und endlich aus",
+   "where": "7.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Er ließ sich von den Seinigen König nennen und schickte nach allen Orten hin",
+   "where": "7.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Einstimmig überträgt man ihm den Oberbefehl, durch dessen Besitz mächtig er von diesen sämmtlichen",
+   "where": "7.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Wer ein größeres Verbrechen verübte wurde durch Feuertod und alle mögliche Qualen hingerichtet; bei",
+   "where": "7.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Vercingetorix“ 3× innerhalb von 80 Wörtern",
+   "quote": "**4.** Aehnlich handelte Vercingetorix, ein junger Arverner von höchster Macht, Sohn des Celtillus, welcher",
+   "where": "7.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "**5.** Als er durch diese Schrecknisse in Kurzem ein Heer zusammengebracht schickte er den",
+   "where": "7.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Endlich kehrten sie wieder heim und meldeten den römischen Legaten, sie hätten aus Mißtrauen",
+   "where": "7.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Wollte er seine Legionen zu sich in das römische Gallien kommen lassen, so wußte",
+   "where": "7.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "**6.** Von all diesem erhielt Caesar in Italien Nachricht, und brach jetzt nach Gallien",
+   "where": "7.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Narbo“ 3× innerhalb von 80 Wörtern",
+   "quote": "Narbo",
+   "where": "7.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Der Cevennawald, die Grenze zwischen den Arvernern und Helviern, war in dieser rauhesten Jahreszeit",
+   "where": "7.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Da sich diese ganz unvermuthet überfallen sahen, weil sie sich durch die Cevenna, wie",
+   "where": "7.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Vercingetorix erhielt bald Nachricht davon, und die bestürzten Arverner lagen ihm in Masse an,",
+   "where": "7.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Mit der schon früher dorthin geschickten Reiterei, die bei frischen Kräften war, zog er",
+   "where": "7.9"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiterei“ 3× innerhalb von 80 Wörtern",
+   "quote": "Reiterei",
+   "where": "7.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "**10.** Diese Wendung der Dinge setzte Caesar bei seiner Entschließung in große Verlegenheit, da,",
+   "where": "7.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Wie nun die Geisel zum Theil schon übergeben waren und man sich noch mit",
+   "where": "7.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Waffen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Waffen",
+   "where": "7.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Die Römer hingegen würden sich entweder des Mangels nicht erwehren können, oder mit großer",
+   "where": "7.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Orte die nicht durch Werke der Befestigung und durch ihre Lage gegen jede Gefahr",
+   "where": "7.14"
+  },
+  {
+   "kind": "repetition",
+   "text": "„werde“ 3× innerhalb von 80 Wörtern",
+   "quote": "werde",
+   "where": "7.14"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Futter könne man jetzt keines mähen; die Römer müßten sich deßhalb nothwendig zertheilen, um",
+   "where": "7.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Die Bituriger warfen sich den Versammelten zu Füßen, damit man sie nicht nöthige diese",
+   "where": "7.15"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Alle römischen Truppen die auf Futter und Getreide ausgiengen wurden beobachtet; wenn sie nothgedrungen",
+   "where": "7.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Diese Armuth der Bojer, diese treulose Nachlässigkeit der Aeduer, und das frühere Niederbrennen der",
+   "where": "7.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 77 Wörtern",
+   "quote": "Ja, als Caesar sich bei den Belagerungsarbeiten an die einzelnen Legionen wendete und erklärte,",
+   "where": "7.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 63 Wörtern",
+   "quote": "**18.** Schon waren Caesars Thürme hart an die Festung angerückt, als er durch Gefangene",
+   "where": "7.18"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Sah man daher die Nähe ihres Standpunktes, so mochte man glauben sie wären zu",
+   "where": "7.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**20.** Vercingetorix wurde bei seiner Zurückunft der Verrätherei beschuldigt, weil er den Römern sich",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Die Reiterei habe man in einer morastigen Gegend entbehren können, während sie ihm dort",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Seien die Römer durch Zufall in den Weg gekommen, so müsse man dem Glücke",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Er brauche nicht als Verräther von Caesar eine Herrschaft zu erlangen die er durch",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 72 Wörtern",
+   "quote": "Schon vorher unterrichtet was sie auf seine Fragen antworten mußten, erklärten diese, sie seien",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "„Dieß Alles habt ihr also, sprach nun Vercingetorix, bloß mir zu verdanken, den ihr",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "In Folge eines alsbald gefaßten Beschlusses sollten zehntausend, aus allen gallischen Truppen auserlesene, Krieger",
+   "where": "7.21"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Die ganze Mauer der Festung hatten sie überall mit Bretterthürmen bedeckt und diese mit",
+   "where": "7.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "In dem Maße als der tägliche Erdaufwurf die Thürme der Römer erhob suchten auch",
+   "where": "7.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Wenn diese Sachen so hingelegt und fest mit einander in Eins verbunden sind, dann",
+   "where": "7.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Auf der anderen Seite aber hat diese Bauart in Ansehung der Brauchbarkeit und der",
+   "where": "7.23"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Balken“ 3× innerhalb von 80 Wörtern",
+   "quote": "Zuerst werden gerade Balken ihrer ganzen Länge nach in gleichen Entfernungen, immer zwei Schuh",
+   "where": "7.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "**24.** Obgleich zu diesen vielen Schwierigkeiten der Belagerung noch der Umstand kam daß die",
+   "where": "7.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 72 Wörtern",
+   "quote": "Als derselbe beinahe die Mauer der Feinde erreichte und Caesar seiner Gewohnheit gemäß die",
+   "where": "7.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Weil jedoch nach getroffener Einrichtung stets zwei Legionen die Wache hatten und noch mehrere",
+   "where": "7.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Mauer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Als derselbe beinahe die Mauer der Feinde erreichte und Caesar seiner Gewohnheit gemäß die",
+   "where": "7.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**25.** Schon war der übrige Theil der Nacht vorüber, und der Kampf dauerte an",
+   "where": "7.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Ein Gallier der vor dem Stadtthore stand und einem der Thürme gegenüber die ihm",
+   "where": "7.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Und wirklich waren sie des Nachts schon im Begriff sich dazu anzuschicken, als die",
+   "where": "7.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**27.** Am folgenden Tage ließ Caesar einen der Thürme vorschieben und die begonnenen Belagerungswerke",
+   "where": "7.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Seine Legionen, die von den Schirmdächern geschützt im Verborgenen schlagfertig unter den Waffen standen,",
+   "where": "7.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Als sie aber Niemanden auf den ebenen Stadtplatz herabrücken, sondern vielmehr die Mauer ringsherum",
+   "where": "7.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Er hatte ferne von seinem Lager an der Straße seine Getreuen und die Häuptlinge",
+   "where": "7.28"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Stadt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Stadt",
+   "where": "7.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "**29.** Am folgenden Tage suchte Vercingetorix sie Alle in einer allgemeinen Versammlung zu trösten",
+   "where": "7.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Sie selbst würden ihm das Zeugniß geben daß er nie für die Vertheidigung von",
+   "where": "7.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Er werde nämlich auch die gallischen Stämme die bisher nicht zum Ganzen gehalten durch",
+   "where": "7.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Zugleich faßte man in Folge seiner Versicherung die Hoffnung auch die übrigen Völkerschaften zu",
+   "where": "7.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Um den Abgang im Heere wieder zu ersetzen, befahl er daß die einzelnen Staaten",
+   "where": "7.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "So ersetzte er den bei Avaricum erlittenen Verlust schnell, und es stieß noch zu",
+   "where": "7.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Die Sachen ständen sehr bedenklich, weil bei ihnen seit den ältesten Zeiten für die",
+   "where": "7.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Der Eine sei Convictolitavis, ein mächtiger und angesehener Mann in den kräftigsten Jahren; der",
+   "where": "7.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Um also zu verhindern daß eine so bedeutende und mit den Römern so eng",
+   "where": "7.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Da aber bei den Aeduern die obersten Beamten des Staates verfassungsmäßig nicht aus dem",
+   "where": "7.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 88 Wörtern",
+   "quote": "Als daselbst fast alle Staatsbürger erschienen und Caesar Aufklärung erhielt daß man zur Wahl",
+   "where": "7.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Sein eigenes Heer theilte er in zwei Theile, indem vier Legionen unter Labienus zu",
+   "where": "7.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Als er aus der Tageszeit muthmaßte, seine Truppen, denen er den Befehl gegeben so",
+   "where": "7.35"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Dort blieb er am folgenden Tage mit zwei Legionen im Verborgenen stehen, während seine",
+   "where": "7.35"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Weil nun dieser Hügel von einer nicht gar starken Abtheilung gallischer Truppen besetzt war,",
+   "where": "7.36"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**37.** Während dieß vor Gergovia geschah hatte sich der Aeduer Convictolitavis, dem nach der",
+   "where": "7.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Ihnen gab er Antheil an den Geschenken, und erinnerte daran daß sie durch ihre",
+   "where": "7.37"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 3× innerhalb von 80 Wörtern",
+   "quote": "**37.** Während dieß vor Gergovia geschah hatte sich der Aeduer Convictolitavis, dem nach der",
+   "where": "7.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Diese setzten der Menge das Nämliche was Litavicus erwähnt hatte auseinander: „die ganze Reiterei",
+   "where": "7.38"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "**39.** Unter den Reitern der Aeduer bei Caesar befanden sich auf dessen ausdrückliches Verlangen",
+   "where": "7.39"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 73 Wörtern",
+   "quote": "Als Eporedorix von dem Unterfangen des Litavicus Nachricht erhielt theilte er dieß noch um",
+   "where": "7.39"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Die Gallier, bei denen die Ermüdeten immer durch frische Soldaten abgelöst wurden, hätten die",
+   "where": "7.41"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "**43.** Kaum lief unterdessen die Nachricht ein, alle ihre Soldaten wären in Caesars Gewalt,",
+   "where": "7.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Alles dieses thaten sie übrigens nur um die Ihrigen wieder zu bekommen, während sie",
+   "where": "7.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Aus Furcht vor einem größeren Aufstande Galliens und um nicht von allen Völkerschaften auf",
+   "where": "7.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Als er sich nämlich einmal in das kleinere Lager begeben hatte, um die Verschanzungen",
+   "where": "7.44"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Als aber Caesar das feindliche Lager leer sah mußten die Seinigen alle Auszeichnungen verhüllen",
+   "where": "7.45"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Den Legaten, die an der Spitze der einzelnen Legionen standen, theilte er nun seinen",
+   "where": "7.45"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiter“ 3× innerhalb von 80 Wörtern",
+   "quote": "**45.** In Folge dieser Aufschlüsse schickte Caesar um Mitternacht einige Abtheilungen Reiter dorthin, mit",
+   "where": "7.45"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Die Gallier aber hatten von der Mitte der Höhe, indem sie sich nach der",
+   "where": "7.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Und diese Einnahme geschah so rasch daß der Fürst der Nitiobrigen, Teutomatus, bei der",
+   "where": "7.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Allein ihre Leute ließen sich durch die Hoffnung eines schnellen Sieges, durch die Flucht",
+   "where": "7.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Die Frauen warfen Kleider und Silber die Mauer hinab, ragten mit bloßer Brust darüber",
+   "where": "7.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Lucius Fabius, Centurio in der achten Legion, welcher, angefeuert durch Caesars Belohnungen bei Avaricum,",
+   "where": "7.47"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Mauer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Frauen warfen Kleider und Silber die Mauer hinab, ragten mit bloßer Brust darüber",
+   "where": "7.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "**48.** Unterdessen vernahmen diejenigen Gallier welche, mit der Verschanzung beschäftigt, auf der anderen Seite",
+   "where": "7.48"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 79 Wörtern",
+   "quote": "**49.** Wie nun Caesar sah daß der Ort des Kampfes ihm nachtheilig sei und",
+   "where": "7.49"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Jetzt setzte die Aehnlichkeit ihrer Bewaffnung mit der gallischen die Römer in großen Schrecken;",
+   "where": "7.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Römer",
+   "where": "7.50"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**52.** Tags darauf versammelte Caesar seine Truppen und verwies ihnen ihre Vermessenheit und Hitze,",
+   "where": "7.52"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Er setzte ihnen auseinander, wie viel eine ungünstige Stellung vermöge, wie es ihm bei",
+   "where": "7.52"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Wie sehr er auch ihren großen Muth bewundere, da sie sich nicht durch die",
+   "where": "7.52"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 78 Wörtern",
+   "quote": "Nur erinnerte er sie bei ihrem Abschiede kurz an die Beweise seines Wohlwollens gegen",
+   "where": "7.54"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Aeduer",
+   "where": "7.54"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 72 Wörtern",
+   "quote": "Als Eporedorix und Viridomarus dort ankamen und in Betreff der Dinge in ihrem Vaterlande",
+   "where": "7.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Es wurden also die römischen Handelsleute und Reisenden zu Noviodunum nebst der von Caesar",
+   "where": "7.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Hierauf begannen sie aus der Umgegend Truppen zusammenzuziehen, längs des Flusses Wachen und kleinere",
+   "where": "7.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Denn von einem Aufgeben seines Planes und dem Rückzuge in das römische Gallien, was",
+   "where": "7.56"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Denn seine Reiter entdeckten eine für seine damalige Lage sehr willkommene Furt, an welcher",
+   "where": "7.56"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "**57.** Während er in eigener Person so beschäftigt war ließ Labienus die unlängst aus",
+   "where": "7.57"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Als er aber bemerkte daß diese Arbeit äußerst schwierig sei, so brach er um",
+   "where": "7.58"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "In aller Geschwindigkeit ließ er fünfzig Schiffe die er gerade vorfand verbinden und die",
+   "where": "7.58"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Der Feind aber erhielt durch die aus Melodunum Entflohenen Nachricht, steckte Lutetia in Brand",
+   "where": "7.58"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**60.** Er hielt also gegen Abend Kriegsrath und foderte seine Leute auf pünktlich und",
+   "where": "7.60"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Fünf Cohorten, die er für zu schwach zum eigentlichen Kampfe ansah, ließ er zum",
+   "where": "7.60"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Gegen Morgen erhielten die Feinde fast zu gleicher Zeit die Nachricht, es sei im",
+   "where": "7.61"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Der rechte Flügel, wo die siebente Legion stand, schlug beim ersten Angriffe den Feind",
+   "where": "7.62"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Die Remer, Lingonen und Treverer waren nicht erschienen; die Ersteren, weil sie zu den",
+   "where": "7.63"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Versammlung wurde von überall her zahlreich besucht; die Menge, deren Abstimmung die Sache",
+   "where": "7.63"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Da er Reiterei im Ueberflusse habe, um es den Römern unmöglich zu machen für",
+   "where": "7.64"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 63 Wörtern",
+   "quote": "Caesar aber, der wohl wußte daß ihm die Feinde an Reiterei überlegen seien, und",
+   "where": "7.65"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Wenn dann das Fußvolk denen die das Gepäcke führen zu Hülfe käme und dabei",
+   "where": "7.66"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Denn daran könnten wohl sie selbst nicht zweifeln daß sich von der feindlichen Reiterei",
+   "where": "7.66"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallien",
+   "where": "7.66"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Wenn die Römer an Einem Punkte Noth litten und ihnen der Feind zu heftig",
+   "where": "7.67"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Drei der vornehmsten Aeduer wurden gefangen zu Caesar gebracht: Cotus, der Anführer der Reiterei,",
+   "where": "7.67"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**68.** Die ganze Reiterei der Gallier war also in die Flucht geschlagen; Vercingetorix führte",
+   "where": "7.68"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "7.68"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Die Einschließungslinie der Römer betrug eilftausend Schritt; ihr Lager, das an sehr günstigen Punkten",
+   "where": "7.69"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Als die Reiterei Caesars nun den Schutz des Fußvolkes hatte, wuchs ihr der Muth;",
+   "where": "7.70"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Hierauf ließ er sich, unter Androhung der Todesstrafe gegen die Ungehorsamen, alles Getreide ausliefern,",
+   "where": "7.71"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Weil er nämlich einerseits diesem Graben nothwendig einen so großen Umfang hatte geben müssen,",
+   "where": "7.72"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 87 Wörtern",
+   "quote": "In jener Entfernung von vierhundert Fuß zog er also ganz herum zwei fernere Gräben,",
+   "where": "7.72"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Graben“ 3× innerhalb von 80 Wörtern",
+   "quote": "Es wurde ein Graben zwanzig Schuh in die Breite und Tiefe mit senkrechten Seiten",
+   "where": "7.72"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Es wurden daher Baumstämme mit recht starken Aesten abgehauen, diese am Ende abgeschält und",
+   "where": "7.73"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gräben“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gräben",
+   "where": "7.73"
+  },
+  {
+   "kind": "repetition",
+   "text": "„einander“ 3× innerhalb von 80 Wörtern",
+   "quote": "einander",
+   "where": "7.73"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 109 Wörtern",
+   "quote": "Die Aeduer mit Einschluß ihrer Verbündeten, der Segusianer, Ambluareten, brannovicischen Aulerken und Brannovier, mußten",
+   "where": "7.75"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aulerken“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Aeduer mit Einschluß ihrer Verbündeten, der Segusianer, Ambluareten, brannovicischen Aulerken und Brannovier, mußten",
+   "where": "7.75"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ebensoviel“ 3× innerhalb von 80 Wörtern",
+   "quote": "ebensoviel",
+   "where": "7.75"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Allein in ganz Gallien herrschte damals eine so große Uebereinstimmung in dem Streben der",
+   "where": "7.76"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Alle aber brachen voll Leben und Zuversicht gen Alesia auf; denn Keiner glaubte daß",
+   "where": "7.76"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "**77.** Die Belagerten in Alesia hatten, da der Tag wo die erwarteten Hülfsvölker kommen",
+   "where": "7.77"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Die Römer hingegen — was wollen sie denn anders als, von Neid getrieben, in",
+   "where": "7.77"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Denn wenn euch auch das unbekannt ist was bei entfernten Nationen durch sie geschieht,",
+   "where": "7.77"
+  },
+  {
+   "kind": "repetition",
+   "text": "„unsern“ 3× innerhalb von 80 Wörtern",
+   "quote": "unsern",
+   "where": "7.77"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Als nun die Gallier den Sieg der Ihrigen schon vollkommen glaubten und sahen daß",
+   "where": "7.80"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Die Römer begaben sich nun, wie in den letzten Tagen, Jeder an den Punkt",
+   "where": "7.81"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "**82.** So lange die Gallier des Entsatzheeres etwas entfernter von Caesars Linie waren befanden",
+   "where": "7.82"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "**83.** Auf diese Weise zweimal mit großem Verluste zurückgeschlagen beriethen sich nun die Gallier,",
+   "where": "7.83"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Die feindlichen Anführer, durch Kundschafter hievon unterrichtet, wählten nun aus der Menge ihrer gesammten",
+   "where": "7.83"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Auch setzte sie besonders das Geschrei in Schrecken welches während des Kampfes hinter ihnen",
+   "where": "7.84"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Er selbst strebte dann dorthin wohin er früher den Labienus gesandt hatte, und zwar",
+   "where": "7.87"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cohorten“ 3× innerhalb von 80 Wörtern",
+   "quote": "**87.** Caesar schickte zuerst den jungen Brutus mit sechs Cohorten, später auch den Legaten",
+   "where": "7.87"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feinde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Das Treffen stellte sich so wieder her, und die Feinde zogen sich zurück.",
+   "where": "7.87"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**88.** Sobald man ihn an der Farbe des Kleides erkannte das er in den",
+   "where": "7.88"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Im Lager des gallischen Entsatzheeres hat man kaum die Sache vernommen, so entstand urplötzlich",
+   "where": "7.88"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Flucht“ 3× innerhalb von 80 Wörtern",
+   "quote": "Flucht",
+   "where": "7.88"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Titus Labienus mußte mit zwei Legionen und der Reiterei ins Land der Sequaner ziehen,",
+   "where": "7.90"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Seine Legionen schickte er ins Winterlager.",
+   "where": "7.90"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cajus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Cajus",
+   "where": "7.90"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Ich habe diesen kurzen Abriß der Kriegsthaten unsers Caesar in Gallien verfaßt, weil sonst",
+   "where": "8.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Möchten doch meine Leser eine Vorstellung davon haben wie ungern ich an diese Arbeit",
+   "where": "8.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Denn so viel Mühe sich auch andre Geschichtschreiber in ihren Werken gaben, so übertrifft",
+   "where": "8.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Wenn uns diese Kriege zum Theil auch selbst aus Caesars Munde bekannt sind, so",
+   "where": "8.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Als wahrscheinlicher Grund wurde angeführt daß alle Gallier in Folge ihrer Erfahrungen überzeugt seien,",
+   "where": "8.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Geschichtschreiber“ 3× innerhalb von 80 Wörtern",
+   "quote": "Denn so viel Mühe sich auch andre Geschichtschreiber in ihren Werken gaben, so übertrifft",
+   "where": "8.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ich habe diesen kurzen Abriß der Kriegsthaten unsers Caesar in Gallien verfaßt, weil sonst",
+   "where": "8.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "**2.** Um diese Meinung nicht weiter aufkommen zu lassen übergab Caesar dem Quästor Marcus",
+   "where": "8.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Zwei Legionen blieben beim Gepäcke, das übrige Heer führte er mitten in das überaus",
+   "where": "8.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legion",
+   "where": "8.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 74 Wörtern",
+   "quote": "Da indessen die Remer wiederholt Nachricht gaben, die Bellovaken, welche an Kriegsruhm alle Kelten",
+   "where": "8.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er setzte also den Cajus Trebonius mit zwei bei ihm befindlichen Legionen zu Genabum",
+   "where": "8.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Caesar, der sie befragte, wo die Heermasse der Bellovaken stände, und welchen Plan sie",
+   "where": "8.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Für den Fall daß Caesar, wie es heiße, nur mit drei Legionen anrücke, seien",
+   "where": "8.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Rücke aber Caesar mit größeren Streitkräften an, so wollten sie an dem erwählten Orte",
+   "where": "8.7"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Die siebente, achte und neunte Legion, die er bei sich hatte, waren äußerst tapfer",
+   "where": "8.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "In der Erwartung den Feind durch die Dreizahl der Legionen zum Kampfe zu verleiten,",
+   "where": "8.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "**9.** Als nun der Feind, dessen zuversichtliche Pläne Caesar kannte, sah wie die Legionen,",
+   "where": "8.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Dazu kam noch ein doppelter Graben, fünfzehn Fuß tief, mit senkrechten Wänden, viele Thürme,",
+   "where": "8.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Je höher und gesicherter die Einen dieser Vertheidiger standen, desto kühner und entfernter sendeten",
+   "where": "8.9"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Denn erstens hoffte Caesar daß die Größe der Werke und der Schein als fürchteten",
+   "where": "8.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "So unbedeutend der damit verbundene Verlust an Thieren und Soldaten für die Römer war,",
+   "where": "8.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Der Fall dieses Häuptlings und Anführers und das übrige Glück in diesem Treffen, machte",
+   "where": "8.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiterei“ 3× innerhalb von 80 Wörtern",
+   "quote": "Da legten die Bellovaken, welche die täglichen Posten von Caesars Reiterei kannten, auserlesenes Fußvolk",
+   "where": "8.12"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 77 Wörtern",
+   "quote": "Als nun einmal die Germanen welche Caesar über den Rhein hatte kommen lassen, um",
+   "where": "8.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Alle ergriefen schmählich die Flucht, von der sie sich, indem sie eine Anhöhe nach",
+   "where": "8.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**14.** Als der Feind, nun schon mehrere Tage in demselben Lager aufgestellt, das Anrücken",
+   "where": "8.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Während sie jedoch diesen Zug voll Unordnung und Verwirrung entwickelten (denn selbst den leichter",
+   "where": "8.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 76 Wörtern",
+   "quote": "Da sich aber der Sumpf zwischen beiden Lagern befand, durch dessen schwierigen Uebergang die",
+   "where": "8.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**15.** Der Feind vertraute auf seine Stellung und war zum Kampfe bereit, wenn es",
+   "where": "8.15"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Ohne deßhalb ihren Sitz zu verändern reichten sich damals diese gallischen Feinde Büschel Stroh",
+   "where": "8.15"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Furcht“ 3× innerhalb von 80 Wörtern",
+   "quote": "Doch gieng er mit dem Fußvolke nur langsam vorwärts, aus Furcht es möchte der",
+   "where": "8.16"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**17.** Nach häufigen Wiederholungen erfuhr Caesar durch einen Gefangenen, der Anführer der Bellovaken, Correus,",
+   "where": "8.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Correus dagegen, durch kein Unglück gebeugt, verließ den Kampfplatz nicht, suchte auch im Walde",
+   "where": "8.19"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Theils“ 3× innerhalb von 80 Wörtern",
+   "quote": "Theils",
+   "where": "8.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Da sie immer unglücklich und jetzt wieder besiegt worden waren, da sie namentlich den",
+   "where": "8.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Die Uebrigen dagegen sandten ohne alles Zögern eine Botschaft zu Caesar und baten ihn,",
+   "where": "8.21"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Ihre Macht sei in dem Reitertreffen gebrochen worden, sie hätten viele tausend Mann auserlesenen",
+   "where": "8.21"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**22.** Caesar erwähnte hierauf „daß die Bellovaken mit ihren Verbündeten das Jahr vorher zu",
+   "where": "8.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Er wisse gar wohl daß man ganz leicht die Schuld einer Pflichtverletzung auf die",
+   "where": "8.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Im letzten Jahre nämlich hatte, während Caesar in Oberitalien die Rechtspflege besorgte, Titus Labienus",
+   "where": "8.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Weil Labienus aber zugleich vermuthete daß Commius auf eine Einladung nicht im Lager erscheinen",
+   "where": "8.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Als man zusammengekommen war, und Volusenus nach der getroffenen Verabredung die Hand des Commius",
+   "where": "8.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Auf beiden Seiten zog man nun das Schwert, dachte aber nicht sowohl an den",
+   "where": "8.23"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Commius“ 3× innerhalb von 80 Wörtern",
+   "quote": "Commius allein machte eine Ausnahme, der sich Niemanden anvertrauen wollte, eingeschüchtert durch einen früheren",
+   "where": "8.23"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Römer",
+   "where": "8.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "**24.** Caesar konnte nach der Besiegung der tapfersten Stämme gewiß sein daß keine Völkerschaft",
+   "where": "8.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Der Quästor Marcus Antonius mit der eilften Legion blieb bei ihm; den Legaten Cajus",
+   "where": "8.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Den Titus Labienus berief er zu sich; die fünfzehnte Legion aber, welche unter demselben",
+   "where": "8.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Da er nicht hoffen konnte ihn, der in Bestürzung stets auf der Flucht war,",
+   "where": "8.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 73 Wörtern",
+   "quote": "**25.** Als die Legionen und Hülfsvölker das ganze Land des Ambiorix nach allen Seiten",
+   "where": "8.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**26.** Als der Legate Cajus Caninius inzwischen durch Duratius (der den Römern stets treu",
+   "where": "8.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 69 Wörtern",
+   "quote": "Die römischen Reiter verachteten den gestern erst überwundenen Feind und fochten, weil sie wußten",
+   "where": "8.28"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Die römischen Reiter, welche noch vor wenigen Augenblicken alle Tapferkeit gegen den widerstrebenden Feind",
+   "where": "8.29"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**30.** Der Senone Drappes, welcher sogleich beim Abfall Galliens überall Gesindel sammelte, Sklaven zur",
+   "where": "8.30"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "**34.** Die Einwohner, welche bei diesem Anblicke an das traurige Loos von Alesia dachten",
+   "where": "8.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Theil“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sie beschlossen demnach einstimmig einen Theil der Streitkräfte in der Veste zu lassen, in",
+   "where": "8.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Da er bei übereinstimmender Aussage Mehrerer überzeugt war man könne, nachdem der eine Anführer",
+   "where": "8.36"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Weil er übrigens keine Gefahr bei einem Versuch erblickte schickte er seine ganze Reiterei",
+   "where": "8.36"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Als er dem Feinde nahe war berichteten ihm vorausgesandte Späher, die Gallier hätten ihrer",
+   "where": "8.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "8.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legion",
+   "where": "8.36"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "**37.** Der siegreiche Caninius kehrte nun, fast ohne einen einzigen Verwundeten, zur Belagerung der",
+   "where": "8.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "**38.** Während dieser Vorfälle hatte Caesar den Quästor Marcus Antonius mit fünfzehn Cohorten bei",
+   "where": "8.38"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "**39.** Nun erhielt Caesar durch Caninius Nachricht von den Vorfällen mit Drappes und Lucterius,",
+   "where": "8.39"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Auch hätten sonst leicht die übrigen Staaten, im Vertrauen auf feste Plätze, nach diesem",
+   "where": "8.39"
+  },
+  {
+   "kind": "repetition",
+   "text": "„konnte“ 3× innerhalb von 80 Wörtern",
+   "quote": "Denselben konnte man aber der Oertlichkeit wegen nicht ablenken; denn er floß so tief",
+   "where": "8.40"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Belagerten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Weil er übrigens durch Ueberläufer Nachricht von dem großen Getreidevorrathe der Belagerten erhielt, faßte",
+   "where": "8.40"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Denn die Belagerten, welche von oben herab stürmten und aus der Ferne ohne alle",
+   "where": "8.41"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Ein Wall wurde aufgeworfen bis zu einer Höhe von neun Fuß; auf demselben wurde",
+   "where": "8.41"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Quelle“ 3× innerhalb von 80 Wörtern",
+   "quote": "**41.** Dicht an der Festungsmauer war nämlich eine reiche Quelle auf der Seite der",
+   "where": "8.41"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "**44.** Caesar, der seine Milde für allgemein bekannt hielt und sich deßhalb nicht vor",
+   "where": "8.44"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "**45.** Unterdessen war Labienus bei den Treverern in einem Reitertreffen glücklich, hatte eine Anzahl",
+   "where": "8.45"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "**46.** Weil Caesar demnach in allen Theilen des eigentlichen Gallien günstige Verhältnisse hatte und",
+   "where": "8.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 80 Wörtern",
+   "quote": "Vier Legionen, mit den Legaten Marcus Antonius, Cajus Trebonius, Publius Vatinius und Quintus Tullius,",
+   "where": "8.46"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 4× innerhalb von 80 Wörtern",
+   "quote": "Legionen",
+   "where": "8.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Während jedoch seine Landsleute den Römern gehorchten, that dieß Commius nicht, der seit der",
+   "where": "8.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Als man endlich in einem solchen Treffen gar heftig kämpfte und Volusenus, aus Begierde",
+   "where": "8.48"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Weil sich übrigens der Zorn des Commius abgekühlt oder weil er einen großen Theil",
+   "where": "8.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Volusenus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**48.** Der Legate Antonius hatte den Reiterobersten Cajus Volusenus Quadratus unter den Seinigen im",
+   "where": "8.48"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Denn nichts wünschte er weniger als sich, bei seinem bevorstehenden Abgange, in der Nothwendigkeit",
+   "where": "8.49"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Er wendete sich also auf eine ehrenvolle Weise an die Völkerschaften, zeichnete die Häuptlinge",
+   "where": "8.49"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 63 Wörtern",
+   "quote": "Er verwendete seinen Einfluß für einen so eng mit ihm verbundenen Mann theils aus",
+   "where": "8.50"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Caesar erhielt zwar, noch ehe er in Italien erschien, auf der Reise die Nachricht",
+   "where": "8.50"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Denn seine Gegner rühmten stolz, die neu erwählten Consuln Lucius Lentulus und Cajus Marcellus",
+   "where": "8.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Antonius“ 3× innerhalb von 80 Wörtern",
+   "quote": "Antonius",
+   "where": "8.50"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "Obgleich man damals häufig hörte, seine Feinde suchten den Labienus zu gewinnen, und obgleich",
+   "where": "8.52"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Denn der Volkstribun Cajus Curio, welcher Caesars Sache und Ehre in Rom vertrat, hatte",
+   "where": "8.52"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesars“ 4× innerhalb von 80 Wörtern",
+   "quote": "Marcellus hatte nämlich im letzten Jahre, um Caesars Geltung zu befeinden, gegen ein Gesetz",
+   "where": "8.53"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Pompejus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**54.** Der Senat beschloß ferner daß sowohl Pompejus als Caesar Eine Legion für den",
+   "where": "8.54"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 4× innerhalb von 80 Wörtern",
+   "quote": "**54.** Der Senat beschloß ferner daß sowohl Pompejus als Caesar Eine Legion für den",
+   "where": "8.54"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "**54.** Der Senat beschloß ferner daß sowohl Pompejus als Caesar Eine Legion für den",
+   "where": "8.54"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "**55.** Caesar selbst reiste nach Italien, wo er gleich bei seiner Ankunft erfuhr daß",
+   "where": "8.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Jetzt konnte Niemand mehr im Zweifel sein was man gegen Caesar im Schilde führe;",
+   "where": "8.55"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**55.** Caesar selbst reiste nach Italien, wo er gleich bei seiner Ankunft erfuhr daß",
+   "where": "8.55"
+  }
+ ]
+}

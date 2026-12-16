@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "852ee144c117c10935954cae31a4c43c7b3903be6c2fa479a8a0514fb9717251",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Denn die Belagerten, welche von oben herab stürmten und aus der Ferne ohne alle",
+   "where": "8.41"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Ein Wall wurde aufgeworfen bis zu einer Höhe von neun Fuß; auf demselben wurde",
+   "where": "8.41"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Quelle“ 3× innerhalb von 80 Wörtern",
+   "quote": "**41.** Dicht an der Festungsmauer war nämlich eine reiche Quelle auf der Seite der",
+   "where": "8.41"
+  }
+ ]
+}

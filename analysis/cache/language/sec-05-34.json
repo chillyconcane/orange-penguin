@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "f95d30bed72a64dd73ade26c77d1c05debf9ca53326242d8d8d4466fa4b26297",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**34.** Besonnener handelten die Feinde, deren Anführer nach allen Punkten bekannt machen ließen, Keiner",
+   "where": "5.34"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Kaum aber hatte Ambiorix dieß bemerkt, als er Befehl gab blos aus der Ferne",
+   "where": "5.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Römer",
+   "where": "5.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 3× innerhalb von 80 Wörtern",
+   "quote": "ihnen",
+   "where": "5.34"
+  }
+ ]
+}

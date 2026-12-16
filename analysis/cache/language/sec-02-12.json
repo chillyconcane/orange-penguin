@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "a5ab8734cb606c0b77af0e376c869d034b1eaf81eca0a59c62e6541ebdfd4212",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Als die Sturmdächer schnell gegen die Mauer geschoben, ein Erdwall aufgeworfen, und Belagerungsthürme errichtet",
+   "where": "2.12"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Stadt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Stadt",
+   "where": "2.12"
+  }
+ ]
+}

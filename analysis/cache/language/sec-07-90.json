@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "e74134cc4e6c23834816fab66cbf2c86fae40737d227a06c169697182f65da70",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Titus Labienus mußte mit zwei Legionen und der Reiterei ins Land der Sequaner ziehen,",
+   "where": "7.90"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Seine Legionen schickte er ins Winterlager.",
+   "where": "7.90"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cajus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Cajus",
+   "where": "7.90"
+  }
+ ]
+}

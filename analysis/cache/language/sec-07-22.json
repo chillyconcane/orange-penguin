@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "45b8c56e12843e407a8bec10ad6156e20d2813015c801eb430b2e7a95a1c1ff2",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Die ganze Mauer der Festung hatten sie überall mit Bretterthürmen bedeckt und diese mit",
+   "where": "7.22"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "In dem Maße als der tägliche Erdaufwurf die Thürme der Römer erhob suchten auch",
+   "where": "7.22"
+  }
+ ]
+}

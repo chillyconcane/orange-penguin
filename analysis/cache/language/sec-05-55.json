@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "2b83e9cb1cc0b2c2d68f92be2fa36c24a770634f100396a0d6e1b608a6764077",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "**55.** Die Treverer, an ihrer Spitze Indutiomarus, schickten während des Winters ohne Unterlaß Gesandte",
+   "where": "5.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Es ließ sich aber dennoch keine germanische Völkerschaft bereden über den Rhein zu ziehen;",
+   "where": "5.55"
+  }
+ ]
+}

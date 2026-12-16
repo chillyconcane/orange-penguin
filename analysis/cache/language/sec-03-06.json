@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "92b35b2a19481860817b0aea4b4c34eff70486162733d7668cd9df6ec3321252",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Die Römer schloßen die Feinde, welche das Lager bereits in ihren Händen zu haben",
+   "where": "3.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Römer schloßen die Feinde, welche das Lager bereits in ihren Händen zu haben",
+   "where": "3.6"
+  }
+ ]
+}

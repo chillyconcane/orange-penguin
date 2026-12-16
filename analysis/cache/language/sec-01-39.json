@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "cd22b26e7c2f2fc9a21f6fe3cd8ccdabfd075b2eb5418a572244549efb832543",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Dieß kam von den Erkundigungen der Römer selbst und von dem Gerede der Gallier",
+   "where": "1.39"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Diejenigen unter ihnen welche nicht für furchtsam gelten wollten erklärten, sie hätten zwar keine",
+   "where": "1.39"
+  }
+ ]
+}

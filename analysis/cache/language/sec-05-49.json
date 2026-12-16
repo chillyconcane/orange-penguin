@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "85dfa8592f4f37e8d863f622b8f0c57d2e4a2b2752f6687f7296eaf3a41ff15c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Obgleich nun dasselbe schon an und für sich klein war, da er kaum siebentausend",
+   "where": "5.49"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 4× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "5.49"
+  }
+ ]
+}

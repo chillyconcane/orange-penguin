@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "aa793e914ab7c5ed8101e70bb1f5ef8bc355f1fb792c8427cd1c85aa2dbeed9d",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Wenn sie die Masse ihrer Truppen um die ganze Mauer ausgebreitet haben, allenthalben Steine",
+   "where": "2.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Als die Nacht dem Kampfe ein Ende machte, schickte der Remer Iccius, der damalige",
+   "where": "2.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Mauer“ 4× innerhalb von 80 Wörtern",
+   "quote": "Wenn sie die Masse ihrer Truppen um die ganze Mauer ausgebreitet haben, allenthalben Steine",
+   "where": "2.6"
+  }
+ ]
+}

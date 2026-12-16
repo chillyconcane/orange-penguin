@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "362f29f3c25a9becc6d4f2c369fd98054612f5ec36d2489609526cfcf397505c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "**26.** Von beiden Seiten ward heftig gekämpft: die Römer geriethen aber in große Verwirrung,",
+   "where": "4.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Sobald dann die Römer auf dem Trockenen standen und Alle bei einander waren geschah",
+   "where": "4.26"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "42b8ad7fd1e146297b6e43ec1126c8f8770ee155a2aa8a568cf56e4b93548459",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "**34.** Die Einwohner, welche bei diesem Anblicke an das traurige Loos von Alesia dachten",
+   "where": "8.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Theil“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sie beschlossen demnach einstimmig einen Theil der Streitkräfte in der Veste zu lassen, in",
+   "where": "8.34"
+  }
+ ]
+}

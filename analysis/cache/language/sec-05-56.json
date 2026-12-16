@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "1bee95ac7f69d8e48ad1371c8b30d59aaed0f009bff465a0b80219d3cfbcce0f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "**56.** Er sah daraus daß man ihn suche, und wußte daß auf der einen",
+   "where": "5.56"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Hierauf machte er den Versammelten bekannt daß ihn die Senonen, Carnuten und mehrere andere",
+   "where": "5.56"
+  }
+ ]
+}

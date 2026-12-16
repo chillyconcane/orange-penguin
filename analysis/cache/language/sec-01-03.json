@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "66fb188c7d76856e1c1dca052d29a66a049cb930d1341092b6c5bd0d889d77a7",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "**3.** In Erwägung dieser Umstände und durch das Ansehen des Orgetorix entschieden faßten sie",
+   "where": "1.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 65 Wörtern",
+   "quote": "Orgetorix besuchte nun die Nachbarvölker als Gesandter und bot Alles auf, den Sequaner Casticus,",
+   "where": "1.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Auch wußte er den Aeduer Dumnorix, des Divitiacus Bruder, zu dem gleichen Entschlusse zu",
+   "where": "1.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Durch solche Vorstellungen wußte er die zwei Männer in das Spiel zu ziehen; man",
+   "where": "1.3"
+  }
+ ]
+}

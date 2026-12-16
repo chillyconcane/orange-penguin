@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "8ca64d8d67165b1f0c2fada8da337f422da698b96e074341e4c03110b5a69865",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Die Remer, Lingonen und Treverer waren nicht erschienen; die Ersteren, weil sie zu den",
+   "where": "7.63"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Versammlung wurde von überall her zahlreich besucht; die Menge, deren Abstimmung die Sache",
+   "where": "7.63"
+  }
+ ]
+}

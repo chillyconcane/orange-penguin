@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "7f2cf7569cd3e9b315f388a32196e4a2d29dbe4fe3b11687bb79026ebc53815c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**31.** Es ist zweifelhaft ob Ambiorix seine Truppen aus Bedacht nicht zusammenzog, weil er",
+   "where": "6.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Die Einen flohen deßhalb in die Ardennen, Andere in weite Sumpfgegenden; die Bewohner der",
+   "where": "6.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Catuvolcus, König einer Hälfte des Eburonenlandes, Theilnehmer an der Empörung des Ambiorix, seines hohen",
+   "where": "6.31"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "8ad9681304573ec81063868a79877672ff3efbd5f64fade6f4dd8ffa7ecc3155",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Pompejus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**54.** Der Senat beschloß ferner daß sowohl Pompejus als Caesar Eine Legion für den",
+   "where": "8.54"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 4× innerhalb von 80 Wörtern",
+   "quote": "**54.** Der Senat beschloß ferner daß sowohl Pompejus als Caesar Eine Legion für den",
+   "where": "8.54"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "**54.** Der Senat beschloß ferner daß sowohl Pompejus als Caesar Eine Legion für den",
+   "where": "8.54"
+  }
+ ]
+}

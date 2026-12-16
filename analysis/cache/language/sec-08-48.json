@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "b71ab65615155788202b3a30e30739d7d8c7314a59e76f59d0f086557740f0c5",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Als man endlich in einem solchen Treffen gar heftig kämpfte und Volusenus, aus Begierde",
+   "where": "8.48"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Weil sich übrigens der Zorn des Commius abgekühlt oder weil er einen großen Theil",
+   "where": "8.48"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Volusenus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**48.** Der Legate Antonius hatte den Reiterobersten Cajus Volusenus Quadratus unter den Seinigen im",
+   "where": "8.48"
+  }
+ ]
+}

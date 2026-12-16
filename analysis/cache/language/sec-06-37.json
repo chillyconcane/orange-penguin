@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "986d22591c82aa7ddeaaefd482d7d329ca669932995d8de24df89b081834b834",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Der Eine schreit: das Lager ist verloren; ein Anderer behauptet, Heer und Feldherr seien",
+   "where": "6.37"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "6.37"
+  }
+ ]
+}

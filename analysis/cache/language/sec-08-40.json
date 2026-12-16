@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "7b58f57854d2e218a1dc849f46a8296df5e2e0705e0006b293b7249cb13303f2",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„konnte“ 3× innerhalb von 80 Wörtern",
+   "quote": "Denselben konnte man aber der Oertlichkeit wegen nicht ablenken; denn er floß so tief",
+   "where": "8.40"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Belagerten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Weil er übrigens durch Ueberläufer Nachricht von dem großen Getreidevorrathe der Belagerten erhielt, faßte",
+   "where": "8.40"
+  }
+ ]
+}

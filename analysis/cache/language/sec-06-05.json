@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "5c9ced9e8af9c08b8097c8f6ad5aad8b270d19576bcb562b1c594dd7dd2c5d37",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Diesem Plane zufolge schickte Caesar das Gepäck seiner ganzen Armee zu Labienus in das",
+   "where": "6.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ambiorix“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ambiorix",
+   "where": "6.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 4× innerhalb von 80 Wörtern",
+   "quote": "Weil übrigens Caesar gewiß wußte daß Ambiorix kein entscheidendes Treffen liefern werde, so richtete",
+   "where": "6.5"
+  }
+ ]
+}

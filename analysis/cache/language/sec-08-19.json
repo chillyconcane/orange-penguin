@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "a7b99c1215fd84e8ec4931dd5b5a882b58383f142aa5fa7a046b0d58dcce5faa",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Correus dagegen, durch kein Unglück gebeugt, verließ den Kampfplatz nicht, suchte auch im Walde",
+   "where": "8.19"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Theils“ 3× innerhalb von 80 Wörtern",
+   "quote": "Theils",
+   "where": "8.19"
+  }
+ ]
+}

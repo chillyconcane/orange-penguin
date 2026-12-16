@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "38e9dca845103ca693343067fb931b76922acf5c4924819f0de3e58777d7895f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Dieses Ereigniß war den Römern zur Vollendung ihres Sieges überaus günstig; denn sie holten",
+   "where": "3.15"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Schiffe“ 3× innerhalb von 80 Wörtern",
+   "quote": "Schiffe",
+   "where": "3.15"
+  }
+ ]
+}

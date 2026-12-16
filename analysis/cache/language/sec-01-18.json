@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "fingerprint": "075c7c461382d657921e6be71a62ac2877a9dc4c091610996d43f19b64d0b649",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 86 Wörtern",
+   "quote": "Zum Zweck solcher Uebermacht habe er seine Mutter bei den Biturigern an den dort",
+   "where": "1.18"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Stoße den Römern ein Unglück zu, so habe er die größte Hoffnung durch die",
+   "where": "1.18"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Bei weiterem Ausfragen erfuhr Caesar auch daß es Dumnorix sei der bei dem unglücklichen",
+   "where": "1.18"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Liscus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**18.** Caesar sah ein daß diese Rede des Liscus auf Dumnorix, des Divitiacus Bruder,",
+   "where": "1.18"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Römer“ 3× innerhalb von 80 Wörtern",
+   "quote": "Römer",
+   "where": "1.18"
+  }
+ ]
+}

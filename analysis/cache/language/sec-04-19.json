@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "3c0d480f815988f9e20f06a0977fe22527ccae5d94cdc0c92bd01f04861d3687",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 82 Wörtern",
+   "quote": "Dagegen erfuhr er von diesen Folgendes: Nachdem die Sueven den Bau der Brücke durch",
+   "where": "4.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Caesar, der dieß vernahm, glaubte für Ruhm und Vortheil genug gethan zu haben, da",
+   "where": "4.19"
+  }
+ ]
+}

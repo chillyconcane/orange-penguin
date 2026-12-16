@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "7f5b7635ec64a86e7d8d14a7da08ffdacaf63663ec4077f66f98b72ebfe33cab",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "**11.** In Folge dieses Beschlusses brachen sie um die zweite Nachtwache unter vielem Getöse",
+   "where": "2.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Als die Kundschafter bei Tagesanbruch den Abzug der Feinde bestätigten, schickte er seine ganze",
+   "where": "2.11"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Während nämlich die Leute im feindlichen Nachtrab beim Angriffe der Römer Stand hielten und",
+   "where": "2.11"
+  }
+ ]
+}

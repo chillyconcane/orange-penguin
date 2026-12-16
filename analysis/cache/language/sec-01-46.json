@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "828cc73ff87065df7c4b88fb498a964186daa761f60aed0096711ac841c6a7db",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Obgleich er nämlich überzeugt war, seine vorzügliche Legion werde sich ohne alle Gefahr in",
+   "where": "1.46"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Nachdem aber unter den Soldaten bekannt wurde, mit welcher Anmaßung Ariovistus bei der Unterredung",
+   "where": "1.46"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Unterredung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar brach die Unterredung ab, und begab sich zu seinen Leuten zurück, denen er",
+   "where": "1.46"
+  }
+ ]
+}

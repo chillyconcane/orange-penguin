@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "6d85e24962b38fbf45a71f4f946d8d8bfac86d2b7d6cdbed341220c6f345a0ba",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Darin aber waren sie im Nachtheil daß die Feinde das Treffen verlassen konnten, sobald",
+   "where": "3.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Feinde“ 3× innerhalb von 80 Wörtern",
+   "quote": "Feinde",
+   "where": "3.4"
+  }
+ ]
+}

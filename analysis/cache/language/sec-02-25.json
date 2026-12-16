@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "07eb3552f23e43c05e0cc7f1cd55b76432a75317f4d6ef48e680e15fd585418c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 59 Wörtern",
+   "quote": "Bereits waren alle Hauptleute der vierten Cohorte nebst dem Fahnenträger gefallen, das Feldzeichen selbst",
+   "where": "2.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "So verloren auch die Uebrigen den Muth; Manche in den hintersten Reihen verließen geradezu",
+   "where": "2.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Da nahm er einem Soldaten aus dem Hintergliede den Schild, weil er selbst ohne",
+   "where": "2.25"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Soldaten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Hier sah er daß es seinen Leuten schlimm gieng und daß die Soldaten der",
+   "where": "2.25"
+  }
+ ]
+}

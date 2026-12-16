@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "86e57997fd98d8b096f89faeedd64c3a591e78cdd0d5bab1bdcb1abbcbb1a621",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Diese Armuth der Bojer, diese treulose Nachlässigkeit der Aeduer, und das frühere Niederbrennen der",
+   "where": "7.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 77 Wörtern",
+   "quote": "Ja, als Caesar sich bei den Belagerungsarbeiten an die einzelnen Legionen wendete und erklärte,",
+   "where": "7.17"
+  }
+ ]
+}

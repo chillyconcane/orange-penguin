@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "9d9fb0b72b65376e08b30a92e3fa9e0081bbb24ae7e9fec0e23f90a62214bac3",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "**39.** Nun erhielt Caesar durch Caninius Nachricht von den Vorfällen mit Drappes und Lucterius,",
+   "where": "8.39"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Auch hätten sonst leicht die übrigen Staaten, im Vertrauen auf feste Plätze, nach diesem",
+   "where": "8.39"
+  }
+ ]
+}

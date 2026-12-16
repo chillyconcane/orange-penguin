@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "288a810ecf9d6b04b137934b940d478bde7aaad5dcc066e8af60f140354e0353",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 68 Wörtern",
+   "quote": "Als Caesar sah daß man ihn zu lange hinhielt, und die Zeit der Vertheilung",
+   "where": "1.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Getreide“ 3× innerhalb von 80 Wörtern",
+   "quote": "**16.** Unterdessen verlangte Caesar dringend Tag für Tag von den Aeduern das Getreide welches",
+   "where": "1.16"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**16.** Unterdessen verlangte Caesar dringend Tag für Tag von den Aeduern das Getreide welches",
+   "where": "1.16"
+  }
+ ]
+}

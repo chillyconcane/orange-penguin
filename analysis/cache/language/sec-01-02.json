@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "b3ed84ba04c02c8d0551dba77e7cd1bc5ab1e123f74133d0828ddb604bbf976f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Piso (693) eine Verschwörung unter dem Adel zu Stande, und führte seine Mitbürger zu",
+   "where": "1.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 80 Wörtern",
+   "quote": "Zu diesem Entschlusse vermochte er sie um so leichter da die Helvetier durch die",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Seite“ 3× innerhalb von 80 Wörtern",
+   "quote": "Seite",
+   "where": "1.2"
+  }
+ ]
+}

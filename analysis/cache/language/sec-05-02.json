@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "292a0df8b5d8b4ae910e6459866371fda14d2db484c0e2a9357b548074c55cc7",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Sogleich bei seiner Ankunft besuchte er sämmtliche Winterlager, und fand daß durch den ganz",
+   "where": "5.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Zu diesem Ende ließ er so viel Soldaten zurück als nöthig schien; er selbst",
+   "where": "5.2"
+  }
+ ]
+}

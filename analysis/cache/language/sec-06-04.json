@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "2882cffe3a3e276511b1a8c608bb7fd87b72f3ce79c520d89b69964a6d3cb0af",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "**4.** Bei der Nachricht von seiner Ankunft befahl das Haupt der ganzen Empörung, Acco,",
+   "where": "6.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar",
+   "where": "6.4"
+  }
+ ]
+}

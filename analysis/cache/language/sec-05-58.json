@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "ca244ee199df13ab542fc5f33d412cc88beed32b6bc0963664aa4edbc3a2a336",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "**58.** Obgleich Indutiomarus mit täglich wachsender Geringschätzung sich immer näher an das Lager wagte,",
+   "where": "5.58"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Auf einmal ließ Labienus seine Reiterei aus zwei Thoren ausfallen, mit dem gemessensten Befehle,",
+   "where": "5.58"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "**58.** Obgleich Indutiomarus mit täglich wachsender Geringschätzung sich immer näher an das Lager wagte,",
+   "where": "5.58"
+  }
+ ]
+}

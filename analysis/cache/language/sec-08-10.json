@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "3e9735713c9020592b33d51260d7ea96f4a279d75414b55149acccbd8cdfb876",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Denn erstens hoffte Caesar daß die Größe der Werke und der Schein als fürchteten",
+   "where": "8.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "So unbedeutend der damit verbundene Verlust an Thieren und Soldaten für die Römer war,",
+   "where": "8.10"
+  }
+ ]
+}

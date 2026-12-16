@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "395dff684d1f68531d9549895396277707d04676db9ad76232eac4f54fb5ff4f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Mit der schon früher dorthin geschickten Reiterei, die bei frischen Kräften war, zog er",
+   "where": "7.9"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reiterei“ 3× innerhalb von 80 Wörtern",
+   "quote": "Reiterei",
+   "where": "7.9"
+  }
+ ]
+}

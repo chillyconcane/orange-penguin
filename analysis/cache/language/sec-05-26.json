@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "b538a2b26ce45afc3013107a488902714f53b03f78059f6b6a70254ade1de17a",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Als sie nämlich dem Sabinus und Cotta an der Grenze ihrer Herrschaft Ergebenheit bezeugt",
+   "where": "5.26"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Da jedoch die Römer schnell zu den Waffen griefen, den Wall bestiegen, und dadurch",
+   "where": "5.26"
+  }
+ ]
+}

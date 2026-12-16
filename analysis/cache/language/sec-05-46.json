@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "89a29ed5586bd4babeb476c92fbf567bd7a9ba900a470a4af57e3862c9daee55",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "**46.** Caesar, welcher den Brief etwa um fünf Uhr Abends erhielt, schickte sogleich einen",
+   "where": "5.46"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**46.** Caesar, welcher den Brief etwa um fünf Uhr Abends erhielt, schickte sogleich einen",
+   "where": "5.46"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legion",
+   "where": "5.46"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "486c12228a5ed5eb1a2198b986722cd030e142d37042c67c0f4fba85dac0bba4",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Der rechte Flügel, wo die siebente Legion stand, schlug beim ersten Angriffe den Feind",
+   "where": "7.62"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "7c53e53833420a82475982f852808b87bf1a2e0102d61f211513b364acad0667",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Als er aus der Tageszeit muthmaßte, seine Truppen, denen er den Befehl gegeben so",
+   "where": "7.35"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Dort blieb er am folgenden Tage mit zwei Legionen im Verborgenen stehen, während seine",
+   "where": "7.35"
+  }
+ ]
+}

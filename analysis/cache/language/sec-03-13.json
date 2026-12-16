@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "a83935774f8666c92efd13570b8f135f522ef4963b9245021fb71514faca429d",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Als Segel bedienten sie sich der Felle und fein gearbeiteten Leders, entweder aus Mangel",
+   "where": "3.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Traf also Caesars Flotte mit solchen Schiffen zusammen, so hatte jene bloß eine größere",
+   "where": "3.13"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Sobald aber der Wind tobte und sie in die hohe See strebten, hatten sie",
+   "where": "3.13"
+  }
+ ]
+}

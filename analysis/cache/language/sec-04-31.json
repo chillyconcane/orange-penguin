@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "aafb3238cff54036238be204aa5158ec19f7901e0b02eac5a7aff4d1328b803c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "So ließ er Tag für Tag aus der Umgegend Getreide in's Lager zusammenbringen, und",
+   "where": "4.31"
+  },
+  {
+   "kind": "repetition",
+   "text": "„übrigen“ 3× innerhalb von 80 Wörtern",
+   "quote": "übrigen",
+   "where": "4.31"
+  }
+ ]
+}

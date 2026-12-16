@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "f92b4e4c39d51bec85d9d5bd5b13512586a22a9e544dff293539a208600ebe78",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Was den Angriff auf das römische Lager betreffe, so habe er nicht nach eigenem",
+   "where": "5.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Wie er nun auf dieser Seite der Schuldigkeit gegen das Vaterland Genüge geleistet, so",
+   "where": "5.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Es komme also blos auf ihren Entschluß an ob sie, ehe es die Nachbarn",
+   "where": "5.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Das verspreche und versichere er eidlich daß er ihnen durch sein Gebiet sicheren Durchzug",
+   "where": "5.27"
+  }
+ ]
+}

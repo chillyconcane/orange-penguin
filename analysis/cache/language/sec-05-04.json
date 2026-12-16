@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "68782549a85aa35ce6283863c87676a1061e6c2c71393992e5c24c107913ba73",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "**4.** Obgleich Caesar einsah aus welchem Grunde diese Sprache geführt wurde und was den",
+   "where": "5.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Denn er war auf der einen Seite überzeugt, Cingetorix habe dieß verdient; auf der",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**4.** Obgleich Caesar einsah aus welchem Grunde diese Sprache geführt wurde und was den",
+   "where": "5.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Indutiomarus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Indutiomarus",
+   "where": "5.4"
+  }
+ ]
+}

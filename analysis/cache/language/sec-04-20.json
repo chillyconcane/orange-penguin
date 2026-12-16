@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "88e871adba4e6ccc6bafab69364216225503f52a07dcd93c338923af04c77d45",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**20.** Obschon der Sommer zu Ende gieng und in ganz Gallien, das nördlich liegt,",
+   "where": "4.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Für den Fall übrigens daß die Jahreszeit zur Führung eines Krieges nicht ausreichen sollte,",
+   "where": "4.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Obgleich deßhalb Caesar überall her aus Gallien Handelsleute zu sich berufen hatte, konnte er",
+   "where": "4.20"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Insel“ 3× innerhalb von 80 Wörtern",
+   "quote": "Insel",
+   "where": "4.20"
+  }
+ ]
+}

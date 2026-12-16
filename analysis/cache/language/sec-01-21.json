@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "93bfeb3ae7ed379a73c8f6f80a02bdb0bfb25195c11746b12153b37d418a20bb",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Auf die Nachricht daß er leicht erstiegen werden könne gab er um die dritte",
+   "where": "1.21"
+  }
+ ]
+}

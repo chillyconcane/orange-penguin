@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "6947c3ff70ca44bbfbdb7a9c27286f04f8cf16412bcd47b169161f2a9387d3e2",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "Ebenso viel wollten die Nervier stellen, die für die wildesten gälten und bedeutend weit",
+   "where": "2.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„hätten“ 3× innerhalb von 80 Wörtern",
+   "quote": "**4.** Caesar fragte sie, welche Völkerschaften die Waffen ergriffen hätten, wie groß sie wären,",
+   "where": "2.4"
+  }
+ ]
+}

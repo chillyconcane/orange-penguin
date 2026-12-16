@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "6cec916d979cdf3046f24dff4a602580a6e32469e901fd6f8685067309cbcf6d",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "**1.** Während Caesar, wie oben bemerkt, den Winter im diesseitigen Gallien zubrachte, gelangte zu",
+   "where": "2.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Andere dachten auf Unruhen, weil es in Keltenland etwas Gewöhnliches war daß die mächtigeren",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Keltenland“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Gründe dazu wären folgende: zuerst befürchteten sie, die Römer möchten, wenn ganz Keltenland",
+   "where": "2.1"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "0320dece20c3614dd0395d1aec9745d1c15cf4799ca5a1330f6f8aa70b744d37",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Labienus, welcher Nachricht von dem Tode des Titurius und der Niederlage der Cohorten hatte,",
+   "where": "5.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Er schrieb also an Caesar zurück, mit welcher Gefahr er seine Legion aus dem",
+   "where": "5.47"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "b284257ccd67f605993cd9549c6c995f7001f4a78706a4551582bb0a63b93b65",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**88.** Sobald man ihn an der Farbe des Kleides erkannte das er in den",
+   "where": "7.88"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Im Lager des gallischen Entsatzheeres hat man kaum die Sache vernommen, so entstand urplötzlich",
+   "where": "7.88"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Flucht“ 3× innerhalb von 80 Wörtern",
+   "quote": "Flucht",
+   "where": "7.88"
+  }
+ ]
+}

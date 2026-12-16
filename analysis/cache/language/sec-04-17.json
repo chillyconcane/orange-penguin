@@ -1,0 +1,43 @@
+{
+ "version": 2,
+ "fingerprint": "cbabc3718a223ffd273b67d9c8efa0926cbf278575c81f367c992d2c073c1794",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "Wenn diese mit Maschinen in den Fluß gesenkt, in den Grund eingefügt, und mit",
+   "where": "4.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Die beiden Balken der sich in der oberen und unteren Linie gegenüberstehenden Tragbalkenpaare wurden",
+   "where": "4.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Da diese Balken hierdurch auseinander und im Gegentheil auch wieder zusammengehalten wurden, so war",
+   "where": "4.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "Zu all diesem wurden überdieß an der unteren Seite noch andere Balken schief eingeschlagen,",
+   "where": "4.17"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Balken“ 3× innerhalb von 80 Wörtern",
+   "quote": "Zwei anderhalb Fuß dicke Balken, welche knapp unten ganz scharf zugespitzt und nach der",
+   "where": "4.17"
+  },
+  {
+   "kind": "repetition",
+   "text": "„auseinander“ 3× innerhalb von 80 Wörtern",
+   "quote": "auseinander",
+   "where": "4.17"
+  }
+ ]
+}

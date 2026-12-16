@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "208ca833eb21b4d69e6d9fbca305ff2afba18cc69108f893e0d39dcbac2b82ab",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Denn von einem Aufgeben seines Planes und dem Rückzuge in das römische Gallien, was",
+   "where": "7.56"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Denn seine Reiter entdeckten eine für seine damalige Lage sehr willkommene Furt, an welcher",
+   "where": "7.56"
+  }
+ ]
+}

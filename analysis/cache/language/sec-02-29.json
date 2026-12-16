@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "728de4bc9a5ca44efecabfff98b66a35aed77030dfe6aaa7bdef43255765fd1b",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Als nämlich diese den Zug in das römische Gallien und nach Italien machten ließen",
+   "where": "2.29"
+  }
+ ]
+}

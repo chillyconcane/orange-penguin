@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "48b559591aba913175a93979e02dc8e989329cbe5bc4292ac7861117eacfd852",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**33.** Den einen Drittheil des römischen Heeres, aus drei Legionen bestehend, mußte hierauf Titus",
+   "where": "6.33"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "**33.** Den einen Drittheil des römischen Heeres, aus drei Legionen bestehend, mußte hierauf Titus",
+   "where": "6.33"
+  }
+ ]
+}

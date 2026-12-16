@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "48df82fbc8fad7149347746e85ee1c594bf70d61a45e3327806d6a79a87f2b2d",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "**3.** Weil nun beim Eintreffen dieser Nachricht das Winterlager mit seinen Verschanzungen noch nicht",
+   "where": "3.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 74 Wörtern",
+   "quote": "Da eine so gewaltige und drohende Gefahr wider Vermuthen eingetreten, und, wie man sah,",
+   "where": "3.3"
+  }
+ ]
+}

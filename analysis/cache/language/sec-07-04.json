@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "fingerprint": "3ad7409e47a8b6a08698f41982443ed0458d6a74e733430c8aa2f8a94b7873b1",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Allein Vercingetorix, welchen sein Oheim Gobannitio und die übrigen Häuptlinge zurückhielten und endlich aus",
+   "where": "7.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Er ließ sich von den Seinigen König nennen und schickte nach allen Orten hin",
+   "where": "7.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Einstimmig überträgt man ihm den Oberbefehl, durch dessen Besitz mächtig er von diesen sämmtlichen",
+   "where": "7.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Wer ein größeres Verbrechen verübte wurde durch Feuertod und alle mögliche Qualen hingerichtet; bei",
+   "where": "7.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Vercingetorix“ 3× innerhalb von 80 Wörtern",
+   "quote": "**4.** Aehnlich handelte Vercingetorix, ein junger Arverner von höchster Macht, Sohn des Celtillus, welcher",
+   "where": "7.4"
+  }
+ ]
+}

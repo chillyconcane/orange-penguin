@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "b20c20153ac259d7a6bc9fd0868ce3dadc57639ce7f7fb44ca60ed2511d3378f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Wollte er seine Legionen zu sich in das römische Gallien kommen lassen, so wußte",
+   "where": "7.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "**6.** Von all diesem erhielt Caesar in Italien Nachricht, und brach jetzt nach Gallien",
+   "where": "7.6"
+  }
+ ]
+}

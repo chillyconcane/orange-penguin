@@ -1,0 +1,4609 @@
+hints:
+- id: hi-001
+  section: sec-01-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Die tapfersten unter Allen sind die Belgier, weil sie sich von der feineren Lebensweise
+- id: hi-002
+  section: sec-01-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Jener eine Theil Galliens den nach unserer Angabe die Kelten inne haben fängt am
+- id: hi-003
+  section: sec-01-01-text
+  source: language
+  kind: repetition
+  text: „Sprache“ 3× innerhalb von 80 Wörtern
+  quote: Sprache
+- id: hi-004
+  section: sec-01-01-text
+  source: language
+  kind: repetition
+  text: „Theil“ 3× innerhalb von 80 Wörtern
+  quote: Jener eine Theil Galliens den nach unserer Angabe die Kelten inne haben fängt am
+- id: hi-005
+  section: sec-01-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Piso (693) eine Verschwörung unter dem Adel zu Stande, und führte seine Mitbürger zu
+- id: hi-006
+  section: sec-01-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 80 Wörtern
+  quote: Zu diesem Entschlusse vermochte er sie um so leichter da die Helvetier durch die
+- id: hi-007
+  section: sec-01-02
+  source: language
+  kind: repetition
+  text: „Seite“ 3× innerhalb von 80 Wörtern
+  quote: Seite
+- id: hi-008
+  section: sec-01-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: '**3.** In Erwägung dieser Umstände und durch das Ansehen des Orgetorix entschieden faßten sie'
+- id: hi-009
+  section: sec-01-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: Orgetorix besuchte nun die Nachbarvölker als Gesandter und bot Alles auf, den Sequaner Casticus,
+- id: hi-010
+  section: sec-01-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Auch wußte er den Aeduer Dumnorix, des Divitiacus Bruder, zu dem gleichen Entschlusse zu
+- id: hi-011
+  section: sec-01-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Durch solche Vorstellungen wußte er die zwei Männer in das Spiel zu ziehen; man
+- id: hi-012
+  section: sec-01-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Darüber geriethen seine Mitbürger in Entrüstung, und suchten ihr Recht mit Gewalt geltend zu
+- id: hi-013
+  section: sec-01-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 66 Wörtern
+  quote: Sobald sie also die nöthigen Vorbereitungen getroffen glaubten steckten sie alle ihre Städte, etwa
+- id: hi-014
+  section: sec-01-06
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Der eine gieng durch das Land der Sequaner, zwischen dem Juragebirg und dem Rhodanus,
+- id: hi-015
+  section: sec-01-06
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Der andere Weg gieng durch die römische Provinz in Gallien und war viel leichter
+- id: hi-016
+  section: sec-01-06
+  source: language
+  kind: repetition
+  text: „Helvetier“ 3× innerhalb von 80 Wörtern
+  quote: '**6.** Es gab im Ganzen zwei Wege auf welchen die Helvetier aus der Heimat'
+- id: hi-017
+  section: sec-01-06
+  source: language
+  kind: repetition
+  text: „Allobroger“ 3× innerhalb von 80 Wörtern
+  quote: Allobroger
+- id: hi-018
+  section: sec-01-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: '**8.** Mit Hülfe der Legion welche er in Gallien hatte, und unterstützt von den'
+- id: hi-019
+  section: sec-01-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Als die Gesandten der Helvetier am bestimmten Tage wieder zu ihm kamen, so erklärte
+- id: hi-020
+  section: sec-01-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Dumnorix vermochte bei den Sequanern durch Verbindung und Freigebigkeit sehr viel, und war zugleich
+- id: hi-021
+  section: sec-01-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Er übernahm daher die Sache und bewirkte bei den Sequanern daß die Helvetier durch
+- id: hi-022
+  section: sec-01-09
+  source: language
+  kind: repetition
+  text: „Sequanern“ 3× innerhalb von 80 Wörtern
+  quote: Sequanern
+- id: hi-023
+  section: sec-01-09
+  source: language
+  kind: repetition
+  text: „Helvetier“ 3× innerhalb von 80 Wörtern
+  quote: Helvetier
+- id: hi-024
+  section: sec-01-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: Aus diesen Gründen gab er dem Legaten Titus Labienus den Oberbefehl über die von
+- id: hi-025
+  section: sec-01-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 69 Wörtern
+  quote: Er schlug sie jedoch in mehreren Gefechten, und kam nach sieben Tagen von Ocelum,
+- id: hi-026
+  section: sec-01-10
+  source: language
+  kind: repetition
+  text: „Legionen“ 3× innerhalb von 80 Wörtern
+  quote: Legionen
+- id: hi-027
+  section: sec-01-11
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Als die Aeduer sich und ihre Habe nicht mehr schützen konnten schickten sie Gesandte
+- id: hi-028
+  section: sec-01-11
+  source: language
+  kind: repetition
+  text: „Aeduer“ 4× innerhalb von 80 Wörtern
+  quote: Aeduer
+- id: hi-029
+  section: sec-01-11
+  source: language
+  kind: repetition
+  text: „Felder“ 3× innerhalb von 80 Wörtern
+  quote: Felder
+- id: hi-030
+  section: sec-01-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Als Caesar durch seine Kundschafter die Nachricht erhielt, die Helvetier seien bereits mit drei
+- id: hi-031
+  section: sec-01-13
+  source: language
+  kind: repetition
+  text: „Helvetier“ 3× innerhalb von 80 Wörtern
+  quote: '**13.** Um nach diesem Treffen die übrigen Schaaren der Helvetier einholen zu können ließ'
+- id: hi-032
+  section: sec-01-13
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: Caesar
+- id: hi-033
+  section: sec-01-13
+  source: language
+  kind: repetition
+  text: „Tapferkeit“ 3× innerhalb von 80 Wörtern
+  quote: Tapferkeit
+- id: hi-034
+  section: sec-01-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: '**14.** Hierauf erwiderte Caesar: „Es könne bei ihm von Unschlüssigkeit um so weniger die'
+- id: hi-035
+  section: sec-01-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Denn wäre sich das römische Volk irgend eines Unrechts bewußt gewesen, so hätte es
+- id: hi-036
+  section: sec-01-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Wenn er nun auch jener frühern Schmach nicht mehr gedenken wollte, so müsse er
+- id: hi-037
+  section: sec-01-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Wenn sie sich aber ihres Sieges übermüthig rühmten und sich wunderten, wie die Römer
+- id: hi-038
+  section: sec-01-15
+  source: language
+  kind: repetition
+  text: „Reiterei“ 3× innerhalb von 80 Wörtern
+  quote: Dasselbe that Caesar, indem er seine Reiterei, gegen viertausend Mann, welche er aus der
+- id: hi-039
+  section: sec-01-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 68 Wörtern
+  quote: Als Caesar sah daß man ihn zu lange hinhielt, und die Zeit der Vertheilung
+- id: hi-040
+  section: sec-01-16
+  source: language
+  kind: repetition
+  text: „Getreide“ 3× innerhalb von 80 Wörtern
+  quote: '**16.** Unterdessen verlangte Caesar dringend Tag für Tag von den Aeduern das Getreide welches'
+- id: hi-041
+  section: sec-01-16
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: '**16.** Unterdessen verlangte Caesar dringend Tag für Tag von den Aeduern das Getreide welches'
+- id: hi-042
+  section: sec-01-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 76 Wörtern
+  quote: Diese Menschen suchten durch aufwiegelnde und verbrecherische Reden das Volk von der schuldigen Getreidelieferung
+- id: hi-043
+  section: sec-01-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Dieses seien die nämlichen Leute welche den Helvetiern die Pläne der Römer und Alles
+- id: hi-044
+  section: sec-01-18
+  source: language
+  kind: long_sentence
+  text: Satz mit 86 Wörtern
+  quote: Zum Zweck solcher Uebermacht habe er seine Mutter bei den Biturigern an den dort
+- id: hi-045
+  section: sec-01-18
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Stoße den Römern ein Unglück zu, so habe er die größte Hoffnung durch die
+- id: hi-046
+  section: sec-01-18
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Bei weiterem Ausfragen erfuhr Caesar auch daß es Dumnorix sei der bei dem unglücklichen
+- id: hi-047
+  section: sec-01-18
+  source: language
+  kind: repetition
+  text: „Liscus“ 3× innerhalb von 80 Wörtern
+  quote: '**18.** Caesar sah ein daß diese Rede des Liscus auf Dumnorix, des Divitiacus Bruder,'
+- id: hi-048
+  section: sec-01-18
+  source: language
+  kind: repetition
+  text: „Römer“ 3× innerhalb von 80 Wörtern
+  quote: Römer
+- id: hi-049
+  section: sec-01-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 74 Wörtern
+  quote: '**19.** Als zu diesen durch Erkundigung wahrgenommenen Verdachtsumständen noch unleugbare Thatsachen kamen, indem Dumnorix'
+- id: hi-050
+  section: sec-01-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Allen diesen Dingen hielt nur der eine Umstand ein Gegengewicht daß Caesar des Divitiacus,
+- id: hi-051
+  section: sec-01-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: Ohne Beisein der gewöhnlichen Dolmetscher besprach er sich mit ihm durch seinen Vertrauten, Cajus
+- id: hi-052
+  section: sec-01-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Er wisse wohl daß Jenes wahr sei, und Niemandem falle es schwerer als ihm;
+- id: hi-053
+  section: sec-01-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: Als Divitiacus so unter Thränen und mit vielen Worten bat nahm ihn Caesar bei
+- id: hi-054
+  section: sec-01-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 64 Wörtern
+  quote: Dann ließ er Dumnorix vor sich rufen, und erklärte ihm in Gegenwart seines Bruders
+- id: hi-055
+  section: sec-01-20
+  source: language
+  kind: repetition
+  text: „Bruder“ 3× innerhalb von 80 Wörtern
+  quote: Bruder
+- id: hi-056
+  section: sec-01-21
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Auf die Nachricht daß er leicht erstiegen werden könne gab er um die dritte
+- id: hi-057
+  section: sec-01-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Labienus, welcher die Anhöhe wirklich besetzt hatte, wartete auf die Römer und ließ sich
+- id: hi-058
+  section: sec-01-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Endlich, als es schon längst Tag war, berichteten die Kundschafter dem Caesar daß nicht
+- id: hi-059
+  section: sec-01-22
+  source: language
+  kind: repetition
+  text: „Labienus“ 3× innerhalb von 80 Wörtern
+  quote: 'Labienus hielt die Anhöhe des Berges besetzt: Caesar selbst war vom Lager der Feinde'
+- id: hi-060
+  section: sec-01-22
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: 'Labienus hielt die Anhöhe des Berges besetzt: Caesar selbst war vom Lager der Feinde'
+- id: hi-061
+  section: sec-01-22
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: 'Labienus hielt die Anhöhe des Berges besetzt: Caesar selbst war vom Lager der Feinde'
+- id: hi-062
+  section: sec-01-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: '**23.** Folgenden Tages wendete er sich von den Helvetiern weg und zog gegen Bibrakte,'
+- id: hi-063
+  section: sec-01-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Sie gaben ihren Plan auf, nahmen gleich einen anderen Weg, und verfolgten und neckten
+- id: hi-064
+  section: sec-01-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Er selbst bildete an der Mitte des Hügels aus den vier alten Legionen eine
+- id: hi-065
+  section: sec-01-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Als sie den Berg besetzt hatten und die Römer ihnen nachrückten, so fielen die
+- id: hi-066
+  section: sec-01-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: Als aber der Feind den Angriff der Römer nicht länger aushalten konnte zogen sich
+- id: hi-067
+  section: sec-01-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: Bis tief in die Nacht hielt auch der Kampf bei dem Gepäcke an, weil
+- id: hi-068
+  section: sec-01-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Diese zogen in derselben Nacht unablässig weiter, machten in den folgenden Nächten nie längeren
+- id: hi-069
+  section: sec-01-26
+  source: language
+  kind: repetition
+  text: „Wagen“ 3× innerhalb von 80 Wörtern
+  quote: Wagen
+- id: hi-070
+  section: sec-01-27
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Dieß thaten sie entweder aus Furcht nach der Auslieferung der Waffen von den Römern
+- id: hi-071
+  section: sec-01-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Weil sie aber dort nach dem Verluste aller Früchte nichts zur Stillung des Hungers
+- id: hi-072
+  section: sec-01-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Dieß verfügte Caesar vorzüglich deßhalb weil er nicht wollte daß der von den Helvetiern
+- id: hi-073
+  section: sec-01-30
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Denn die Helvetier hätten ihre Heimat, wo es ihnen so gut gieng, nur deßwegen
+- id: hi-074
+  section: sec-01-30
+  source: language
+  kind: repetition
+  text: „Gallien“ 3× innerhalb von 80 Wörtern
+  quote: Gallien
+- id: hi-075
+  section: sec-01-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Als ihnen dieß bewilligt wurde, so warfen sie sich insgesammt unter Thränen dem Caesar
+- id: hi-076
+  section: sec-01-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Von diesen seien Anfangs etwa fünfzehntausend Mann über den Rhein gekommen; nachdem aber die
+- id: hi-077
+  section: sec-01-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 79 Wörtern
+  quote: Durch diese höchst unglücklichen Treffen entkräftet, habe sich die Völkerschaft der Aeduer, durch eigene
+- id: hi-078
+  section: sec-01-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: Indessen sei es schlechter den siegreichen Sequanern als den besiegten Aeduern ergangen; denn der
+- id: hi-079
+  section: sec-01-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: In wenigen Jahren werde es dahinkommen daß sie Alle aus Gallien verjagt würden, und
+- id: hi-080
+  section: sec-01-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Ariovistus aber herrsche, seitdem er einmal die gallischen Völker in der Schlacht bei Magetobria
+- id: hi-081
+  section: sec-01-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Wofern nicht bei Caesar und dem römischen Volke einige Hülfe sei, so müßten alle
+- id: hi-082
+  section: sec-01-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Caesar könne entweder durch das Ansehen seiner Person und seines Heeres, oder durch den
+- id: hi-083
+  section: sec-01-31
+  source: language
+  kind: repetition
+  text: „hätten“ 3× innerhalb von 80 Wörtern
+  quote: Während zwischen Beiden viele Jahre lang der heftigste Wettkampf um die Oberherrschaft stattgefunden, hätten
+- id: hi-084
+  section: sec-01-31
+  source: language
+  kind: repetition
+  text: „Geisel“ 3× innerhalb von 80 Wörtern
+  quote: Geisel
+- id: hi-085
+  section: sec-01-31
+  source: language
+  kind: repetition
+  text: „Gallien“ 3× innerhalb von 80 Wörtern
+  quote: Gallien
+- id: hi-086
+  section: sec-01-32
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Da er sie wiederholt aufforderte und ihnen kein Wort auspressen konnte, so antwortete der
+- id: hi-087
+  section: sec-01-32
+  source: language
+  kind: repetition
+  text: „Sequaner“ 3× innerhalb von 80 Wörtern
+  quote: Caesar bemerkte daß die Sequaner allein sich nicht so benahmen wie die Uebrigen, sondern
+- id: hi-088
+  section: sec-01-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Besonders wirkte auf ihn daß er sah wie die Aeduer, vom römischen Senate zu
+- id: hi-089
+  section: sec-01-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Auch glaubte er nicht daß diese wilden und rohen Menschen sich mäßigen, sondern nach
+- id: hi-090
+  section: sec-01-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: '**34.** Caesar beschloß deßhalb Gesandte an Diesen zu schicken und von ihm zu begehren,'
+- id: hi-091
+  section: sec-01-34
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: '**34.** Caesar beschloß deßhalb Gesandte an Diesen zu schicken und von ihm zu begehren,'
+- id: hi-092
+  section: sec-01-35
+  source: language
+  kind: long_sentence
+  text: Satz mit 112 Wörtern
+  quote: '**35.** Auf diese Antwort schickte Caesar wiederum Gesandte an ihn, mit der Erklärung: „Weil'
+- id: hi-093
+  section: sec-01-35
+  source: language
+  kind: long_sentence
+  text: Satz mit 76 Wörtern
+  quote: Wenn er diesen Forderungen Genüge leiste, so werde er selbst und das römische Volk
+- id: hi-094
+  section: sec-01-36
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Die Geisel werde er den Aeduern nicht zurückgeben, jedoch weder sie noch ihre Bundesgenossen
+- id: hi-095
+  section: sec-01-36
+  source: language
+  kind: repetition
+  text: „werde“ 3× innerhalb von 80 Wörtern
+  quote: Die Geisel werde er den Aeduern nicht zurückgeben, jedoch weder sie noch ihre Bundesgenossen
+- id: hi-096
+  section: sec-01-37
+  source: language
+  kind: repetition
+  text: „Ariovistus“ 3× innerhalb von 80 Wörtern
+  quote: Ariovistus
+- id: hi-097
+  section: sec-01-38
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Der Fluß Dubis zieht sich nämlich wie in einem Kreise um die Stadt herum
+- id: hi-098
+  section: sec-01-38
+  source: language
+  kind: repetition
+  text: „Stadt“ 3× innerhalb von 80 Wörtern
+  quote: Stadt
+- id: hi-099
+  section: sec-01-39
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Dieß kam von den Erkundigungen der Römer selbst und von dem Gerede der Gallier
+- id: hi-100
+  section: sec-01-39
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Diejenigen unter ihnen welche nicht für furchtsam gelten wollten erklärten, sie hätten zwar keine
+- id: hi-101
+  section: sec-01-40
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Die Gallier waren durch die lange Dauer des Krieges ermüdet, verzweifelten bereits an der
+- id: hi-102
+  section: sec-01-40
+  source: language
+  kind: repetition
+  text: „kennen“ 3× innerhalb von 80 Wörtern
+  quote: kennen
+- id: hi-103
+  section: sec-01-40
+  source: language
+  kind: repetition
+  text: „Ariovistus“ 3× innerhalb von 80 Wörtern
+  quote: „Als ich Consul war,“ sprach er, „bewarb sich Ariovistus sehr angelegentlich um die Freundschaft
+- id: hi-104
+  section: sec-01-41
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Hierauf thaten auch die übrigen Legionen durch die Kriegstribunen und die Hauptleute ersten Ranges
+- id: hi-105
+  section: sec-01-41
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Caesar nahm ihre Entschuldigung an, und ließ durch Divitiacus, welcher bei ihm unter den
+- id: hi-106
+  section: sec-01-42
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: '**42.** Auf die Nachricht von Caesars Ankunft schickte Ariovistus Gesandte zu ihm mit der'
+- id: hi-107
+  section: sec-01-42
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Während man indessen von beiden Seiten häufig Gesandte schickte verlangte Ariovistus, Caesar solle keinen
+- id: hi-108
+  section: sec-01-42
+  source: language
+  kind: long_sentence
+  text: Satz mit 69 Wörtern
+  quote: Weil nun Caesar weder wünschte daß die Unterredung durch einen Vorwand rückgängig werde, noch
+- id: hi-109
+  section: sec-01-42
+  source: language
+  kind: repetition
+  text: „Ariovistus“ 3× innerhalb von 80 Wörtern
+  quote: '**42.** Auf die Nachricht von Caesars Ankunft schickte Ariovistus Gesandte zu ihm mit der'
+- id: hi-110
+  section: sec-01-42
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: '**42.** Auf die Nachricht von Caesars Ankunft schickte Ariovistus Gesandte zu ihm mit der'
+- id: hi-111
+  section: sec-01-42
+  source: language
+  kind: repetition
+  text: „Unterredung“ 3× innerhalb von 80 Wörtern
+  quote: Unterredung
+- id: hi-112
+  section: sec-01-42
+  source: language
+  kind: repetition
+  text: „Legion“ 3× innerhalb von 80 Wörtern
+  quote: Legion
+- id: hi-113
+  section: sec-01-43
+  source: language
+  kind: long_sentence
+  text: Satz mit 87 Wörtern
+  quote: Als sie zusammengetreten waren, so erwähnte Caesar im Eingang seiner Rede die Beweise des
+- id: hi-114
+  section: sec-01-43
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: Zugleich machte ihn Caesar aufmerksam, welch alte und rechtmäßige Verhältnisse enger Freundschaft die Römer
+- id: hi-115
+  section: sec-01-43
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Hierauf wiederholte er dem Ariovistus dieselben Forderungen die er bereits durch seine Gesandte an
+- id: hi-116
+  section: sec-01-43
+  source: language
+  kind: repetition
+  text: „Ariovistus“ 3× innerhalb von 80 Wörtern
+  quote: Ariovistus
+- id: hi-117
+  section: sec-01-43
+  source: language
+  kind: repetition
+  text: „hätten“ 3× innerhalb von 80 Wörtern
+  quote: hätten
+- id: hi-118
+  section: sec-01-43
+  source: language
+  kind: repetition
+  text: „Bundesgenossen“ 3× innerhalb von 80 Wörtern
+  quote: Die Römer hätten die Gewohnheit dahin zu streben daß ihre Bundesgenossen und Freunde nicht
+- id: hi-119
+  section: sec-01-44
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: „Er sei über den Rhein gezogen, nicht aus eigenem Antriebe, sondern auf Bitten und
+- id: hi-120
+  section: sec-01-44
+  source: language
+  kind: long_sentence
+  text: Satz mit 68 Wörtern
+  quote: Wenn Caesar bemerke, der römische Senat habe den Aeduern den Namen „Freunde des Römervolkes“
+- id: hi-121
+  section: sec-01-44
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Ziehe sich daher derselbe nicht mit seiner Kriegsmacht aus diesen Gegenden zurück, so werde
+- id: hi-122
+  section: sec-01-44
+  source: language
+  kind: repetition
+  text: „Gallier“ 3× innerhalb von 80 Wörtern
+  quote: Gallier
+- id: hi-123
+  section: sec-01-44
+  source: language
+  kind: repetition
+  text: „Gallien“ 3× innerhalb von 80 Wörtern
+  quote: Gallien
+- id: hi-124
+  section: sec-01-44
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: Was Caesar denn suche?
+- id: hi-125
+  section: sec-01-45
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: '**45.** Caesar erklärte sich ausführlich darüber warum er diese Angelegenheit nicht fallen lassen könne,'
+- id: hi-126
+  section: sec-01-45
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Käme es also auf das möglichst hohe Alter an, so habe das römische Volk
+- id: hi-127
+  section: sec-01-45
+  source: language
+  kind: repetition
+  text: „Gallien“ 3× innerhalb von 80 Wörtern
+  quote: Gallien
+- id: hi-128
+  section: sec-01-46
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Obgleich er nämlich überzeugt war, seine vorzügliche Legion werde sich ohne alle Gefahr in
+- id: hi-129
+  section: sec-01-46
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Nachdem aber unter den Soldaten bekannt wurde, mit welcher Anmaßung Ariovistus bei der Unterredung
+- id: hi-130
+  section: sec-01-46
+  source: language
+  kind: repetition
+  text: „Unterredung“ 3× innerhalb von 80 Wörtern
+  quote: Caesar brach die Unterredung ab, und begab sich zu seinen Leuten zurück, denen er
+- id: hi-131
+  section: sec-01-47
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: '**47.** Zwei Tage nachher schickte Ariovistus Gesandte an Caesar, mit der Erklärung, er wolle'
+- id: hi-132
+  section: sec-01-47
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Ihn wählte er theils aus Zutrauen zu seiner Ergebenheit, theils wegen seiner Kenntniß der
+- id: hi-133
+  section: sec-01-47
+  source: language
+  kind: repetition
+  text: „Cajus“ 3× innerhalb von 80 Wörtern
+  quote: Er hielt es für das Passendste den Cajus Valerius Procillus, des Cajus Valerius Caburus
+- id: hi-134
+  section: sec-01-47
+  source: language
+  kind: repetition
+  text: „Valerius“ 3× innerhalb von 80 Wörtern
+  quote: Er hielt es für das Passendste den Cajus Valerius Procillus, des Cajus Valerius Caburus
+- id: hi-135
+  section: sec-01-47
+  source: language
+  kind: repetition
+  text: „Ariovistus“ 3× innerhalb von 80 Wörtern
+  quote: '**47.** Zwei Tage nachher schickte Ariovistus Gesandte an Caesar, mit der Erklärung, er wolle'
+- id: hi-136
+  section: sec-01-48
+  source: language
+  kind: long_sentence
+  text: Satz mit 106 Wörtern
+  quote: Es waren sechstausend Reiter und eben so viele äußerst behende und tapfere Fußgänger, indem
+- id: hi-137
+  section: sec-01-48
+  source: language
+  kind: repetition
+  text: „Ariovistus“ 3× innerhalb von 80 Wörtern
+  quote: '**48.** Noch am nämlichen Tage rückte Ariovistus vor, und schlug sein Lager am Fuße'
+- id: hi-138
+  section: sec-01-48
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: '**48.** Noch am nämlichen Tage rückte Ariovistus vor, und schlug sein Lager am Fuße'
+- id: hi-139
+  section: sec-01-48
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: Caesar
+- id: hi-140
+  section: sec-01-48
+  source: language
+  kind: repetition
+  text: „Reiter“ 4× innerhalb von 80 Wörtern
+  quote: Es waren sechstausend Reiter und eben so viele äußerst behende und tapfere Fußgänger, indem
+- id: hi-141
+  section: sec-01-48
+  source: language
+  kind: repetition
+  text: „Pferde“ 3× innerhalb von 80 Wörtern
+  quote: Pferde
+- id: hi-142
+  section: sec-01-49
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: '**49.** Als Caesar sah daß Ariovistus in seinem Lager blieb, so wählte er sich,'
+- id: hi-143
+  section: sec-01-49
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: '**49.** Als Caesar sah daß Ariovistus in seinem Lager blieb, so wählte er sich,'
+- id: hi-144
+  section: sec-01-49
+  source: language
+  kind: repetition
+  text: „Linie“ 3× innerhalb von 80 Wörtern
+  quote: Die erste und zweite Linie ließ er unter den Waffen stehen; die dritte Linie
+- id: hi-145
+  section: sec-01-50
+  source: language
+  kind: long_sentence
+  text: Satz mit 64 Wörtern
+  quote: Als Caesar die Gefangenen fragte, warum Ariovistus keine Schlacht liefere, so erfuhr er als
+- id: hi-146
+  section: sec-01-50
+  source: language
+  kind: repetition
+  text: „beiden“ 3× innerhalb von 80 Wörtern
+  quote: '**50.** Am folgenden Tage führte Caesar seinem Plane gemäß die Truppen aus beiden Lagern,'
+- id: hi-147
+  section: sec-01-50
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-148
+  section: sec-01-50
+  source: language
+  kind: repetition
+  text: „Ariovistus“ 3× innerhalb von 80 Wörtern
+  quote: Nun endlich schickte Ariovistus einen Theil seiner Schaaren ab, das kleine Lager anzugreifen, und
+- id: hi-149
+  section: sec-01-51
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: '**51.** Am folgenden Tage ließ Caesar in beiden Lagern so viel Besatzung zurück als'
+- id: hi-150
+  section: sec-01-51
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Nun endlich waren die Germanen genöthigt mit ihren Streitkräften hervorzurücken; sie stellten sich nach
+- id: hi-151
+  section: sec-01-53
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Dieser Zufall machte ihm keine geringere Freude als der Sieg selbst, weil er den
+- id: hi-152
+  section: sec-01-54
+  source: language
+  kind: long_sentence
+  text: Satz mit 67 Wörtern
+  quote: Die Ubier, die zunächst am Rheine wohnen, setzten ihnen in ihrer Bestürzung nach, und
+- id: hi-153
+  section: sec-02-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: '**1.** Während Caesar, wie oben bemerkt, den Winter im diesseitigen Gallien zubrachte, gelangte zu'
+- id: hi-154
+  section: sec-02-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Andere dachten auf Unruhen, weil es in Keltenland etwas Gewöhnliches war daß die mächtigeren
+- id: hi-155
+  section: sec-02-01-text
+  source: language
+  kind: repetition
+  text: „Keltenland“ 3× innerhalb von 80 Wörtern
+  quote: 'Die Gründe dazu wären folgende: zuerst befürchteten sie, die Römer möchten, wenn ganz Keltenland'
+- id: hi-156
+  section: sec-02-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Er selbst erschien bei dem Heere, sobald man Futter genug hatte, und gab den
+- id: hi-157
+  section: sec-02-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: '**3.** Als er daselbst unversehens und schneller als man je geglaubt hatte erschien, schickten'
+- id: hi-158
+  section: sec-02-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Sie seien mit den übrigen Belgiern nicht einverstanden, und überhaupt in keine feindliche Verbindung
+- id: hi-159
+  section: sec-02-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Alle seien dermaßen in Wuth daß sie nicht einmal die Suessionen von diesem Bündnisse
+- id: hi-160
+  section: sec-02-03
+  source: language
+  kind: repetition
+  text: „seien“ 3× innerhalb von 80 Wörtern
+  quote: Sie seien mit den übrigen Belgiern nicht einverstanden, und überhaupt in keine feindliche Verbindung
+- id: hi-161
+  section: sec-02-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: Ebenso viel wollten die Nervier stellen, die für die wildesten gälten und bedeutend weit
+- id: hi-162
+  section: sec-02-04
+  source: language
+  kind: repetition
+  text: „hätten“ 3× innerhalb von 80 Wörtern
+  quote: '**4.** Caesar fragte sie, welche Völkerschaften die Waffen ergriffen hätten, wie groß sie wären,'
+- id: hi-163
+  section: sec-02-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Er selbst stellte dem Aeduer Divitiacus nachdrücklich mahnend vor, wie sehr es im öffentlichen
+- id: hi-164
+  section: sec-02-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 63 Wörtern
+  quote: Nachdem jedoch Caesar vernommen daß die Belgier alle ihre Truppen auf Einen Punkt zusammengezogen
+- id: hi-165
+  section: sec-02-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Auf diese Weise wurde nicht nur die eine Seite des Lagers durch das Ufer
+- id: hi-166
+  section: sec-02-06
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Wenn sie die Masse ihrer Truppen um die ganze Mauer ausgebreitet haben, allenthalben Steine
+- id: hi-167
+  section: sec-02-06
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Als die Nacht dem Kampfe ein Ende machte, schickte der Remer Iccius, der damalige
+- id: hi-168
+  section: sec-02-06
+  source: language
+  kind: repetition
+  text: „Mauer“ 4× innerhalb von 80 Wörtern
+  quote: Wenn sie die Masse ihrer Truppen um die ganze Mauer ausgebreitet haben, allenthalben Steine
+- id: hi-169
+  section: sec-02-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: '**7.** Caesar schickte mitten in der Nacht, unter dem Geleite der Boten des Iccius,'
+- id: hi-170
+  section: sec-02-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Sie blieben also nur noch kurze Zeit vor der Stadt, verwüsteten die Felder der
+- id: hi-171
+  section: sec-02-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: '**8.** Wegen der Menge der Feinde und des ausgezeichneten Rufes ihrer Tapferkeit wollte Caesar'
+- id: hi-172
+  section: sec-02-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Zugleich war auch der Platz vor Caesars Lager von Natur bequem und geeignet um
+- id: hi-173
+  section: sec-02-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Caesar zog von beiden Seiten dieses Hügels quer laufende Gräben, etwa vierhundert Fuß lang;
+- id: hi-174
+  section: sec-02-08
+  source: language
+  kind: repetition
+  text: „Feinde“ 3× innerhalb von 80 Wörtern
+  quote: '**8.** Wegen der Menge der Feinde und des ausgezeichneten Rufes ihrer Tapferkeit wollte Caesar'
+- id: hi-175
+  section: sec-02-08
+  source: language
+  kind: repetition
+  text: „beiden“ 3× innerhalb von 80 Wörtern
+  quote: Auch hatte der Hügel zu beiden Seiten abschüssige Nebenwände, während er sich vorn sanft
+- id: hi-176
+  section: sec-02-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: '**9.** Zwischen beiden Heeren lag ein nicht gar großer Sumpf, und die Feinde warteten,'
+- id: hi-177
+  section: sec-02-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Als die Uebrigen mit der größten Furchtlosigkeit zwischen den Leichnamen der Ihrigen hindurch zu
+- id: hi-178
+  section: sec-02-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 102 Wörtern
+  quote: Da sich die Feinde in der Hoffnung die Festung zu erobern und über den
+- id: hi-179
+  section: sec-02-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Zu diesem Entschlusse bewog sie nebst den übrigen Rücksichten auch der Umstand daß sie
+- id: hi-180
+  section: sec-02-11
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: '**11.** In Folge dieses Beschlusses brachen sie um die zweite Nachtwache unter vielem Getöse'
+- id: hi-181
+  section: sec-02-11
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Als die Kundschafter bei Tagesanbruch den Abzug der Feinde bestätigten, schickte er seine ganze
+- id: hi-182
+  section: sec-02-11
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Während nämlich die Leute im feindlichen Nachtrab beim Angriffe der Römer Stand hielten und
+- id: hi-183
+  section: sec-02-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Als die Sturmdächer schnell gegen die Mauer geschoben, ein Erdwall aufgeworfen, und Belagerungsthürme errichtet
+- id: hi-184
+  section: sec-02-12
+  source: language
+  kind: repetition
+  text: „Stadt“ 3× innerhalb von 80 Wörtern
+  quote: Stadt
+- id: hi-185
+  section: sec-02-13
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: '**13.** Nachdem die Suessionen ihm in der Person ihrer Vornehmsten und der zwei Söhne'
+- id: hi-186
+  section: sec-02-13
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Als Caesar mit seinem Heere noch etwa fünf Millien von der Stadt entfernt war
+- id: hi-187
+  section: sec-02-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 77 Wörtern
+  quote: '**14.** Divitiacus, der nach dem Abzug der Belgier die Truppen der Aeduer entlassen und'
+- id: hi-188
+  section: sec-02-14
+  source: language
+  kind: repetition
+  text: „Aeduer“ 3× innerhalb von 80 Wörtern
+  quote: '**14.** Divitiacus, der nach dem Abzug der Belgier die Truppen der Aeduer entlassen und'
+- id: hi-189
+  section: sec-02-15
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: 'Als sich Caesar nach deren Art und Sitten erkundigte, so erfuhr er: „Handelsleute hätten'
+- id: hi-190
+  section: sec-02-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 66 Wörtern
+  quote: '**16.** Als Caesar drei Tage durch ihr Gebiet gezogen war erfuhr er von Gefangenen,'
+- id: hi-191
+  section: sec-02-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 70 Wörtern
+  quote: Einige dieser Leute hatten, wie man später von Gefangenen erfuhr, in den letzten Tagen
+- id: hi-192
+  section: sec-02-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Um daher gegen räuberische Einfälle der Reiterei ihrer Nachbarn geschützt zu sein hatten sie
+- id: hi-193
+  section: sec-02-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Während sich die letzteren wiederholt in die Wälder zu den Ihrigen zurückzogen, dann wieder
+- id: hi-194
+  section: sec-02-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Kaum hatten die in den Wäldern versteckt lauernden Feinde die vorderste Abtheilung des römischen
+- id: hi-195
+  section: sec-02-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 63 Wörtern
+  quote: '**20.** Jetzt mußte Caesar in Einem Augenblicke Alles thun: es mußte die rothe Fahne'
+- id: hi-196
+  section: sec-02-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 66 Wörtern
+  quote: '**23.** Die Soldaten der neunten und zehnten Legion, welche auf der linken Seite der'
+- id: hi-197
+  section: sec-02-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 82 Wörtern
+  quote: Als jetzt das römische Lager auf diese Weise an der vorderen und an der
+- id: hi-198
+  section: sec-02-23
+  source: language
+  kind: repetition
+  text: „Seite“ 3× innerhalb von 80 Wörtern
+  quote: '**23.** Die Soldaten der neunten und zehnten Legion, welche auf der linken Seite der'
+- id: hi-199
+  section: sec-02-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: '**24.** Zur nämlichen Zeit stießen die römischen Reiter sammt dem leichten Fußvolke, welches, wie'
+- id: hi-200
+  section: sec-02-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 99 Wörtern
+  quote: Als daher die Reiterei der Treverer, welche von ihrem Lande dem Caesar als Unterstützung
+- id: hi-201
+  section: sec-02-24
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-202
+  section: sec-02-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: Bereits waren alle Hauptleute der vierten Cohorte nebst dem Fahnenträger gefallen, das Feldzeichen selbst
+- id: hi-203
+  section: sec-02-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: So verloren auch die Uebrigen den Muth; Manche in den hintersten Reihen verließen geradezu
+- id: hi-204
+  section: sec-02-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Da nahm er einem Soldaten aus dem Hintergliede den Schild, weil er selbst ohne
+- id: hi-205
+  section: sec-02-25
+  source: language
+  kind: repetition
+  text: „Soldaten“ 3× innerhalb von 80 Wörtern
+  quote: Hier sah er daß es seinen Leuten schlimm gieng und daß die Soldaten der
+- id: hi-206
+  section: sec-02-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Als er deßhalb den Kämpfenden die zehnte Legion zu Hülfe schickte und die Soldaten
+- id: hi-207
+  section: sec-02-27
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Man mußte gestehen daß Leute von so außerordentlicher Tapferkeit ein gewisses Recht hatten zu
+- id: hi-208
+  section: sec-02-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: '**28.** Als in dieser Schlacht beinahe der ganze Stamm der Nervier vertilgt ward schickten'
+- id: hi-209
+  section: sec-02-29
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Als nämlich diese den Zug in das römische Gallien und nach Italien machten ließen
+- id: hi-210
+  section: sec-02-30
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Kaum nahmen sie jedoch wahr daß man die Sturmdächer vorwärts schob, einen Belagerungswall aufwarf,
+- id: hi-211
+  section: sec-02-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 82 Wörtern
+  quote: '**31.** Als sie aber sahen wie sich der Thurm bewegte und gegen die Mauern'
+- id: hi-212
+  section: sec-02-32
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: '**32.** Hierauf gab Caesar den Bescheid: „Er werde, wiewohl mehr seiner Gewohnheit gemäß als'
+- id: hi-213
+  section: sec-02-33
+  source: language
+  kind: ai_pattern
+  text: KI-Floskel
+  quote: Sie hatten deßwegen schon früher ihren Plan geschmiedet, und machten um die dritte Nachtwache mit all ihrer Mannschaft,
+- id: hi-214
+  section: sec-02-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 66 Wörtern
+  quote: Sie hatten deßwegen schon früher ihren Plan geschmiedet, und machten um die dritte Nachtwache
+- id: hi-215
+  section: sec-02-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 66 Wörtern
+  quote: Als die Römer, Caesars Anordnungen gemäß, schleunig Feuerzeichen gaben, so eilte man aus den
+- id: hi-216
+  section: sec-02-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: '**34.** Zu derselben Zeit erhielt er von Publius Crassus, den er mit einer Legion'
+- id: hi-217
+  section: sec-02-35
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: '**35.** So war die Empörung in ganz Gallien gedämpft, und es verbreitete sich bei'
+- id: hi-218
+  section: sec-03-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: '**1.** Als Caesar nach Italien gieng, schickte er den Servius Galba mit der zwölften'
+- id: hi-219
+  section: sec-03-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: Da die Feinde nunmehr von allen Seiten Gesandte schickten, Geisel stellten und Frieden schloßen,
+- id: hi-220
+  section: sec-03-01-text
+  source: language
+  kind: repetition
+  text: „Cohorten“ 3× innerhalb von 80 Wörtern
+  quote: Cohorten
+- id: hi-221
+  section: sec-03-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: '**2.** Als einige Tage des Aufenthaltes im Winterlager vorüber waren und Galba einen Befehl'
+- id: hi-222
+  section: sec-03-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: '**3.** Weil nun beim Eintreffen dieser Nachricht das Winterlager mit seinen Verschanzungen noch nicht'
+- id: hi-223
+  section: sec-03-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 74 Wörtern
+  quote: Da eine so gewaltige und drohende Gefahr wider Vermuthen eingetreten, und, wie man sah,
+- id: hi-224
+  section: sec-03-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Darin aber waren sie im Nachtheil daß die Feinde das Treffen verlassen konnten, sobald
+- id: hi-225
+  section: sec-03-04
+  source: language
+  kind: repetition
+  text: „Feinde“ 3× innerhalb von 80 Wörtern
+  quote: Feinde
+- id: hi-226
+  section: sec-03-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: '**5.** Der Kampf hatte schon über sechs Stunden ohne Unterbrechung gedauert; den Römern mangelten'
+- id: hi-227
+  section: sec-03-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: Da eilte Publius Sextius Baculus, der erste Hauptmann in seiner Cohorte, dessen mehrfache schwere
+- id: hi-228
+  section: sec-03-06
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Die Römer schloßen die Feinde, welche das Lager bereits in ihren Händen zu haben
+- id: hi-229
+  section: sec-03-06
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Die Römer schloßen die Feinde, welche das Lager bereits in ihren Händen zu haben
+- id: hi-230
+  section: sec-03-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Als sie deßwegen Caesars Rückkehr erfuhren machten sie, von der Größe der Gefahr überzeugt,
+- id: hi-231
+  section: sec-03-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Sie wußten nämlich daß ihre Landstraßen durch sumpfige Stellen zerschnitten, und die Beschiffung ihres
+- id: hi-232
+  section: sec-03-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Selbst für den Fall daß Alles gegen ihre Erwartung ausfallen sollte glaubten sie immerhin
+- id: hi-233
+  section: sec-03-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: 'Diese waren: die beleidigende Festnahme römischer Ritter; die Empörung nach geschehener Unterwerfung; der Abfall'
+- id: hi-234
+  section: sec-03-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 64 Wörtern
+  quote: Weil er nun wußte daß die Gallier zu Unruhen geneigt wären und sich gar
+- id: hi-235
+  section: sec-03-11
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: '**11.** Zu dem Ende schickte er den Legaten Titus Labienus mit einer Abtheilung seiner'
+- id: hi-236
+  section: sec-03-11
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Dem jungen Decimus Brutus gab er den Befehl über die Flotte und die gallischen
+- id: hi-237
+  section: sec-03-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 78 Wörtern
+  quote: Wenn man aber dennoch das Meer durch Wälle und Dämme zurückdrängte, und diese fast
+- id: hi-238
+  section: sec-03-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Diese Maßregeln konnten sie den größten Theil des Sommers hindurch um so leichter fortsetzen
+- id: hi-239
+  section: sec-03-13
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Als Segel bedienten sie sich der Felle und fein gearbeiteten Leders, entweder aus Mangel
+- id: hi-240
+  section: sec-03-13
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Traf also Caesars Flotte mit solchen Schiffen zusammen, so hatte jene bloß eine größere
+- id: hi-241
+  section: sec-03-13
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Sobald aber der Wind tobte und sie in die hohe See strebten, hatten sie
+- id: hi-242
+  section: sec-03-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: '**14.** Als Caesar mehrere feste Plätze der Veneter weggenommen, aber dabei die Einsicht gewonnen'
+- id: hi-243
+  section: sec-03-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 71 Wörtern
+  quote: Sobald diese angekommen war und von den Feinden erblickt wurde liefen etwa zweihundert und
+- id: hi-244
+  section: sec-03-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: Daß sie mit den Schnäbeln ihrer Schiffe dem Feinde nicht schaden könnten, das wußten
+- id: hi-245
+  section: sec-03-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 64 Wörtern
+  quote: Den übrigen Kampf hatte dann blos die persönliche Tapferkeit zu entscheiden, wobei die Römer
+- id: hi-246
+  section: sec-03-14
+  source: language
+  kind: repetition
+  text: „Schiffe“ 3× innerhalb von 80 Wörtern
+  quote: Schiffe
+- id: hi-247
+  section: sec-03-15
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: Dieses Ereigniß war den Römern zur Vollendung ihres Sieges überaus günstig; denn sie holten
+- id: hi-248
+  section: sec-03-15
+  source: language
+  kind: repetition
+  text: „Schiffe“ 3× innerhalb von 80 Wörtern
+  quote: Schiffe
+- id: hi-249
+  section: sec-03-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: '**17.** Während dieser Vorfälle im Lande der Veneter gelangte Quintus Titurius Sabinus mit den'
+- id: hi-250
+  section: sec-03-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Durch diese Ruhe zog sich der römische Anführer nicht blos die Verachtung der Feinde
+- id: hi-251
+  section: sec-03-17
+  source: language
+  kind: repetition
+  text: „Feinde“ 3× innerhalb von 80 Wörtern
+  quote: Durch diese Ruhe zog sich der römische Anführer nicht blos die Verachtung der Feinde
+- id: hi-252
+  section: sec-03-19
+  source: language
+  kind: repetition
+  text: „Feinde“ 3× innerhalb von 80 Wörtern
+  quote: Dorthin stürmten die Feinde in vollem Laufe, um den Römern alle Zeit zu rauben
+- id: hi-253
+  section: sec-03-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Derselbe wußte aber wohl daß er in Gegenden im Felde stehe wo erst vor
+- id: hi-254
+  section: sec-03-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Daher wurde nicht blos für hinlänglichen Getreidevorrath gesorgt und gallisches Hülfsvolk zu Fuß und
+- id: hi-255
+  section: sec-03-21
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Denn auf der einen Seite glaubten die Sontiaten, stolz auf das Waffenglück in den
+- id: hi-256
+  section: sec-03-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Leiden diese gewaltsamer Weise einen Unfall, so theilen sie mit ihnen entweder dasselbe Schicksal,
+- id: hi-257
+  section: sec-03-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Diese hatten zwar, ob ihrer großen Masse und der geringen Zahl der Römer, im
+- id: hi-258
+  section: sec-03-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: Als demnach der Feind durch sein eigenes Zaudern und die dadurch bewirkte Täuschung in
+- id: hi-259
+  section: sec-03-24
+  source: language
+  kind: repetition
+  text: „Römer“ 4× innerhalb von 80 Wörtern
+  quote: Diese hatten zwar, ob ihrer großen Masse und der geringen Zahl der Römer, im
+- id: hi-260
+  section: sec-03-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 67 Wörtern
+  quote: '**25.** Als man dasselbe erreicht hatte füllten die Soldaten theils die Gräben aus, theils'
+- id: hi-261
+  section: sec-03-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Während übrigens auch die Feinde unablässig und muthig kämpften und ihre Geschosse, weil sie
+- id: hi-262
+  section: sec-03-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: Diese führten also, seinen Befehlen gemäß, die Cohorten welche im römischen Lager als Wache
+- id: hi-263
+  section: sec-03-26
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Diese führten also, seinen Befehlen gemäß, die Cohorten welche im römischen Lager als Wache
+- id: hi-264
+  section: sec-03-28
+  source: language
+  kind: repetition
+  text: „Feind“ 3× innerhalb von 80 Wörtern
+  quote: Feind
+- id: hi-265
+  section: sec-04-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Weil sie überdieß von Jugend auf an kein zwingendes Geschäft, an keine Zucht gewöhnt
+- id: hi-266
+  section: sec-04-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Nicht einmal ausländische Pferde, für die man in Gallien große Vorliebe hegt und große
+- id: hi-267
+  section: sec-04-03
+  source: language
+  kind: repetition
+  text: „Germanen“ 3× innerhalb von 80 Wörtern
+  quote: Germanen
+- id: hi-268
+  section: sec-04-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Sie hatten einige Jahre hindurch die Stürme des Suevenbundes ausgehalten; endlich aber mußten sie
+- id: hi-269
+  section: sec-04-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Als diese, nach allen Versuchen, aus Mangel an Schiffen den Uebergang nicht erzwingen und
+- id: hi-270
+  section: sec-04-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Sie wurden niedergemacht, und mit Hülfe ihrer Schiffe erschienen die Germanen, noch bevor die
+- id: hi-271
+  section: sec-04-04
+  source: language
+  kind: repetition
+  text: „Menapier“ 3× innerhalb von 80 Wörtern
+  quote: Menapier
+- id: hi-272
+  section: sec-04-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Auf solche Gerüchte und dergleichen Gerede fassen sie oft Entschlüsse über die wichtigsten Angelegenheiten,
+- id: hi-273
+  section: sec-04-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: Zwischen Beiden war nur noch ein Weg von wenig Tagen; da kamen Gesandte der
+- id: hi-274
+  section: sec-04-07
+  source: language
+  kind: repetition
+  text: „Germanen“ 3× innerhalb von 80 Wörtern
+  quote: Germanen
+- id: hi-275
+  section: sec-04-07
+  source: language
+  kind: repetition
+  text: „ihnen“ 3× innerhalb von 80 Wörtern
+  quote: ihnen
+- id: hi-276
+  section: sec-04-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Doch solle es ihnen, wenn sie wollten, gestattet sein sich im Gebiete der Ubier
+- id: hi-277
+  section: sec-04-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: '**10.** Die Maas kommt von den Vogesen, die im Gebiete der Lingonen liegen, verbindet'
+- id: hi-278
+  section: sec-04-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: In der Nähe des Oceans, wohin er sich in vielen Mündungen ergießt, trennt sich
+- id: hi-279
+  section: sec-04-11
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Unterdessen ließ er den Befehlshabern der gesammten Reiterei im Vortrab durch Boten den Befehl
+- id: hi-280
+  section: sec-04-11
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: '**11.** Als Caesar noch zwölf Millien vom Feinde entfernt war, kamen die Gesandten der'
+- id: hi-281
+  section: sec-04-11
+  source: language
+  kind: repetition
+  text: „ihnen“ 4× innerhalb von 80 Wörtern
+  quote: ihnen
+- id: hi-282
+  section: sec-04-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 76 Wörtern
+  quote: '**12.** Die Feinde, die blos achthundert Reiter hatten, weil die so über die Maas'
+- id: hi-283
+  section: sec-04-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 66 Wörtern
+  quote: Da sich indessen die römische Reiterei wieder ordnete und von Neuem Stand hielt, so
+- id: hi-284
+  section: sec-04-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Als dieser Mann seinem Bruder, den die Feinde umringten, zu Hülfe kam, befreite er
+- id: hi-285
+  section: sec-04-12
+  source: language
+  kind: repetition
+  text: „Reiter“ 3× innerhalb von 80 Wörtern
+  quote: '**12.** Die Feinde, die blos achthundert Reiter hatten, weil die so über die Maas'
+- id: hi-286
+  section: sec-04-13
+  source: language
+  kind: long_sentence
+  text: Satz mit 66 Wörtern
+  quote: Es kamen nämlich die Germanen in großer Anzahl, besonders alle ihre Häuptlinge und Aeltesten,
+- id: hi-287
+  section: sec-04-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: Sowohl durch die schnelle Ankunft der Römer als wegen der Abwesenheit der Ihrigen plötzlich
+- id: hi-288
+  section: sec-04-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 72 Wörtern
+  quote: '**16.** Der Krieg mit den Germanen war vorüber, und Caesar gedachte aus vielen Gründen'
+- id: hi-289
+  section: sec-04-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Ueberdieß hatte sich jener Theil der Reiterei der Usipeter und Tenchtherer welcher, wie oben
+- id: hi-290
+  section: sec-04-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: Als Caesar diesen eine Botschaft sandte, um die Auslieferung jener Leute, die ihn und
+- id: hi-291
+  section: sec-04-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Endlich baten die Ubier, die unter allen Völkerschaften auf dem rechten Rheinufer die Einzigen
+- id: hi-292
+  section: sec-04-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 94 Wörtern
+  quote: Sollte jedoch Caesar durch ununterbrochene Beschäftigung mit den römischen Staatsabsichten gehindert sein ihnen in
+- id: hi-293
+  section: sec-04-16
+  source: language
+  kind: repetition
+  text: „Rhein“ 3× innerhalb von 80 Wörtern
+  quote: Rhein
+- id: hi-294
+  section: sec-04-16
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: '**16.** Der Krieg mit den Germanen war vorüber, und Caesar gedachte aus vielen Gründen'
+- id: hi-295
+  section: sec-04-16
+  source: language
+  kind: repetition
+  text: „römischen“ 3× innerhalb von 80 Wörtern
+  quote: römischen
+- id: hi-296
+  section: sec-04-16
+  source: language
+  kind: repetition
+  text: „Heeres“ 3× innerhalb von 80 Wörtern
+  quote: Heeres
+- id: hi-297
+  section: sec-04-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 75 Wörtern
+  quote: Wenn diese mit Maschinen in den Fluß gesenkt, in den Grund eingefügt, und mit
+- id: hi-298
+  section: sec-04-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Die beiden Balken der sich in der oberen und unteren Linie gegenüberstehenden Tragbalkenpaare wurden
+- id: hi-299
+  section: sec-04-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Da diese Balken hierdurch auseinander und im Gegentheil auch wieder zusammengehalten wurden, so war
+- id: hi-300
+  section: sec-04-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 75 Wörtern
+  quote: Zu all diesem wurden überdieß an der unteren Seite noch andere Balken schief eingeschlagen,
+- id: hi-301
+  section: sec-04-17
+  source: language
+  kind: repetition
+  text: „Balken“ 3× innerhalb von 80 Wörtern
+  quote: Zwei anderhalb Fuß dicke Balken, welche knapp unten ganz scharf zugespitzt und nach der
+- id: hi-302
+  section: sec-04-17
+  source: language
+  kind: repetition
+  text: „auseinander“ 3× innerhalb von 80 Wörtern
+  quote: auseinander
+- id: hi-303
+  section: sec-04-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 82 Wörtern
+  quote: 'Dagegen erfuhr er von diesen Folgendes: Nachdem die Sueven den Bau der Brücke durch'
+- id: hi-304
+  section: sec-04-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Caesar, der dieß vernahm, glaubte für Ruhm und Vortheil genug gethan zu haben, da
+- id: hi-305
+  section: sec-04-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: '**20.** Obschon der Sommer zu Ende gieng und in ganz Gallien, das nördlich liegt,'
+- id: hi-306
+  section: sec-04-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Für den Fall übrigens daß die Jahreszeit zur Führung eines Krieges nicht ausreichen sollte,
+- id: hi-307
+  section: sec-04-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Obgleich deßhalb Caesar überall her aus Gallien Handelsleute zu sich berufen hatte, konnte er
+- id: hi-308
+  section: sec-04-20
+  source: language
+  kind: repetition
+  text: „Insel“ 3× innerhalb von 80 Wörtern
+  quote: Insel
+- id: hi-309
+  section: sec-04-21
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Nachdem Volusenus die Gegenden Britanniens so gut kennen gelernt hatte als es ihm, der
+- id: hi-310
+  section: sec-04-21
+  source: language
+  kind: repetition
+  text: „ihnen“ 3× innerhalb von 80 Wörtern
+  quote: Caesar schenkte ihnen Gehör, eröffnete ihnen freundliche Aussichten für die Zukunft, und ermunterte sie
+- id: hi-311
+  section: sec-04-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: '**22.** Während Caesar, mit der Ausrüstung seiner Flotte beschäftigt, in jenen Gegenden zubrachte, kamen'
+- id: hi-312
+  section: sec-04-22
+  source: language
+  kind: repetition
+  text: „wegen“ 3× innerhalb von 80 Wörtern
+  quote: wegen
+- id: hi-313
+  section: sec-04-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Während die Reiterei etwas langsam zu Werke gieng kam Caesar selbst ungefähr um zehn
+- id: hi-314
+  section: sec-04-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: Inzwischen berief er die Legaten und Tribunen zu sich, theilte ihnen den Bericht des
+- id: hi-315
+  section: sec-04-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: Caesar befand sich in einer sehr mißlichen Lage, weil seine Schiffe ihrer Größe wegen
+- id: hi-316
+  section: sec-04-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: Als aber die römischen Soldaten besonders der Tiefe des Meeres wegen sich nicht rüstig
+- id: hi-317
+  section: sec-04-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: '**26.** Von beiden Seiten ward heftig gekämpft: die Römer geriethen aber in große Verwirrung,'
+- id: hi-318
+  section: sec-04-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Sobald dann die Römer auf dem Trockenen standen und Alle bei einander waren geschah
+- id: hi-319
+  section: sec-04-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Als sie schon nahe bei der britannischen Küste waren und vom römischen Lager aus
+- id: hi-320
+  section: sec-04-28
+  source: language
+  kind: repetition
+  text: „Küste“ 3× innerhalb von 80 Wörtern
+  quote: Als sie schon nahe bei der britannischen Küste waren und vom römischen Lager aus
+- id: hi-321
+  section: sec-04-29
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Deßhalb wurden zu gleicher Zeit die Kriegsschiffe mit denen Caesar das Heer übergesetzt hatte,
+- id: hi-322
+  section: sec-04-30
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: '**30.** Die britannischen Häuptlinge, welche sich nach dem Treffen versammelt hatten um Caesars Forderungen'
+- id: hi-323
+  section: sec-04-30
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Sie beredeten sich also unter einander und beschloßen den Frieden zu brechen, den Römern
+- id: hi-324
+  section: sec-04-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: So ließ er Tag für Tag aus der Umgegend Getreide in's Lager zusammenbringen, und
+- id: hi-325
+  section: sec-04-31
+  source: language
+  kind: repetition
+  text: „übrigen“ 3× innerhalb von 80 Wörtern
+  quote: übrigen
+- id: hi-326
+  section: sec-04-32
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: '**32.** Während dieser Beschäftigung zog einmal, wie gewöhnlich, eine Legion auf Lebensmittel aus (es'
+- id: hi-327
+  section: sec-04-32
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Als dann die Römer ihre Waffen weggelegt und sich zerstreut hatten, um die Frucht
+- id: hi-328
+  section: sec-04-32
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-329
+  section: sec-04-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 67 Wörtern
+  quote: So entwickeln sie in ihren Treffen die leichte Beweglichkeit der Reiterei und das feste
+- id: hi-330
+  section: sec-04-33
+  source: language
+  kind: repetition
+  text: „Wagen“ 3× innerhalb von 80 Wörtern
+  quote: Wagen
+- id: hi-331
+  section: sec-04-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Die Britannier schickten unterdessen Boten nach allen Gegenden des Landes, hoben die geringe Anzahl
+- id: hi-332
+  section: sec-04-34
+  source: language
+  kind: repetition
+  text: „Römer“ 3× innerhalb von 80 Wörtern
+  quote: '**34.** Als unter solchen Umständen die Römer durch den ganz ungewohnten Kampf in Bestürzung'
+- id: hi-333
+  section: sec-04-34
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-334
+  section: sec-04-37
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: '**37.** Als die Soldaten, etwa dreihundert, aus diesen beiden Schiffen ans Land gestiegen und'
+- id: hi-335
+  section: sec-04-37
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Sobald Caesar im Lager hievon Nachricht erhielt schickte er den Bedrängten seine ganze Reiterei
+- id: hi-336
+  section: sec-04-38
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: Auf der anderen Seite hatten die Legaten Quintus Titurius und Lucius Cotta, welche mit
+- id: hi-337
+  section: sec-05-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: '**1.** Mit dem Jahre da Lucius Domitius und Appius Claudius Consuln waren verließ Caesar'
+- id: hi-338
+  section: sec-05-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: 'Den Maßstab und die Form dieser Fahrzeuge bestimmte er selbst: Um sie nämlich schneller'
+- id: hi-339
+  section: sec-05-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Sogleich bei seiner Ankunft besuchte er sämmtliche Winterlager, und fand daß durch den ganz
+- id: hi-340
+  section: sec-05-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Zu diesem Ende ließ er so viel Soldaten zurück als nöthig schien; er selbst
+- id: hi-341
+  section: sec-05-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Der Letztere begab sich sogleich bei der ersten Nachricht von Caesars und seiner Legionen
+- id: hi-342
+  section: sec-05-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Indutiomarus dagegen sammelte Reiterei und Fußvolk, und ließ Alle welchen die Jahre nicht erlaubten
+- id: hi-343
+  section: sec-05-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Als jedoch einige der Häuptlinge dieses Staates, theils aus Freundschaft mit Cingetorix, theils aus
+- id: hi-344
+  section: sec-05-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 79 Wörtern
+  quote: 'Er schickte deßhalb Gesandte an Caesar, mit der Erklärung: „er habe sich blos aus'
+- id: hi-345
+  section: sec-05-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: '**4.** Obgleich Caesar einsah aus welchem Grunde diese Sprache geführt wurde und was den'
+- id: hi-346
+  section: sec-05-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Denn er war auf der einen Seite überzeugt, Cingetorix habe dieß verdient; auf der
+- id: hi-347
+  section: sec-05-04
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: '**4.** Obgleich Caesar einsah aus welchem Grunde diese Sprache geführt wurde und was den'
+- id: hi-348
+  section: sec-05-04
+  source: language
+  kind: repetition
+  text: „Indutiomarus“ 3× innerhalb von 80 Wörtern
+  quote: Indutiomarus
+- id: hi-349
+  section: sec-05-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: '**5.** Nach diesen Maßregeln erschien Caesar mit seinen Legionen beim Hafen Itius, wo er'
+- id: hi-350
+  section: sec-05-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Auch Reiterei von ganz Gallien kam daselbst zusammen, viertausend Mann stark; ebenso die Häuptlinge
+- id: hi-351
+  section: sec-05-05
+  source: language
+  kind: repetition
+  text: „Gallien“ 3× innerhalb von 80 Wörtern
+  quote: Auch Reiterei von ganz Gallien kam daselbst zusammen, viertausend Mann stark; ebenso die Häuptlinge
+- id: hi-352
+  section: sec-05-06
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Auch hatte Dumnorix in einer Versammlung der Aeduer erklärt, Caesar werde ihm die Herrschaft
+- id: hi-353
+  section: sec-05-06
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Auch machte er ihnen bange, indem er merken ließ, man entblöße ihr Vaterland nicht
+- id: hi-354
+  section: sec-05-06
+  source: language
+  kind: repetition
+  text: „Aeduer“ 3× innerhalb von 80 Wörtern
+  quote: '**6.** Unter diesen befand sich der Aeduer Dumnorix, von dem wir schon oben sprachen'
+- id: hi-355
+  section: sec-05-06
+  source: language
+  kind: repetition
+  text: „Caesar“ 4× innerhalb von 80 Wörtern
+  quote: Ihn vor allen Andern bei sich zu behalten hatte Caesar deßhalb beschlossen weil ihm
+- id: hi-356
+  section: sec-05-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Während er daher etwa fünfundzwanzig Tage dort im Hafen verweilte, weil der Nordwest, der
+- id: hi-357
+  section: sec-05-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 63 Wörtern
+  quote: Caesar erfuhr Solches kaum, als er die Abfahrt einstellte, Alles bei Seite setzte und
+- id: hi-358
+  section: sec-05-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Dumnorix widersetzte sich wirklich, als man ihn zurückführen wollte, vertheidigte sich mit dem Schwerte
+- id: hi-359
+  section: sec-05-07
+  source: language
+  kind: repetition
+  text: „Abfahrt“ 3× innerhalb von 80 Wörtern
+  quote: Abfahrt
+- id: hi-360
+  section: sec-05-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: '**8.** Hierauf ließ Caesar den Labienus mit drei Legionen und zweitausend Reitern auf dem'
+- id: hi-361
+  section: sec-05-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: Obgleich nämlich eine große feindliche Streitmacht zusammengekommen war, so hatte sich dieselbe doch, wie
+- id: hi-362
+  section: sec-05-08
+  source: language
+  kind: same_start
+  text: 3 Sätze hintereinander beginnen mit „Er“
+  quote: Er selbst, an der Spitze von fünf Legionen und einer gleichen Zahl Reiter als
+- id: hi-363
+  section: sec-05-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Er selbst zog um die dritte Nachtwache gegen den Feind, der Flotte wegen um
+- id: hi-364
+  section: sec-05-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Von Caesars Reiterei zurückgeschlagen, versteckten sie sich in dichte Wälder, wo sie einen von
+- id: hi-365
+  section: sec-05-09
+  source: language
+  kind: repetition
+  text: „Schiffe“ 3× innerhalb von 80 Wörtern
+  quote: Schiffe
+- id: hi-366
+  section: sec-05-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 73 Wörtern
+  quote: Als Diese nach einem ziemlich weiten Wege bereits deren Nachtrab im Gesicht hatten, erhielt
+- id: hi-367
+  section: sec-05-11
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Daselbst angekommen, traf er bereits zahlreichere britannische Truppen, die sich von allen Seiten zusammengezogen
+- id: hi-368
+  section: sec-05-11
+  source: language
+  kind: repetition
+  text: „Schiffe“ 3× innerhalb von 80 Wörtern
+  quote: Schiffe
+- id: hi-369
+  section: sec-05-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: '**12.** Der innere Theil Britanniens ist von Leuten bewohnt welche die Sage Eingeborene der'
+- id: hi-370
+  section: sec-05-13
+  source: language
+  kind: repetition
+  text: „Seite“ 4× innerhalb von 80 Wörtern
+  quote: '**13.** Die Insel ist ihrer natürlichen Gestalt nach ein Dreieck, dessen eine Seite gegen'
+- id: hi-371
+  section: sec-05-13
+  source: language
+  kind: repetition
+  text: „liegt“ 3× innerhalb von 80 Wörtern
+  quote: liegt
+- id: hi-372
+  section: sec-05-13
+  source: language
+  kind: repetition
+  text: „Britannien“ 3× innerhalb von 80 Wörtern
+  quote: Britannien
+- id: hi-373
+  section: sec-05-13
+  source: language
+  kind: repetition
+  text: „Millien“ 3× innerhalb von 80 Wörtern
+  quote: Diese ganze Seite ist etwa fünfhundert Millien lang.
+- id: hi-374
+  section: sec-05-15
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: '**15.** Die feindliche Reiterei sammt den Kämpfern der Streitwagen fiel die römische Reiterei auf'
+- id: hi-375
+  section: sec-05-15
+  source: language
+  kind: repetition
+  text: „Cohorten“ 3× innerhalb von 80 Wörtern
+  quote: Caesar schickte den Seinigen zwei Cohorten zu Hülfe, und zwar die ersten Cohorten von
+- id: hi-376
+  section: sec-05-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: '**16.** Da dieses Gefecht im Angesicht des ganzen Heeres und vor dem Lager vorfiel,'
+- id: hi-377
+  section: sec-05-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 67 Wörtern
+  quote: Auch die Reiterei konnte nur mit großer Gefahr den Kampf bestehen, weil die Britannier
+- id: hi-378
+  section: sec-05-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Ueberdieß kämpften die Britannier nie in geschlossenen Haufen, sondern zerstreut und weit von einander,
+- id: hi-379
+  section: sec-05-16
+  source: language
+  kind: repetition
+  text: „Reiterei“ 4× innerhalb von 80 Wörtern
+  quote: Auch die Reiterei konnte nur mit großer Gefahr den Kampf bestehen, weil die Britannier
+- id: hi-380
+  section: sec-05-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Zur Mittagszeit aber, da Caesar drei Legionen und die gesammte Reiterei unter dem Befehle
+- id: hi-381
+  section: sec-05-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: Die Römer aber warfen sie in einem hitzigen Angriffe zurück, und verfolgten sie so
+- id: hi-382
+  section: sec-05-17
+  source: language
+  kind: repetition
+  text: „Legionen“ 3× innerhalb von 80 Wörtern
+  quote: Zur Mittagszeit aber, da Caesar drei Legionen und die gesammte Reiterei unter dem Befehle
+- id: hi-383
+  section: sec-05-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Mit diesen beobachtete er den Zug der Römer, hielt sich von der Hauptstraße etwas
+- id: hi-384
+  section: sec-05-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: So oft hiermit Caesars Reiterei, der Beute wegen und um zu verheeren, sich zu
+- id: hi-385
+  section: sec-05-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Nun blieb nichts übrig als daß Caesar fürder kein zu großes Abgehen vom Zuge
+- id: hi-386
+  section: sec-05-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: '**20.** Aus dem Lande der Trinobanten, welche in jenen Gegenden wohl die Kräftigsten sind,'
+- id: hi-387
+  section: sec-05-20
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: Caesar
+- id: hi-388
+  section: sec-05-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Bei der Nachricht von diesem Treffen schickte Cassivellaunus, indem er die vielen erlittenen Nachtheile
+- id: hi-389
+  section: sec-05-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 64 Wörtern
+  quote: Weil nun Caesar wegen der häufig unerwarteten Empörungen der Gallier den Winter auf dem
+- id: hi-390
+  section: sec-05-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 74 Wörtern
+  quote: Und dieß gelang ihm so gut daß von so vielen Schiffen, so vieler Fahrten
+- id: hi-391
+  section: sec-05-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 65 Wörtern
+  quote: Demnach mußte der Legate Cajus Fabius eine Legion zu den Morinern führen, Quintus Cicero
+- id: hi-392
+  section: sec-05-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Eine Legion die er erst kürzlich jenseits des Padus ausgehoben, nebst fünf weiteren Cohorten,
+- id: hi-393
+  section: sec-05-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Durch solche Vertheilung der Legionen glaubte er am besten dem Mangel der Lebensmittel abhelfen
+- id: hi-394
+  section: sec-05-24
+  source: language
+  kind: repetition
+  text: „Lucius“ 3× innerhalb von 80 Wörtern
+  quote: Lucius
+- id: hi-395
+  section: sec-05-24
+  source: language
+  kind: repetition
+  text: „Befehle“ 3× innerhalb von 80 Wörtern
+  quote: Befehle
+- id: hi-396
+  section: sec-05-24
+  source: language
+  kind: repetition
+  text: „Legionen“ 3× innerhalb von 80 Wörtern
+  quote: Legionen
+- id: hi-397
+  section: sec-05-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Als sie nämlich dem Sabinus und Cotta an der Grenze ihrer Herrschaft Ergebenheit bezeugt
+- id: hi-398
+  section: sec-05-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Da jedoch die Römer schnell zu den Waffen griefen, den Wall bestiegen, und dadurch
+- id: hi-399
+  section: sec-05-27
+  source: language
+  kind: long_sentence
+  text: Satz mit 67 Wörtern
+  quote: Was den Angriff auf das römische Lager betreffe, so habe er nicht nach eigenem
+- id: hi-400
+  section: sec-05-27
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Wie er nun auf dieser Seite der Schuldigkeit gegen das Vaterland Genüge geleistet, so
+- id: hi-401
+  section: sec-05-27
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Es komme also blos auf ihren Entschluß an ob sie, ehe es die Nachbarn
+- id: hi-402
+  section: sec-05-27
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Das verspreche und versichere er eidlich daß er ihnen durch sein Gebiet sicheren Durchzug
+- id: hi-403
+  section: sec-05-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 83 Wörtern
+  quote: Lucius Aurunculejus und mehrere Kriegstribunen nebst den Hauptleuten ersten Ranges hielten dafür, man dürfe
+- id: hi-404
+  section: sec-05-29
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: 'Er sehe nicht auf die Anregung durch den Feind, sondern auf die Sache selbst:'
+- id: hi-405
+  section: sec-05-30
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: '**30.** Nach dieser Verhandlung für und wider und bei der heftigen Hartnäckigkeit Cotta''s und'
+- id: hi-406
+  section: sec-05-30
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Diese hier werden es empfinden, und von dir Genugthuung fordern, wenn sie unglücklich sind;
+- id: hi-407
+  section: sec-05-32
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: '**32.** Die Feinde, welche aus dem nächtlichen Geräusche und Wachen den bevorstehenden Abzug der'
+- id: hi-408
+  section: sec-05-32
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Als nun der größere Theil des römischen Zuges in ein großes Thal hinabgestiegen war,
+- id: hi-409
+  section: sec-05-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: '**33.** Nun gerieth Titurius, der nicht weiter geblickt hatte, in Schrecken, lief hin und'
+- id: hi-410
+  section: sec-05-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: '**34.** Besonnener handelten die Feinde, deren Anführer nach allen Punkten bekannt machen ließen, Keiner'
+- id: hi-411
+  section: sec-05-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Kaum aber hatte Ambiorix dieß bemerkt, als er Befehl gab blos aus der Ferne
+- id: hi-412
+  section: sec-05-34
+  source: language
+  kind: repetition
+  text: „Römer“ 3× innerhalb von 80 Wörtern
+  quote: Römer
+- id: hi-413
+  section: sec-05-34
+  source: language
+  kind: repetition
+  text: „ihnen“ 3× innerhalb von 80 Wörtern
+  quote: ihnen
+- id: hi-414
+  section: sec-05-35
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Indessen, ob sie gleich von so vielen Nachtheilen bedrängt wurden und viele Wunden erhielten,
+- id: hi-415
+  section: sec-05-35
+  source: language
+  kind: repetition
+  text: „theils“ 3× innerhalb von 80 Wörtern
+  quote: theils
+- id: hi-416
+  section: sec-05-36
+  source: language
+  kind: repetition
+  text: „Titurius“ 4× innerhalb von 80 Wörtern
+  quote: '**36.** Durch diese Lage ward Quintus Titurius bewogen den Ambiorix, welchen er aus der'
+- id: hi-417
+  section: sec-05-36
+  source: language
+  kind: repetition
+  text: „Soldaten“ 3× innerhalb von 80 Wörtern
+  quote: Soldaten
+- id: hi-418
+  section: sec-05-36
+  source: language
+  kind: repetition
+  text: „werde“ 4× innerhalb von 80 Wörtern
+  quote: Die Schonung der römischen Soldaten werde sich, wie er hoffe, von seinen Leuten auswirken
+- id: hi-419
+  section: sec-05-37
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-420
+  section: sec-05-38
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Er erzählte den Verlauf der Sache, brachte die Aduatuker zum Aufstand, und zog am
+- id: hi-421
+  section: sec-05-39
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Sie schicken eilends zu den Ceutronen, Grudiern, Levakern, Pleumoriern und Geidunen, die Alle unter
+- id: hi-422
+  section: sec-05-40
+  source: language
+  kind: repetition
+  text: „folgenden“ 3× innerhalb von 80 Wörtern
+  quote: Den folgenden Tag bestürmten die Feinde, deren Truppen sich unterdessen sehr verstärkten, das Lager
+- id: hi-423
+  section: sec-05-41
+  source: language
+  kind: repetition
+  text: „Cicero“ 3× innerhalb von 80 Wörtern
+  quote: '**41.** Jetzt erklärten dem Cicero die Führer und Vornehmsten der Nervier, welche einigen Zutritt'
+- id: hi-424
+  section: sec-05-43
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Es setzte ihnen zwar das Feuer von allen Seiten zu; sie wurden mit einer
+- id: hi-425
+  section: sec-05-43
+  source: language
+  kind: long_sentence
+  text: Satz mit 73 Wörtern
+  quote: Als das Feuer etwas nachließ und an einer Stelle ein Thurm der Feinde so
+- id: hi-426
+  section: sec-05-44
+  source: language
+  kind: repetition
+  text: „Vorenus“ 3× innerhalb von 80 Wörtern
+  quote: Vorenus
+- id: hi-427
+  section: sec-05-46
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: '**46.** Caesar, welcher den Brief etwa um fünf Uhr Abends erhielt, schickte sogleich einen'
+- id: hi-428
+  section: sec-05-46
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: '**46.** Caesar, welcher den Brief etwa um fünf Uhr Abends erhielt, schickte sogleich einen'
+- id: hi-429
+  section: sec-05-46
+  source: language
+  kind: repetition
+  text: „Legion“ 3× innerhalb von 80 Wörtern
+  quote: Legion
+- id: hi-430
+  section: sec-05-47
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Labienus, welcher Nachricht von dem Tode des Titurius und der Niederlage der Cohorten hatte,
+- id: hi-431
+  section: sec-05-47
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Er schrieb also an Caesar zurück, mit welcher Gefahr er seine Legion aus dem
+- id: hi-432
+  section: sec-05-48
+  source: language
+  kind: repetition
+  text: „Brief“ 3× innerhalb von 80 Wörtern
+  quote: Er beredete hierauf einen gallischen Reiter durch große Belohnungen einen Brief an Cicero zu
+- id: hi-433
+  section: sec-05-49
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Obgleich nun dasselbe schon an und für sich klein war, da er kaum siebentausend
+- id: hi-434
+  section: sec-05-49
+  source: language
+  kind: repetition
+  text: „Caesar“ 4× innerhalb von 80 Wörtern
+  quote: Caesar
+- id: hi-435
+  section: sec-05-50
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: '**50.** Es fielen diesen Tag zwar kleine Reitergefechte am Wasser vor, beide Heere aber'
+- id: hi-436
+  section: sec-05-50
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-437
+  section: sec-05-51
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Dabei bewiesen sie eine solche Verachtung der Römer daß sie, im Glauben man könne
+- id: hi-438
+  section: sec-05-52
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Man müsse, sprach er, den durch die Schuld und Unbesonnenheit eines Legaten erlittenen Nachtheil
+- id: hi-439
+  section: sec-05-52
+  source: language
+  kind: repetition
+  text: „Cicero“ 3× innerhalb von 80 Wörtern
+  quote: Cicero
+- id: hi-440
+  section: sec-05-53
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: '**53.** Unterdessen kam das Gerücht von Caesars Siege so unglaublich schnell zu Labienus daß'
+- id: hi-441
+  section: sec-05-53
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: Unter Anderem wurde ihm von dem Legaten Lucius Roscius, den er an die Spitze
+- id: hi-442
+  section: sec-05-53
+  source: language
+  kind: repetition
+  text: „Labienus“ 3× innerhalb von 80 Wörtern
+  quote: '**53.** Unterdessen kam das Gerücht von Caesars Siege so unglaublich schnell zu Labienus daß'
+- id: hi-443
+  section: sec-05-54
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Die Senonen, ein besonders mächtiger und angesehener gallischer Volksstamm, wollten in Folge eines gemeinsamen
+- id: hi-444
+  section: sec-05-54
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: So viel vermochte bei diesen Leuten blos der einzige Umstand daß sich einige Urheber
+- id: hi-445
+  section: sec-05-54
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Uebrigens weiß ich nicht ob man sich eben über diese Empörungen sehr wundern darf,
+- id: hi-446
+  section: sec-05-55
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: '**55.** Die Treverer, an ihrer Spitze Indutiomarus, schickten während des Winters ohne Unterlaß Gesandte'
+- id: hi-447
+  section: sec-05-55
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Es ließ sich aber dennoch keine germanische Völkerschaft bereden über den Rhein zu ziehen;
+- id: hi-448
+  section: sec-05-56
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: '**56.** Er sah daraus daß man ihn suche, und wußte daß auf der einen'
+- id: hi-449
+  section: sec-05-56
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Hierauf machte er den Versammelten bekannt daß ihn die Senonen, Carnuten und mehrere andere
+- id: hi-450
+  section: sec-05-57
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Sobald er daher durch Cingetorix und dessen Verwandte von der Rede unterrichtet wurde welche
+- id: hi-451
+  section: sec-05-58
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: '**58.** Obgleich Indutiomarus mit täglich wachsender Geringschätzung sich immer näher an das Lager wagte,'
+- id: hi-452
+  section: sec-05-58
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: Auf einmal ließ Labienus seine Reiterei aus zwei Thoren ausfallen, mit dem gemessensten Befehle,
+- id: hi-453
+  section: sec-05-58
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: '**58.** Obgleich Indutiomarus mit täglich wachsender Geringschätzung sich immer näher an das Lager wagte,'
+- id: hi-454
+  section: sec-06-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Zugleich ersuchte er den Proconsul Cnejus Pompejus, die Truppen die dieser als Consul in
+- id: hi-455
+  section: sec-06-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Caesar glaubte nämlich es sei auch für die Zukunft wichtig in Gallien die Meinung
+- id: hi-456
+  section: sec-06-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: 'Caesar sah also überall Vorbereitung zu Feindseligkeiten: die Nervier, Aduatuker, Menapier, nebst den verbündeten'
+- id: hi-457
+  section: sec-06-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 64 Wörtern
+  quote: '**3.** Noch vor Ende des Winters brach er darum mit den vier nächsten Legionen,'
+- id: hi-458
+  section: sec-06-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Als aber bei dem Landtage ganz Galliens, den er jetzt wie gewöhnlich zu Anfang
+- id: hi-459
+  section: sec-06-03
+  source: language
+  kind: repetition
+  text: „Senonen“ 3× innerhalb von 80 Wörtern
+  quote: Senonen
+- id: hi-460
+  section: sec-06-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: '**4.** Bei der Nachricht von seiner Ankunft befahl das Haupt der ganzen Empörung, Acco,'
+- id: hi-461
+  section: sec-06-04
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: Caesar
+- id: hi-462
+  section: sec-06-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: Diesem Plane zufolge schickte Caesar das Gepäck seiner ganzen Armee zu Labienus in das
+- id: hi-463
+  section: sec-06-05
+  source: language
+  kind: repetition
+  text: „Ambiorix“ 3× innerhalb von 80 Wörtern
+  quote: Ambiorix
+- id: hi-464
+  section: sec-06-05
+  source: language
+  kind: repetition
+  text: „Caesar“ 4× innerhalb von 80 Wörtern
+  quote: Weil übrigens Caesar gewiß wußte daß Ambiorix kein entscheidendes Treffen liefern werde, so richtete
+- id: hi-465
+  section: sec-06-06
+  source: language
+  kind: repetition
+  text: „ließ“ 3× innerhalb von 80 Wörtern
+  quote: ließ
+- id: hi-466
+  section: sec-06-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Labienus, der diesen Plan der Feinde durchschaute, ließ zur Bedeckung des Gepäckes fünf Cohorten
+- id: hi-467
+  section: sec-06-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Während derselben Nacht entdeckte dann Labienus den versammelten Kriegstribunen und Hauptleuten seinen wahren Plan,
+- id: hi-468
+  section: sec-06-07
+  source: language
+  kind: repetition
+  text: „Labienus“ 3× innerhalb von 80 Wörtern
+  quote: Labienus
+- id: hi-469
+  section: sec-06-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 66 Wörtern
+  quote: '**8.** Kaum hatte die römische Nachhut das Lager verlassen, als die Gallier einander zuriefen,'
+- id: hi-470
+  section: sec-06-08
+  source: language
+  kind: repetition
+  text: „Feind“ 3× innerhalb von 80 Wörtern
+  quote: Feind
+- id: hi-471
+  section: sec-06-09
+  source: language
+  kind: repetition
+  text: „früher“ 3× innerhalb von 80 Wörtern
+  quote: Er ließ deßhalb etwas oberhalb der Stelle wo er früher sein Heer hinübergeführt hatte
+- id: hi-472
+  section: sec-06-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: Auf diese Nachricht hin sorgte Caesar für Lebensmittel, wählte sich einen vortheilhaften Platz zum
+- id: hi-473
+  section: sec-06-11
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Ueberall in Gallien trifft man Parteiung, nicht nur in allen Staaten, Bezirken und Gemeinden,
+- id: hi-474
+  section: sec-06-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: In mehreren Treffen glücklich bekamen sie, da der gesammte Adel der Aeduer umgebracht war,
+- id: hi-475
+  section: sec-06-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Weil man nämlich sah daß diese bei Caesar in gleicher Gunst wie die Aeduer
+- id: hi-476
+  section: sec-06-12
+  source: language
+  kind: repetition
+  text: „Aeduer“ 5× innerhalb von 80 Wörtern
+  quote: Aeduer
+- id: hi-477
+  section: sec-06-12
+  source: language
+  kind: repetition
+  text: „Remer“ 3× innerhalb von 80 Wörtern
+  quote: An ihre Stelle traten die Remer.
+- id: hi-478
+  section: sec-06-13
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Wer so ausgeschlossen ist wird als Gottloser und Verbrecher behandelt; Alle gehen ihnen aus
+- id: hi-479
+  section: sec-06-13
+  source: language
+  kind: repetition
+  text: „ihnen“ 3× innerhalb von 80 Wörtern
+  quote: Zu ihnen begibt sich des Unterrichts wegen eine Menge junger Leute, und sie stehen
+- id: hi-480
+  section: sec-06-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: 'Dieß geschieht, wie ich glaube, aus zwei Gründen: einmal weil sie verhindern wollen daß'
+- id: hi-481
+  section: sec-06-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Ueberdieß lehren sie noch Vieles über die Gestirne und ihren Lauf, über die Größe
+- id: hi-482
+  section: sec-06-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Besonders angenehm, glaubt man, sei den unsterblichen Göttern die Opferung von solchen Menschen die
+- id: hi-483
+  section: sec-06-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: Nach dem Siege opfern sie die erbeuteten Thiere, die übrigen Gegenstände aber häufen sie
+- id: hi-484
+  section: sec-06-18
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: In anderen Gewohnheiten des Lebens unterscheiden sie sich von den übrigen Völkern auch dadurch
+- id: hi-485
+  section: sec-06-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: Die Männer haben Gewalt über Leben und Tod ihrer Weiber wie ihrer Kinder; und
+- id: hi-486
+  section: sec-06-19
+  source: language
+  kind: same_start
+  text: 3 Sätze hintereinander beginnen mit „Die“
+  quote: Die Männer haben Gewalt über Leben und Tod ihrer Weiber wie ihrer Kinder; und
+- id: hi-487
+  section: sec-06-20
+  source: language
+  kind: same_start
+  text: 3 Sätze hintereinander beginnen mit „Die“
+  quote: '**20.** Die Staaten welche für wohlregiert gelten haben das strenge Gesetz daß Jeder der'
+- id: hi-488
+  section: sec-06-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 85 Wörtern
+  quote: 'Unter Anderem: damit die Leute nicht, durch ununterbrochene Bewohnung und Bebauung derselben Gegend verlockt'
+- id: hi-489
+  section: sec-06-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Sie sehen es nämlich als einen besonderen Beweis der Tapferkeit an wenn ihre Nachbarn
+- id: hi-490
+  section: sec-06-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Wenn einer der Häuptlinge in der allgemeinen Versammlung erklärt, er wolle sich an die
+- id: hi-491
+  section: sec-06-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Den Gastfreund zu verletzen gilt für ein großes Verbrechen, und es mag Einer zu
+- id: hi-492
+  section: sec-06-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: Der Anfang ist im Gebiet der Helvetier, Nemeter und Rauraker; dann läuft das Gebirge
+- id: hi-493
+  section: sec-06-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Man gibt sich deßhalb viele Mühe sie in Gruben zu fangen und zu tödten,
+- id: hi-494
+  section: sec-06-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Der Auerochs wird übrigens nie zahm und gewöhnt sich nicht an die Menschen, auch
+- id: hi-495
+  section: sec-06-29
+  source: language
+  kind: long_sentence
+  text: Satz mit 69 Wörtern
+  quote: Um aber dem Feinde dennoch nicht alle Besorgnisse vor einer Rückkehr zu benehmen, und
+- id: hi-496
+  section: sec-06-30
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: Denn wie es ein ganz besonderer Zufall war daß Basilus, dessen Ankunft man erst
+- id: hi-497
+  section: sec-06-30
+  source: language
+  kind: repetition
+  text: „Ambiorix“ 3× innerhalb von 80 Wörtern
+  quote: Ambiorix
+- id: hi-498
+  section: sec-06-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: '**31.** Es ist zweifelhaft ob Ambiorix seine Truppen aus Bedacht nicht zusammenzog, weil er'
+- id: hi-499
+  section: sec-06-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Die Einen flohen deßhalb in die Ardennen, Andere in weite Sumpfgegenden; die Bewohner der
+- id: hi-500
+  section: sec-06-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Catuvolcus, König einer Hälfte des Eburonenlandes, Theilnehmer an der Empörung des Ambiorix, seines hohen
+- id: hi-501
+  section: sec-06-32
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: '**32.** Die Segner und Condruser, aus dem Volke der Germanen und dazuzählend, aber zwischen'
+- id: hi-502
+  section: sec-06-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: '**33.** Den einen Drittheil des römischen Heeres, aus drei Legionen bestehend, mußte hierauf Titus'
+- id: hi-503
+  section: sec-06-33
+  source: language
+  kind: repetition
+  text: „Legionen“ 3× innerhalb von 80 Wörtern
+  quote: '**33.** Den einen Drittheil des römischen Heeres, aus drei Legionen bestehend, mußte hierauf Titus'
+- id: hi-504
+  section: sec-06-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Solche Punkte kannten die in der Nähe Wohnenden genau, und dieser Umstand machte auf
+- id: hi-505
+  section: sec-06-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 67 Wörtern
+  quote: Wollte Caesar der Sache schnell ein Ende machen und den ganzen Stamm dieses frevelhaften
+- id: hi-506
+  section: sec-06-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: Caesar ließ also durch Botschafter und die Aussicht auf Beute alle Nachbarn der Eburonen
+- id: hi-507
+  section: sec-06-34
+  source: language
+  kind: repetition
+  text: „nirgends“ 3× innerhalb von 80 Wörtern
+  quote: '**34.** Wie wir früher bemerkten, hatten die Feinde nirgends ein ordentliches Heer, nirgends einen'
+- id: hi-508
+  section: sec-06-35
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Die Sugambrer, Nachbarn des Rheines, und, wie oben gemeldet wurde, Beschützer der Tenchtherer und
+- id: hi-509
+  section: sec-06-36
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: Er schickte also fünf Cohorten, Getreide zu holen, auf die nächsten Saatfelder, die vom
+- id: hi-510
+  section: sec-06-36
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-511
+  section: sec-06-37
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: 'Der Eine schreit: das Lager ist verloren; ein Anderer behauptet, Heer und Feldherr seien'
+- id: hi-512
+  section: sec-06-37
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-513
+  section: sec-06-39
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Auf der anderen Seite standen die Feinde beim Anblick der in der Ferne erscheinenden
+- id: hi-514
+  section: sec-06-40
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Den römischen Ritter Cajus Trebonius an ihrer Spitze brachen sie nach wechselseitiger Ermunterung mitten
+- id: hi-515
+  section: sec-06-40
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Noch ohne alle Erfahrung im Kriege waren sie zu schwach um den einmal gefaßten
+- id: hi-516
+  section: sec-06-41
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: So sehr hatte die Furcht Alle ergriffen daß sie, fast ohne alle Besinnung, geradezu
+- id: hi-517
+  section: sec-06-43
+  source: language
+  kind: long_sentence
+  text: Satz mit 84 Wörtern
+  quote: So entstand die Hoffnung ihn zu erhaschen, und die welche dadurch bei Caesar den
+- id: hi-518
+  section: sec-07-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: In Wäldern und an abgelegenen Orten versammelten sich zahlreich ihre Häuptlinge und klagten über
+- id: hi-519
+  section: sec-07-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Weil man aber in diesem Augenblick für die Geheimhaltung ihres Planes einander keine Bürgschaft
+- id: hi-520
+  section: sec-07-03
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: '**3.** Sobald der Tag erschien überfielen die Carnuten unter Anführung des Cotuatus und Conetodunus,'
+- id: hi-521
+  section: sec-07-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Allein Vercingetorix, welchen sein Oheim Gobannitio und die übrigen Häuptlinge zurückhielten und endlich aus
+- id: hi-522
+  section: sec-07-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Er ließ sich von den Seinigen König nennen und schickte nach allen Orten hin
+- id: hi-523
+  section: sec-07-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Einstimmig überträgt man ihm den Oberbefehl, durch dessen Besitz mächtig er von diesen sämmtlichen
+- id: hi-524
+  section: sec-07-04
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Wer ein größeres Verbrechen verübte wurde durch Feuertod und alle mögliche Qualen hingerichtet; bei
+- id: hi-525
+  section: sec-07-04
+  source: language
+  kind: repetition
+  text: „Vercingetorix“ 3× innerhalb von 80 Wörtern
+  quote: '**4.** Aehnlich handelte Vercingetorix, ein junger Arverner von höchster Macht, Sohn des Celtillus, welcher'
+- id: hi-526
+  section: sec-07-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: '**5.** Als er durch diese Schrecknisse in Kurzem ein Heer zusammengebracht schickte er den'
+- id: hi-527
+  section: sec-07-05
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Endlich kehrten sie wieder heim und meldeten den römischen Legaten, sie hätten aus Mißtrauen
+- id: hi-528
+  section: sec-07-06
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Wollte er seine Legionen zu sich in das römische Gallien kommen lassen, so wußte
+- id: hi-529
+  section: sec-07-06
+  source: language
+  kind: repetition
+  text: „Gallien“ 3× innerhalb von 80 Wörtern
+  quote: '**6.** Von all diesem erhielt Caesar in Italien Nachricht, und brach jetzt nach Gallien'
+- id: hi-530
+  section: sec-07-07
+  source: language
+  kind: repetition
+  text: „Narbo“ 3× innerhalb von 80 Wörtern
+  quote: Narbo
+- id: hi-531
+  section: sec-07-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Der Cevennawald, die Grenze zwischen den Arvernern und Helviern, war in dieser rauhesten Jahreszeit
+- id: hi-532
+  section: sec-07-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Da sich diese ganz unvermuthet überfallen sahen, weil sie sich durch die Cevenna, wie
+- id: hi-533
+  section: sec-07-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Vercingetorix erhielt bald Nachricht davon, und die bestürzten Arverner lagen ihm in Masse an,
+- id: hi-534
+  section: sec-07-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Mit der schon früher dorthin geschickten Reiterei, die bei frischen Kräften war, zog er
+- id: hi-535
+  section: sec-07-09
+  source: language
+  kind: repetition
+  text: „Reiterei“ 3× innerhalb von 80 Wörtern
+  quote: Reiterei
+- id: hi-536
+  section: sec-07-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: '**10.** Diese Wendung der Dinge setzte Caesar bei seiner Entschließung in große Verlegenheit, da,'
+- id: hi-537
+  section: sec-07-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Wie nun die Geisel zum Theil schon übergeben waren und man sich noch mit
+- id: hi-538
+  section: sec-07-12
+  source: language
+  kind: repetition
+  text: „Waffen“ 3× innerhalb von 80 Wörtern
+  quote: Waffen
+- id: hi-539
+  section: sec-07-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Die Römer hingegen würden sich entweder des Mangels nicht erwehren können, oder mit großer
+- id: hi-540
+  section: sec-07-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Orte die nicht durch Werke der Befestigung und durch ihre Lage gegen jede Gefahr
+- id: hi-541
+  section: sec-07-14
+  source: language
+  kind: repetition
+  text: „werde“ 3× innerhalb von 80 Wörtern
+  quote: werde
+- id: hi-542
+  section: sec-07-14
+  source: language
+  kind: repetition
+  text: „Römer“ 3× innerhalb von 80 Wörtern
+  quote: Futter könne man jetzt keines mähen; die Römer müßten sich deßhalb nothwendig zertheilen, um
+- id: hi-543
+  section: sec-07-15
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Die Bituriger warfen sich den Versammelten zu Füßen, damit man sie nicht nöthige diese
+- id: hi-544
+  section: sec-07-16
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Alle römischen Truppen die auf Futter und Getreide ausgiengen wurden beobachtet; wenn sie nothgedrungen
+- id: hi-545
+  section: sec-07-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Diese Armuth der Bojer, diese treulose Nachlässigkeit der Aeduer, und das frühere Niederbrennen der
+- id: hi-546
+  section: sec-07-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 77 Wörtern
+  quote: Ja, als Caesar sich bei den Belagerungsarbeiten an die einzelnen Legionen wendete und erklärte,
+- id: hi-547
+  section: sec-07-18
+  source: language
+  kind: long_sentence
+  text: Satz mit 63 Wörtern
+  quote: '**18.** Schon waren Caesars Thürme hart an die Festung angerückt, als er durch Gefangene'
+- id: hi-548
+  section: sec-07-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Sah man daher die Nähe ihres Standpunktes, so mochte man glauben sie wären zu
+- id: hi-549
+  section: sec-07-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: '**20.** Vercingetorix wurde bei seiner Zurückunft der Verrätherei beschuldigt, weil er den Römern sich'
+- id: hi-550
+  section: sec-07-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 67 Wörtern
+  quote: Die Reiterei habe man in einer morastigen Gegend entbehren können, während sie ihm dort
+- id: hi-551
+  section: sec-07-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: Seien die Römer durch Zufall in den Weg gekommen, so müsse man dem Glücke
+- id: hi-552
+  section: sec-07-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Er brauche nicht als Verräther von Caesar eine Herrschaft zu erlangen die er durch
+- id: hi-553
+  section: sec-07-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 72 Wörtern
+  quote: Schon vorher unterrichtet was sie auf seine Fragen antworten mußten, erklärten diese, sie seien
+- id: hi-554
+  section: sec-07-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: „Dieß Alles habt ihr also, sprach nun Vercingetorix, bloß mir zu verdanken, den ihr
+- id: hi-555
+  section: sec-07-21
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: In Folge eines alsbald gefaßten Beschlusses sollten zehntausend, aus allen gallischen Truppen auserlesene, Krieger
+- id: hi-556
+  section: sec-07-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Die ganze Mauer der Festung hatten sie überall mit Bretterthürmen bedeckt und diese mit
+- id: hi-557
+  section: sec-07-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: In dem Maße als der tägliche Erdaufwurf die Thürme der Römer erhob suchten auch
+- id: hi-558
+  section: sec-07-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Wenn diese Sachen so hingelegt und fest mit einander in Eins verbunden sind, dann
+- id: hi-559
+  section: sec-07-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: Auf der anderen Seite aber hat diese Bauart in Ansehung der Brauchbarkeit und der
+- id: hi-560
+  section: sec-07-23
+  source: language
+  kind: repetition
+  text: „Balken“ 3× innerhalb von 80 Wörtern
+  quote: Zuerst werden gerade Balken ihrer ganzen Länge nach in gleichen Entfernungen, immer zwei Schuh
+- id: hi-561
+  section: sec-07-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 54 Wörtern
+  quote: '**24.** Obgleich zu diesen vielen Schwierigkeiten der Belagerung noch der Umstand kam daß die'
+- id: hi-562
+  section: sec-07-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 72 Wörtern
+  quote: Als derselbe beinahe die Mauer der Feinde erreichte und Caesar seiner Gewohnheit gemäß die
+- id: hi-563
+  section: sec-07-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Weil jedoch nach getroffener Einrichtung stets zwei Legionen die Wache hatten und noch mehrere
+- id: hi-564
+  section: sec-07-24
+  source: language
+  kind: repetition
+  text: „Mauer“ 3× innerhalb von 80 Wörtern
+  quote: Als derselbe beinahe die Mauer der Feinde erreichte und Caesar seiner Gewohnheit gemäß die
+- id: hi-565
+  section: sec-07-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: '**25.** Schon war der übrige Theil der Nacht vorüber, und der Kampf dauerte an'
+- id: hi-566
+  section: sec-07-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Ein Gallier der vor dem Stadtthore stand und einem der Thürme gegenüber die ihm
+- id: hi-567
+  section: sec-07-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Und wirklich waren sie des Nachts schon im Begriff sich dazu anzuschicken, als die
+- id: hi-568
+  section: sec-07-27
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: '**27.** Am folgenden Tage ließ Caesar einen der Thürme vorschieben und die begonnenen Belagerungswerke'
+- id: hi-569
+  section: sec-07-27
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Seine Legionen, die von den Schirmdächern geschützt im Verborgenen schlagfertig unter den Waffen standen,
+- id: hi-570
+  section: sec-07-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 66 Wörtern
+  quote: Als sie aber Niemanden auf den ebenen Stadtplatz herabrücken, sondern vielmehr die Mauer ringsherum
+- id: hi-571
+  section: sec-07-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Er hatte ferne von seinem Lager an der Straße seine Getreuen und die Häuptlinge
+- id: hi-572
+  section: sec-07-28
+  source: language
+  kind: repetition
+  text: „Stadt“ 3× innerhalb von 80 Wörtern
+  quote: Stadt
+- id: hi-573
+  section: sec-07-29
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: '**29.** Am folgenden Tage suchte Vercingetorix sie Alle in einer allgemeinen Versammlung zu trösten'
+- id: hi-574
+  section: sec-07-29
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Sie selbst würden ihm das Zeugniß geben daß er nie für die Vertheidigung von
+- id: hi-575
+  section: sec-07-29
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Er werde nämlich auch die gallischen Stämme die bisher nicht zum Ganzen gehalten durch
+- id: hi-576
+  section: sec-07-30
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Zugleich faßte man in Folge seiner Versicherung die Hoffnung auch die übrigen Völkerschaften zu
+- id: hi-577
+  section: sec-07-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Um den Abgang im Heere wieder zu ersetzen, befahl er daß die einzelnen Staaten
+- id: hi-578
+  section: sec-07-31
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: So ersetzte er den bei Avaricum erlittenen Verlust schnell, und es stieß noch zu
+- id: hi-579
+  section: sec-07-32
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Die Sachen ständen sehr bedenklich, weil bei ihnen seit den ältesten Zeiten für die
+- id: hi-580
+  section: sec-07-32
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Der Eine sei Convictolitavis, ein mächtiger und angesehener Mann in den kräftigsten Jahren; der
+- id: hi-581
+  section: sec-07-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Um also zu verhindern daß eine so bedeutende und mit den Römern so eng
+- id: hi-582
+  section: sec-07-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Da aber bei den Aeduern die obersten Beamten des Staates verfassungsmäßig nicht aus dem
+- id: hi-583
+  section: sec-07-33
+  source: language
+  kind: long_sentence
+  text: Satz mit 88 Wörtern
+  quote: Als daselbst fast alle Staatsbürger erschienen und Caesar Aufklärung erhielt daß man zur Wahl
+- id: hi-584
+  section: sec-07-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Sein eigenes Heer theilte er in zwei Theile, indem vier Legionen unter Labienus zu
+- id: hi-585
+  section: sec-07-35
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Als er aus der Tageszeit muthmaßte, seine Truppen, denen er den Befehl gegeben so
+- id: hi-586
+  section: sec-07-35
+  source: language
+  kind: repetition
+  text: „Legionen“ 3× innerhalb von 80 Wörtern
+  quote: Dort blieb er am folgenden Tage mit zwei Legionen im Verborgenen stehen, während seine
+- id: hi-587
+  section: sec-07-36
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Weil nun dieser Hügel von einer nicht gar starken Abtheilung gallischer Truppen besetzt war,
+- id: hi-588
+  section: sec-07-37
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: '**37.** Während dieß vor Gergovia geschah hatte sich der Aeduer Convictolitavis, dem nach der'
+- id: hi-589
+  section: sec-07-37
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Ihnen gab er Antheil an den Geschenken, und erinnerte daran daß sie durch ihre
+- id: hi-590
+  section: sec-07-37
+  source: language
+  kind: repetition
+  text: „Aeduer“ 3× innerhalb von 80 Wörtern
+  quote: '**37.** Während dieß vor Gergovia geschah hatte sich der Aeduer Convictolitavis, dem nach der'
+- id: hi-591
+  section: sec-07-38
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: 'Diese setzten der Menge das Nämliche was Litavicus erwähnt hatte auseinander: „die ganze Reiterei'
+- id: hi-592
+  section: sec-07-39
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: '**39.** Unter den Reitern der Aeduer bei Caesar befanden sich auf dessen ausdrückliches Verlangen'
+- id: hi-593
+  section: sec-07-39
+  source: language
+  kind: long_sentence
+  text: Satz mit 73 Wörtern
+  quote: Als Eporedorix von dem Unterfangen des Litavicus Nachricht erhielt theilte er dieß noch um
+- id: hi-594
+  section: sec-07-41
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: Die Gallier, bei denen die Ermüdeten immer durch frische Soldaten abgelöst wurden, hätten die
+- id: hi-595
+  section: sec-07-43
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: '**43.** Kaum lief unterdessen die Nachricht ein, alle ihre Soldaten wären in Caesars Gewalt,'
+- id: hi-596
+  section: sec-07-43
+  source: language
+  kind: long_sentence
+  text: Satz mit 60 Wörtern
+  quote: Alles dieses thaten sie übrigens nur um die Ihrigen wieder zu bekommen, während sie
+- id: hi-597
+  section: sec-07-43
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Aus Furcht vor einem größeren Aufstande Galliens und um nicht von allen Völkerschaften auf
+- id: hi-598
+  section: sec-07-44
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Als er sich nämlich einmal in das kleinere Lager begeben hatte, um die Verschanzungen
+- id: hi-599
+  section: sec-07-45
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Als aber Caesar das feindliche Lager leer sah mußten die Seinigen alle Auszeichnungen verhüllen
+- id: hi-600
+  section: sec-07-45
+  source: language
+  kind: long_sentence
+  text: Satz mit 67 Wörtern
+  quote: Den Legaten, die an der Spitze der einzelnen Legionen standen, theilte er nun seinen
+- id: hi-601
+  section: sec-07-45
+  source: language
+  kind: repetition
+  text: „Reiter“ 3× innerhalb von 80 Wörtern
+  quote: '**45.** In Folge dieser Aufschlüsse schickte Caesar um Mitternacht einige Abtheilungen Reiter dorthin, mit'
+- id: hi-602
+  section: sec-07-46
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Die Gallier aber hatten von der Mitte der Höhe, indem sie sich nach der
+- id: hi-603
+  section: sec-07-46
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Und diese Einnahme geschah so rasch daß der Fürst der Nitiobrigen, Teutomatus, bei der
+- id: hi-604
+  section: sec-07-47
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Allein ihre Leute ließen sich durch die Hoffnung eines schnellen Sieges, durch die Flucht
+- id: hi-605
+  section: sec-07-47
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: Die Frauen warfen Kleider und Silber die Mauer hinab, ragten mit bloßer Brust darüber
+- id: hi-606
+  section: sec-07-47
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Lucius Fabius, Centurio in der achten Legion, welcher, angefeuert durch Caesars Belohnungen bei Avaricum,
+- id: hi-607
+  section: sec-07-47
+  source: language
+  kind: repetition
+  text: „Mauer“ 3× innerhalb von 80 Wörtern
+  quote: Die Frauen warfen Kleider und Silber die Mauer hinab, ragten mit bloßer Brust darüber
+- id: hi-608
+  section: sec-07-48
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: '**48.** Unterdessen vernahmen diejenigen Gallier welche, mit der Verschanzung beschäftigt, auf der anderen Seite'
+- id: hi-609
+  section: sec-07-49
+  source: language
+  kind: long_sentence
+  text: Satz mit 79 Wörtern
+  quote: '**49.** Wie nun Caesar sah daß der Ort des Kampfes ihm nachtheilig sei und'
+- id: hi-610
+  section: sec-07-50
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Jetzt setzte die Aehnlichkeit ihrer Bewaffnung mit der gallischen die Römer in großen Schrecken;
+- id: hi-611
+  section: sec-07-50
+  source: language
+  kind: repetition
+  text: „Römer“ 3× innerhalb von 80 Wörtern
+  quote: Römer
+- id: hi-612
+  section: sec-07-52
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: '**52.** Tags darauf versammelte Caesar seine Truppen und verwies ihnen ihre Vermessenheit und Hitze,'
+- id: hi-613
+  section: sec-07-52
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Er setzte ihnen auseinander, wie viel eine ungünstige Stellung vermöge, wie es ihm bei
+- id: hi-614
+  section: sec-07-52
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: Wie sehr er auch ihren großen Muth bewundere, da sie sich nicht durch die
+- id: hi-615
+  section: sec-07-54
+  source: language
+  kind: long_sentence
+  text: Satz mit 78 Wörtern
+  quote: Nur erinnerte er sie bei ihrem Abschiede kurz an die Beweise seines Wohlwollens gegen
+- id: hi-616
+  section: sec-07-54
+  source: language
+  kind: repetition
+  text: „Aeduer“ 3× innerhalb von 80 Wörtern
+  quote: Aeduer
+- id: hi-617
+  section: sec-07-55
+  source: language
+  kind: long_sentence
+  text: Satz mit 72 Wörtern
+  quote: Als Eporedorix und Viridomarus dort ankamen und in Betreff der Dinge in ihrem Vaterlande
+- id: hi-618
+  section: sec-07-55
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Es wurden also die römischen Handelsleute und Reisenden zu Noviodunum nebst der von Caesar
+- id: hi-619
+  section: sec-07-55
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Hierauf begannen sie aus der Umgegend Truppen zusammenzuziehen, längs des Flusses Wachen und kleinere
+- id: hi-620
+  section: sec-07-56
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Denn von einem Aufgeben seines Planes und dem Rückzuge in das römische Gallien, was
+- id: hi-621
+  section: sec-07-56
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Denn seine Reiter entdeckten eine für seine damalige Lage sehr willkommene Furt, an welcher
+- id: hi-622
+  section: sec-07-57
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: '**57.** Während er in eigener Person so beschäftigt war ließ Labienus die unlängst aus'
+- id: hi-623
+  section: sec-07-58
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Als er aber bemerkte daß diese Arbeit äußerst schwierig sei, so brach er um
+- id: hi-624
+  section: sec-07-58
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: In aller Geschwindigkeit ließ er fünfzig Schiffe die er gerade vorfand verbinden und die
+- id: hi-625
+  section: sec-07-58
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Der Feind aber erhielt durch die aus Melodunum Entflohenen Nachricht, steckte Lutetia in Brand
+- id: hi-626
+  section: sec-07-60
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: '**60.** Er hielt also gegen Abend Kriegsrath und foderte seine Leute auf pünktlich und'
+- id: hi-627
+  section: sec-07-60
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Fünf Cohorten, die er für zu schwach zum eigentlichen Kampfe ansah, ließ er zum
+- id: hi-628
+  section: sec-07-61
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Gegen Morgen erhielten die Feinde fast zu gleicher Zeit die Nachricht, es sei im
+- id: hi-629
+  section: sec-07-62
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: Der rechte Flügel, wo die siebente Legion stand, schlug beim ersten Angriffe den Feind
+- id: hi-630
+  section: sec-07-63
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Die Remer, Lingonen und Treverer waren nicht erschienen; die Ersteren, weil sie zu den
+- id: hi-631
+  section: sec-07-63
+  source: language
+  kind: same_start
+  text: 3 Sätze hintereinander beginnen mit „Die“
+  quote: Die Versammlung wurde von überall her zahlreich besucht; die Menge, deren Abstimmung die Sache
+- id: hi-632
+  section: sec-07-64
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Da er Reiterei im Ueberflusse habe, um es den Römern unmöglich zu machen für
+- id: hi-633
+  section: sec-07-65
+  source: language
+  kind: long_sentence
+  text: Satz mit 63 Wörtern
+  quote: Caesar aber, der wohl wußte daß ihm die Feinde an Reiterei überlegen seien, und
+- id: hi-634
+  section: sec-07-66
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Wenn dann das Fußvolk denen die das Gepäcke führen zu Hülfe käme und dabei
+- id: hi-635
+  section: sec-07-66
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Denn daran könnten wohl sie selbst nicht zweifeln daß sich von der feindlichen Reiterei
+- id: hi-636
+  section: sec-07-66
+  source: language
+  kind: repetition
+  text: „Gallien“ 3× innerhalb von 80 Wörtern
+  quote: Gallien
+- id: hi-637
+  section: sec-07-67
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Wenn die Römer an Einem Punkte Noth litten und ihnen der Feind zu heftig
+- id: hi-638
+  section: sec-07-67
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: 'Drei der vornehmsten Aeduer wurden gefangen zu Caesar gebracht: Cotus, der Anführer der Reiterei,'
+- id: hi-639
+  section: sec-07-68
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: '**68.** Die ganze Reiterei der Gallier war also in die Flucht geschlagen; Vercingetorix führte'
+- id: hi-640
+  section: sec-07-68
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-641
+  section: sec-07-69
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Die Einschließungslinie der Römer betrug eilftausend Schritt; ihr Lager, das an sehr günstigen Punkten
+- id: hi-642
+  section: sec-07-70
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Als die Reiterei Caesars nun den Schutz des Fußvolkes hatte, wuchs ihr der Muth;
+- id: hi-643
+  section: sec-07-71
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Hierauf ließ er sich, unter Androhung der Todesstrafe gegen die Ungehorsamen, alles Getreide ausliefern,
+- id: hi-644
+  section: sec-07-72
+  source: language
+  kind: long_sentence
+  text: Satz mit 67 Wörtern
+  quote: Weil er nämlich einerseits diesem Graben nothwendig einen so großen Umfang hatte geben müssen,
+- id: hi-645
+  section: sec-07-72
+  source: language
+  kind: long_sentence
+  text: Satz mit 87 Wörtern
+  quote: In jener Entfernung von vierhundert Fuß zog er also ganz herum zwei fernere Gräben,
+- id: hi-646
+  section: sec-07-72
+  source: language
+  kind: repetition
+  text: „Graben“ 3× innerhalb von 80 Wörtern
+  quote: Es wurde ein Graben zwanzig Schuh in die Breite und Tiefe mit senkrechten Seiten
+- id: hi-647
+  section: sec-07-73
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Es wurden daher Baumstämme mit recht starken Aesten abgehauen, diese am Ende abgeschält und
+- id: hi-648
+  section: sec-07-73
+  source: language
+  kind: repetition
+  text: „Gräben“ 3× innerhalb von 80 Wörtern
+  quote: Gräben
+- id: hi-649
+  section: sec-07-73
+  source: language
+  kind: repetition
+  text: „einander“ 3× innerhalb von 80 Wörtern
+  quote: einander
+- id: hi-650
+  section: sec-07-75
+  source: language
+  kind: long_sentence
+  text: Satz mit 109 Wörtern
+  quote: Die Aeduer mit Einschluß ihrer Verbündeten, der Segusianer, Ambluareten, brannovicischen Aulerken und Brannovier, mußten
+- id: hi-651
+  section: sec-07-75
+  source: language
+  kind: repetition
+  text: „Aulerken“ 3× innerhalb von 80 Wörtern
+  quote: Die Aeduer mit Einschluß ihrer Verbündeten, der Segusianer, Ambluareten, brannovicischen Aulerken und Brannovier, mußten
+- id: hi-652
+  section: sec-07-75
+  source: language
+  kind: repetition
+  text: „ebensoviel“ 3× innerhalb von 80 Wörtern
+  quote: ebensoviel
+- id: hi-653
+  section: sec-07-76
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Allein in ganz Gallien herrschte damals eine so große Uebereinstimmung in dem Streben der
+- id: hi-654
+  section: sec-07-76
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Alle aber brachen voll Leben und Zuversicht gen Alesia auf; denn Keiner glaubte daß
+- id: hi-655
+  section: sec-07-77
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: '**77.** Die Belagerten in Alesia hatten, da der Tag wo die erwarteten Hülfsvölker kommen'
+- id: hi-656
+  section: sec-07-77
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Die Römer hingegen — was wollen sie denn anders als, von Neid getrieben, in
+- id: hi-657
+  section: sec-07-77
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Denn wenn euch auch das unbekannt ist was bei entfernten Nationen durch sie geschieht,
+- id: hi-658
+  section: sec-07-77
+  source: language
+  kind: repetition
+  text: „unsern“ 3× innerhalb von 80 Wörtern
+  quote: unsern
+- id: hi-659
+  section: sec-07-80
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Als nun die Gallier den Sieg der Ihrigen schon vollkommen glaubten und sahen daß
+- id: hi-660
+  section: sec-07-81
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Die Römer begaben sich nun, wie in den letzten Tagen, Jeder an den Punkt
+- id: hi-661
+  section: sec-07-82
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: '**82.** So lange die Gallier des Entsatzheeres etwas entfernter von Caesars Linie waren befanden'
+- id: hi-662
+  section: sec-07-83
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: '**83.** Auf diese Weise zweimal mit großem Verluste zurückgeschlagen beriethen sich nun die Gallier,'
+- id: hi-663
+  section: sec-07-83
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: Die feindlichen Anführer, durch Kundschafter hievon unterrichtet, wählten nun aus der Menge ihrer gesammten
+- id: hi-664
+  section: sec-07-84
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Auch setzte sie besonders das Geschrei in Schrecken welches während des Kampfes hinter ihnen
+- id: hi-665
+  section: sec-07-87
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Er selbst strebte dann dorthin wohin er früher den Labienus gesandt hatte, und zwar
+- id: hi-666
+  section: sec-07-87
+  source: language
+  kind: repetition
+  text: „Cohorten“ 3× innerhalb von 80 Wörtern
+  quote: '**87.** Caesar schickte zuerst den jungen Brutus mit sechs Cohorten, später auch den Legaten'
+- id: hi-667
+  section: sec-07-87
+  source: language
+  kind: repetition
+  text: „Feinde“ 3× innerhalb von 80 Wörtern
+  quote: Das Treffen stellte sich so wieder her, und die Feinde zogen sich zurück.
+- id: hi-668
+  section: sec-07-88
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: '**88.** Sobald man ihn an der Farbe des Kleides erkannte das er in den'
+- id: hi-669
+  section: sec-07-88
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Im Lager des gallischen Entsatzheeres hat man kaum die Sache vernommen, so entstand urplötzlich
+- id: hi-670
+  section: sec-07-88
+  source: language
+  kind: repetition
+  text: „Flucht“ 3× innerhalb von 80 Wörtern
+  quote: Flucht
+- id: hi-671
+  section: sec-07-90
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Titus Labienus mußte mit zwei Legionen und der Reiterei ins Land der Sequaner ziehen,
+- id: hi-672
+  section: sec-07-90
+  source: language
+  kind: repetition
+  text: „Legionen“ 3× innerhalb von 80 Wörtern
+  quote: Seine Legionen schickte er ins Winterlager.
+- id: hi-673
+  section: sec-07-90
+  source: language
+  kind: repetition
+  text: „Cajus“ 3× innerhalb von 80 Wörtern
+  quote: Cajus
+- id: hi-674
+  section: sec-08-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Ich habe diesen kurzen Abriß der Kriegsthaten unsers Caesar in Gallien verfaßt, weil sonst
+- id: hi-675
+  section: sec-08-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Möchten doch meine Leser eine Vorstellung davon haben wie ungern ich an diese Arbeit
+- id: hi-676
+  section: sec-08-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Denn so viel Mühe sich auch andre Geschichtschreiber in ihren Werken gaben, so übertrifft
+- id: hi-677
+  section: sec-08-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Wenn uns diese Kriege zum Theil auch selbst aus Caesars Munde bekannt sind, so
+- id: hi-678
+  section: sec-08-01-text
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: Als wahrscheinlicher Grund wurde angeführt daß alle Gallier in Folge ihrer Erfahrungen überzeugt seien,
+- id: hi-679
+  section: sec-08-01-text
+  source: language
+  kind: repetition
+  text: „Geschichtschreiber“ 3× innerhalb von 80 Wörtern
+  quote: Denn so viel Mühe sich auch andre Geschichtschreiber in ihren Werken gaben, so übertrifft
+- id: hi-680
+  section: sec-08-01-text
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: Ich habe diesen kurzen Abriß der Kriegsthaten unsers Caesar in Gallien verfaßt, weil sonst
+- id: hi-681
+  section: sec-08-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: '**2.** Um diese Meinung nicht weiter aufkommen zu lassen übergab Caesar dem Quästor Marcus'
+- id: hi-682
+  section: sec-08-02
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Zwei Legionen blieben beim Gepäcke, das übrige Heer führte er mitten in das überaus
+- id: hi-683
+  section: sec-08-02
+  source: language
+  kind: repetition
+  text: „Legion“ 3× innerhalb von 80 Wörtern
+  quote: Legion
+- id: hi-684
+  section: sec-08-06
+  source: language
+  kind: long_sentence
+  text: Satz mit 74 Wörtern
+  quote: Da indessen die Remer wiederholt Nachricht gaben, die Bellovaken, welche an Kriegsruhm alle Kelten
+- id: hi-685
+  section: sec-08-06
+  source: language
+  kind: repetition
+  text: „Legionen“ 3× innerhalb von 80 Wörtern
+  quote: Er setzte also den Cajus Trebonius mit zwei bei ihm befindlichen Legionen zu Genabum
+- id: hi-686
+  section: sec-08-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Caesar, der sie befragte, wo die Heermasse der Bellovaken stände, und welchen Plan sie
+- id: hi-687
+  section: sec-08-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Für den Fall daß Caesar, wie es heiße, nur mit drei Legionen anrücke, seien
+- id: hi-688
+  section: sec-08-07
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Rücke aber Caesar mit größeren Streitkräften an, so wollten sie an dem erwählten Orte
+- id: hi-689
+  section: sec-08-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 51 Wörtern
+  quote: Die siebente, achte und neunte Legion, die er bei sich hatte, waren äußerst tapfer
+- id: hi-690
+  section: sec-08-08
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: In der Erwartung den Feind durch die Dreizahl der Legionen zum Kampfe zu verleiten,
+- id: hi-691
+  section: sec-08-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 59 Wörtern
+  quote: '**9.** Als nun der Feind, dessen zuversichtliche Pläne Caesar kannte, sah wie die Legionen,'
+- id: hi-692
+  section: sec-08-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: Dazu kam noch ein doppelter Graben, fünfzehn Fuß tief, mit senkrechten Wänden, viele Thürme,
+- id: hi-693
+  section: sec-08-09
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Je höher und gesicherter die Einen dieser Vertheidiger standen, desto kühner und entfernter sendeten
+- id: hi-694
+  section: sec-08-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Denn erstens hoffte Caesar daß die Größe der Werke und der Schein als fürchteten
+- id: hi-695
+  section: sec-08-10
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: So unbedeutend der damit verbundene Verlust an Thieren und Soldaten für die Römer war,
+- id: hi-696
+  section: sec-08-12
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Der Fall dieses Häuptlings und Anführers und das übrige Glück in diesem Treffen, machte
+- id: hi-697
+  section: sec-08-12
+  source: language
+  kind: repetition
+  text: „Reiterei“ 3× innerhalb von 80 Wörtern
+  quote: Da legten die Bellovaken, welche die täglichen Posten von Caesars Reiterei kannten, auserlesenes Fußvolk
+- id: hi-698
+  section: sec-08-13
+  source: language
+  kind: long_sentence
+  text: Satz mit 77 Wörtern
+  quote: Als nun einmal die Germanen welche Caesar über den Rhein hatte kommen lassen, um
+- id: hi-699
+  section: sec-08-13
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Alle ergriefen schmählich die Flucht, von der sie sich, indem sie eine Anhöhe nach
+- id: hi-700
+  section: sec-08-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: '**14.** Als der Feind, nun schon mehrere Tage in demselben Lager aufgestellt, das Anrücken'
+- id: hi-701
+  section: sec-08-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Während sie jedoch diesen Zug voll Unordnung und Verwirrung entwickelten (denn selbst den leichter
+- id: hi-702
+  section: sec-08-14
+  source: language
+  kind: long_sentence
+  text: Satz mit 76 Wörtern
+  quote: Da sich aber der Sumpf zwischen beiden Lagern befand, durch dessen schwierigen Uebergang die
+- id: hi-703
+  section: sec-08-15
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: '**15.** Der Feind vertraute auf seine Stellung und war zum Kampfe bereit, wenn es'
+- id: hi-704
+  section: sec-08-15
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Ohne deßhalb ihren Sitz zu verändern reichten sich damals diese gallischen Feinde Büschel Stroh
+- id: hi-705
+  section: sec-08-16
+  source: language
+  kind: repetition
+  text: „Furcht“ 3× innerhalb von 80 Wörtern
+  quote: Doch gieng er mit dem Fußvolke nur langsam vorwärts, aus Furcht es möchte der
+- id: hi-706
+  section: sec-08-17
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: '**17.** Nach häufigen Wiederholungen erfuhr Caesar durch einen Gefangenen, der Anführer der Bellovaken, Correus,'
+- id: hi-707
+  section: sec-08-19
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Correus dagegen, durch kein Unglück gebeugt, verließ den Kampfplatz nicht, suchte auch im Walde
+- id: hi-708
+  section: sec-08-19
+  source: language
+  kind: repetition
+  text: „Theils“ 3× innerhalb von 80 Wörtern
+  quote: Theils
+- id: hi-709
+  section: sec-08-20
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Da sie immer unglücklich und jetzt wieder besiegt worden waren, da sie namentlich den
+- id: hi-710
+  section: sec-08-21
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: Die Uebrigen dagegen sandten ohne alles Zögern eine Botschaft zu Caesar und baten ihn,
+- id: hi-711
+  section: sec-08-21
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Ihre Macht sei in dem Reitertreffen gebrochen worden, sie hätten viele tausend Mann auserlesenen
+- id: hi-712
+  section: sec-08-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: '**22.** Caesar erwähnte hierauf „daß die Bellovaken mit ihren Verbündeten das Jahr vorher zu'
+- id: hi-713
+  section: sec-08-22
+  source: language
+  kind: long_sentence
+  text: Satz mit 49 Wörtern
+  quote: Er wisse gar wohl daß man ganz leicht die Schuld einer Pflichtverletzung auf die
+- id: hi-714
+  section: sec-08-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Im letzten Jahre nämlich hatte, während Caesar in Oberitalien die Rechtspflege besorgte, Titus Labienus
+- id: hi-715
+  section: sec-08-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Weil Labienus aber zugleich vermuthete daß Commius auf eine Einladung nicht im Lager erscheinen
+- id: hi-716
+  section: sec-08-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 53 Wörtern
+  quote: Als man zusammengekommen war, und Volusenus nach der getroffenen Verabredung die Hand des Commius
+- id: hi-717
+  section: sec-08-23
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Auf beiden Seiten zog man nun das Schwert, dachte aber nicht sowohl an den
+- id: hi-718
+  section: sec-08-23
+  source: language
+  kind: repetition
+  text: „Commius“ 3× innerhalb von 80 Wörtern
+  quote: Commius allein machte eine Ausnahme, der sich Niemanden anvertrauen wollte, eingeschüchtert durch einen früheren
+- id: hi-719
+  section: sec-08-23
+  source: language
+  kind: repetition
+  text: „Römer“ 3× innerhalb von 80 Wörtern
+  quote: Römer
+- id: hi-720
+  section: sec-08-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: '**24.** Caesar konnte nach der Besiegung der tapfersten Stämme gewiß sein daß keine Völkerschaft'
+- id: hi-721
+  section: sec-08-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Der Quästor Marcus Antonius mit der eilften Legion blieb bei ihm; den Legaten Cajus
+- id: hi-722
+  section: sec-08-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: Den Titus Labienus berief er zu sich; die fünfzehnte Legion aber, welche unter demselben
+- id: hi-723
+  section: sec-08-24
+  source: language
+  kind: long_sentence
+  text: Satz mit 61 Wörtern
+  quote: Da er nicht hoffen konnte ihn, der in Bestürzung stets auf der Flucht war,
+- id: hi-724
+  section: sec-08-25
+  source: language
+  kind: long_sentence
+  text: Satz mit 73 Wörtern
+  quote: '**25.** Als die Legionen und Hülfsvölker das ganze Land des Ambiorix nach allen Seiten'
+- id: hi-725
+  section: sec-08-26
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: '**26.** Als der Legate Cajus Caninius inzwischen durch Duratius (der den Römern stets treu'
+- id: hi-726
+  section: sec-08-28
+  source: language
+  kind: long_sentence
+  text: Satz mit 69 Wörtern
+  quote: Die römischen Reiter verachteten den gestern erst überwundenen Feind und fochten, weil sie wußten
+- id: hi-727
+  section: sec-08-29
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Die römischen Reiter, welche noch vor wenigen Augenblicken alle Tapferkeit gegen den widerstrebenden Feind
+- id: hi-728
+  section: sec-08-30
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: '**30.** Der Senone Drappes, welcher sogleich beim Abfall Galliens überall Gesindel sammelte, Sklaven zur'
+- id: hi-729
+  section: sec-08-34
+  source: language
+  kind: long_sentence
+  text: Satz mit 46 Wörtern
+  quote: '**34.** Die Einwohner, welche bei diesem Anblicke an das traurige Loos von Alesia dachten'
+- id: hi-730
+  section: sec-08-34
+  source: language
+  kind: repetition
+  text: „Theil“ 3× innerhalb von 80 Wörtern
+  quote: Sie beschlossen demnach einstimmig einen Theil der Streitkräfte in der Veste zu lassen, in
+- id: hi-731
+  section: sec-08-36
+  source: language
+  kind: long_sentence
+  text: Satz mit 47 Wörtern
+  quote: Da er bei übereinstimmender Aussage Mehrerer überzeugt war man könne, nachdem der eine Anführer
+- id: hi-732
+  section: sec-08-36
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Weil er übrigens keine Gefahr bei einem Versuch erblickte schickte er seine ganze Reiterei
+- id: hi-733
+  section: sec-08-36
+  source: language
+  kind: long_sentence
+  text: Satz mit 43 Wörtern
+  quote: Als er dem Feinde nahe war berichteten ihm vorausgesandte Späher, die Gallier hätten ihrer
+- id: hi-734
+  section: sec-08-36
+  source: language
+  kind: repetition
+  text: „Lager“ 3× innerhalb von 80 Wörtern
+  quote: Lager
+- id: hi-735
+  section: sec-08-36
+  source: language
+  kind: repetition
+  text: „Legion“ 3× innerhalb von 80 Wörtern
+  quote: Legion
+- id: hi-736
+  section: sec-08-37
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: '**37.** Der siegreiche Caninius kehrte nun, fast ohne einen einzigen Verwundeten, zur Belagerung der'
+- id: hi-737
+  section: sec-08-38
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: '**38.** Während dieser Vorfälle hatte Caesar den Quästor Marcus Antonius mit fünfzehn Cohorten bei'
+- id: hi-738
+  section: sec-08-39
+  source: language
+  kind: long_sentence
+  text: Satz mit 57 Wörtern
+  quote: '**39.** Nun erhielt Caesar durch Caninius Nachricht von den Vorfällen mit Drappes und Lucterius,'
+- id: hi-739
+  section: sec-08-39
+  source: language
+  kind: long_sentence
+  text: Satz mit 52 Wörtern
+  quote: Auch hätten sonst leicht die übrigen Staaten, im Vertrauen auf feste Plätze, nach diesem
+- id: hi-740
+  section: sec-08-40
+  source: language
+  kind: repetition
+  text: „konnte“ 3× innerhalb von 80 Wörtern
+  quote: Denselben konnte man aber der Oertlichkeit wegen nicht ablenken; denn er floß so tief
+- id: hi-741
+  section: sec-08-40
+  source: language
+  kind: repetition
+  text: „Belagerten“ 3× innerhalb von 80 Wörtern
+  quote: Weil er übrigens durch Ueberläufer Nachricht von dem großen Getreidevorrathe der Belagerten erhielt, faßte
+- id: hi-742
+  section: sec-08-41
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Denn die Belagerten, welche von oben herab stürmten und aus der Ferne ohne alle
+- id: hi-743
+  section: sec-08-41
+  source: language
+  kind: long_sentence
+  text: Satz mit 45 Wörtern
+  quote: Ein Wall wurde aufgeworfen bis zu einer Höhe von neun Fuß; auf demselben wurde
+- id: hi-744
+  section: sec-08-41
+  source: language
+  kind: repetition
+  text: „Quelle“ 3× innerhalb von 80 Wörtern
+  quote: '**41.** Dicht an der Festungsmauer war nämlich eine reiche Quelle auf der Seite der'
+- id: hi-745
+  section: sec-08-44
+  source: language
+  kind: long_sentence
+  text: Satz mit 55 Wörtern
+  quote: '**44.** Caesar, der seine Milde für allgemein bekannt hielt und sich deßhalb nicht vor'
+- id: hi-746
+  section: sec-08-45
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: '**45.** Unterdessen war Labienus bei den Treverern in einem Reitertreffen glücklich, hatte eine Anzahl'
+- id: hi-747
+  section: sec-08-46
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: '**46.** Weil Caesar demnach in allen Theilen des eigentlichen Gallien günstige Verhältnisse hatte und'
+- id: hi-748
+  section: sec-08-46
+  source: language
+  kind: long_sentence
+  text: Satz mit 80 Wörtern
+  quote: Vier Legionen, mit den Legaten Marcus Antonius, Cajus Trebonius, Publius Vatinius und Quintus Tullius,
+- id: hi-749
+  section: sec-08-46
+  source: language
+  kind: repetition
+  text: „Legionen“ 4× innerhalb von 80 Wörtern
+  quote: Legionen
+- id: hi-750
+  section: sec-08-47
+  source: language
+  kind: long_sentence
+  text: Satz mit 41 Wörtern
+  quote: Während jedoch seine Landsleute den Römern gehorchten, that dieß Commius nicht, der seit der
+- id: hi-751
+  section: sec-08-48
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: Als man endlich in einem solchen Treffen gar heftig kämpfte und Volusenus, aus Begierde
+- id: hi-752
+  section: sec-08-48
+  source: language
+  kind: long_sentence
+  text: Satz mit 44 Wörtern
+  quote: Weil sich übrigens der Zorn des Commius abgekühlt oder weil er einen großen Theil
+- id: hi-753
+  section: sec-08-48
+  source: language
+  kind: repetition
+  text: „Volusenus“ 3× innerhalb von 80 Wörtern
+  quote: '**48.** Der Legate Antonius hatte den Reiterobersten Cajus Volusenus Quadratus unter den Seinigen im'
+- id: hi-754
+  section: sec-08-49
+  source: language
+  kind: long_sentence
+  text: Satz mit 50 Wörtern
+  quote: Denn nichts wünschte er weniger als sich, bei seinem bevorstehenden Abgange, in der Nothwendigkeit
+- id: hi-755
+  section: sec-08-49
+  source: language
+  kind: long_sentence
+  text: Satz mit 48 Wörtern
+  quote: Er wendete sich also auf eine ehrenvolle Weise an die Völkerschaften, zeichnete die Häuptlinge
+- id: hi-756
+  section: sec-08-50
+  source: language
+  kind: long_sentence
+  text: Satz mit 63 Wörtern
+  quote: Er verwendete seinen Einfluß für einen so eng mit ihm verbundenen Mann theils aus
+- id: hi-757
+  section: sec-08-50
+  source: language
+  kind: long_sentence
+  text: Satz mit 58 Wörtern
+  quote: Caesar erhielt zwar, noch ehe er in Italien erschien, auf der Reise die Nachricht
+- id: hi-758
+  section: sec-08-50
+  source: language
+  kind: long_sentence
+  text: Satz mit 56 Wörtern
+  quote: Denn seine Gegner rühmten stolz, die neu erwählten Consuln Lucius Lentulus und Cajus Marcellus
+- id: hi-759
+  section: sec-08-50
+  source: language
+  kind: repetition
+  text: „Antonius“ 3× innerhalb von 80 Wörtern
+  quote: Antonius
+- id: hi-760
+  section: sec-08-52
+  source: language
+  kind: long_sentence
+  text: Satz mit 75 Wörtern
+  quote: Obgleich man damals häufig hörte, seine Feinde suchten den Labienus zu gewinnen, und obgleich
+- id: hi-761
+  section: sec-08-52
+  source: language
+  kind: long_sentence
+  text: Satz mit 62 Wörtern
+  quote: Denn der Volkstribun Cajus Curio, welcher Caesars Sache und Ehre in Rom vertrat, hatte
+- id: hi-762
+  section: sec-08-53
+  source: language
+  kind: repetition
+  text: „Caesars“ 4× innerhalb von 80 Wörtern
+  quote: Marcellus hatte nämlich im letzten Jahre, um Caesars Geltung zu befeinden, gegen ein Gesetz
+- id: hi-763
+  section: sec-08-54
+  source: language
+  kind: repetition
+  text: „Pompejus“ 3× innerhalb von 80 Wörtern
+  quote: '**54.** Der Senat beschloß ferner daß sowohl Pompejus als Caesar Eine Legion für den'
+- id: hi-764
+  section: sec-08-54
+  source: language
+  kind: repetition
+  text: „Caesar“ 4× innerhalb von 80 Wörtern
+  quote: '**54.** Der Senat beschloß ferner daß sowohl Pompejus als Caesar Eine Legion für den'
+- id: hi-765
+  section: sec-08-54
+  source: language
+  kind: repetition
+  text: „Legion“ 3× innerhalb von 80 Wörtern
+  quote: '**54.** Der Senat beschloß ferner daß sowohl Pompejus als Caesar Eine Legion für den'
+- id: hi-766
+  section: sec-08-55
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: '**55.** Caesar selbst reiste nach Italien, wo er gleich bei seiner Ankunft erfuhr daß'
+- id: hi-767
+  section: sec-08-55
+  source: language
+  kind: long_sentence
+  text: Satz mit 42 Wörtern
+  quote: Jetzt konnte Niemand mehr im Zweifel sein was man gegen Caesar im Schilde führe;
+- id: hi-768
+  section: sec-08-55
+  source: language
+  kind: repetition
+  text: „Caesar“ 3× innerhalb von 80 Wörtern
+  quote: '**55.** Caesar selbst reiste nach Italien, wo er gleich bei seiner Ankunft erfuhr daß'

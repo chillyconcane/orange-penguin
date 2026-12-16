@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "1df1f0588ee10bce8ee8b70cb9ff085eec6bb38018896e5b307b8288f32569f0",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "**55.** Caesar selbst reiste nach Italien, wo er gleich bei seiner Ankunft erfuhr daß",
+   "where": "8.55"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Jetzt konnte Niemand mehr im Zweifel sein was man gegen Caesar im Schilde führe;",
+   "where": "8.55"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**55.** Caesar selbst reiste nach Italien, wo er gleich bei seiner Ankunft erfuhr daß",
+   "where": "8.55"
+  }
+ ]
+}

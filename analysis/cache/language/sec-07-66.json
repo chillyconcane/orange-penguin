@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "e0d3ab6adf8abff512e920172f5de6fe7d42de201046f7d26ad5d0f15414ecaa",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Wenn dann das Fußvolk denen die das Gepäcke führen zu Hülfe käme und dabei",
+   "where": "7.66"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Denn daran könnten wohl sie selbst nicht zweifeln daß sich von der feindlichen Reiterei",
+   "where": "7.66"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gallien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Gallien",
+   "where": "7.66"
+  }
+ ]
+}

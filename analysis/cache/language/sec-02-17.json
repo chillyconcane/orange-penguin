@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "0b230498dd3afb817975f987c16207f67e9974bb2e454b6d9ca54b6884ec70da",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 70 Wörtern",
+   "quote": "Einige dieser Leute hatten, wie man später von Gefangenen erfuhr, in den letzten Tagen",
+   "where": "2.17"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Um daher gegen räuberische Einfälle der Reiterei ihrer Nachbarn geschützt zu sein hatten sie",
+   "where": "2.17"
+  }
+ ]
+}

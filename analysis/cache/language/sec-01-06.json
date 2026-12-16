@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "00722e848bec8e2fd64aa5cc12b58cfdce5c8bdc29c267f2d16f8ef8d75141b3",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Der eine gieng durch das Land der Sequaner, zwischen dem Juragebirg und dem Rhodanus,",
+   "where": "1.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Der andere Weg gieng durch die römische Provinz in Gallien und war viel leichter",
+   "where": "1.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Helvetier“ 3× innerhalb von 80 Wörtern",
+   "quote": "**6.** Es gab im Ganzen zwei Wege auf welchen die Helvetier aus der Heimat",
+   "where": "1.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Allobroger“ 3× innerhalb von 80 Wörtern",
+   "quote": "Allobroger",
+   "where": "1.6"
+  }
+ ]
+}

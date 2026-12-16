@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "ae5b7d15bc7ff619a36120c8a21a88171cc44a4d0c63ac2a601764a580e3d509",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 57 Wörtern",
+   "quote": "**2.** Um diese Meinung nicht weiter aufkommen zu lassen übergab Caesar dem Quästor Marcus",
+   "where": "8.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Zwei Legionen blieben beim Gepäcke, das übrige Heer führte er mitten in das überaus",
+   "where": "8.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legion",
+   "where": "8.2"
+  }
+ ]
+}

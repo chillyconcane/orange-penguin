@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "e0f969b3a58511116345b15a82eb4e50834bf65f623008c4f3c7afa75c4dd9cb",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Diese waren: die beleidigende Festnahme römischer Ritter; die Empörung nach geschehener Unterwerfung; der Abfall",
+   "where": "3.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 64 Wörtern",
+   "quote": "Weil er nun wußte daß die Gallier zu Unruhen geneigt wären und sich gar",
+   "where": "3.10"
+  }
+ ]
+}

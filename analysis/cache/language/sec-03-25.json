@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "e6a7bd4b0b4284aa8ec7342d11c3c30d975ee3355cfa1ba7895f5302ac2cdeca",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "**25.** Als man dasselbe erreicht hatte füllten die Soldaten theils die Gräben aus, theils",
+   "where": "3.25"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Während übrigens auch die Feinde unablässig und muthig kämpften und ihre Geschosse, weil sie",
+   "where": "3.25"
+  }
+ ]
+}

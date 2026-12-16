@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "e2251ff0db40a3f50d94d80f4d9ddd2f06875d3fec655f6d7abd5a57655fea8d",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "**24.** Caesar konnte nach der Besiegung der tapfersten Stämme gewiß sein daß keine Völkerschaft",
+   "where": "8.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Der Quästor Marcus Antonius mit der eilften Legion blieb bei ihm; den Legaten Cajus",
+   "where": "8.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Den Titus Labienus berief er zu sich; die fünfzehnte Legion aber, welche unter demselben",
+   "where": "8.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Da er nicht hoffen konnte ihn, der in Bestürzung stets auf der Flucht war,",
+   "where": "8.24"
+  }
+ ]
+}

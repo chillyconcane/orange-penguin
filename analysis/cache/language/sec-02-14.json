@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "5947879788464bc9050c577661d7672bd3577ca88f5f680f5a1272132c99d52f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 77 Wörtern",
+   "quote": "**14.** Divitiacus, der nach dem Abzug der Belgier die Truppen der Aeduer entlassen und",
+   "where": "2.14"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 3× innerhalb von 80 Wörtern",
+   "quote": "**14.** Divitiacus, der nach dem Abzug der Belgier die Truppen der Aeduer entlassen und",
+   "where": "2.14"
+  }
+ ]
+}

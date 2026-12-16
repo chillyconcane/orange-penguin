@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "8d9d2e7b97d2a389bc5693c00f4bc0c02577691b7eeee8b9f1decf27583a11b2",
+ "model": null,
+ "items": [
+  {
+   "kind": "ai_pattern",
+   "text": "KI-Floskel",
+   "quote": "Sie hatten deßwegen schon früher ihren Plan geschmiedet, und machten um die dritte Nachtwache mit all ihrer Mannschaft,",
+   "where": "2.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Sie hatten deßwegen schon früher ihren Plan geschmiedet, und machten um die dritte Nachtwache",
+   "where": "2.33"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "Als die Römer, Caesars Anordnungen gemäß, schleunig Feuerzeichen gaben, so eilte man aus den",
+   "where": "2.33"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "ae8f6264b6185a8723b1a06280b3bf1cfcaa32c16d6f09d2ca07c443920894de",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Der Letztere begab sich sogleich bei der ersten Nachricht von Caesars und seiner Legionen",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Indutiomarus dagegen sammelte Reiterei und Fußvolk, und ließ Alle welchen die Jahre nicht erlaubten",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 52 Wörtern",
+   "quote": "Als jedoch einige der Häuptlinge dieses Staates, theils aus Freundschaft mit Cingetorix, theils aus",
+   "where": "5.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 79 Wörtern",
+   "quote": "Er schickte deßhalb Gesandte an Caesar, mit der Erklärung: „er habe sich blos aus",
+   "where": "5.3"
+  }
+ ]
+}

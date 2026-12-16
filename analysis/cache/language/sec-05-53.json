@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "75aa3effe4d94bd3d4395c4a18a0bb979bc8c17fdea832bc9ebd5a4b4a2d15b2",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "**53.** Unterdessen kam das Gerücht von Caesars Siege so unglaublich schnell zu Labienus daß",
+   "where": "5.53"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Unter Anderem wurde ihm von dem Legaten Lucius Roscius, den er an die Spitze",
+   "where": "5.53"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Labienus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**53.** Unterdessen kam das Gerücht von Caesars Siege so unglaublich schnell zu Labienus daß",
+   "where": "5.53"
+  }
+ ]
+}

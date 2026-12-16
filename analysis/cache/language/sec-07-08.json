@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "7ef3ad7734a3bf79d20005e43ea7fdcdc3d5c597d471d7fa77fd51e3eb724590",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Der Cevennawald, die Grenze zwischen den Arvernern und Helviern, war in dieser rauhesten Jahreszeit",
+   "where": "7.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Da sich diese ganz unvermuthet überfallen sahen, weil sie sich durch die Cevenna, wie",
+   "where": "7.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Vercingetorix erhielt bald Nachricht davon, und die bestürzten Arverner lagen ihm in Masse an,",
+   "where": "7.8"
+  }
+ ]
+}

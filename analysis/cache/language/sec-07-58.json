@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "062ab565052ad8c9f21e860aed19be111469b0acc525fd21d47bbeaa112a1c6c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Als er aber bemerkte daß diese Arbeit äußerst schwierig sei, so brach er um",
+   "where": "7.58"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "In aller Geschwindigkeit ließ er fünfzig Schiffe die er gerade vorfand verbinden und die",
+   "where": "7.58"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Der Feind aber erhielt durch die aus Melodunum Entflohenen Nachricht, steckte Lutetia in Brand",
+   "where": "7.58"
+  }
+ ]
+}

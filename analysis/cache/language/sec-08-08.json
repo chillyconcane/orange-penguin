@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "c32f29a969aae66cecbd19aa12bc5104b13a4a77dca3fe6c9421d5369dd481fd",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Die siebente, achte und neunte Legion, die er bei sich hatte, waren äußerst tapfer",
+   "where": "8.8"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "In der Erwartung den Feind durch die Dreizahl der Legionen zum Kampfe zu verleiten,",
+   "where": "8.8"
+  }
+ ]
+}

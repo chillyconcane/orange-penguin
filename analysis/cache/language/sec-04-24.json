@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "ec842bedd261ee1d54df2301728f6b7cf46432bd3b4d1e7f8296a098072f760e",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Caesar befand sich in einer sehr mißlichen Lage, weil seine Schiffe ihrer Größe wegen",
+   "where": "4.24"
+  }
+ ]
+}

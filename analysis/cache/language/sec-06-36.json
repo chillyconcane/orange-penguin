@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "f99189f8a3740bdcd55657a8971c33d41703f7502abfeee17b2137ab31277ed0",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Er schickte also fünf Cohorten, Getreide zu holen, auf die nächsten Saatfelder, die vom",
+   "where": "6.36"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "6.36"
+  }
+ ]
+}

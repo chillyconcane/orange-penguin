@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "d5ae11df81a34431e35e675765e24a1a726c16d2270698aee6619e31f73f65c8",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**27.** Am folgenden Tage ließ Caesar einen der Thürme vorschieben und die begonnenen Belagerungswerke",
+   "where": "7.27"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Seine Legionen, die von den Schirmdächern geschützt im Verborgenen schlagfertig unter den Waffen standen,",
+   "where": "7.27"
+  }
+ ]
+}

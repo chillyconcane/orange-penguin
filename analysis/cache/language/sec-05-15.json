@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "7a98120ebab0e4c25bc3f23f88170dd5a8ad1ea0ec9e9a87c2b332a26bf10659",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "**15.** Die feindliche Reiterei sammt den Kämpfern der Streitwagen fiel die römische Reiterei auf",
+   "where": "5.15"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cohorten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar schickte den Seinigen zwei Cohorten zu Hülfe, und zwar die ersten Cohorten von",
+   "where": "5.15"
+  }
+ ]
+}

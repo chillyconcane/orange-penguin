@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "c3c59d19d3a7c4fa55abf42b4b8b791ca9817a90624e9f3097e548f0baa1ed52",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "**3.** Als er daselbst unversehens und schneller als man je geglaubt hatte erschien, schickten",
+   "where": "2.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Sie seien mit den übrigen Belgiern nicht einverstanden, und überhaupt in keine feindliche Verbindung",
+   "where": "2.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Alle seien dermaßen in Wuth daß sie nicht einmal die Suessionen von diesem Bündnisse",
+   "where": "2.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„seien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sie seien mit den übrigen Belgiern nicht einverstanden, und überhaupt in keine feindliche Verbindung",
+   "where": "2.3"
+  }
+ ]
+}

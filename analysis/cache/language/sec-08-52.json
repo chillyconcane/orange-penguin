@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "943b912d84ec1cf189de4219ceee10f7d03548dfac5b6cefcf6fd59bf2bc29d4",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "Obgleich man damals häufig hörte, seine Feinde suchten den Labienus zu gewinnen, und obgleich",
+   "where": "8.52"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Denn der Volkstribun Cajus Curio, welcher Caesars Sache und Ehre in Rom vertrat, hatte",
+   "where": "8.52"
+  }
+ ]
+}

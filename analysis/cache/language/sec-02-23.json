@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "d39f736f3b368197fec4aafccb5f843e6f4340bae9ca832c7de4908d0cbc8d5d",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 66 Wörtern",
+   "quote": "**23.** Die Soldaten der neunten und zehnten Legion, welche auf der linken Seite der",
+   "where": "2.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 82 Wörtern",
+   "quote": "Als jetzt das römische Lager auf diese Weise an der vorderen und an der",
+   "where": "2.23"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Seite“ 3× innerhalb von 80 Wörtern",
+   "quote": "**23.** Die Soldaten der neunten und zehnten Legion, welche auf der linken Seite der",
+   "where": "2.23"
+  }
+ ]
+}

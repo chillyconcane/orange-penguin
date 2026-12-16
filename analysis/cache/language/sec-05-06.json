@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "8c92da2d4e875f4a2f59d7f19dd85a6d789912eb1295fdb3ab2b71e68e4055c1",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Auch hatte Dumnorix in einer Versammlung der Aeduer erklärt, Caesar werde ihm die Herrschaft",
+   "where": "5.6"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Auch machte er ihnen bange, indem er merken ließ, man entblöße ihr Vaterland nicht",
+   "where": "5.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 3× innerhalb von 80 Wörtern",
+   "quote": "**6.** Unter diesen befand sich der Aeduer Dumnorix, von dem wir schon oben sprachen",
+   "where": "5.6"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 4× innerhalb von 80 Wörtern",
+   "quote": "Ihn vor allen Andern bei sich zu behalten hatte Caesar deßhalb beschlossen weil ihm",
+   "where": "5.6"
+  }
+ ]
+}

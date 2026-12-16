@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "9985b0f077468c77ee7c9333ccc689c31bd66c34b8a6de7db8f36e4efd92164f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**34.** Caesar beschloß deßhalb Gesandte an Diesen zu schicken und von ihm zu begehren,",
+   "where": "1.34"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**34.** Caesar beschloß deßhalb Gesandte an Diesen zu schicken und von ihm zu begehren,",
+   "where": "1.34"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "f5fdc54ec4366beaf1c7ca05d8564488df0396a01ae36b4cc762e0aa50bf3b0c",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Er selbst stellte dem Aeduer Divitiacus nachdrücklich mahnend vor, wie sehr es im öffentlichen",
+   "where": "2.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 63 Wörtern",
+   "quote": "Nachdem jedoch Caesar vernommen daß die Belgier alle ihre Truppen auf Einen Punkt zusammengezogen",
+   "where": "2.5"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Auf diese Weise wurde nicht nur die eine Seite des Lagers durch das Ufer",
+   "where": "2.5"
+  }
+ ]
+}

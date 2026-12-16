@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "47486d0febb3a31224b10eaf7940e4d0f0fee6fdee4dcd0a4f73d3c39c3db820",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Die Sachen ständen sehr bedenklich, weil bei ihnen seit den ältesten Zeiten für die",
+   "where": "7.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Der Eine sei Convictolitavis, ein mächtiger und angesehener Mann in den kräftigsten Jahren; der",
+   "where": "7.32"
+  }
+ ]
+}

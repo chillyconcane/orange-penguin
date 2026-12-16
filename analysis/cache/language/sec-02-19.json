@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "1e791850fe340f6ef62d82359e989b5d762fe61c87b08a024c1a146c9ca38c73",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Während sich die letzteren wiederholt in die Wälder zu den Ihrigen zurückzogen, dann wieder",
+   "where": "2.19"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Kaum hatten die in den Wäldern versteckt lauernden Feinde die vorderste Abtheilung des römischen",
+   "where": "2.19"
+  }
+ ]
+}

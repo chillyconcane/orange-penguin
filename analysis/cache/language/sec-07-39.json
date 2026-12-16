@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "5b9a74e77006185481205b002c066843583dcca567a235426813df54abf2b002",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "**39.** Unter den Reitern der Aeduer bei Caesar befanden sich auf dessen ausdrückliches Verlangen",
+   "where": "7.39"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 73 Wörtern",
+   "quote": "Als Eporedorix von dem Unterfangen des Litavicus Nachricht erhielt theilte er dieß noch um",
+   "where": "7.39"
+  }
+ ]
+}

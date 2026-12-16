@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "d58bf55cafc4d42637887e291f3529fc9194f78af875153ef39ad921305523a8",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "**48.** Unterdessen vernahmen diejenigen Gallier welche, mit der Verschanzung beschäftigt, auf der anderen Seite",
+   "where": "7.48"
+  }
+ ]
+}

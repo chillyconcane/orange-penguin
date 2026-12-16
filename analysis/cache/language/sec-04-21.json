@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "72e6b8d2a74a481c64182622b0b7bc79538a1703c5abc45e5549006a8ffe96b6",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Nachdem Volusenus die Gegenden Britanniens so gut kennen gelernt hatte als es ihm, der",
+   "where": "4.21"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar schenkte ihnen Gehör, eröffnete ihnen freundliche Aussichten für die Zukunft, und ermunterte sie",
+   "where": "4.21"
+  }
+ ]
+}

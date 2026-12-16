@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "e9236dc2d9bf32140d2b7c43c37f9914adbb36024afcf632219786da7456e67f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "**32.** Die Feinde, welche aus dem nächtlichen Geräusche und Wachen den bevorstehenden Abzug der",
+   "where": "5.32"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Als nun der größere Theil des römischen Zuges in ein großes Thal hinabgestiegen war,",
+   "where": "5.32"
+  }
+ ]
+}

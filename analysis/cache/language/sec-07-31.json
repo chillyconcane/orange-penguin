@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "cf3780e17e9a65604c5305dec942261f90a8cd4d44d95d3d67af8585343a131b",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "Um den Abgang im Heere wieder zu ersetzen, befahl er daß die einzelnen Staaten",
+   "where": "7.31"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "So ersetzte er den bei Avaricum erlittenen Verlust schnell, und es stieß noch zu",
+   "where": "7.31"
+  }
+ ]
+}

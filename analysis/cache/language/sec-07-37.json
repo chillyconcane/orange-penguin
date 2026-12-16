@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "8e9635002b9d8d4184e3de1083f7184f6c1a92b951d7484218a8d6065b39f7a7",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**37.** Während dieß vor Gergovia geschah hatte sich der Aeduer Convictolitavis, dem nach der",
+   "where": "7.37"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Ihnen gab er Antheil an den Geschenken, und erinnerte daran daß sie durch ihre",
+   "where": "7.37"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aeduer“ 3× innerhalb von 80 Wörtern",
+   "quote": "**37.** Während dieß vor Gergovia geschah hatte sich der Aeduer Convictolitavis, dem nach der",
+   "where": "7.37"
+  }
+ ]
+}

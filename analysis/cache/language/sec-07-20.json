@@ -1,0 +1,43 @@
+{
+ "version": 2,
+ "fingerprint": "0684d10e20bc223446d81a9853c85e03eb8e0d9b1342df5958d6b0decedb8564",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "**20.** Vercingetorix wurde bei seiner Zurückunft der Verrätherei beschuldigt, weil er den Römern sich",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 67 Wörtern",
+   "quote": "Die Reiterei habe man in einer morastigen Gegend entbehren können, während sie ihm dort",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Seien die Römer durch Zufall in den Weg gekommen, so müsse man dem Glücke",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Er brauche nicht als Verräther von Caesar eine Herrschaft zu erlangen die er durch",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 72 Wörtern",
+   "quote": "Schon vorher unterrichtet was sie auf seine Fragen antworten mußten, erklärten diese, sie seien",
+   "where": "7.20"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "„Dieß Alles habt ihr also, sprach nun Vercingetorix, bloß mir zu verdanken, den ihr",
+   "where": "7.20"
+  }
+ ]
+}

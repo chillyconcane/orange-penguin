@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "c94faa1c6aa0ec271dac76411561b5f44cb9ba4b75a27339d6c12a59888f3551",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 55 Wörtern",
+   "quote": "Wenn diese Sachen so hingelegt und fest mit einander in Eins verbunden sind, dann",
+   "where": "7.23"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Auf der anderen Seite aber hat diese Bauart in Ansehung der Brauchbarkeit und der",
+   "where": "7.23"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Balken“ 3× innerhalb von 80 Wörtern",
+   "quote": "Zuerst werden gerade Balken ihrer ganzen Länge nach in gleichen Entfernungen, immer zwei Schuh",
+   "where": "7.23"
+  }
+ ]
+}

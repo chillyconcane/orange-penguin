@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "100a8f2d4e66504382a876ed49ee08421e2de79b7470f5083d576bde4736b032",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 109 Wörtern",
+   "quote": "Die Aeduer mit Einschluß ihrer Verbündeten, der Segusianer, Ambluareten, brannovicischen Aulerken und Brannovier, mußten",
+   "where": "7.75"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Aulerken“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Aeduer mit Einschluß ihrer Verbündeten, der Segusianer, Ambluareten, brannovicischen Aulerken und Brannovier, mußten",
+   "where": "7.75"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ebensoviel“ 3× innerhalb von 80 Wörtern",
+   "quote": "ebensoviel",
+   "where": "7.75"
+  }
+ ]
+}

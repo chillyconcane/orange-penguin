@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "b579f49d55a7967055b2e6fdbdf4297c1effb9b3aef4e338f01b8a2ee22922bf",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Die tapfersten unter Allen sind die Belgier, weil sie sich von der feineren Lebensweise",
+   "where": "1.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 49 Wörtern",
+   "quote": "Jener eine Theil Galliens den nach unserer Angabe die Kelten inne haben fängt am",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sprache“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sprache",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Theil“ 3× innerhalb von 80 Wörtern",
+   "quote": "Jener eine Theil Galliens den nach unserer Angabe die Kelten inne haben fängt am",
+   "where": "1.1"
+  }
+ ]
+}

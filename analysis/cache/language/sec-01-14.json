@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "db8b448d9c019468c48faca51b26b426ffe05165ca66bf37f426c4d46fb86e5a",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "**14.** Hierauf erwiderte Caesar: „Es könne bei ihm von Unschlüssigkeit um so weniger die",
+   "where": "1.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 48 Wörtern",
+   "quote": "Denn wäre sich das römische Volk irgend eines Unrechts bewußt gewesen, so hätte es",
+   "where": "1.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "Wenn er nun auch jener frühern Schmach nicht mehr gedenken wollte, so müsse er",
+   "where": "1.14"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Wenn sie sich aber ihres Sieges übermüthig rühmten und sich wunderten, wie die Römer",
+   "where": "1.14"
+  }
+ ]
+}

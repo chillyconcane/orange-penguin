@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "5bd23e1c83968090cc140d2c68c0f84760bb8acc22b6b396f6f53370228d46f5",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Wer so ausgeschlossen ist wird als Gottloser und Verbrecher behandelt; Alle gehen ihnen aus",
+   "where": "6.13"
+  },
+  {
+   "kind": "repetition",
+   "text": "„ihnen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Zu ihnen begibt sich des Unterrichts wegen eine Menge junger Leute, und sie stehen",
+   "where": "6.13"
+  }
+ ]
+}

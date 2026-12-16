@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "9eda8c4fa519ea9084d2fb42eb36b23068f26c0c563de21857ad6ee2fe319aee",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 61 Wörtern",
+   "quote": "Da er sie wiederholt aufforderte und ihnen kein Wort auspressen konnte, so antwortete der",
+   "where": "1.32"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sequaner“ 3× innerhalb von 80 Wörtern",
+   "quote": "Caesar bemerkte daß die Sequaner allein sich nicht so benahmen wie die Uebrigen, sondern",
+   "where": "1.32"
+  }
+ ]
+}

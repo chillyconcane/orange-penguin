@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "b33419da8cfe84de76b479e5e7a5798999a6a1d12e0210b5b8bce03e4312a2de",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 60 Wörtern",
+   "quote": "Diese führten also, seinen Befehlen gemäß, die Cohorten welche im römischen Lager als Wache",
+   "where": "3.26"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Diese führten also, seinen Befehlen gemäß, die Cohorten welche im römischen Lager als Wache",
+   "where": "3.26"
+  }
+ ]
+}

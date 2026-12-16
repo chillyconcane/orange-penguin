@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "6725d2eb7179fd91fe62b012a0eae5d416d246fffb364a22cb4f0dce186277c4",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "**24.** Zur nämlichen Zeit stießen die römischen Reiter sammt dem leichten Fußvolke, welches, wie",
+   "where": "2.24"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 99 Wörtern",
+   "quote": "Als daher die Reiterei der Treverer, welche von ihrem Lande dem Caesar als Unterstützung",
+   "where": "2.24"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "2.24"
+  }
+ ]
+}

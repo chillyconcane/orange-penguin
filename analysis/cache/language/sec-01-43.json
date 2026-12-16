@@ -1,0 +1,43 @@
+{
+ "version": 2,
+ "fingerprint": "c3d8232fe753d6ac7ec95e6f947473227aef706a7c0dedb607001ce08470e3f1",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 87 Wörtern",
+   "quote": "Als sie zusammengetreten waren, so erwähnte Caesar im Eingang seiner Rede die Beweise des",
+   "where": "1.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Zugleich machte ihn Caesar aufmerksam, welch alte und rechtmäßige Verhältnisse enger Freundschaft die Römer",
+   "where": "1.43"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 51 Wörtern",
+   "quote": "Hierauf wiederholte er dem Ariovistus dieselben Forderungen die er bereits durch seine Gesandte an",
+   "where": "1.43"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ariovistus",
+   "where": "1.43"
+  },
+  {
+   "kind": "repetition",
+   "text": "„hätten“ 3× innerhalb von 80 Wörtern",
+   "quote": "hätten",
+   "where": "1.43"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Bundesgenossen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Römer hätten die Gewohnheit dahin zu streben daß ihre Bundesgenossen und Freunde nicht",
+   "where": "1.43"
+  }
+ ]
+}

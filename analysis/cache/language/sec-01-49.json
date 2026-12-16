@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "60fcce48f6b2662e6a61a828d32a9af326c568120e674d498ed8c213ff6abc62",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 50 Wörtern",
+   "quote": "**49.** Als Caesar sah daß Ariovistus in seinem Lager blieb, so wählte er sich,",
+   "where": "1.49"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "**49.** Als Caesar sah daß Ariovistus in seinem Lager blieb, so wählte er sich,",
+   "where": "1.49"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Linie“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die erste und zweite Linie ließ er unter den Waffen stehen; die dritte Linie",
+   "where": "1.49"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "cd25fa1729414ef8f75b91e5bc10ac2d2fbd7ea1437f5310d730bdfde48de3b3",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**68.** Die ganze Reiterei der Gallier war also in die Flucht geschlagen; Vercingetorix führte",
+   "where": "7.68"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Lager“ 3× innerhalb von 80 Wörtern",
+   "quote": "Lager",
+   "where": "7.68"
+  }
+ ]
+}

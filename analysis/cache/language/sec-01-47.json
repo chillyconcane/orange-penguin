@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "fingerprint": "3ca6cd9073c5480e44e590e268328a47b28a3ea3fd88c8f9a3f6996bc11fe575",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "**47.** Zwei Tage nachher schickte Ariovistus Gesandte an Caesar, mit der Erklärung, er wolle",
+   "where": "1.47"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 46 Wörtern",
+   "quote": "Ihn wählte er theils aus Zutrauen zu seiner Ergebenheit, theils wegen seiner Kenntniß der",
+   "where": "1.47"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Cajus“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er hielt es für das Passendste den Cajus Valerius Procillus, des Cajus Valerius Caburus",
+   "where": "1.47"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Valerius“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er hielt es für das Passendste den Cajus Valerius Procillus, des Cajus Valerius Caburus",
+   "where": "1.47"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**47.** Zwei Tage nachher schickte Ariovistus Gesandte an Caesar, mit der Erklärung, er wolle",
+   "where": "1.47"
+  }
+ ]
+}

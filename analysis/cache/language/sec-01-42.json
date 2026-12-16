@@ -1,0 +1,49 @@
+{
+ "version": 2,
+ "fingerprint": "bab7648cd7ef2ea60bb99ea266fee377acea52475b635095536cabc7ea3b3873",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**42.** Auf die Nachricht von Caesars Ankunft schickte Ariovistus Gesandte zu ihm mit der",
+   "where": "1.42"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "Während man indessen von beiden Seiten häufig Gesandte schickte verlangte Ariovistus, Caesar solle keinen",
+   "where": "1.42"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 69 Wörtern",
+   "quote": "Weil nun Caesar weder wünschte daß die Unterredung durch einen Vorwand rückgängig werde, noch",
+   "where": "1.42"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ariovistus“ 3× innerhalb von 80 Wörtern",
+   "quote": "**42.** Auf die Nachricht von Caesars Ankunft schickte Ariovistus Gesandte zu ihm mit der",
+   "where": "1.42"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Caesar“ 3× innerhalb von 80 Wörtern",
+   "quote": "**42.** Auf die Nachricht von Caesars Ankunft schickte Ariovistus Gesandte zu ihm mit der",
+   "where": "1.42"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Unterredung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Unterredung",
+   "where": "1.42"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legion“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legion",
+   "where": "1.42"
+  }
+ ]
+}

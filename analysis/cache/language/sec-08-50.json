@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "a9b1d2c420b520ceab8dcdf2727dcd6a18c77f8ae48148631cb807f483fb474f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 63 Wörtern",
+   "quote": "Er verwendete seinen Einfluß für einen so eng mit ihm verbundenen Mann theils aus",
+   "where": "8.50"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 58 Wörtern",
+   "quote": "Caesar erhielt zwar, noch ehe er in Italien erschien, auf der Reise die Nachricht",
+   "where": "8.50"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 56 Wörtern",
+   "quote": "Denn seine Gegner rühmten stolz, die neu erwählten Consuln Lucius Lentulus und Cajus Marcellus",
+   "where": "8.50"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Antonius“ 3× innerhalb von 80 Wörtern",
+   "quote": "Antonius",
+   "where": "8.50"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "e1fc7d128986221114aaeb9e956c1061c60b2d79063c992c3d3137cde95cb00f",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 42 Wörtern",
+   "quote": "Als die Reiterei Caesars nun den Schutz des Fußvolkes hatte, wuchs ihr der Muth;",
+   "where": "7.70"
+  }
+ ]
+}

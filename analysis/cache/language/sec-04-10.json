@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "6fbe7820cd97dea4672f06ed0ce1e788904f6e927044b72e7f4ed67a0a04b2ad",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 41 Wörtern",
+   "quote": "**10.** Die Maas kommt von den Vogesen, die im Gebiete der Lingonen liegen, verbindet",
+   "where": "4.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "In der Nähe des Oceans, wohin er sich in vielen Mündungen ergießt, trennt sich",
+   "where": "4.10"
+  }
+ ]
+}

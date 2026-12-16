@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "f10c0dcc93ad20342f7a6597db5d38e66cba037bbb79559dffaaaa399fb5a452",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 62 Wörtern",
+   "quote": "Aus diesen Gründen gab er dem Legaten Titus Labienus den Oberbefehl über die von",
+   "where": "1.10"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 69 Wörtern",
+   "quote": "Er schlug sie jedoch in mehreren Gefechten, und kam nach sieben Tagen von Ocelum,",
+   "where": "1.10"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Legionen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Legionen",
+   "where": "1.10"
+  }
+ ]
+}
