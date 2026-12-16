@@ -233,4 +233,3 @@ style:
   features: ["Bilder aus Technik, Wirtschaft und Bürokratie", "lange Sätze im Wechsel mit sehr kurzen", "knappe, schnoddrige Dialoge", "Running Gag: der Sekretär und die Rechnung", "Kapitelende mit Bild oder Dialog"]
   avoid: ["tauchen wir ein", "begeben wir uns auf eine Reise", "es ist wichtig zu beachten", "letztendlich", "schmieden", "Meilenstein", "Leuchtturm", "Herzschlag", "Symphonie", "revolutionieren", "Zusammenfassend lässt sich sagen", "Im Großen und Ganzen", "Ein weiterer wichtiger Aspekt ist", "In der heutigen Welt"]
   source: editorial/ERZAEHLSTIMME.md
-cloud_consent: false
