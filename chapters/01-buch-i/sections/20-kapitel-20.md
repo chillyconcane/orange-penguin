@@ -1,7 +1,7 @@
 ---
 id: sec-01-20
 number: "1.20"
-title: "Kapitel 20"
+title: "Divitiacus' Fürbitte"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus, char-dumnorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.20 Kapitel 20
+# 1.20 Divitiacus' Fürbitte
 
 ## Ziel des Abschnitts
 

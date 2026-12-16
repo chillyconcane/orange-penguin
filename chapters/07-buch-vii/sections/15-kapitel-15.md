@@ -1,7 +1,7 @@
 ---
 id: sec-07-15
 number: "7.15"
-title: "Kapitel 15"
+title: "Die verbrannten Städte"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.15 Kapitel 15
+# 7.15 Die verbrannten Städte
 
 ## Ziel des Abschnitts
 

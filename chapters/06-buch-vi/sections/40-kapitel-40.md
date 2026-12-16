@@ -1,7 +1,7 @@
 ---
 id: sec-06-40
 number: "6.40"
-title: "Kapitel 40"
+title: "Die Troßknechte"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-trebonius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.40 Kapitel 40
+# 6.40 Die Troßknechte
 
 ## Ziel des Abschnitts
 

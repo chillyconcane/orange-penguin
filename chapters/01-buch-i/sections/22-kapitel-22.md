@@ -1,7 +1,7 @@
 ---
 id: sec-01-22
 number: "1.22"
-title: "Kapitel 22"
+title: "Die Meldung des Considius"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-considius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.22 Kapitel 22
+# 1.22 Die Meldung des Considius
 
 ## Ziel des Abschnitts
 

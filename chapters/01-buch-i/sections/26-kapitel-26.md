@@ -1,7 +1,7 @@
 ---
 id: sec-01-26
 number: "1.26"
-title: "Kapitel 26"
+title: "Die Doppelschlacht"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-orgetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.26 Kapitel 26
+# 1.26 Die Doppelschlacht
 
 ## Ziel des Abschnitts
 

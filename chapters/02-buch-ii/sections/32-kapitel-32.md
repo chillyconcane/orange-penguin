@@ -1,7 +1,7 @@
 ---
 id: sec-02-32
 number: "2.32"
-title: "Kapitel 32"
+title: "Caesars Bedingungen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.32 Kapitel 32
+# 2.32 Caesars Bedingungen
 
 ## Ziel des Abschnitts
 

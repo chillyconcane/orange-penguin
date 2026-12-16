@@ -1,7 +1,7 @@
 ---
 id: sec-05-21
 number: "5.21"
-title: "Kapitel 21"
+title: "Unterwerfung der Nachbarstämme"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cassivellaunus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.21 Kapitel 21
+# 5.21 Unterwerfung der Nachbarstämme
 
 ## Ziel des Abschnitts
 

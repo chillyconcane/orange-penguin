@@ -1,7 +1,7 @@
 ---
 id: sec-01-16
 number: "1.16"
-title: "Kapitel 16"
+title: "Getreidemangel"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus, char-liscus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.16 Kapitel 16
+# 1.16 Getreidemangel
 
 ## Ziel des Abschnitts
 

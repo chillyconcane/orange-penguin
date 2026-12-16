@@ -1,7 +1,7 @@
 ---
 id: sec-08-55
 number: "8.55"
-title: "Kapitel 55"
+title: "Die Legionen bei Marcellus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cnejus-pompejus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.55 Kapitel 55
+# 8.55 Die Legionen bei Marcellus
 
 ## Ziel des Abschnitts
 

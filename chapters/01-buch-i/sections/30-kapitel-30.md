@@ -1,7 +1,7 @@
 ---
 id: sec-01-30
 number: "1.30"
-title: "Kapitel 30"
+title: "Dank der gallischen Häuptlinge"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.30 Kapitel 30
+# 1.30 Dank der gallischen Häuptlinge
 
 ## Ziel des Abschnitts
 

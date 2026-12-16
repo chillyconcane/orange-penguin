@@ -1,7 +1,7 @@
 ---
 id: sec-07-83
 number: "7.83"
-title: "Kapitel 83"
+title: "Der Rat der Gallier"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-antistius-reginus, char-vercingetorix, char-vercassivellaunus, char-cajus-caninius-rebilus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.83 Kapitel 83
+# 7.83 Der Rat der Gallier
 
 ## Ziel des Abschnitts
 

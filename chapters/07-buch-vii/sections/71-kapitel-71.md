@@ -1,7 +1,7 @@
 ---
 id: sec-07-71
 number: "7.71"
-title: "Kapitel 71"
+title: "Die Reiter werden fortgeschickt"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.71 Kapitel 71
+# 7.71 Die Reiter werden fortgeschickt
 
 ## Ziel des Abschnitts
 

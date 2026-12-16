@@ -1,7 +1,7 @@
 ---
 id: sec-02-18
 number: "2.18"
-title: "Kapitel 18"
+title: "Das Gelände am Sabis"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.18 Kapitel 18
+# 2.18 Das Gelände am Sabis
 
 ## Ziel des Abschnitts
 

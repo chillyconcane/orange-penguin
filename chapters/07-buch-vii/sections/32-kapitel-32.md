@@ -1,7 +1,7 @@
 ---
 id: sec-07-32
 number: "7.32"
-title: "Kapitel 32"
+title: "Rast in Avaricum"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cotus, char-convictolitavis]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.32 Kapitel 32
+# 7.32 Rast in Avaricum
 
 ## Ziel des Abschnitts
 

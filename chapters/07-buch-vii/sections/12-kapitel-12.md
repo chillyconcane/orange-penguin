@@ -1,7 +1,7 @@
 ---
 id: sec-07-12
 number: "7.12"
-title: "Kapitel 12"
+title: "Belagerung von Noviodunum"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.12 Kapitel 12
+# 7.12 Belagerung von Noviodunum
 
 ## Ziel des Abschnitts
 

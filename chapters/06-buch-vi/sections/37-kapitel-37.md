@@ -1,7 +1,7 @@
 ---
 id: sec-06-37
 number: "6.37"
-title: "Kapitel 37"
+title: "Germanische Reiter am Hintertor"
 status: approved
 fact_check: requested
 characters: [char-lucius-aurunculejus-cotta]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.37 Kapitel 37
+# 6.37 Germanische Reiter am Hintertor
 
 ## Ziel des Abschnitts
 

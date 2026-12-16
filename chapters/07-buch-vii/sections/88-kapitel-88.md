@@ -1,7 +1,7 @@
 ---
 id: sec-07-88
 number: "7.88"
-title: "Kapitel 88"
+title: "Caesars Erscheinen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercassivellaunus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.88 Kapitel 88
+# 7.88 Caesars Erscheinen
 
 ## Ziel des Abschnitts
 

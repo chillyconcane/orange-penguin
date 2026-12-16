@@ -1,7 +1,7 @@
 ---
 id: sec-01-29
 number: "1.29"
-title: "Kapitel 29"
+title: "Die Berechnung der Helvetier"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.29 Kapitel 29
+# 1.29 Die Berechnung der Helvetier
 
 ## Ziel des Abschnitts
 

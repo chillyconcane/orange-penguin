@@ -1,7 +1,7 @@
 ---
 id: sec-08-53
 number: "8.53"
-title: "Kapitel 53"
+title: "Der Beschluss des Senats"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-marcus-crassus, char-cnejus-pompejus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.53 Kapitel 53
+# 8.53 Der Beschluss des Senats
 
 ## Ziel des Abschnitts
 

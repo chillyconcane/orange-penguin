@@ -1,7 +1,7 @@
 ---
 id: sec-05-54
 number: "5.54"
-title: "Kapitel 54"
+title: "Die Häuptlinge bei Caesar"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cavarinus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.54 Kapitel 54
+# 5.54 Die Häuptlinge bei Caesar
 
 ## Ziel des Abschnitts
 

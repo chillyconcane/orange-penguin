@@ -1,7 +1,7 @@
 ---
 id: sec-07-07
 number: "7.7"
-title: "Kapitel 7"
+title: "Lucterius' Erfolge"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-lucterius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.7 Kapitel 7
+# 7.7 Lucterius' Erfolge
 
 ## Ziel des Abschnitts
 

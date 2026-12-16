@@ -1,7 +1,7 @@
 ---
 id: sec-02-35
 number: "2.35"
-title: "Kapitel 35"
+title: "Befriedung Galliens"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.35 Kapitel 35
+# 2.35 Befriedung Galliens
 
 ## Ziel des Abschnitts
 

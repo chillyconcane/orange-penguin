@@ -1,7 +1,7 @@
 ---
 id: sec-08-16
 number: "8.16"
-title: "Kapitel 16"
+title: "Die Flammen im Weg"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.16 Kapitel 16
+# 8.16 Die Flammen im Weg
 
 ## Ziel des Abschnitts
 

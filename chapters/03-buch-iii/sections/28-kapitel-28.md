@@ -1,7 +1,7 @@
 ---
 id: sec-03-28
 number: "3.28"
-title: "Kapitel 28"
+title: "Feldzug gegen Menapier und Moriner"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.28 Kapitel 28
+# 3.28 Feldzug gegen Menapier und Moriner
 
 ## Ziel des Abschnitts
 

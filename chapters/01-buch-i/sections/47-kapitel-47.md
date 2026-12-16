@@ -1,7 +1,7 @@
 ---
 id: sec-01-47
 number: "1.47"
-title: "Kapitel 47"
+title: "Gefangene Gesandte"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus, char-procillus, char-metius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.47 Kapitel 47
+# 1.47 Gefangene Gesandte
 
 ## Ziel des Abschnitts
 

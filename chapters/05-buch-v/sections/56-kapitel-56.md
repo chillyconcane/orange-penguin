@@ -1,7 +1,7 @@
 ---
 id: sec-05-56
 number: "5.56"
-title: "Kapitel 56"
+title: "Labienus' Lage"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-indutiomarus, char-cingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.56 Kapitel 56
+# 5.56 Labienus' Lage
 
 ## Ziel des Abschnitts
 

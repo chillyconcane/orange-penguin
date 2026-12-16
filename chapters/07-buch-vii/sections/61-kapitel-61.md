@@ -1,7 +1,7 @@
 ---
 id: sec-07-61
 number: "7.61"
-title: "Kapitel 61"
+title: "Die Späher am Ufer"
 status: approved
 fact_check: requested
 characters: [char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.61 Kapitel 61
+# 7.61 Die Späher am Ufer
 
 ## Ziel des Abschnitts
 

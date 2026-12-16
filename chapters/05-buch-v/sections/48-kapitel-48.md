@@ -1,7 +1,7 @@
 ---
 id: sec-05-48
 number: "5.48"
-title: "Kapitel 48"
+title: "Caesars Eilmarsch"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-cicero]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.48 Kapitel 48
+# 5.48 Caesars Eilmarsch
 
 ## Ziel des Abschnitts
 

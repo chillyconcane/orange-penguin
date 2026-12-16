@@ -1,7 +1,7 @@
 ---
 id: sec-03-04
 number: "3.4"
-title: "Kapitel 4"
+title: "Angriff auf das Lager"
 status: approved
 fact_check: requested
 characters: [char-servius-galba]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.4 Kapitel 4
+# 3.4 Angriff auf das Lager
 
 ## Ziel des Abschnitts
 

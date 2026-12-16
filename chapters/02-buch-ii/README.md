@@ -1,4 +1,4 @@
-# Kapitel 2 – Buch II
+# Buch II – Die Belgier
 
 ## Kurzbeschreibung
 
@@ -12,41 +12,41 @@ Vollständige und quellengerechte Übernahme des antiken Buches.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Kapitel 1 | `revision` |
-| 2.2 | Kapitel 2 | `revision` |
-| 2.3 | Kapitel 3 | `revision` |
-| 2.4 | Kapitel 4 | `revision` |
-| 2.5 | Kapitel 5 | `revision` |
-| 2.6 | Kapitel 6 | `revision` |
-| 2.7 | Kapitel 7 | `revision` |
-| 2.8 | Kapitel 8 | `revision` |
-| 2.9 | Kapitel 9 | `revision` |
-| 2.10 | Kapitel 10 | `revision` |
-| 2.11 | Kapitel 11 | `revision` |
-| 2.12 | Kapitel 12 | `revision` |
-| 2.13 | Kapitel 13 | `revision` |
-| 2.14 | Kapitel 14 | `revision` |
-| 2.15 | Kapitel 15 | `revision` |
-| 2.16 | Kapitel 16 | `revision` |
-| 2.17 | Kapitel 17 | `revision` |
-| 2.18 | Kapitel 18 | `revision` |
-| 2.19 | Kapitel 19 | `revision` |
-| 2.20 | Kapitel 20 | `revision` |
-| 2.21 | Kapitel 21 | `revision` |
-| 2.22 | Kapitel 22 | `revision` |
-| 2.23 | Kapitel 23 | `revision` |
-| 2.24 | Kapitel 24 | `revision` |
-| 2.25 | Kapitel 25 | `revision` |
-| 2.26 | Kapitel 26 | `revision` |
-| 2.27 | Kapitel 27 | `revision` |
-| 2.28 | Kapitel 28 | `revision` |
-| 2.29 | Kapitel 29 | `revision` |
-| 2.30 | Kapitel 30 | `revision` |
-| 2.31 | Kapitel 31 | `revision` |
-| 2.32 | Kapitel 32 | `revision` |
-| 2.33 | Kapitel 33 | `revision` |
-| 2.34 | Kapitel 34 | `revision` |
-| 2.35 | Kapitel 35 | `revision` |
+| 2.1 | Bündnis der Belgier | `approved` |
+| 2.2 | Neue Legionen | `approved` |
+| 2.3 | Gesandte der Remer | `approved` |
+| 2.4 | Die Stämme der Belgier | `approved` |
+| 2.5 | Geiseln der Remer | `approved` |
+| 2.6 | Belagerung von Bibrax | `approved` |
+| 2.7 | Entsatz für Bibrax | `approved` |
+| 2.8 | Reitergefechte | `approved` |
+| 2.9 | Der Sumpf zwischen den Heeren | `approved` |
+| 2.10 | Kampf um die Zufuhr | `approved` |
+| 2.11 | Nächtlicher Abzug der Belgier | `approved` |
+| 2.12 | Vorstoß gegen die Suessionen | `approved` |
+| 2.13 | Unterwerfung der Suessionen | `approved` |
+| 2.14 | Divitiacus und die Bellovaken | `approved` |
+| 2.15 | Begnadigung der Bellovaken | `approved` |
+| 2.16 | Die Nervier am Sabis | `approved` |
+| 2.17 | Vorbereitung des Lagers | `approved` |
+| 2.18 | Das Gelände am Sabis | `approved` |
+| 2.19 | Der Zug der Legionen | `approved` |
+| 2.20 | Überfall im Lagerbau | `approved` |
+| 2.21 | Caesars Weg zur zehnten Legion | `approved` |
+| 2.22 | Die Schlachtordnung | `approved` |
+| 2.23 | Angriff der neunten und zehnten Legion | `approved` |
+| 2.24 | Die Reiter und das Lager | `approved` |
+| 2.25 | Die zwölfte Legion | `approved` |
+| 2.26 | Die siebente Legion | `approved` |
+| 2.27 | Wende der Schlacht | `approved` |
+| 2.28 | Die Greise der Nervier | `approved` |
+| 2.29 | Rückkehr der Aduatuker | `approved` |
+| 2.30 | Einschließung der Aduatuker | `approved` |
+| 2.31 | Der Turm vor der Mauer | `approved` |
+| 2.32 | Caesars Bedingungen | `approved` |
+| 2.33 | Nachtangriff der Aduatuker | `approved` |
+| 2.34 | Crassus an der Atlantikküste | `approved` |
+| 2.35 | Befriedung Galliens | `approved` |
 
 ## Kapitelstatus
 

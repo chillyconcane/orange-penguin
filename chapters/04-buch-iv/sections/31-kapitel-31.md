@@ -1,7 +1,7 @@
 ---
 id: sec-04-31
 number: "4.31"
-title: "Kapitel 31"
+title: "Vorsorge im Lager"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.31 Kapitel 31
+# 4.31 Vorsorge im Lager
 
 ## Ziel des Abschnitts
 

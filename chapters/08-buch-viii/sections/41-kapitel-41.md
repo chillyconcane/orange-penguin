@@ -1,7 +1,7 @@
 ---
 id: sec-08-41
 number: "8.41"
-title: "Kapitel 41"
+title: "Die Quelle"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.41 Kapitel 41
+# 8.41 Die Quelle
 
 ## Ziel des Abschnitts
 

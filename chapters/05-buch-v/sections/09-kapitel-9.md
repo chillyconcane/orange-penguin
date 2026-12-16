@@ -1,7 +1,7 @@
 ---
 id: sec-05-09
 number: "5.9"
-title: "Kapitel 9"
+title: "Die Landung in Britannien"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-atrius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.9 Kapitel 9
+# 5.9 Die Landung in Britannien
 
 ## Ziel des Abschnitts
 

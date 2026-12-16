@@ -1,7 +1,7 @@
 ---
 id: sec-01-08
 number: "1.8"
-title: "Kapitel 8"
+title: "Befestigung am Leman-See"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.8 Kapitel 8
+# 1.8 Befestigung am Leman-See
 
 ## Ziel des Abschnitts
 

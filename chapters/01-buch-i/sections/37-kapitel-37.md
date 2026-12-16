@@ -1,7 +1,7 @@
 ---
 id: sec-01-37
 number: "1.37"
-title: "Kapitel 37"
+title: "Beschwerden der Aeduer und Treverer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus, char-nasua, char-cimberius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.37 Kapitel 37
+# 1.37 Beschwerden der Aeduer und Treverer
 
 ## Ziel des Abschnitts
 

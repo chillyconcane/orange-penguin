@@ -1,7 +1,7 @@
 ---
 id: sec-01-13
 number: "1.13"
-title: "Kapitel 13"
+title: "Gesandte der Helvetier"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divico]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.13 Kapitel 13
+# 1.13 Gesandte der Helvetier
 
 ## Ziel des Abschnitts
 

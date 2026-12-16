@@ -1,4 +1,4 @@
-# Kapitel 1 – Buch I
+# Buch I – Helvetier und Ariovist
 
 ## Kurzbeschreibung
 
@@ -12,60 +12,60 @@ Vollständige und quellengerechte Übernahme des antiken Buches.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Kapitel 1 | `revision` |
-| 1.2 | Kapitel 2 | `revision` |
-| 1.3 | Kapitel 3 | `revision` |
-| 1.4 | Kapitel 4 | `revision` |
-| 1.5 | Kapitel 5 | `revision` |
-| 1.6 | Kapitel 6 | `revision` |
-| 1.7 | Kapitel 7 | `revision` |
-| 1.8 | Kapitel 8 | `revision` |
-| 1.9 | Kapitel 9 | `revision` |
-| 1.10 | Kapitel 10 | `revision` |
-| 1.11 | Kapitel 11 | `revision` |
-| 1.12 | Kapitel 12 | `revision` |
-| 1.13 | Kapitel 13 | `revision` |
-| 1.14 | Kapitel 14 | `revision` |
-| 1.15 | Kapitel 15 | `revision` |
-| 1.16 | Kapitel 16 | `revision` |
-| 1.17 | Kapitel 17 | `revision` |
-| 1.18 | Kapitel 18 | `revision` |
-| 1.19 | Kapitel 19 | `revision` |
-| 1.20 | Kapitel 20 | `revision` |
-| 1.21 | Kapitel 21 | `revision` |
-| 1.22 | Kapitel 22 | `revision` |
-| 1.23 | Kapitel 23 | `revision` |
-| 1.24 | Kapitel 24 | `revision` |
-| 1.25 | Kapitel 25 | `revision` |
-| 1.26 | Kapitel 26 | `revision` |
-| 1.27 | Kapitel 27 | `revision` |
-| 1.28 | Kapitel 28 | `revision` |
-| 1.29 | Kapitel 29 | `revision` |
-| 1.30 | Kapitel 30 | `revision` |
-| 1.31 | Kapitel 31 | `revision` |
-| 1.32 | Kapitel 32 | `revision` |
-| 1.33 | Kapitel 33 | `revision` |
-| 1.34 | Kapitel 34 | `revision` |
-| 1.35 | Kapitel 35 | `revision` |
-| 1.36 | Kapitel 36 | `revision` |
-| 1.37 | Kapitel 37 | `revision` |
-| 1.38 | Kapitel 38 | `revision` |
-| 1.39 | Kapitel 39 | `revision` |
-| 1.40 | Kapitel 40 | `revision` |
-| 1.41 | Kapitel 41 | `revision` |
-| 1.42 | Kapitel 42 | `revision` |
-| 1.43 | Kapitel 43 | `revision` |
-| 1.44 | Kapitel 44 | `revision` |
-| 1.45 | Kapitel 45 | `revision` |
-| 1.46 | Kapitel 46 | `revision` |
-| 1.47 | Kapitel 47 | `revision` |
-| 1.48 | Kapitel 48 | `revision` |
-| 1.49 | Kapitel 49 | `revision` |
-| 1.50 | Kapitel 50 | `revision` |
-| 1.51 | Kapitel 51 | `revision` |
-| 1.52 | Kapitel 52 | `revision` |
-| 1.53 | Kapitel 53 | `revision` |
-| 1.54 | Kapitel 54 | `revision` |
+| 1.1 | Gallien in drei Teilen | `approved` |
+| 1.2 | Orgetorix und die Alleinherrschaft | `approved` |
+| 1.3 | Vorbereitung des Auszugs | `approved` |
+| 1.4 | Anklage gegen Orgetorix | `approved` |
+| 1.5 | Aufbruch der Helvetier | `approved` |
+| 1.6 | Die zwei Wege | `approved` |
+| 1.7 | Caesars Ankunft bei Genf | `approved` |
+| 1.8 | Befestigung am Leman-See | `approved` |
+| 1.9 | Dumnorix und die Sequaner | `approved` |
+| 1.10 | Gefahr für die Provinz | `approved` |
+| 1.11 | Hilferuf der Aeduer | `approved` |
+| 1.12 | Übergang über den Arar | `approved` |
+| 1.13 | Gesandte der Helvetier | `approved` |
+| 1.14 | Antwort an die Helvetier | `approved` |
+| 1.15 | Reitergefecht | `approved` |
+| 1.16 | Getreidemangel | `approved` |
+| 1.17 | Die Rede des Liscus | `approved` |
+| 1.18 | Verdacht gegen Dumnorix | `approved` |
+| 1.19 | Beweise gegen Dumnorix | `approved` |
+| 1.20 | Divitiacus' Fürbitte | `approved` |
+| 1.21 | Der Nachtmarsch | `approved` |
+| 1.22 | Die Meldung des Considius | `approved` |
+| 1.23 | Zug gegen Bibrakte | `approved` |
+| 1.24 | Aufstellung auf dem Hügel | `approved` |
+| 1.25 | Beginn der Schlacht | `approved` |
+| 1.26 | Die Doppelschlacht | `approved` |
+| 1.27 | Unterwerfung der Helvetier | `approved` |
+| 1.28 | Rückführung der Entflohenen | `approved` |
+| 1.29 | Die Berechnung der Helvetier | `approved` |
+| 1.30 | Dank der gallischen Häuptlinge | `approved` |
+| 1.31 | Die Klage der Häuptlinge | `approved` |
+| 1.32 | Der Bericht des Divitiacus | `approved` |
+| 1.33 | Caesars Zusage | `approved` |
+| 1.34 | Gesandtschaft an Ariovist | `approved` |
+| 1.35 | Neue Gesandtschaft an Ariovist | `approved` |
+| 1.36 | Ariovists Rechtfertigung | `approved` |
+| 1.37 | Beschwerden der Aeduer und Treverer | `approved` |
+| 1.38 | Marsch auf Vesontio | `approved` |
+| 1.39 | Panik im Heer | `approved` |
+| 1.40 | Caesars Ansprache | `approved` |
+| 1.41 | Wirkung der Ansprache | `approved` |
+| 1.42 | Neue Einladung des Ariovist | `approved` |
+| 1.43 | Die Unterredung auf dem Hügel | `approved` |
+| 1.44 | Ariovists Antwort | `approved` |
+| 1.45 | Caesars Erwiderung | `approved` |
+| 1.46 | Überfall der Reiterei | `approved` |
+| 1.47 | Gefangene Gesandte | `approved` |
+| 1.48 | Abschneiden der Zufuhr | `approved` |
+| 1.49 | Das zweite Lager | `approved` |
+| 1.50 | Das Treffenangebot | `approved` |
+| 1.51 | Das Scheinheer | `approved` |
+| 1.52 | Schlacht gegen Ariovist | `approved` |
+| 1.53 | Flucht zum Rhein | `approved` |
+| 1.54 | Rückzug der Sueven | `approved` |
 
 ## Kapitelstatus
 

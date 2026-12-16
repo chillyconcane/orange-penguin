@@ -1,7 +1,7 @@
 ---
 id: sec-05-47
 number: "5.47"
-title: "Kapitel 47"
+title: "Crassus' Ankunft"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-cajus-fabius, char-marcus-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.47 Kapitel 47
+# 5.47 Crassus' Ankunft
 
 ## Ziel des Abschnitts
 

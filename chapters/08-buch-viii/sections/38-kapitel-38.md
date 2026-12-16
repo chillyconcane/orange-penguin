@@ -1,7 +1,7 @@
 ---
 id: sec-08-38
 number: "8.38"
-title: "Kapitel 38"
+title: "Antonius bei den Bellovaken"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-gutruatus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.38 Kapitel 38
+# 8.38 Antonius bei den Bellovaken
 
 ## Ziel des Abschnitts
 

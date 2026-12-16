@@ -1,7 +1,7 @@
 ---
 id: sec-06-19
 number: "6.19"
-title: "Kapitel 19"
+title: "Ehe und Mitgift"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.19 Kapitel 19
+# 6.19 Ehe und Mitgift
 
 ## Ziel des Abschnitts
 

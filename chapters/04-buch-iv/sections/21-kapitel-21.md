@@ -1,7 +1,7 @@
 ---
 id: sec-04-21
 number: "4.21"
-title: "Kapitel 21"
+title: "Volusenus erkundet"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-volusenus, char-commius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.21 Kapitel 21
+# 4.21 Volusenus erkundet
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-08-32
 number: "8.32"
-title: "Kapitel 32"
+title: "Drappes und Lucterius"
 status: approved
 fact_check: requested
 characters: [char-lucterius, char-cajus-caninius-rebilus, char-drappes]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.32 Kapitel 32
+# 8.32 Drappes und Lucterius
 
 ## Ziel des Abschnitts
 

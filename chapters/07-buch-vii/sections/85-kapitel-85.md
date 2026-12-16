@@ -1,7 +1,7 @@
 ---
 id: sec-07-85
 number: "7.85"
-title: "Kapitel 85"
+title: "Der Entscheidungskampf"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercassivellaunus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.85 Kapitel 85
+# 7.85 Der Entscheidungskampf
 
 ## Ziel des Abschnitts
 

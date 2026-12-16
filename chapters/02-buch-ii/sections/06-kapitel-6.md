@@ -1,7 +1,7 @@
 ---
 id: sec-02-06
 number: "2.6"
-title: "Kapitel 6"
+title: "Belagerung von Bibrax"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-iccius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.6 Kapitel 6
+# 2.6 Belagerung von Bibrax
 
 ## Ziel des Abschnitts
 

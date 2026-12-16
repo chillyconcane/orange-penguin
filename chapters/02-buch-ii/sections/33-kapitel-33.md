@@ -1,7 +1,7 @@
 ---
 id: sec-02-33
 number: "2.33"
-title: "Kapitel 33"
+title: "Nachtangriff der Aduatuker"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.33 Kapitel 33
+# 2.33 Nachtangriff der Aduatuker
 
 ## Ziel des Abschnitts
 

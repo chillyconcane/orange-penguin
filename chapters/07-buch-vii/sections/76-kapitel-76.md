@@ -1,7 +1,7 @@
 ---
 id: sec-07-76
 number: "7.76"
-title: "Kapitel 76"
+title: "Commius"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius, char-vercingetorix, char-eporedorix, char-viridomarus, char-vercassivellaunus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.76 Kapitel 76
+# 7.76 Commius
 
 ## Ziel des Abschnitts
 

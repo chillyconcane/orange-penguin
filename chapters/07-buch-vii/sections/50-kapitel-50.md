@@ -1,7 +1,7 @@
 ---
 id: sec-07-50
 number: "7.50"
-title: "Kapitel 50"
+title: "Die Aeduer erscheinen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-marcus-petronius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.50 Kapitel 50
+# 7.50 Die Aeduer erscheinen
 
 ## Ziel des Abschnitts
 

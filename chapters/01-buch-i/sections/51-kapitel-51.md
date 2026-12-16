@@ -1,7 +1,7 @@
 ---
 id: sec-01-51
 number: "1.51"
-title: "Kapitel 51"
+title: "Das Scheinheer"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.51 Kapitel 51
+# 1.51 Das Scheinheer
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-08-40
 number: "8.40"
-title: "Kapitel 40"
+title: "Caesars Ankunft"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-lucterius, char-cajus-caninius-rebilus, char-drappes]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.40 Kapitel 40
+# 8.40 Caesars Ankunft
 
 ## Ziel des Abschnitts
 

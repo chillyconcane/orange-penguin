@@ -1,7 +1,7 @@
 ---
 id: sec-07-29
 number: "7.29"
-title: "Kapitel 29"
+title: "Vercingetorix' Trostrede"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.29 Kapitel 29
+# 7.29 Vercingetorix' Trostrede
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-01-50
 number: "1.50"
-title: "Kapitel 50"
+title: "Das Treffenangebot"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.50 Kapitel 50
+# 1.50 Das Treffenangebot
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-05-58
 number: "5.58"
-title: "Kapitel 58"
+title: "Der Tod des Indutiomarus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-indutiomarus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.58 Kapitel 58
+# 5.58 Der Tod des Indutiomarus
 
 ## Ziel des Abschnitts
 

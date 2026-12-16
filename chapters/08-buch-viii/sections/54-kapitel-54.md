@@ -1,7 +1,7 @@
 ---
 id: sec-08-54
 number: "8.54"
-title: "Kapitel 54"
+title: "Die Legionen für den Partherkrieg"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-fabius, char-cajus-trebonius, char-cnejus-pompejus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.54 Kapitel 54
+# 8.54 Die Legionen für den Partherkrieg
 
 ## Ziel des Abschnitts
 

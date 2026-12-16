@@ -1,7 +1,7 @@
 ---
 id: sec-05-46
 number: "5.46"
-title: "Kapitel 46"
+title: "Caesars Bote an Crassus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-cajus-fabius, char-marcus-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.46 Kapitel 46
+# 5.46 Caesars Bote an Crassus
 
 ## Ziel des Abschnitts
 

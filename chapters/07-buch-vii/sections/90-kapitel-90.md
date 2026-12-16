@@ -1,7 +1,7 @@
 ---
 id: sec-07-90
 number: "7.90"
-title: "Kapitel 90"
+title: "Caesars Winterquartiere"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-quintus-cicero, char-cajus-fabius, char-minucius-basilus, char-antistius-reginus, char-titus-sextius, char-cajus-caninius-rebilus, char-marcus-sempronius-rutilus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.90 Kapitel 90
+# 7.90 Caesars Winterquartiere
 
 ## Ziel des Abschnitts
 

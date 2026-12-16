@@ -1,7 +1,7 @@
 ---
 id: sec-07-86
 number: "7.86"
-title: "Kapitel 86"
+title: "Labienus' Befehl"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.86 Kapitel 86
+# 7.86 Labienus' Befehl
 
 ## Ziel des Abschnitts
 

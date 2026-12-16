@@ -1,7 +1,7 @@
 ---
 id: sec-07-06
 number: "7.6"
-title: "Kapitel 6"
+title: "Caesars Aufbruch nach Gallien"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cnejus-pompejus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.6 Kapitel 6
+# 7.6 Caesars Aufbruch nach Gallien
 
 ## Ziel des Abschnitts
 

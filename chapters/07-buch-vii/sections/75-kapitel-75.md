@@ -1,7 +1,7 @@
 ---
 id: sec-07-75
 number: "7.75"
-title: "Kapitel 75"
+title: "Der Landtag der Gallier"
 status: approved
 fact_check: requested
 characters: [char-commius, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.75 Kapitel 75
+# 7.75 Der Landtag der Gallier
 
 ## Ziel des Abschnitts
 

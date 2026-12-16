@@ -1,7 +1,7 @@
 ---
 id: sec-05-27
 number: "5.27"
-title: "Kapitel 27"
+title: "Ambiorix' Botschaft"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-quintus-cicero, char-ambiorix, char-cajus-arpinejus, char-quintus-junius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.27 Kapitel 27
+# 5.27 Ambiorix' Botschaft
 
 ## Ziel des Abschnitts
 

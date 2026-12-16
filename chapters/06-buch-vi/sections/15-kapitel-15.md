@@ -1,7 +1,7 @@
 ---
 id: sec-06-15
 number: "6.15"
-title: "Kapitel 15"
+title: "Die Ritter"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.15 Kapitel 15
+# 6.15 Die Ritter
 
 ## Ziel des Abschnitts
 

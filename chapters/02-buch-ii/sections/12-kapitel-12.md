@@ -1,7 +1,7 @@
 ---
 id: sec-02-12
 number: "2.12"
-title: "Kapitel 12"
+title: "Vorstoß gegen die Suessionen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.12 Kapitel 12
+# 2.12 Vorstoß gegen die Suessionen
 
 ## Ziel des Abschnitts
 

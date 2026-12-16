@@ -1,7 +1,7 @@
 ---
 id: sec-03-29
 number: "3.29"
-title: "Kapitel 29"
+title: "Der Wald als Wall"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.29 Kapitel 29
+# 3.29 Der Wald als Wall
 
 ## Ziel des Abschnitts
 

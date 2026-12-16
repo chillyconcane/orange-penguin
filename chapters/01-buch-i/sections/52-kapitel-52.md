@@ -1,7 +1,7 @@
 ---
 id: sec-01-52
 number: "1.52"
-title: "Kapitel 52"
+title: "Schlacht gegen Ariovist"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus, char-publius-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.52 Kapitel 52
+# 1.52 Schlacht gegen Ariovist
 
 ## Ziel des Abschnitts
 

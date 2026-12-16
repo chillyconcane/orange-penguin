@@ -1,7 +1,7 @@
 ---
 id: sec-05-01-text
 number: "5.1"
-title: "Kapitel 1"
+title: "Winterlager und Abreise"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.1 Kapitel 1
+# 5.1 Winterlager und Abreise
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-04-03
 number: "4.3"
-title: "Kapitel 3"
+title: "Die Einöde um das Suevenland"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.3 Kapitel 3
+# 4.3 Die Einöde um das Suevenland
 
 ## Ziel des Abschnitts
 

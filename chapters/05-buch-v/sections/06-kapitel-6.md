@@ -1,7 +1,7 @@
 ---
 id: sec-05-06
 number: "5.6"
-title: "Kapitel 6"
+title: "Dumnorix unter den Gesandten"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-dumnorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.6 Kapitel 6
+# 5.6 Dumnorix unter den Gesandten
 
 ## Ziel des Abschnitts
 

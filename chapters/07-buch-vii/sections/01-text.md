@@ -1,7 +1,7 @@
 ---
 id: sec-07-01-text
 number: "7.1"
-title: "Kapitel 1"
+title: "Nachricht von Clodius' Ermordung"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-acco]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.1 Kapitel 1
+# 7.1 Nachricht von Clodius' Ermordung
 
 ## Ziel des Abschnitts
 

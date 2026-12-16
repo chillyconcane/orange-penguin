@@ -1,7 +1,7 @@
 ---
 id: sec-06-04
 number: "6.4"
-title: "Kapitel 4"
+title: "Acco"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-acco]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.4 Kapitel 4
+# 6.4 Acco
 
 ## Ziel des Abschnitts
 

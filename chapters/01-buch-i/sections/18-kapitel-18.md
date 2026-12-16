@@ -1,7 +1,7 @@
 ---
 id: sec-01-18
 number: "1.18"
-title: "Kapitel 18"
+title: "Verdacht gegen Dumnorix"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus, char-dumnorix, char-liscus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.18 Kapitel 18
+# 1.18 Verdacht gegen Dumnorix
 
 ## Ziel des Abschnitts
 

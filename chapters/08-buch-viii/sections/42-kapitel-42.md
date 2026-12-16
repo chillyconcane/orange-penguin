@@ -1,7 +1,7 @@
 ---
 id: sec-08-42
 number: "8.42"
-title: "Kapitel 42"
+title: "Die brennenden Fässer"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.42 Kapitel 42
+# 8.42 Die brennenden Fässer
 
 ## Ziel des Abschnitts
 

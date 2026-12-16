@@ -1,7 +1,7 @@
 ---
 id: sec-08-19
 number: "8.19"
-title: "Kapitel 19"
+title: "Der Kampf mit Correus"
 status: approved
 fact_check: requested
 characters: [char-correus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.19 Kapitel 19
+# 8.19 Der Kampf mit Correus
 
 ## Ziel des Abschnitts
 

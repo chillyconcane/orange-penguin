@@ -1,7 +1,7 @@
 ---
 id: sec-08-37
 number: "8.37"
-title: "Kapitel 37"
+title: "Caninius' Rückkehr zur Belagerung"
 status: approved
 fact_check: requested
 characters: [char-cajus-fabius, char-cajus-caninius-rebilus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.37 Kapitel 37
+# 8.37 Caninius' Rückkehr zur Belagerung
 
 ## Ziel des Abschnitts
 

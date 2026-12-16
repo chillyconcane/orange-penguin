@@ -1,7 +1,7 @@
 ---
 id: sec-07-08
 number: "7.8"
-title: "Kapitel 8"
+title: "Zug durch die Cevennen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix, char-lucterius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.8 Kapitel 8
+# 7.8 Zug durch die Cevennen
 
 ## Ziel des Abschnitts
 

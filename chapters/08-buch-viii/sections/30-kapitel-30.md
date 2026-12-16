@@ -1,7 +1,7 @@
 ---
 id: sec-08-30
 number: "8.30"
-title: "Kapitel 30"
+title: "Drappes"
 status: approved
 fact_check: requested
 characters: [char-lucterius, char-cajus-caninius-rebilus, char-drappes]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.30 Kapitel 30
+# 8.30 Drappes
 
 ## Ziel des Abschnitts
 

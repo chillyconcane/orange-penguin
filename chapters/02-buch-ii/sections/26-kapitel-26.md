@@ -1,7 +1,7 @@
 ---
 id: sec-02-26
 number: "2.26"
-title: "Kapitel 26"
+title: "Die siebente Legion"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.26 Kapitel 26
+# 2.26 Die siebente Legion
 
 ## Ziel des Abschnitts
 

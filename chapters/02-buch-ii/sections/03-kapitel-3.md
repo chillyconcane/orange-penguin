@@ -1,7 +1,7 @@
 ---
 id: sec-02-03
 number: "2.3"
-title: "Kapitel 3"
+title: "Gesandte der Remer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-iccius, char-andocumborius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.3 Kapitel 3
+# 2.3 Gesandte der Remer
 
 ## Ziel des Abschnitts
 

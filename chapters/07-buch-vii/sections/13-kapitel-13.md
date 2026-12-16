@@ -1,7 +1,7 @@
 ---
 id: sec-07-13
 number: "7.13"
-title: "Kapitel 13"
+title: "Germanische Reiter"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.13 Kapitel 13
+# 7.13 Germanische Reiter
 
 ## Ziel des Abschnitts
 

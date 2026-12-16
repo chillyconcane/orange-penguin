@@ -1,7 +1,7 @@
 ---
 id: sec-07-27
 number: "7.27"
-title: "Kapitel 27"
+title: "Der Überfall im Regen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.27 Kapitel 27
+# 7.27 Der Überfall im Regen
 
 ## Ziel des Abschnitts
 

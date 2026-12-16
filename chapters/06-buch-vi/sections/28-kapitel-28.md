@@ -1,7 +1,7 @@
 ---
 id: sec-06-28
 number: "6.28"
-title: "Kapitel 28"
+title: "Der Ur"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.28 Kapitel 28
+# 6.28 Der Ur
 
 ## Ziel des Abschnitts
 

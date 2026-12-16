@@ -1,7 +1,7 @@
 ---
 id: sec-07-41
 number: "7.41"
-title: "Kapitel 41"
+title: "Begnadigung der Aeduer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-fabius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.41 Kapitel 41
+# 7.41 Begnadigung der Aeduer
 
 ## Ziel des Abschnitts
 

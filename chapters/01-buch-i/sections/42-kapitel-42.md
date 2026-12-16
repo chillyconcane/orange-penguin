@@ -1,7 +1,7 @@
 ---
 id: sec-01-42
 number: "1.42"
-title: "Kapitel 42"
+title: "Neue Einladung des Ariovist"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.42 Kapitel 42
+# 1.42 Neue Einladung des Ariovist
 
 ## Ziel des Abschnitts
 

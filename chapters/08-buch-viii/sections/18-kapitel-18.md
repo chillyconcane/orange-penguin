@@ -1,7 +1,7 @@
 ---
 id: sec-08-18
 number: "8.18"
-title: "Kapitel 18"
+title: "Der Hinterhalt im Wald"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-correus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.18 Kapitel 18
+# 8.18 Der Hinterhalt im Wald
 
 ## Ziel des Abschnitts
 

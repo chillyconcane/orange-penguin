@@ -1,7 +1,7 @@
 ---
 id: sec-05-15
 number: "5.15"
-title: "Kapitel 15"
+title: "Reitergefecht in Britannien"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-laberius-durus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.15 Kapitel 15
+# 5.15 Reitergefecht in Britannien
 
 ## Ziel des Abschnitts
 

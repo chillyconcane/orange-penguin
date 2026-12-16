@@ -1,7 +1,7 @@
 ---
 id: sec-05-03
 number: "5.3"
-title: "Kapitel 3"
+title: "Die Treverer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-indutiomarus, char-cingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.3 Kapitel 3
+# 5.3 Die Treverer
 
 ## Ziel des Abschnitts
 

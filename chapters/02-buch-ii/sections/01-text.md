@@ -1,7 +1,7 @@
 ---
 id: sec-02-01-text
 number: "2.1"
-title: "Kapitel 1"
+title: "Bündnis der Belgier"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.1 Kapitel 1
+# 2.1 Bündnis der Belgier
 
 ## Ziel des Abschnitts
 

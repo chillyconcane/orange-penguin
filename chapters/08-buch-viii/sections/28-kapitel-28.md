@@ -1,7 +1,7 @@
 ---
 id: sec-08-28
 number: "8.28"
-title: "Kapitel 28"
+title: "Die Reiterei wird vorausgeschickt"
 status: approved
 fact_check: requested
 characters: [char-cajus-fabius, char-quintus-atius-varus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.28 Kapitel 28
+# 8.28 Die Reiterei wird vorausgeschickt
 
 ## Ziel des Abschnitts
 

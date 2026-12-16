@@ -1,7 +1,7 @@
 ---
 id: sec-05-39
 number: "5.39"
-title: "Kapitel 39"
+title: "Aufstand der Nervier"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-cicero, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.39 Kapitel 39
+# 5.39 Aufstand der Nervier
 
 ## Ziel des Abschnitts
 

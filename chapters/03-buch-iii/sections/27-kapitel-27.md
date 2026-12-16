@@ -1,7 +1,7 @@
 ---
 id: sec-03-27
 number: "3.27"
-title: "Kapitel 27"
+title: "Unterwerfung Aquitaniens"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.27 Kapitel 27
+# 3.27 Unterwerfung Aquitaniens
 
 ## Ziel des Abschnitts
 

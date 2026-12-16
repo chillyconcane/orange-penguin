@@ -1,7 +1,7 @@
 ---
 id: sec-07-80
 number: "7.80"
-title: "Kapitel 80"
+title: "Caesars Aufstellung"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.80 Kapitel 80
+# 7.80 Caesars Aufstellung
 
 ## Ziel des Abschnitts
 

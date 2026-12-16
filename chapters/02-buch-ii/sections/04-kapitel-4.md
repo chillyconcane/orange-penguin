@@ -1,7 +1,7 @@
 ---
 id: sec-02-04
 number: "2.4"
-title: "Kapitel 4"
+title: "Die Stämme der Belgier"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus, char-galba-belgier]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.4 Kapitel 4
+# 2.4 Die Stämme der Belgier
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-06-31
 number: "6.31"
-title: "Kapitel 31"
+title: "Ambiorix' Flucht"
 status: approved
 fact_check: requested
 characters: [char-ambiorix, char-catuvolcus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.31 Kapitel 31
+# 6.31 Ambiorix' Flucht
 
 ## Ziel des Abschnitts
 

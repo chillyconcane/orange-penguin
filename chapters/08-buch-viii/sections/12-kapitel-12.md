@@ -1,7 +1,7 @@
 ---
 id: sec-08-12
 number: "8.12"
-title: "Kapitel 12"
+title: "Der Hinterhalt der Bellovaken"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.12 Kapitel 12
+# 8.12 Der Hinterhalt der Bellovaken
 
 ## Ziel des Abschnitts
 

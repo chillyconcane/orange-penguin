@@ -1,7 +1,7 @@
 ---
 id: sec-04-09
 number: "4.9"
-title: "Kapitel 9"
+title: "Die Bitte um Aufschub"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.9 Kapitel 9
+# 4.9 Die Bitte um Aufschub
 
 ## Ziel des Abschnitts
 

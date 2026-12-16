@@ -1,7 +1,7 @@
 ---
 id: sec-08-04
 number: "8.4"
-title: "Kapitel 4"
+title: "Belohnung der Soldaten"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.4 Kapitel 4
+# 8.4 Belohnung der Soldaten
 
 ## Ziel des Abschnitts
 

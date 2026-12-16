@@ -1,7 +1,7 @@
 ---
 id: sec-04-13
 number: "4.13"
-title: "Kapitel 13"
+title: "Ende der Verhandlungen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.13 Kapitel 13
+# 4.13 Ende der Verhandlungen
 
 ## Ziel des Abschnitts
 

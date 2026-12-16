@@ -1,7 +1,7 @@
 ---
 id: sec-05-37
 number: "5.37"
-title: "Kapitel 37"
+title: "Das Ende des Titurius"
 status: approved
 fact_check: requested
 characters: [char-labienus, char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.37 Kapitel 37
+# 5.37 Das Ende des Titurius
 
 ## Ziel des Abschnitts
 

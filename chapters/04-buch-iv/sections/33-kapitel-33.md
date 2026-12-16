@@ -1,7 +1,7 @@
 ---
 id: sec-04-33
 number: "4.33"
-title: "Kapitel 33"
+title: "Die Streitwagen der Britannier"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.33 Kapitel 33
+# 4.33 Die Streitwagen der Britannier
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-04-02
 number: "4.2"
-title: "Kapitel 2"
+title: "Germanische Sitten"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.2 Kapitel 2
+# 4.2 Germanische Sitten
 
 ## Ziel des Abschnitts
 

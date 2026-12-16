@@ -1,7 +1,7 @@
 ---
 id: sec-06-09
 number: "6.9"
-title: "Kapitel 9"
+title: "Caesars Plan am Rhein"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.9 Kapitel 9
+# 6.9 Caesars Plan am Rhein
 
 ## Ziel des Abschnitts
 

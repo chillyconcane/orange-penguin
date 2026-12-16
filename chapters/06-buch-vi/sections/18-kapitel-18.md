@@ -1,7 +1,7 @@
 ---
 id: sec-06-18
 number: "6.18"
-title: "Kapitel 18"
+title: "Zeitrechnung nach Nächten"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.18 Kapitel 18
+# 6.18 Zeitrechnung nach Nächten
 
 ## Ziel des Abschnitts
 

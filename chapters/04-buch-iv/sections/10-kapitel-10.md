@@ -1,7 +1,7 @@
 ---
 id: sec-04-10
 number: "4.10"
-title: "Kapitel 10"
+title: "Der Lauf der Maas"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.10 Kapitel 10
+# 4.10 Der Lauf der Maas
 
 ## Ziel des Abschnitts
 

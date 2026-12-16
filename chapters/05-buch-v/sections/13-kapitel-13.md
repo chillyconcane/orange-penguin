@@ -1,7 +1,7 @@
 ---
 id: sec-05-13
 number: "5.13"
-title: "Kapitel 13"
+title: "Die Gestalt der Insel"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.13 Kapitel 13
+# 5.13 Die Gestalt der Insel
 
 ## Ziel des Abschnitts
 

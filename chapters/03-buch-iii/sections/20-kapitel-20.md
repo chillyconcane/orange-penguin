@@ -1,7 +1,7 @@
 ---
 id: sec-03-20
 number: "3.20"
-title: "Kapitel 20"
+title: "Crassus in Aquitanien"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus, char-lucius-valerius-praeconinus, char-lucius-mallius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.20 Kapitel 20
+# 3.20 Crassus in Aquitanien
 
 ## Ziel des Abschnitts
 

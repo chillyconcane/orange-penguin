@@ -1,7 +1,7 @@
 ---
 id: sec-01-07
 number: "1.7"
-title: "Kapitel 7"
+title: "Caesars Ankunft bei Genf"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.7 Kapitel 7
+# 1.7 Caesars Ankunft bei Genf
 
 ## Ziel des Abschnitts
 

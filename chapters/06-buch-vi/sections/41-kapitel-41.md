@@ -1,7 +1,7 @@
 ---
 id: sec-06-41
 number: "6.41"
-title: "Kapitel 41"
+title: "Rückzug der Germanen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-volusenus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.41 Kapitel 41
+# 6.41 Rückzug der Germanen
 
 ## Ziel des Abschnitts
 

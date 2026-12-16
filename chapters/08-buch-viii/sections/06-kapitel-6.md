@@ -1,7 +1,7 @@
 ---
 id: sec-08-06
 number: "8.6"
-title: "Kapitel 6"
+title: "Winterquartiere im Aufstandsgebiet"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-commius, char-cajus-fabius, char-cajus-trebonius, char-correus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.6 Kapitel 6
+# 8.6 Winterquartiere im Aufstandsgebiet
 
 ## Ziel des Abschnitts
 

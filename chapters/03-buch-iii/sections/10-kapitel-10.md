@@ -1,7 +1,7 @@
 ---
 id: sec-03-10
 number: "3.10"
-title: "Kapitel 10"
+title: "Gründe für den Krieg"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.10 Kapitel 10
+# 3.10 Gründe für den Krieg
 
 ## Ziel des Abschnitts
 

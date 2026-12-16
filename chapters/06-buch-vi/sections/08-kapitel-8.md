@@ -1,7 +1,7 @@
 ---
 id: sec-06-08
 number: "6.8"
-title: "Kapitel 8"
+title: "Angriff auf die Nachhut"
 status: approved
 fact_check: requested
 characters: [char-labienus, char-indutiomarus, char-cingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.8 Kapitel 8
+# 6.8 Angriff auf die Nachhut
 
 ## Ziel des Abschnitts
 

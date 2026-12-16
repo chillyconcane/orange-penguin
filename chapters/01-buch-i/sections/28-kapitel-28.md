@@ -1,7 +1,7 @@
 ---
 id: sec-01-28
 number: "1.28"
-title: "Kapitel 28"
+title: "Rückführung der Entflohenen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.28 Kapitel 28
+# 1.28 Rückführung der Entflohenen
 
 ## Ziel des Abschnitts
 

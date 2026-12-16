@@ -1,7 +1,7 @@
 ---
 id: sec-07-84
 number: "7.84"
-title: "Kapitel 84"
+title: "Vercingetorix' Ausfall"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.84 Kapitel 84
+# 7.84 Vercingetorix' Ausfall
 
 ## Ziel des Abschnitts
 

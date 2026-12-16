@@ -1,7 +1,7 @@
 ---
 id: sec-05-38
 number: "5.38"
-title: "Kapitel 38"
+title: "Ambiorix bei den Aduatukern"
 status: approved
 fact_check: requested
 characters: [char-quintus-cicero, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.38 Kapitel 38
+# 5.38 Ambiorix bei den Aduatukern
 
 ## Ziel des Abschnitts
 

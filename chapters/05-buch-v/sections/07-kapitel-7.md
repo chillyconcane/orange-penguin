@@ -1,7 +1,7 @@
 ---
 id: sec-05-07
 number: "5.7"
-title: "Kapitel 7"
+title: "Dumnorix' Widerstand"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-dumnorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.7 Kapitel 7
+# 5.7 Dumnorix' Widerstand
 
 ## Ziel des Abschnitts
 

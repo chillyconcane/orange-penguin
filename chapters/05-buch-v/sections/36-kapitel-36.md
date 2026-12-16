@@ -1,7 +1,7 @@
 ---
 id: sec-05-36
 number: "5.36"
-title: "Kapitel 36"
+title: "Die Bitte um Schonung"
 status: approved
 fact_check: requested
 characters: [char-lucius-aurunculejus-cotta, char-ambiorix, char-cnejus-pompejus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.36 Kapitel 36
+# 5.36 Die Bitte um Schonung
 
 ## Ziel des Abschnitts
 

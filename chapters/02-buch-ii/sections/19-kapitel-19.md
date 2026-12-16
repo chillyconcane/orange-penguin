@@ -1,7 +1,7 @@
 ---
 id: sec-02-19
 number: "2.19"
-title: "Kapitel 19"
+title: "Der Zug der Legionen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.19 Kapitel 19
+# 2.19 Der Zug der Legionen
 
 ## Ziel des Abschnitts
 

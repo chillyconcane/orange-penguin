@@ -1,7 +1,7 @@
 ---
 id: sec-08-50
 number: "8.50"
-title: "Kapitel 50"
+title: "Reise nach Oberitalien"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-servius-galba]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.50 Kapitel 50
+# 8.50 Reise nach Oberitalien
 
 ## Ziel des Abschnitts
 

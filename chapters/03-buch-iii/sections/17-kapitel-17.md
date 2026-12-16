@@ -1,7 +1,7 @@
 ---
 id: sec-03-17
 number: "3.17"
-title: "Kapitel 17"
+title: "Sabinus bei den Unellern"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-titurius-sabinus, char-viridovix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.17 Kapitel 17
+# 3.17 Sabinus bei den Unellern
 
 ## Ziel des Abschnitts
 

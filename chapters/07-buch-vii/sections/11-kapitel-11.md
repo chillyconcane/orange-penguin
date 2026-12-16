@@ -1,7 +1,7 @@
 ---
 id: sec-07-11
 number: "7.11"
-title: "Kapitel 11"
+title: "Belagerung von Vellaunodunum"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-trebonius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.11 Kapitel 11
+# 7.11 Belagerung von Vellaunodunum
 
 ## Ziel des Abschnitts
 

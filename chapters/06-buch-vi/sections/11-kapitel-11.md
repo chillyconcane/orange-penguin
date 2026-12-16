@@ -1,7 +1,7 @@
 ---
 id: sec-06-11
 number: "6.11"
-title: "Kapitel 11"
+title: "Sitten Galliens und Germaniens"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.11 Kapitel 11
+# 6.11 Sitten Galliens und Germaniens
 
 ## Ziel des Abschnitts
 

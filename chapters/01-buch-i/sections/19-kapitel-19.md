@@ -1,7 +1,7 @@
 ---
 id: sec-01-19
 number: "1.19"
-title: "Kapitel 19"
+title: "Beweise gegen Dumnorix"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus, char-dumnorix, char-procillus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.19 Kapitel 19
+# 1.19 Beweise gegen Dumnorix
 
 ## Ziel des Abschnitts
 

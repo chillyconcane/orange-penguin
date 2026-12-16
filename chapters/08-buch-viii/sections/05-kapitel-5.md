@@ -1,7 +1,7 @@
 ---
 id: sec-08-05
 number: "8.5"
-title: "Kapitel 5"
+title: "Die Carnuten fliehen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.5 Kapitel 5
+# 8.5 Die Carnuten fliehen
 
 ## Ziel des Abschnitts
 

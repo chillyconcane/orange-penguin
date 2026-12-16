@@ -1,7 +1,7 @@
 ---
 id: sec-05-10
 number: "5.10"
-title: "Kapitel 10"
+title: "Verfolgung der Feinde"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-atrius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.10 Kapitel 10
+# 5.10 Verfolgung der Feinde
 
 ## Ziel des Abschnitts
 

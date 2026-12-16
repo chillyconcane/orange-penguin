@@ -1,7 +1,7 @@
 ---
 id: sec-06-16
 number: "6.16"
-title: "Kapitel 16"
+title: "Menschenopfer"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.16 Kapitel 16
+# 6.16 Menschenopfer
 
 ## Ziel des Abschnitts
 

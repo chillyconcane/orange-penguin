@@ -1,7 +1,7 @@
 ---
 id: sec-05-17
 number: "5.17"
-title: "Kapitel 17"
+title: "Angriff auf die Erntetrupps"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-trebonius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.17 Kapitel 17
+# 5.17 Angriff auf die Erntetrupps
 
 ## Ziel des Abschnitts
 

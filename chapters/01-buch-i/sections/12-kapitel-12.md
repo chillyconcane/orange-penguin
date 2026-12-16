@@ -1,7 +1,7 @@
 ---
 id: sec-01-12
 number: "1.12"
-title: "Kapitel 12"
+title: "Übergang über den Arar"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.12 Kapitel 12
+# 1.12 Übergang über den Arar
 
 ## Ziel des Abschnitts
 

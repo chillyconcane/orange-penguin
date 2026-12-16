@@ -1,7 +1,7 @@
 ---
 id: sec-05-20
 number: "5.20"
-title: "Kapitel 20"
+title: "Mandubracius und die Trinobanten"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cassivellaunus, char-mandubracius, char-imanuentius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.20 Kapitel 20
+# 5.20 Mandubracius und die Trinobanten
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-04-05
 number: "4.5"
-title: "Kapitel 5"
+title: "Caesars Misstrauen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.5 Kapitel 5
+# 4.5 Caesars Misstrauen
 
 ## Ziel des Abschnitts
 

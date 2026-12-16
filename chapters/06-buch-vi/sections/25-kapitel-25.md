@@ -1,7 +1,7 @@
 ---
 id: sec-06-25
 number: "6.25"
-title: "Kapitel 25"
+title: "Der Hercynische Wald"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.25 Kapitel 25
+# 6.25 Der Hercynische Wald
 
 ## Ziel des Abschnitts
 

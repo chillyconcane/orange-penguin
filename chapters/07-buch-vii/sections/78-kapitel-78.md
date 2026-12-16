@@ -1,7 +1,7 @@
 ---
 id: sec-07-78
 number: "7.78"
-title: "Kapitel 78"
+title: "Die Schwachen verlassen die Stadt"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-critognatus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.78 Kapitel 78
+# 7.78 Die Schwachen verlassen die Stadt
 
 ## Ziel des Abschnitts
 

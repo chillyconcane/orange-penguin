@@ -1,7 +1,7 @@
 ---
 id: sec-07-74
 number: "7.74"
-title: "Kapitel 74"
+title: "Die äußere Linie"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.74 Kapitel 74
+# 7.74 Die äußere Linie
 
 ## Ziel des Abschnitts
 

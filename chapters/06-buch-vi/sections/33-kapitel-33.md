@@ -1,7 +1,7 @@
 ---
 id: sec-06-33
 number: "6.33"
-title: "Kapitel 33"
+title: "Die Legionen ziehen aus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-ambiorix, char-cajus-trebonius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.33 Kapitel 33
+# 6.33 Die Legionen ziehen aus
 
 ## Ziel des Abschnitts
 

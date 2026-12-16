@@ -1,7 +1,7 @@
 ---
 id: sec-07-04
 number: "7.4"
-title: "Kapitel 4"
+title: "Vercingetorix"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.4 Kapitel 4
+# 7.4 Vercingetorix
 
 ## Ziel des Abschnitts
 

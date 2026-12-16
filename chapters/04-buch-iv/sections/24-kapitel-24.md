@@ -1,7 +1,7 @@
 ---
 id: sec-04-24
 number: "4.24"
-title: "Kapitel 24"
+title: "Die Landung"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.24 Kapitel 24
+# 4.24 Die Landung
 
 ## Ziel des Abschnitts
 

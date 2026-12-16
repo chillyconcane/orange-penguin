@@ -1,7 +1,7 @@
 ---
 id: sec-06-43
 number: "6.43"
-title: "Kapitel 43"
+title: "Die Züchtigung der Eburonen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.43 Kapitel 43
+# 6.43 Die Züchtigung der Eburonen
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-07-69
 number: "7.69"
-title: "Kapitel 69"
+title: "Alesia"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.69 Kapitel 69
+# 7.69 Alesia
 
 ## Ziel des Abschnitts
 

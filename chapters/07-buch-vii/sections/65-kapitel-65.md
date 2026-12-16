@@ -1,7 +1,7 @@
 ---
 id: sec-07-65
 number: "7.65"
-title: "Kapitel 65"
+title: "Die zweiundzwanzig Cohorten"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-valerius-donnotaurus, char-lucius-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.65 Kapitel 65
+# 7.65 Die zweiundzwanzig Cohorten
 
 ## Ziel des Abschnitts
 

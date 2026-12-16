@@ -1,7 +1,7 @@
 ---
 id: sec-06-12
 number: "6.12"
-title: "Kapitel 12"
+title: "Die Parteien in Gallien"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus, char-divitiacus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.12 Kapitel 12
+# 6.12 Die Parteien in Gallien
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-04-37
 number: "4.37"
-title: "Kapitel 37"
+title: "Überfall der Moriner"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.37 Kapitel 37
+# 4.37 Überfall der Moriner
 
 ## Ziel des Abschnitts
 

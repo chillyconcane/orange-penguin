@@ -1,7 +1,7 @@
 ---
 id: sec-04-08
 number: "4.8"
-title: "Kapitel 8"
+title: "Caesars Antwort"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.8 Kapitel 8
+# 4.8 Caesars Antwort
 
 ## Ziel des Abschnitts
 

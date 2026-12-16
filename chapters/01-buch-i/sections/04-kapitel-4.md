@@ -1,7 +1,7 @@
 ---
 id: sec-01-04
 number: "1.4"
-title: "Kapitel 4"
+title: "Anklage gegen Orgetorix"
 status: approved
 fact_check: requested
 characters: [char-orgetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.4 Kapitel 4
+# 1.4 Anklage gegen Orgetorix
 
 ## Ziel des Abschnitts
 

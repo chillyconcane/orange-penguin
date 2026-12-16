@@ -1,7 +1,7 @@
 ---
 id: sec-04-38
 number: "4.38"
-title: "Kapitel 38"
+title: "Labienus gegen die Moriner"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-lucius-aurunculejus-cotta]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.38 Kapitel 38
+# 4.38 Labienus gegen die Moriner
 
 ## Ziel des Abschnitts
 

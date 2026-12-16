@@ -1,7 +1,7 @@
 ---
 id: sec-06-36
 number: "6.36"
-title: "Kapitel 36"
+title: "Ciceros Sorge"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-cicero]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.36 Kapitel 36
+# 6.36 Ciceros Sorge
 
 ## Ziel des Abschnitts
 

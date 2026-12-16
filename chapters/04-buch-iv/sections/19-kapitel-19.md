@@ -1,7 +1,7 @@
 ---
 id: sec-04-19
 number: "4.19"
-title: "Kapitel 19"
+title: "Brandschatzung bei den Sigambren"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.19 Kapitel 19
+# 4.19 Brandschatzung bei den Sigambren
 
 ## Ziel des Abschnitts
 

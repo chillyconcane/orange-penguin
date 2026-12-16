@@ -1,7 +1,7 @@
 ---
 id: sec-07-56
 number: "7.56"
-title: "Kapitel 56"
+title: "Caesars Eile"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.56 Kapitel 56
+# 7.56 Caesars Eile
 
 ## Ziel des Abschnitts
 

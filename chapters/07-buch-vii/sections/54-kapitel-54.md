@@ -1,7 +1,7 @@
 ---
 id: sec-07-54
 number: "7.54"
-title: "Kapitel 54"
+title: "Viridomarus und Eporedorix"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-litavicus, char-eporedorix, char-viridomarus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.54 Kapitel 54
+# 7.54 Viridomarus und Eporedorix
 
 ## Ziel des Abschnitts
 

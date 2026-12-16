@@ -1,7 +1,7 @@
 ---
 id: sec-03-24
 number: "3.24"
-title: "Kapitel 24"
+title: "Die doppelte Schlachtlinie"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.24 Kapitel 24
+# 3.24 Die doppelte Schlachtlinie
 
 ## Ziel des Abschnitts
 

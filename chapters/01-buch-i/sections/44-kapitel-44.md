@@ -1,7 +1,7 @@
 ---
 id: sec-01-44
 number: "1.44"
-title: "Kapitel 44"
+title: "Ariovists Antwort"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.44 Kapitel 44
+# 1.44 Ariovists Antwort
 
 ## Ziel des Abschnitts
 

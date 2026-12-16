@@ -1,7 +1,7 @@
 ---
 id: sec-08-25
 number: "8.25"
-title: "Kapitel 25"
+title: "Ambiorix' verwüstetes Land"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.25 Kapitel 25
+# 8.25 Ambiorix' verwüstetes Land
 
 ## Ziel des Abschnitts
 

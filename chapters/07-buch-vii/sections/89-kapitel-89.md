@@ -1,7 +1,7 @@
 ---
 id: sec-07-89
 number: "7.89"
-title: "Kapitel 89"
+title: "Vercingetorix' Rede"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.89 Kapitel 89
+# 7.89 Vercingetorix' Rede
 
 ## Ziel des Abschnitts
 

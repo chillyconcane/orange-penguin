@@ -1,7 +1,7 @@
 ---
 id: sec-06-24
 number: "6.24"
-title: "Kapitel 24"
+title: "Frühere Auswanderungen"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.24 Kapitel 24
+# 6.24 Frühere Auswanderungen
 
 ## Ziel des Abschnitts
 

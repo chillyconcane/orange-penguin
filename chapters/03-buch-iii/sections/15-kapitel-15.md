@@ -1,7 +1,7 @@
 ---
 id: sec-03-15
 number: "3.15"
-title: "Kapitel 15"
+title: "Enterkampf zur See"
 status: approved
 fact_check: requested
 characters: [char-decimus-brutus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.15 Kapitel 15
+# 3.15 Enterkampf zur See
 
 ## Ziel des Abschnitts
 

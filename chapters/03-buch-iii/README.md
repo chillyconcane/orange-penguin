@@ -1,4 +1,4 @@
-# Kapitel 3 – Buch III
+# Buch III – Alpen, Veneter und Aquitanien
 
 ## Kurzbeschreibung
 
@@ -12,35 +12,35 @@ Vollständige und quellengerechte Übernahme des antiken Buches.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Kapitel 1 | `revision` |
-| 3.2 | Kapitel 2 | `revision` |
-| 3.3 | Kapitel 3 | `revision` |
-| 3.4 | Kapitel 4 | `revision` |
-| 3.5 | Kapitel 5 | `revision` |
-| 3.6 | Kapitel 6 | `revision` |
-| 3.7 | Kapitel 7 | `revision` |
-| 3.8 | Kapitel 8 | `revision` |
-| 3.9 | Kapitel 9 | `revision` |
-| 3.10 | Kapitel 10 | `revision` |
-| 3.11 | Kapitel 11 | `revision` |
-| 3.12 | Kapitel 12 | `revision` |
-| 3.13 | Kapitel 13 | `revision` |
-| 3.14 | Kapitel 14 | `revision` |
-| 3.15 | Kapitel 15 | `revision` |
-| 3.16 | Kapitel 16 | `revision` |
-| 3.17 | Kapitel 17 | `revision` |
-| 3.18 | Kapitel 18 | `revision` |
-| 3.19 | Kapitel 19 | `revision` |
-| 3.20 | Kapitel 20 | `revision` |
-| 3.21 | Kapitel 21 | `revision` |
-| 3.22 | Kapitel 22 | `revision` |
-| 3.23 | Kapitel 23 | `revision` |
-| 3.24 | Kapitel 24 | `revision` |
-| 3.25 | Kapitel 25 | `revision` |
-| 3.26 | Kapitel 26 | `revision` |
-| 3.27 | Kapitel 27 | `revision` |
-| 3.28 | Kapitel 28 | `revision` |
-| 3.29 | Kapitel 29 | `revision` |
+| 3.1 | Galba in den Alpen | `approved` |
+| 3.2 | Die Berge über dem Lager | `approved` |
+| 3.3 | Kriegsrat im Winterlager | `approved` |
+| 3.4 | Angriff auf das Lager | `approved` |
+| 3.5 | Sechs Stunden Kampf | `approved` |
+| 3.6 | Der Ausfall | `approved` |
+| 3.7 | Aufbruch nach Illyrien | `approved` |
+| 3.8 | Die Veneter | `approved` |
+| 3.9 | Crassus baut Schiffe | `approved` |
+| 3.10 | Gründe für den Krieg | `approved` |
+| 3.11 | Labienus bei den Treverern | `approved` |
+| 3.12 | Die festen Plätze der Veneter | `approved` |
+| 3.13 | Die Schiffe der Veneter | `approved` |
+| 3.14 | Belagerung der Küstenplätze | `approved` |
+| 3.15 | Enterkampf zur See | `approved` |
+| 3.16 | Ende des Aufstands | `approved` |
+| 3.17 | Sabinus bei den Unellern | `approved` |
+| 3.18 | Der Überläufer | `approved` |
+| 3.19 | Der Sturm auf den Hügel | `approved` |
+| 3.20 | Crassus in Aquitanien | `approved` |
+| 3.21 | Kampf bei den Sontiaten | `approved` |
+| 3.22 | Adiatunnus und die Soldurier | `approved` |
+| 3.23 | Zug gegen Vocaten und Tarusaten | `approved` |
+| 3.24 | Die doppelte Schlachtlinie | `approved` |
+| 3.25 | Die Erstürmung | `approved` |
+| 3.26 | Die Wache greift ein | `approved` |
+| 3.27 | Unterwerfung Aquitaniens | `approved` |
+| 3.28 | Feldzug gegen Menapier und Moriner | `approved` |
+| 3.29 | Der Wald als Wall | `approved` |
 
 ## Kapitelstatus
 

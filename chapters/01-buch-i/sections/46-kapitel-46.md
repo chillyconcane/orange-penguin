@@ -1,7 +1,7 @@
 ---
 id: sec-01-46
 number: "1.46"
-title: "Kapitel 46"
+title: "Überfall der Reiterei"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.46 Kapitel 46
+# 1.46 Überfall der Reiterei
 
 ## Ziel des Abschnitts
 

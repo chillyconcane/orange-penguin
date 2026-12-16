@@ -1,7 +1,7 @@
 ---
 id: sec-08-31
 number: "8.31"
-title: "Kapitel 31"
+title: "Fabius bei den Carnuten"
 status: approved
 fact_check: requested
 characters: [char-cajus-fabius, char-dumnacus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.31 Kapitel 31
+# 8.31 Fabius bei den Carnuten
 
 ## Ziel des Abschnitts
 

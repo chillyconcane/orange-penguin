@@ -1,7 +1,7 @@
 ---
 id: sec-06-30
 number: "6.30"
-title: "Kapitel 30"
+title: "Basilus überfällt Ambiorix"
 status: approved
 fact_check: requested
 characters: [char-ambiorix, char-minucius-basilus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.30 Kapitel 30
+# 6.30 Basilus überfällt Ambiorix
 
 ## Ziel des Abschnitts
 

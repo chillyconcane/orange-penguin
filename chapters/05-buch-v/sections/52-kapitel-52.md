@@ -1,7 +1,7 @@
 ---
 id: sec-05-52
 number: "5.52"
-title: "Kapitel 52"
+title: "Caesars Verzicht auf Verfolgung"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-lucius-aurunculejus-cotta, char-quintus-cicero]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.52 Kapitel 52
+# 5.52 Caesars Verzicht auf Verfolgung
 
 ## Ziel des Abschnitts
 

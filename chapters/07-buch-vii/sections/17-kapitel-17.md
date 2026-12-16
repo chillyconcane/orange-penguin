@@ -1,7 +1,7 @@
 ---
 id: sec-07-17
 number: "7.17"
-title: "Kapitel 17"
+title: "Die Belagerung von Avaricum"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.17 Kapitel 17
+# 7.17 Die Belagerung von Avaricum
 
 ## Ziel des Abschnitts
 

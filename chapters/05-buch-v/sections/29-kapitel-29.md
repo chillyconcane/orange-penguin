@@ -1,7 +1,7 @@
 ---
 id: sec-05-29
 number: "5.29"
-title: "Kapitel 29"
+title: "Titurius drängt zum Aufbruch"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus, char-lucius-aurunculejus-cotta, char-ambiorix, char-tasgetius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.29 Kapitel 29
+# 5.29 Titurius drängt zum Aufbruch
 
 ## Ziel des Abschnitts
 

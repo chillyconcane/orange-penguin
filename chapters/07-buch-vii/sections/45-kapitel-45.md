@@ -1,7 +1,7 @@
 ---
 id: sec-07-45
 number: "7.45"
-title: "Kapitel 45"
+title: "Täuschung in der Nacht"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.45 Kapitel 45
+# 7.45 Täuschung in der Nacht
 
 ## Ziel des Abschnitts
 

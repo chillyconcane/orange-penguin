@@ -1,7 +1,7 @@
 ---
 id: sec-01-17
 number: "1.17"
-title: "Kapitel 17"
+title: "Die Rede des Liscus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-liscus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.17 Kapitel 17
+# 1.17 Die Rede des Liscus
 
 ## Ziel des Abschnitts
 

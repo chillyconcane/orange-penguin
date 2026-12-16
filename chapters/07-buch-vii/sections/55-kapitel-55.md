@@ -1,7 +1,7 @@
 ---
 id: sec-07-55
 number: "7.55"
-title: "Kapitel 55"
+title: "Noviodunum am Liger"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix, char-litavicus, char-eporedorix, char-viridomarus, char-convictolitavis]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.55 Kapitel 55
+# 7.55 Noviodunum am Liger
 
 ## Ziel des Abschnitts
 

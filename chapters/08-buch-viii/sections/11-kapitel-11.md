@@ -1,7 +1,7 @@
 ---
 id: sec-08-11
 number: "8.11"
-title: "Kapitel 11"
+title: "Das feste Lager"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-trebonius, char-titus-sextius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.11 Kapitel 11
+# 8.11 Das feste Lager
 
 ## Ziel des Abschnitts
 

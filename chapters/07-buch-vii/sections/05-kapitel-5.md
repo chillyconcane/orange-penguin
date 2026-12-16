@@ -1,7 +1,7 @@
 ---
 id: sec-07-05
 number: "7.5"
-title: "Kapitel 5"
+title: "Lucterius bei den Rutenern"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-lucterius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.5 Kapitel 5
+# 7.5 Lucterius bei den Rutenern
 
 ## Ziel des Abschnitts
 

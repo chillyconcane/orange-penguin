@@ -1,7 +1,7 @@
 ---
 id: sec-01-23
 number: "1.23"
-title: "Kapitel 23"
+title: "Zug gegen Bibrakte"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.23 Kapitel 23
+# 1.23 Zug gegen Bibrakte
 
 ## Ziel des Abschnitts
 

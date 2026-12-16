@@ -1,7 +1,7 @@
 ---
 id: sec-06-44
 number: "6.44"
-title: "Kapitel 44"
+title: "Versammlung in Durocortorum"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-acco]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.44 Kapitel 44
+# 6.44 Versammlung in Durocortorum
 
 ## Ziel des Abschnitts
 

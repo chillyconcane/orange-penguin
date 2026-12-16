@@ -1,7 +1,7 @@
 ---
 id: sec-01-02
 number: "1.2"
-title: "Kapitel 2"
+title: "Orgetorix und die Alleinherrschaft"
 status: approved
 fact_check: requested
 characters: [char-orgetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.2 Kapitel 2
+# 1.2 Orgetorix und die Alleinherrschaft
 
 ## Ziel des Abschnitts
 

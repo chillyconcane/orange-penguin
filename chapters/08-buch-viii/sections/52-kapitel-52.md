@@ -1,7 +1,7 @@
 ---
 id: sec-08-52
 number: "8.52"
-title: "Kapitel 52"
+title: "Rückkehr zum Heer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-cnejus-pompejus, char-cajus-curio]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.52 Kapitel 52
+# 8.52 Rückkehr zum Heer
 
 ## Ziel des Abschnitts
 

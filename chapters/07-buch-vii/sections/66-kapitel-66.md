@@ -1,7 +1,7 @@
 ---
 id: sec-07-66
 number: "7.66"
-title: "Kapitel 66"
+title: "Vercingetorix' Lager"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.66 Kapitel 66
+# 7.66 Vercingetorix' Lager
 
 ## Ziel des Abschnitts
 

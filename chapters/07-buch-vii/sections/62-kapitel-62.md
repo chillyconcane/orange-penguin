@@ -1,7 +1,7 @@
 ---
 id: sec-07-62
 number: "7.62"
-title: "Kapitel 62"
+title: "Das Treffen am Ufer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-camulogenus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.62 Kapitel 62
+# 7.62 Das Treffen am Ufer
 
 ## Ziel des Abschnitts
 

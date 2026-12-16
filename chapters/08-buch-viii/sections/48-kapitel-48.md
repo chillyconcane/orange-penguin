@@ -1,7 +1,7 @@
 ---
 id: sec-08-48
 number: "8.48"
-title: "Kapitel 48"
+title: "Volusenus Quadratus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-volusenus, char-commius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.48 Kapitel 48
+# 8.48 Volusenus Quadratus
 
 ## Ziel des Abschnitts
 

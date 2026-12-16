@@ -1,7 +1,7 @@
 ---
 id: sec-07-60
 number: "7.60"
-title: "Kapitel 60"
+title: "Labienus' Kriegsrat"
 status: approved
 fact_check: requested
 characters: [char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.60 Kapitel 60
+# 7.60 Labienus' Kriegsrat
 
 ## Ziel des Abschnitts
 

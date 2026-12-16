@@ -1,7 +1,7 @@
 ---
 id: sec-07-67
 number: "7.67"
-title: "Kapitel 67"
+title: "Der Schwur der Reiter"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix, char-litavicus, char-eporedorix, char-cotus, char-convictolitavis]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.67 Kapitel 67
+# 7.67 Der Schwur der Reiter
 
 ## Ziel des Abschnitts
 

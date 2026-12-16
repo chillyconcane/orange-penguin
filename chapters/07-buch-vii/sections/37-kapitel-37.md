@@ -1,7 +1,7 @@
 ---
 id: sec-07-37
 number: "7.37"
-title: "Kapitel 37"
+title: "Convictolitavis' Verrat"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-litavicus, char-convictolitavis]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.37 Kapitel 37
+# 7.37 Convictolitavis' Verrat
 
 ## Ziel des Abschnitts
 

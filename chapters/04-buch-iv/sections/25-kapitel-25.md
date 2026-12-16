@@ -1,7 +1,7 @@
 ---
 id: sec-04-25
 number: "4.25"
-title: "Kapitel 25"
+title: "Die Kriegsschiffe greifen ein"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.25 Kapitel 25
+# 4.25 Die Kriegsschiffe greifen ein
 
 ## Ziel des Abschnitts
 

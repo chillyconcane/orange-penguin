@@ -1,7 +1,7 @@
 ---
 id: sec-02-07
 number: "2.7"
-title: "Kapitel 7"
+title: "Entsatz für Bibrax"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-iccius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.7 Kapitel 7
+# 2.7 Entsatz für Bibrax
 
 ## Ziel des Abschnitts
 

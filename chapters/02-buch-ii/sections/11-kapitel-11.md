@@ -1,7 +1,7 @@
 ---
 id: sec-02-11
 number: "2.11"
-title: "Kapitel 11"
+title: "Nächtlicher Abzug der Belgier"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-quintus-pedius, char-lucius-aurunculejus-cotta]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.11 Kapitel 11
+# 2.11 Nächtlicher Abzug der Belgier
 
 ## Ziel des Abschnitts
 

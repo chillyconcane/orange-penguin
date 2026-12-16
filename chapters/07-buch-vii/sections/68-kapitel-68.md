@@ -1,7 +1,7 @@
 ---
 id: sec-07-68
 number: "7.68"
-title: "Kapitel 68"
+title: "Die Flucht der gallischen Reiterei"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius, char-vercingetorix, char-vercassivellaunus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.68 Kapitel 68
+# 7.68 Die Flucht der gallischen Reiterei
 
 ## Ziel des Abschnitts
 

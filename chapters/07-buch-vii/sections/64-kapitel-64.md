@@ -1,7 +1,7 @@
 ---
 id: sec-07-64
 number: "7.64"
-title: "Kapitel 64"
+title: "Vercingetorix' Forderungen"
 status: approved
 fact_check: requested
 characters: [char-eporedorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.64 Kapitel 64
+# 7.64 Vercingetorix' Forderungen
 
 ## Ziel des Abschnitts
 

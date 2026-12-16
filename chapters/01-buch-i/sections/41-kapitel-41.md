@@ -1,7 +1,7 @@
 ---
 id: sec-01-41
 number: "1.41"
-title: "Kapitel 41"
+title: "Wirkung der Ansprache"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus, char-divitiacus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.41 Kapitel 41
+# 1.41 Wirkung der Ansprache
 
 ## Ziel des Abschnitts
 

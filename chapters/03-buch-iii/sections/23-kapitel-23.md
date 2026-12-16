@@ -1,7 +1,7 @@
 ---
 id: sec-03-23
 number: "3.23"
-title: "Kapitel 23"
+title: "Zug gegen Vocaten und Tarusaten"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.23 Kapitel 23
+# 3.23 Zug gegen Vocaten und Tarusaten
 
 ## Ziel des Abschnitts
 

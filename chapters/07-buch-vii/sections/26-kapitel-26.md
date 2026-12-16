@@ -1,7 +1,7 @@
 ---
 id: sec-07-26
 number: "7.26"
-title: "Kapitel 26"
+title: "Der Ausbruchsplan"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.26 Kapitel 26
+# 7.26 Der Ausbruchsplan
 
 ## Ziel des Abschnitts
 

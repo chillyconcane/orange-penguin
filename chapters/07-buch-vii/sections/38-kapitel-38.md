@@ -1,7 +1,7 @@
 ---
 id: sec-07-38
 number: "7.38"
-title: "Kapitel 38"
+title: "Litavicus' Rede"
 status: approved
 fact_check: requested
 characters: [char-litavicus, char-eporedorix, char-viridomarus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.38 Kapitel 38
+# 7.38 Litavicus' Rede
 
 ## Ziel des Abschnitts
 

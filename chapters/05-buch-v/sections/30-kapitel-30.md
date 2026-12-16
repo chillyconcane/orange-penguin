@@ -1,7 +1,7 @@
 ---
 id: sec-05-30
 number: "5.30"
-title: "Kapitel 30"
+title: "Cottas Widerspruch"
 status: approved
 fact_check: requested
 characters: [char-lucius-aurunculejus-cotta]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.30 Kapitel 30
+# 5.30 Cottas Widerspruch
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-01-24
 number: "1.24"
-title: "Kapitel 24"
+title: "Aufstellung auf dem Hügel"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.24 Kapitel 24
+# 1.24 Aufstellung auf dem Hügel
 
 ## Ziel des Abschnitts
 

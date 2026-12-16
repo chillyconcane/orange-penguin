@@ -1,7 +1,7 @@
 ---
 id: sec-07-44
 number: "7.44"
-title: "Kapitel 44"
+title: "Die Höhe beim kleinen Lager"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.44 Kapitel 44
+# 7.44 Die Höhe beim kleinen Lager
 
 ## Ziel des Abschnitts
 

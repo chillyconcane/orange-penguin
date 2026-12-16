@@ -1,7 +1,7 @@
 ---
 id: sec-07-03
 number: "7.3"
-title: "Kapitel 3"
+title: "Überfall auf Genabum"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-fufius-cita]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.3 Kapitel 3
+# 7.3 Überfall auf Genabum
 
 ## Ziel des Abschnitts
 

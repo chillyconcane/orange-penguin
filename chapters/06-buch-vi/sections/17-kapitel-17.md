@@ -1,7 +1,7 @@
 ---
 id: sec-06-17
 number: "6.17"
-title: "Kapitel 17"
+title: "Die Götter der Gallier"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.17 Kapitel 17
+# 6.17 Die Götter der Gallier
 
 ## Ziel des Abschnitts
 

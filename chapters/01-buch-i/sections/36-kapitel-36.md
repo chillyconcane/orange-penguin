@@ -1,7 +1,7 @@
 ---
 id: sec-01-36
 number: "1.36"
-title: "Kapitel 36"
+title: "Ariovists Rechtfertigung"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.36 Kapitel 36
+# 1.36 Ariovists Rechtfertigung
 
 ## Ziel des Abschnitts
 

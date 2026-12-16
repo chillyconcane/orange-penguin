@@ -1,7 +1,7 @@
 ---
 id: sec-02-20
 number: "2.20"
-title: "Kapitel 20"
+title: "Überfall im Lagerbau"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.20 Kapitel 20
+# 2.20 Überfall im Lagerbau
 
 ## Ziel des Abschnitts
 

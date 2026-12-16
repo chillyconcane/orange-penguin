@@ -1,7 +1,7 @@
 ---
 id: sec-02-15
 number: "2.15"
-title: "Kapitel 15"
+title: "Begnadigung der Bellovaken"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.15 Kapitel 15
+# 2.15 Begnadigung der Bellovaken
 
 ## Ziel des Abschnitts
 

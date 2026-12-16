@@ -1,7 +1,7 @@
 ---
 id: sec-02-09
 number: "2.9"
-title: "Kapitel 9"
+title: "Der Sumpf zwischen den Heeren"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.9 Kapitel 9
+# 2.9 Der Sumpf zwischen den Heeren
 
 ## Ziel des Abschnitts
 

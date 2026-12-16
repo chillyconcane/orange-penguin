@@ -1,7 +1,7 @@
 ---
 id: sec-02-23
 number: "2.23"
-title: "Kapitel 23"
+title: "Angriff der neunten und zehnten Legion"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-boduognatus, char-publius-sextius-baculus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.23 Kapitel 23
+# 2.23 Angriff der neunten und zehnten Legion
 
 ## Ziel des Abschnitts
 

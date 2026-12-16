@@ -1,7 +1,7 @@
 ---
 id: sec-04-14
 number: "4.14"
-title: "Kapitel 14"
+title: "Überfall auf das Germanenlager"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.14 Kapitel 14
+# 4.14 Überfall auf das Germanenlager
 
 ## Ziel des Abschnitts
 

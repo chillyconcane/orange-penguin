@@ -1,7 +1,7 @@
 ---
 id: sec-04-22
 number: "4.22"
-title: "Kapitel 22"
+title: "Gesandte der Moriner"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-publius-sulpicius-rufus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.22 Kapitel 22
+# 4.22 Gesandte der Moriner
 
 ## Ziel des Abschnitts
 

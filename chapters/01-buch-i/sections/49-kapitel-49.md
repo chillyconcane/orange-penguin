@@ -1,7 +1,7 @@
 ---
 id: sec-01-49
 number: "1.49"
-title: "Kapitel 49"
+title: "Das zweite Lager"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.49 Kapitel 49
+# 1.49 Das zweite Lager
 
 ## Ziel des Abschnitts
 

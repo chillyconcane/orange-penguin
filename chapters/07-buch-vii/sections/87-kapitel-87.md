@@ -1,7 +1,7 @@
 ---
 id: sec-07-87
 number: "7.87"
-title: "Kapitel 87"
+title: "Brutus und Fabius"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-decimus-brutus, char-cajus-fabius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.87 Kapitel 87
+# 7.87 Brutus und Fabius
 
 ## Ziel des Abschnitts
 

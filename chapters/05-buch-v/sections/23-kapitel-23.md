@@ -1,7 +1,7 @@
 ---
 id: sec-05-23
 number: "5.23"
-title: "Kapitel 23"
+title: "Rückkehr nach Gallien"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.23 Kapitel 23
+# 5.23 Rückkehr nach Gallien
 
 ## Ziel des Abschnitts
 

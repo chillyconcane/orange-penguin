@@ -1,7 +1,7 @@
 ---
 id: sec-07-47
 number: "7.47"
-title: "Kapitel 47"
+title: "Der Rückzugsbefehl"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.47 Kapitel 47
+# 7.47 Der Rückzugsbefehl
 
 ## Ziel des Abschnitts
 

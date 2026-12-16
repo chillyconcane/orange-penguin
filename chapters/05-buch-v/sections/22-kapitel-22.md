@@ -1,7 +1,7 @@
 ---
 id: sec-05-22
 number: "5.22"
-title: "Kapitel 22"
+title: "Angriff auf das Schiffslager"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius, char-cingetorix, char-cassivellaunus, char-mandubracius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.22 Kapitel 22
+# 5.22 Angriff auf das Schiffslager
 
 ## Ziel des Abschnitts
 

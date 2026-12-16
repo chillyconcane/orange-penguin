@@ -1,7 +1,7 @@
 ---
 id: sec-03-05
 number: "3.5"
-title: "Kapitel 5"
+title: "Sechs Stunden Kampf"
 status: approved
 fact_check: requested
 characters: [char-publius-sextius-baculus, char-servius-galba, char-cajus-volusenus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.5 Kapitel 5
+# 3.5 Sechs Stunden Kampf
 
 ## Ziel des Abschnitts
 
