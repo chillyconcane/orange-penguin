@@ -17,7 +17,7 @@ Die Alpen, die Veneter an der Atlantikküste, Aquitanien und die Menapier im Wal
 
 ## Manuskript
 
-Es hätte ein ruhiger Winter werden können. Caesar war nach Oberitalien gefahren, um Recht zu sprechen, Papiere zu lesen und zu schauen, ob seine Schulden noch dort standen, wo er sie gelassen hatte. Seine Legionen lagen im Land, er hatte sie in Winterlager verteilt und eine davon, die zwölfte, unter einem gewissen Servius Galba hoch in die Alpen geschickt, nach Octodurus, dem heutigen Martigny im Wallis.
+Nach den fünfzehn Festtagen hätte es ein ruhiger Winter werden können. Caesar war nach Oberitalien gefahren, um Recht zu sprechen, Papiere zu lesen und zu schauen, ob seine Schulden noch dort standen, wo er sie gelassen hatte. Seine Legionen lagen im Land, er hatte sie in Winterlager verteilt und eine davon, die zwölfte, unter einem gewissen Servius Galba hoch in die Alpen geschickt, nach Octodurus, dem heutigen Martigny im Wallis.
 
 Der Auftrag klang vernünftig: Die Handelsstraße über den Großen Sankt Bernhard sollte sicher werden, weil dort Kaufleute immer wieder ausgeraubt wurden. Galba bezog ein Dorf, das von einem Fluss in zwei Hälften geteilt war, die eine für die Römer, die andere für die Einheimischen, und beide Seiten fanden das eine Weile angenehm. Man hat in Wintertälern schon Schlimmeres gesehen als eine geteilte Dorfstraße.
 

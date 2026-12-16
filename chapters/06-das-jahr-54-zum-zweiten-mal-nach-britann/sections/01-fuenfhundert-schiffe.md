@@ -17,7 +17,7 @@ Die zweite Landung in Britannien, Cassivellaunus am Fluss, dann der Winter, in d
 
 ## Manuskript
 
-Im Winter ließ Caesar bauen. Er gab den Auftrag, die Schiffe niedriger und breiter zu machen, weil er in Britannien die Springflut kennengelernt hatte, und mit Rudern und Segeln auszustatten, damit sie bei Flaute nicht stehen blieben. Sechshundert Transporter und achtundzwanzig Kriegsschiffe, fünf Legionen und zweitausend Reiter: Bei der Zahl muss man auch als Leser kurz die Augen schließen.
+Im Winter darauf ließ Caesar bauen. Er gab den Auftrag, die Schiffe niedriger und breiter zu machen, weil er in Britannien die Springflut kennengelernt hatte, und mit Rudern und Segeln auszustatten, damit sie bei Flaute nicht stehen blieben. Sechshundert Transporter und achtundzwanzig Kriegsschiffe, fünf Legionen und zweitausend Reiter: Bei der Zahl muss man auch als Leser kurz die Augen schließen.
 
 Zuvor ritt er noch in den Osten, nach Illyricum, weil die Pirusten dort Unruhe stifteten, und fand sie schnell friedlich. Dann ging er zu den Treverern, einem Stamm am Rhein, dessen Adel in zwei Parteien zerfiel, und holte sich dort zweihundert Geiseln, damit ihm niemand in den Rücken fiel. Dann nahm er aus den Häduern die Adeligen mit, denen er nicht traute. Einer davon war Dumnorix, der sich schon bei den Helvetiern wichtig gemacht hatte.
 

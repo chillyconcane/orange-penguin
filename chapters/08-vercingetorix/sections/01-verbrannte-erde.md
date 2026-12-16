@@ -17,7 +17,7 @@ Das Jahr 52 vor Christus: Ganz Gallien erhebt sich unter einem jungen Anführer 
 
 ## Manuskript
 
-Der Aufstand begann in Cenabum, dem heutigen Orléans, mit einem Mord, den man damals bei Kaufleuten als Geschäftsrisiko verbuchte. Gallier erschlugen dort die römischen Händler, die sich in der Stadt niedergelassen hatten, darunter einen Ritter, den Caesar als Verwalter des Getreidenachschubs eingesetzt hatte. Die Nachricht lief durch das Land schneller als ein Reiter. Man sagt, sie sei durch Rufketten von Dorf zu Dorf gelaufen und am Abend im Gebiet der Arverner angekommen, hundertsechzig Meilen entfernt.
+Der große Aufstand begann im Winter 53/52 in Cenabum, dem heutigen Orléans, mit einem Mord, den man damals bei Kaufleuten als Geschäftsrisiko verbuchte. Gallier erschlugen dort die römischen Händler, die sich in der Stadt niedergelassen hatten, darunter einen Ritter, den Caesar als Verwalter des Getreidenachschubs eingesetzt hatte. Die Nachricht lief durch das Land schneller als ein Reiter. Man sagt, sie sei durch Rufketten von Dorf zu Dorf gelaufen und am Abend im Gebiet der Arverner angekommen, hundertsechzig Meilen entfernt.
 
 Dort lebte ein junger Mann namens Vercingetorix, Sohn eines Fürsten, der einst nach der Königswürde gestrebt hatte und dafür von den eigenen Leuten umgebracht worden war. Er war zornig, reich und wusste, wie man redet. Seine Verwandten wollten ihn nicht. Er sammelte Männer auf dem Land, verjagte die Gegner aus der Stadt und ließ sich zum König ausrufen. Von da an war es kein Aufruhr mehr. Es war ein Krieg, mit einem Anführer, den alle anerkannten, und zum ersten Mal waren sich die Gallier einig.
 
