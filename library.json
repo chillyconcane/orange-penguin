@@ -236,7 +236,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-16T15:57:30Z",
       "last_commit": "Analyse übernommen: Sprache (768 Hinweise)",
       "editions": [],
