@@ -1,7 +1,7 @@
 ---
 id: sec-01-11
 number: "1.11"
-title: "Kapitel 11"
+title: "Hilferuf der Aeduer"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.11 Kapitel 11
+# Hilferuf der Aeduer
 
 ## Ziel des Abschnitts
 

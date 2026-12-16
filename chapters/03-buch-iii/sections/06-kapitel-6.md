@@ -1,7 +1,7 @@
 ---
 id: sec-03-06
 number: "3.6"
-title: "Kapitel 6"
+title: "Der Ausfall"
 status: approved
 fact_check: requested
 characters: [char-servius-galba]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.6 Kapitel 6
+# Der Ausfall
 
 ## Ziel des Abschnitts
 

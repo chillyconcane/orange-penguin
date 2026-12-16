@@ -1,7 +1,7 @@
 ---
 id: sec-05-32
 number: "5.32"
-title: "Kapitel 32"
+title: "Der Hinterhalt"
 status: approved
 fact_check: requested
 characters: [char-titurius-sabinus, char-lucius-aurunculejus-cotta]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.32 Kapitel 32
+# Der Hinterhalt
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-01-09
 number: "1.9"
-title: "Kapitel 9"
+title: "Dumnorix und die Sequaner"
 status: approved
 fact_check: requested
 characters: [char-orgetorix, char-dumnorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.9 Kapitel 9
+# Dumnorix und die Sequaner
 
 ## Ziel des Abschnitts
 

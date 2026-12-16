@@ -1,7 +1,7 @@
 ---
 id: sec-02-27
 number: "2.27"
-title: "Kapitel 27"
+title: "Wende der Schlacht"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.27 Kapitel 27
+# Wende der Schlacht
 
 ## Ziel des Abschnitts
 

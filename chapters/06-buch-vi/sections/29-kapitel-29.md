@@ -1,7 +1,7 @@
 ---
 id: sec-06-29
 number: "6.29"
-title: "Kapitel 29"
+title: "Die Sueven weichen zurück"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ambiorix, char-minucius-basilus, char-cajus-volcatius-tullus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.29 Kapitel 29
+# Die Sueven weichen zurück
 
 ## Ziel des Abschnitts
 

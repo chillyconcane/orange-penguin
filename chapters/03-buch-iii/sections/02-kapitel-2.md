@@ -1,7 +1,7 @@
 ---
 id: sec-03-02
 number: "3.2"
-title: "Kapitel 2"
+title: "Die Berge über dem Lager"
 status: approved
 fact_check: requested
 characters: [char-servius-galba]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.2 Kapitel 2
+# Die Berge über dem Lager
 
 ## Ziel des Abschnitts
 

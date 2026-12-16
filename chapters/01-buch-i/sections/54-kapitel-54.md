@@ -1,7 +1,7 @@
 ---
 id: sec-01-54
 number: "1.54"
-title: "Kapitel 54"
+title: "Rückzug der Sueven"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.54 Kapitel 54
+# Rückzug der Sueven
 
 ## Ziel des Abschnitts
 

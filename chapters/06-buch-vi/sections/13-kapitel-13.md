@@ -1,7 +1,7 @@
 ---
 id: sec-06-13
 number: "6.13"
-title: "Kapitel 13"
+title: "Die zwei Klassen"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.13 Kapitel 13
+# Die zwei Klassen
 
 ## Ziel des Abschnitts
 

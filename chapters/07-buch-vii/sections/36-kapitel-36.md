@@ -1,7 +1,7 @@
 ---
 id: sec-07-36
 number: "7.36"
-title: "Kapitel 36"
+title: "Ankunft vor Gergovia"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.36 Kapitel 36
+# Ankunft vor Gergovia
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-04-11
 number: "4.11"
-title: "Kapitel 11"
+title: "Die Gesandten kehren zurück"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.11 Kapitel 11
+# Die Gesandten kehren zurück
 
 ## Ziel des Abschnitts
 

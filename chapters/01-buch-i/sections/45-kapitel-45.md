@@ -1,7 +1,7 @@
 ---
 id: sec-01-45
 number: "1.45"
-title: "Kapitel 45"
+title: "Caesars Erwiderung"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.45 Kapitel 45
+# Caesars Erwiderung
 
 ## Ziel des Abschnitts
 

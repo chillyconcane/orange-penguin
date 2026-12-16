@@ -1,7 +1,7 @@
 ---
 id: sec-04-12
 number: "4.12"
-title: "Kapitel 12"
+title: "Überfall der germanischen Reiter"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-piso-aquitanier]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.12 Kapitel 12
+# Überfall der germanischen Reiter
 
 ## Ziel des Abschnitts
 

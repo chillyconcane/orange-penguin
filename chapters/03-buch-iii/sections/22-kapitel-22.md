@@ -1,7 +1,7 @@
 ---
 id: sec-03-22
 number: "3.22"
-title: "Kapitel 22"
+title: "Adiatunnus und die Soldurier"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus, char-adiatunnus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.22 Kapitel 22
+# Adiatunnus und die Soldurier
 
 ## Ziel des Abschnitts
 

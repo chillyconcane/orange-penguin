@@ -1,7 +1,7 @@
 ---
 id: sec-01-35
 number: "1.35"
-title: "Kapitel 35"
+title: "Neue Gesandtschaft an Ariovist"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.35 Kapitel 35
+# Neue Gesandtschaft an Ariovist
 
 ## Ziel des Abschnitts
 

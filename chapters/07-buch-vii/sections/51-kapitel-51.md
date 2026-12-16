@@ -1,7 +1,7 @@
 ---
 id: sec-07-51
 number: "7.51"
-title: "Kapitel 51"
+title: "Der Verlust der Stellung"
 status: approved
 fact_check: requested
 characters: [char-titus-sextius, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.51 Kapitel 51
+# Der Verlust der Stellung
 
 ## Ziel des Abschnitts
 

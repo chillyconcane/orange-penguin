@@ -1,7 +1,7 @@
 ---
 id: sec-05-25
 number: "5.25"
-title: "Kapitel 25"
+title: "Tasgetius und die Carnuten"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-lucius-munatius-plancus, char-tasgetius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.25 Kapitel 25
+# Tasgetius und die Carnuten
 
 ## Ziel des Abschnitts
 

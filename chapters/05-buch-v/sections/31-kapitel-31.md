@@ -1,7 +1,7 @@
 ---
 id: sec-05-31
 number: "5.31"
-title: "Kapitel 31"
+title: "Der Streit im Kriegsrat"
 status: approved
 fact_check: requested
 characters: [char-lucius-aurunculejus-cotta, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.31 Kapitel 31
+# Der Streit im Kriegsrat
 
 ## Ziel des Abschnitts
 

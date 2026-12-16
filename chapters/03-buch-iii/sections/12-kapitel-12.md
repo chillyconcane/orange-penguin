@@ -1,7 +1,7 @@
 ---
 id: sec-03-12
 number: "3.12"
-title: "Kapitel 12"
+title: "Die festen Plätze der Veneter"
 status: approved
 fact_check: requested
 characters: [char-decimus-brutus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.12 Kapitel 12
+# Die festen Plätze der Veneter
 
 ## Ziel des Abschnitts
 

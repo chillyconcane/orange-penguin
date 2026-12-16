@@ -1,7 +1,7 @@
 ---
 id: sec-06-42
 number: "6.42"
-title: "Kapitel 42"
+title: "Caesars Tadel"
 status: approved
 fact_check: requested
 characters: [char-quintus-cicero, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.42 Kapitel 42
+# Caesars Tadel
 
 ## Ziel des Abschnitts
 

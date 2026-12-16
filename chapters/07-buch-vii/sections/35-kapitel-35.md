@@ -1,7 +1,7 @@
 ---
 id: sec-07-35
 number: "7.35"
-title: "Kapitel 35"
+title: "Das Hindernis des Elaver"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.35 Kapitel 35
+# Das Hindernis des Elaver
 
 ## Ziel des Abschnitts
 

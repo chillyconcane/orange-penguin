@@ -1,7 +1,7 @@
 ---
 id: sec-04-17
 number: "4.17"
-title: "Kapitel 17"
+title: "Vorbereitung der Brücke"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.17 Kapitel 17
+# Vorbereitung der Brücke
 
 ## Ziel des Abschnitts
 

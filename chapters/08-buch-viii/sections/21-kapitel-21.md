@@ -1,7 +1,7 @@
 ---
 id: sec-08-21
 number: "8.21"
-title: "Kapitel 21"
+title: "Commius flieht zu den Germanen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius, char-correus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.21 Kapitel 21
+# Commius flieht zu den Germanen
 
 ## Ziel des Abschnitts
 

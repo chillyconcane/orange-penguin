@@ -1,7 +1,7 @@
 ---
 id: sec-02-28
 number: "2.28"
-title: "Kapitel 28"
+title: "Die Greise der Nervier"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.28 Kapitel 28
+# Die Greise der Nervier
 
 ## Ziel des Abschnitts
 

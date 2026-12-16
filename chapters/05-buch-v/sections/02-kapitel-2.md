@@ -1,7 +1,7 @@
 ---
 id: sec-05-02
 number: "5.2"
-title: "Kapitel 2"
+title: "Besuch der Winterlager"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.2 Kapitel 2
+# Besuch der Winterlager
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-07-79
 number: "7.79"
-title: "Kapitel 79"
+title: "Das Entsatzheer erscheint"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.79 Kapitel 79
+# Das Entsatzheer erscheint
 
 ## Ziel des Abschnitts
 

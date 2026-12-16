@@ -1,7 +1,7 @@
 ---
 id: sec-08-01-text
 number: "8.1"
-title: "Sendschreiben und Kapitel 1"
+title: "Sendschreiben des Hirtius"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.1 Sendschreiben und Kapitel 1
+# Sendschreiben des Hirtius
 
 ## Ziel des Abschnitts
 

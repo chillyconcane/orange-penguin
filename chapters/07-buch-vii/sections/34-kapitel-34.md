@@ -1,7 +1,7 @@
 ---
 id: sec-07-34
 number: "7.34"
-title: "Kapitel 34"
+title: "Caesars Vermittlung"
 status: approved
 fact_check: requested
 characters: [char-labienus, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.34 Kapitel 34
+# Caesars Vermittlung
 
 ## Ziel des Abschnitts
 

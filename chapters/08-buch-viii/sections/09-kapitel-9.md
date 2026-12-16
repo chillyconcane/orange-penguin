@@ -1,7 +1,7 @@
 ---
 id: sec-08-09
 number: "8.9"
-title: "Kapitel 9"
+title: "Die Aufstellung der Bellovaken"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.9 Kapitel 9
+# Die Aufstellung der Bellovaken
 
 ## Ziel des Abschnitts
 

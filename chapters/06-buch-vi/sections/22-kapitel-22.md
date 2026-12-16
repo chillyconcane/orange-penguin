@@ -1,7 +1,7 @@
 ---
 id: sec-06-22
 number: "6.22"
-title: "Kapitel 22"
+title: "Landwirtschaft und Landverteilung"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.22 Kapitel 22
+# Landwirtschaft und Landverteilung
 
 ## Ziel des Abschnitts
 

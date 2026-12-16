@@ -1,7 +1,7 @@
 ---
 id: sec-03-14
 number: "3.14"
-title: "Kapitel 14"
+title: "Belagerung der Küstenplätze"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-decimus-brutus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.14 Kapitel 14
+# Belagerung der Küstenplätze
 
 ## Ziel des Abschnitts
 

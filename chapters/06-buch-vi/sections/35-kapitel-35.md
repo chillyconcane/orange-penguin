@@ -1,7 +1,7 @@
 ---
 id: sec-06-35
 number: "6.35"
-title: "Kapitel 35"
+title: "Der siebente Tag"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.35 Kapitel 35
+# Der siebente Tag
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-08-51
 number: "8.51"
-title: "Kapitel 51"
+title: "Empfang in den Municipien"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.51 Kapitel 51
+# Empfang in den Municipien
 
 ## Ziel des Abschnitts
 

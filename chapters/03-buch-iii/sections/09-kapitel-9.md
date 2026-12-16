@@ -1,7 +1,7 @@
 ---
 id: sec-03-09
 number: "3.9"
-title: "Kapitel 9"
+title: "Crassus baut Schiffe"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-publius-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.9 Kapitel 9
+# Crassus baut Schiffe
 
 ## Ziel des Abschnitts
 

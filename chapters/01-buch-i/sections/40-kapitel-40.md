@@ -1,7 +1,7 @@
 ---
 id: sec-01-40
 number: "1.40"
-title: "Kapitel 40"
+title: "Caesars Ansprache"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.40 Kapitel 40
+# Caesars Ansprache
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-01-34
 number: "1.34"
-title: "Kapitel 34"
+title: "Gesandtschaft an Ariovist"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.34 Kapitel 34
+# Gesandtschaft an Ariovist
 
 ## Ziel des Abschnitts
 

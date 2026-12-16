@@ -1,7 +1,7 @@
 ---
 id: sec-02-29
 number: "2.29"
-title: "Kapitel 29"
+title: "Rückkehr der Aduatuker"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.29 Kapitel 29
+# Rückkehr der Aduatuker
 
 ## Ziel des Abschnitts
 

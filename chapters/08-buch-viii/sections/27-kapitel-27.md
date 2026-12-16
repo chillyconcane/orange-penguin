@@ -1,7 +1,7 @@
 ---
 id: sec-08-27
 number: "8.27"
-title: "Kapitel 27"
+title: "Fabius und Caninius"
 status: approved
 fact_check: requested
 characters: [char-cajus-fabius, char-cajus-caninius-rebilus, char-dumnacus, char-duratius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.27 Kapitel 27
+# Fabius und Caninius
 
 ## Ziel des Abschnitts
 

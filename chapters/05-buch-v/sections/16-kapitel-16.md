@@ -1,7 +1,7 @@
 ---
 id: sec-05-16
 number: "5.16"
-title: "Kapitel 16"
+title: "Die Streitwagen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.16 Kapitel 16
+# Die Streitwagen
 
 ## Ziel des Abschnitts
 

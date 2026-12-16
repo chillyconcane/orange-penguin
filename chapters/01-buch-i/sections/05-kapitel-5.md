@@ -1,7 +1,7 @@
 ---
 id: sec-01-05
 number: "1.5"
-title: "Kapitel 5"
+title: "Aufbruch der Helvetier"
 status: approved
 fact_check: requested
 characters: [char-orgetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.5 Kapitel 5
+# Aufbruch der Helvetier
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-05-34
 number: "5.34"
-title: "Kapitel 34"
+title: "Ambiorix' Befehl"
 status: approved
 fact_check: requested
 characters: [char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.34 Kapitel 34
+# Ambiorix' Befehl
 
 ## Ziel des Abschnitts
 

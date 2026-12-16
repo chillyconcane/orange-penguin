@@ -1,7 +1,7 @@
 ---
 id: sec-07-24
 number: "7.24"
-title: "Kapitel 24"
+title: "Der Damm im Regen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.24 Kapitel 24
+# Der Damm im Regen
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-04-32
 number: "4.32"
-title: "Kapitel 32"
+title: "Überfall auf die Siebente"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.32 Kapitel 32
+# Überfall auf die Siebente
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-06-21
 number: "6.21"
-title: "Kapitel 21"
+title: "Die Götter der Germanen"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.21 Kapitel 21
+# Die Götter der Germanen
 
 ## Ziel des Abschnitts
 

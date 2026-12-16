@@ -1,7 +1,7 @@
 ---
 id: sec-08-49
 number: "8.49"
-title: "Kapitel 49"
+title: "Winter in Belgien"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.49 Kapitel 49
+# Winter in Belgien
 
 ## Ziel des Abschnitts
 

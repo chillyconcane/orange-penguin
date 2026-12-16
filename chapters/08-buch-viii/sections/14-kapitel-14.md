@@ -1,7 +1,7 @@
 ---
 id: sec-08-14
 number: "8.14"
-title: "Kapitel 14"
+title: "Der nächtliche Abzug der Führer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-trebonius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.14 Kapitel 14
+# Der nächtliche Abzug der Führer
 
 ## Ziel des Abschnitts
 

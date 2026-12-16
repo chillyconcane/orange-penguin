@@ -1,7 +1,7 @@
 ---
 id: sec-05-28
 number: "5.28"
-title: "Kapitel 28"
+title: "Kriegsrat der Legaten"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-arpinejus, char-quintus-junius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.28 Kapitel 28
+# Kriegsrat der Legaten
 
 ## Ziel des Abschnitts
 

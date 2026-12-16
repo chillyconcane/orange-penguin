@@ -1,7 +1,7 @@
 ---
 id: sec-04-04
 number: "4.4"
-title: "Kapitel 4"
+title: "Der Zug der Usipeter"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.4 Kapitel 4
+# Der Zug der Usipeter
 
 ## Ziel des Abschnitts
 

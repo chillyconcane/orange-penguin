@@ -1,7 +1,7 @@
 ---
 id: sec-07-30
 number: "7.30"
-title: "Kapitel 30"
+title: "Vercingetorix' Ansehen"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.30 Kapitel 30
+# Vercingetorix' Ansehen
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-08-23
 number: "8.23"
-title: "Kapitel 23"
+title: "Die Geiseln werden gebracht"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-cajus-volusenus, char-commius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.23 Kapitel 23
+# Die Geiseln werden gebracht
 
 ## Ziel des Abschnitts
 

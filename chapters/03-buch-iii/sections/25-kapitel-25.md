@@ -1,7 +1,7 @@
 ---
 id: sec-03-25
 number: "3.25"
-title: "Kapitel 25"
+title: "Die Erstürmung"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.25 Kapitel 25
+# Die Erstürmung
 
 ## Ziel des Abschnitts
 

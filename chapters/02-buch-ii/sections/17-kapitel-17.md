@@ -1,7 +1,7 @@
 ---
 id: sec-02-17
 number: "2.17"
-title: "Kapitel 17"
+title: "Vorbereitung des Lagers"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.17 Kapitel 17
+# Vorbereitung des Lagers
 
 ## Ziel des Abschnitts
 

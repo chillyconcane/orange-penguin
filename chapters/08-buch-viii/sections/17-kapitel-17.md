@@ -1,7 +1,7 @@
 ---
 id: sec-08-17
 number: "8.17"
-title: "Kapitel 17"
+title: "Correus' Plan"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-correus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.17 Kapitel 17
+# Correus' Plan
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-04-07
 number: "4.7"
-title: "Kapitel 7"
+title: "Gesandte der Germanen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.7 Kapitel 7
+# Gesandte der Germanen
 
 ## Ziel des Abschnitts
 

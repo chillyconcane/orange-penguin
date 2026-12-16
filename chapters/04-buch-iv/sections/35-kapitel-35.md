@@ -1,7 +1,7 @@
 ---
 id: sec-04-35
 number: "4.35"
-title: "Kapitel 35"
+title: "Die Verfolgung"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.35 Kapitel 35
+# Die Verfolgung
 
 ## Ziel des Abschnitts
 

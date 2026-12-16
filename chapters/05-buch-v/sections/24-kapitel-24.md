@@ -1,7 +1,7 @@
 ---
 id: sec-05-24
 number: "5.24"
-title: "Kapitel 24"
+title: "Winterlager in Samarobriva"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-quintus-cicero, char-ambiorix, char-catuvolcus, char-cajus-fabius, char-lucius-roscius, char-cajus-trebonius, char-lucius-munatius-plancus, char-marcus-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.24 Kapitel 24
+# Winterlager in Samarobriva
 
 ## Ziel des Abschnitts
 

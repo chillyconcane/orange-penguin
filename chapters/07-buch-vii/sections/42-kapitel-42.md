@@ -1,7 +1,7 @@
 ---
 id: sec-07-42
 number: "7.42"
-title: "Kapitel 42"
+title: "Aufruhr bei den Aeduern"
 status: approved
 fact_check: requested
 characters: [char-litavicus, char-convictolitavis, char-marcus-aristius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.42 Kapitel 42
+# Aufruhr bei den Aeduern
 
 ## Ziel des Abschnitts
 

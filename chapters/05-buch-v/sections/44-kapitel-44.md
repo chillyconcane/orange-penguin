@@ -1,7 +1,7 @@
 ---
 id: sec-05-44
 number: "5.44"
-title: "Kapitel 44"
+title: "Pulio und Vorenus"
 status: approved
 fact_check: requested
 characters: [char-titus-pulio, char-lucius-vorenus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.44 Kapitel 44
+# Pulio und Vorenus
 
 ## Ziel des Abschnitts
 

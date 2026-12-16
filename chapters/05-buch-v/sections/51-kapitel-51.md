@@ -1,7 +1,7 @@
 ---
 id: sec-05-51
 number: "5.51"
-title: "Kapitel 51"
+title: "Die Schlacht vor dem Lager"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.51 Kapitel 51
+# Die Schlacht vor dem Lager
 
 ## Ziel des Abschnitts
 

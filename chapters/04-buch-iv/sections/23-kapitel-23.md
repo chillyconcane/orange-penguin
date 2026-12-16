@@ -1,7 +1,7 @@
 ---
 id: sec-04-23
 number: "4.23"
-title: "Kapitel 23"
+title: "Die Überfahrt"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-volusenus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.23 Kapitel 23
+# Die Überfahrt
 
 ## Ziel des Abschnitts
 

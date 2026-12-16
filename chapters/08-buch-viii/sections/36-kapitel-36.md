@@ -1,7 +1,7 @@
 ---
 id: sec-08-36
 number: "8.36"
-title: "Kapitel 36"
+title: "Drappes' Lager"
 status: approved
 fact_check: requested
 characters: [char-cajus-caninius-rebilus, char-drappes]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.36 Kapitel 36
+# Drappes' Lager
 
 ## Ziel des Abschnitts
 

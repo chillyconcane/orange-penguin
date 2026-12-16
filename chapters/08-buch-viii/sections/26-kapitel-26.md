@@ -1,7 +1,7 @@
 ---
 id: sec-08-26
 number: "8.26"
-title: "Kapitel 26"
+title: "Caninius bei den Pictonen"
 status: approved
 fact_check: requested
 characters: [char-cajus-caninius-rebilus, char-dumnacus, char-duratius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.26 Kapitel 26
+# Caninius bei den Pictonen
 
 ## Ziel des Abschnitts
 

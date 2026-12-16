@@ -1,7 +1,7 @@
 ---
 id: sec-04-16
 number: "4.16"
-title: "Kapitel 16"
+title: "Der Plan des Rheinübergangs"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.16 Kapitel 16
+# Der Plan des Rheinübergangs
 
 ## Ziel des Abschnitts
 

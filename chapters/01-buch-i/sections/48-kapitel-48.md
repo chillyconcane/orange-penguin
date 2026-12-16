@@ -1,7 +1,7 @@
 ---
 id: sec-01-48
 number: "1.48"
-title: "Kapitel 48"
+title: "Abschneiden der Zufuhr"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.48 Kapitel 48
+# Abschneiden der Zufuhr
 
 ## Ziel des Abschnitts
 

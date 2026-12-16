@@ -1,7 +1,7 @@
 ---
 id: sec-08-34
 number: "8.34"
-title: "Kapitel 34"
+title: "Die Einwohner und Lucterius"
 status: approved
 fact_check: requested
 characters: [char-lucterius, char-cajus-caninius-rebilus, char-drappes]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.34 Kapitel 34
+# Die Einwohner und Lucterius
 
 ## Ziel des Abschnitts
 

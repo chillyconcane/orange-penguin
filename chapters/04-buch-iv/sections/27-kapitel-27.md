@@ -1,7 +1,7 @@
 ---
 id: sec-04-27
 number: "4.27"
-title: "Kapitel 27"
+title: "Frieden und Geiseln"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.27 Kapitel 27
+# Frieden und Geiseln
 
 ## Ziel des Abschnitts
 

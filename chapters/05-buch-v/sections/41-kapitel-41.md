@@ -1,7 +1,7 @@
 ---
 id: sec-05-41
 number: "5.41"
-title: "Kapitel 41"
+title: "Die Nervier verhandeln"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-cicero, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.41 Kapitel 41
+# Die Nervier verhandeln
 
 ## Ziel des Abschnitts
 

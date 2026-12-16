@@ -1,7 +1,7 @@
 ---
 id: sec-07-46
 number: "7.46"
-title: "Kapitel 46"
+title: "Der Weg zur Mauer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-teutomatus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.46 Kapitel 46
+# Der Weg zur Mauer
 
 ## Ziel des Abschnitts
 

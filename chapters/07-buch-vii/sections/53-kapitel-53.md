@@ -1,7 +1,7 @@
 ---
 id: sec-07-53
 number: "7.53"
-title: "Kapitel 53"
+title: "Caesars Trost"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.53 Kapitel 53
+# Caesars Trost
 
 ## Ziel des Abschnitts
 

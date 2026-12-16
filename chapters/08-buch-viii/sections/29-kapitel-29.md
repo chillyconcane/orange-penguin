@@ -1,7 +1,7 @@
 ---
 id: sec-08-29
 number: "8.29"
-title: "Kapitel 29"
+title: "Dumnacus' Fußvolk"
 status: approved
 fact_check: requested
 characters: [char-dumnacus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.29 Kapitel 29
+# Dumnacus' Fußvolk
 
 ## Ziel des Abschnitts
 

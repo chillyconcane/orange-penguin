@@ -1,7 +1,7 @@
 ---
 id: sec-05-35
 number: "5.35"
-title: "Kapitel 35"
+title: "Der Kreis der Eburonen"
 status: approved
 fact_check: requested
 characters: [char-lucius-aurunculejus-cotta]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.35 Kapitel 35
+# Der Kreis der Eburonen
 
 ## Ziel des Abschnitts
 

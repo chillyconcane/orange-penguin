@@ -1,7 +1,7 @@
 ---
 id: sec-05-57
 number: "5.57"
-title: "Kapitel 57"
+title: "Labienus' Plan"
 status: approved
 fact_check: requested
 characters: [char-labienus, char-indutiomarus, char-cingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.57 Kapitel 57
+# Labienus' Plan
 
 ## Ziel des Abschnitts
 

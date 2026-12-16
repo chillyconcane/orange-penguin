@@ -1,7 +1,7 @@
 ---
 id: sec-03-07
 number: "3.7"
-title: "Kapitel 7"
+title: "Aufbruch nach Illyrien"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-publius-crassus, char-titus-terrasidius, char-marcus-trebius-gallus, char-quintus-velanius, char-titus-silius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.7 Kapitel 7
+# Aufbruch nach Illyrien
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-04-36
 number: "4.36"
-title: "Kapitel 36"
+title: "Neuer Frieden mit den Britanniern"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.36 Kapitel 36
+# Neuer Frieden mit den Britanniern
 
 ## Ziel des Abschnitts
 

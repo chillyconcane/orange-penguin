@@ -1,7 +1,7 @@
 ---
 id: sec-03-26
 number: "3.26"
-title: "Kapitel 26"
+title: "Die Wache greift ein"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.26 Kapitel 26
+# Die Wache greift ein
 
 ## Ziel des Abschnitts
 

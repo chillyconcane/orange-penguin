@@ -1,7 +1,7 @@
 ---
 id: sec-05-55
 number: "5.55"
-title: "Kapitel 55"
+title: "Die Treverer rüsten"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-indutiomarus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.55 Kapitel 55
+# Die Treverer rüsten
 
 ## Ziel des Abschnitts
 

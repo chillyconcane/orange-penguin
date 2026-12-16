@@ -1,7 +1,7 @@
 ---
 id: sec-06-27
 number: "6.27"
-title: "Kapitel 27"
+title: "Das Elentier"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.27 Kapitel 27
+# Das Elentier
 
 ## Ziel des Abschnitts
 

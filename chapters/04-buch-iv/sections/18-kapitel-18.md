@@ -1,7 +1,7 @@
 ---
 id: sec-04-18
 number: "4.18"
-title: "Kapitel 18"
+title: "Die Brücke steht"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.18 Kapitel 18
+# Die Brücke steht
 
 ## Ziel des Abschnitts
 

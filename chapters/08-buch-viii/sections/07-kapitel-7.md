@@ -1,7 +1,7 @@
 ---
 id: sec-08-07
 number: "8.7"
-title: "Kapitel 7"
+title: "Zug gegen die Bellovaken"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius, char-correus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.7 Kapitel 7
+# Zug gegen die Bellovaken
 
 ## Ziel des Abschnitts
 

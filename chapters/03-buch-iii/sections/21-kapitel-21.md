@@ -1,7 +1,7 @@
 ---
 id: sec-03-21
 number: "3.21"
-title: "Kapitel 21"
+title: "Kampf bei den Sontiaten"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.21 Kapitel 21
+# Kampf bei den Sontiaten
 
 ## Ziel des Abschnitts
 

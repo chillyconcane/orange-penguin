@@ -1,7 +1,7 @@
 ---
 id: sec-05-05
 number: "5.5"
-title: "Kapitel 5"
+title: "Der Hafen Itius"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.5 Kapitel 5
+# Der Hafen Itius
 
 ## Ziel des Abschnitts
 

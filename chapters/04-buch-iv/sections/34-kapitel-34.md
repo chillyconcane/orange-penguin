@@ -1,7 +1,7 @@
 ---
 id: sec-04-34
 number: "4.34"
-title: "Kapitel 34"
+title: "Caesars Eingreifen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.34 Kapitel 34
+# Caesars Eingreifen
 
 ## Ziel des Abschnitts
 

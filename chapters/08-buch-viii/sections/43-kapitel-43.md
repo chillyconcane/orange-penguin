@@ -1,7 +1,7 @@
 ---
 id: sec-08-43
 number: "8.43"
-title: "Kapitel 43"
+title: "Caesars Scheinangriff"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.43 Kapitel 43
+# Caesars Scheinangriff
 
 ## Ziel des Abschnitts
 

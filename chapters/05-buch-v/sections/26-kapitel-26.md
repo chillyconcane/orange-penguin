@@ -1,7 +1,7 @@
 ---
 id: sec-05-26
 number: "5.26"
-title: "Kapitel 26"
+title: "Aufstand des Ambiorix"
 status: approved
 fact_check: requested
 characters: [char-titurius-sabinus, char-lucius-aurunculejus-cotta, char-indutiomarus, char-ambiorix, char-catuvolcus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.26 Kapitel 26
+# Aufstand des Ambiorix
 
 ## Ziel des Abschnitts
 

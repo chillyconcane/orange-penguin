@@ -1,7 +1,7 @@
 ---
 id: sec-03-16
 number: "3.16"
-title: "Kapitel 16"
+title: "Ende des Aufstands"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.16 Kapitel 16
+# Ende des Aufstands
 
 ## Ziel des Abschnitts
 

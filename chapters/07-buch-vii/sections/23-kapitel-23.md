@@ -1,7 +1,7 @@
 ---
 id: sec-07-23
 number: "7.23"
-title: "Kapitel 23"
+title: "Die gallische Mauer"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.23 Kapitel 23
+# Die gallische Mauer
 
 ## Ziel des Abschnitts
 

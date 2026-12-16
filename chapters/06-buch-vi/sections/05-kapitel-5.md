@@ -1,7 +1,7 @@
 ---
 id: sec-06-05
 number: "6.5"
-title: "Kapitel 5"
+title: "Zug gegen Treverer und Ambiorix"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-ambiorix, char-cavarinus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.5 Kapitel 5
+# Zug gegen Treverer und Ambiorix
 
 ## Ziel des Abschnitts
 

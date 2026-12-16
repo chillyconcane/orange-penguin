@@ -1,7 +1,7 @@
 ---
 id: sec-01-38
 number: "1.38"
-title: "Kapitel 38"
+title: "Marsch auf Vesontio"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.38 Kapitel 38
+# Marsch auf Vesontio
 
 ## Ziel des Abschnitts
 

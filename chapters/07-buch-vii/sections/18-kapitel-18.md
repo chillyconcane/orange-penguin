@@ -1,7 +1,7 @@
 ---
 id: sec-07-18
 number: "7.18"
-title: "Kapitel 18"
+title: "Vercingetorix nähert sich"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.18 Kapitel 18
+# Vercingetorix nähert sich
 
 ## Ziel des Abschnitts
 

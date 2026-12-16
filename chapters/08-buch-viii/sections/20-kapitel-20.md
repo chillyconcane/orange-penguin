@@ -1,7 +1,7 @@
 ---
 id: sec-08-20
 number: "8.20"
-title: "Kapitel 20"
+title: "Verfolgung der Bellovaken"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-correus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.20 Kapitel 20
+# Verfolgung der Bellovaken
 
 ## Ziel des Abschnitts
 

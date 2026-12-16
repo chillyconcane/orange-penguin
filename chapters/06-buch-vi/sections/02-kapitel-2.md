@@ -1,7 +1,7 @@
 ---
 id: sec-06-02
 number: "6.2"
-title: "Kapitel 2"
+title: "Die Treverer nach Indutiomarus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-indutiomarus, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.2 Kapitel 2
+# Die Treverer nach Indutiomarus
 
 ## Ziel des Abschnitts
 

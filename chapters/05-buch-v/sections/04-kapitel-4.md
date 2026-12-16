@@ -1,7 +1,7 @@
 ---
 id: sec-05-04
 number: "5.4"
-title: "Kapitel 4"
+title: "Vorrang für Britannien"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-indutiomarus, char-cingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.4 Kapitel 4
+# Vorrang für Britannien
 
 ## Ziel des Abschnitts
 

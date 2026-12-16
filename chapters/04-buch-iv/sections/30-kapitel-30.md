@@ -1,7 +1,7 @@
 ---
 id: sec-04-30
 number: "4.30"
-title: "Kapitel 30"
+title: "Die Britannier fassen Mut"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.30 Kapitel 30
+# Die Britannier fassen Mut
 
 ## Ziel des Abschnitts
 

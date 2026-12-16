@@ -1,7 +1,7 @@
 ---
 id: sec-05-08
 number: "5.8"
-title: "Kapitel 8"
+title: "Labienus bleibt zurück"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.8 Kapitel 8
+# Labienus bleibt zurück
 
 ## Ziel des Abschnitts
 

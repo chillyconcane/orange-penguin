@@ -1,7 +1,7 @@
 ---
 id: sec-08-13
 number: "8.13"
-title: "Kapitel 13"
+title: "Germanen im Sumpfgefecht"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.13 Kapitel 13
+# Germanen im Sumpfgefecht
 
 ## Ziel des Abschnitts
 

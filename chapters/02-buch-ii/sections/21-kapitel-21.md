@@ -1,7 +1,7 @@
 ---
 id: sec-02-21
 number: "2.21"
-title: "Kapitel 21"
+title: "Caesars Weg zur zehnten Legion"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.21 Kapitel 21
+# Caesars Weg zur zehnten Legion
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-03-03
 number: "3.3"
-title: "Kapitel 3"
+title: "Kriegsrat im Winterlager"
 status: approved
 fact_check: requested
 characters: [char-servius-galba]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.3 Kapitel 3
+# Kriegsrat im Winterlager
 
 ## Ziel des Abschnitts
 

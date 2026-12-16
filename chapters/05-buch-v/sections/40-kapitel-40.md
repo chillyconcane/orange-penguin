@@ -1,7 +1,7 @@
 ---
 id: sec-05-40
 number: "5.40"
-title: "Kapitel 40"
+title: "Ciceros Brief"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-cicero]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.40 Kapitel 40
+# Ciceros Brief
 
 ## Ziel des Abschnitts
 

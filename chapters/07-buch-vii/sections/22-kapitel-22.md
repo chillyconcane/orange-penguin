@@ -1,7 +1,7 @@
 ---
 id: sec-07-22
 number: "7.22"
-title: "Kapitel 22"
+title: "Die Kunstgriffe der Belagerten"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.22 Kapitel 22
+# Die Kunstgriffe der Belagerten
 
 ## Ziel des Abschnitts
 

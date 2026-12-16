@@ -1,7 +1,7 @@
 ---
 id: sec-06-23
 number: "6.23"
-title: "Kapitel 23"
+title: "Die Einöden an den Grenzen"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.23 Kapitel 23
+# Die Einöden an den Grenzen
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-05-53
 number: "5.53"
-title: "Kapitel 53"
+title: "Labienus erfährt vom Sieg"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-quintus-cicero, char-indutiomarus, char-cajus-fabius, char-lucius-roscius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.53 Kapitel 53
+# Labienus erfährt vom Sieg
 
 ## Ziel des Abschnitts
 

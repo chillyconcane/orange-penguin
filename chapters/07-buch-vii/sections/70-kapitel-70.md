@@ -1,7 +1,7 @@
 ---
 id: sec-07-70
 number: "7.70"
-title: "Kapitel 70"
+title: "Das Reitertreffen vor Alesia"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.70 Kapitel 70
+# Das Reitertreffen vor Alesia
 
 ## Ziel des Abschnitts
 

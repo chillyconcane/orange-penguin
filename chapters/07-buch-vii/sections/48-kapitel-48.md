@@ -1,7 +1,7 @@
 ---
 id: sec-07-48
 number: "7.48"
-title: "Kapitel 48"
+title: "Die Gallier kommen herbei"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.48 Kapitel 48
+# Die Gallier kommen herbei
 
 ## Ziel des Abschnitts
 

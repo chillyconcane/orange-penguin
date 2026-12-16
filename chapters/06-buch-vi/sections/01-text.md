@@ -1,7 +1,7 @@
 ---
 id: sec-06-01-text
 number: "6.1"
-title: "Kapitel 1"
+title: "Truppenaushebung"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-titurius-sabinus, char-marcus-silanus, char-antistius-reginus, char-titus-sextius, char-cnejus-pompejus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.1 Kapitel 1
+# Truppenaushebung
 
 ## Ziel des Abschnitts
 

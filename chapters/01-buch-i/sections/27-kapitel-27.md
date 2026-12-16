@@ -1,7 +1,7 @@
 ---
 id: sec-01-27
 number: "1.27"
-title: "Kapitel 27"
+title: "Unterwerfung der Helvetier"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.27 Kapitel 27
+# Unterwerfung der Helvetier
 
 ## Ziel des Abschnitts
 

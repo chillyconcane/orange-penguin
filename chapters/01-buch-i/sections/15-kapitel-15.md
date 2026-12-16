@@ -1,7 +1,7 @@
 ---
 id: sec-01-15
 number: "1.15"
-title: "Kapitel 15"
+title: "Reitergefecht"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.15 Kapitel 15
+# Reitergefecht
 
 ## Ziel des Abschnitts
 

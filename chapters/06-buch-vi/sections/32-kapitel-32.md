@@ -1,7 +1,7 @@
 ---
 id: sec-06-32
 number: "6.32"
-title: "Kapitel 32"
+title: "Segner und Condruser"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-cicero, char-ambiorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.32 Kapitel 32
+# Segner und Condruser
 
 ## Ziel des Abschnitts
 

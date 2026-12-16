@@ -1,7 +1,7 @@
 ---
 id: sec-07-28
 number: "7.28"
-title: "Kapitel 28"
+title: "Die Gallier auf dem Markt"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.28 Kapitel 28
+# Die Gallier auf dem Markt
 
 ## Ziel des Abschnitts
 

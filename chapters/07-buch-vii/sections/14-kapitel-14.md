@@ -1,7 +1,7 @@
 ---
 id: sec-07-14
 number: "7.14"
-title: "Kapitel 14"
+title: "Vercingetorix' neue Kriegführung"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.14 Kapitel 14
+# Vercingetorix' neue Kriegführung
 
 ## Ziel des Abschnitts
 

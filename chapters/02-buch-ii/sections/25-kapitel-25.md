@@ -1,7 +1,7 @@
 ---
 id: sec-02-25
 number: "2.25"
-title: "Kapitel 25"
+title: "Die zwölfte Legion"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-publius-sextius-baculus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.25 Kapitel 25
+# Die zwölfte Legion
 
 ## Ziel des Abschnitts
 

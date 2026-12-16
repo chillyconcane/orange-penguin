@@ -1,7 +1,7 @@
 ---
 id: sec-01-43
 number: "1.43"
-title: "Kapitel 43"
+title: "Die Unterredung auf dem Hügel"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.43 Kapitel 43
+# Die Unterredung auf dem Hügel
 
 ## Ziel des Abschnitts
 

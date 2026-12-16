@@ -1,4 +1,4 @@
-# Kapitel 6 – Buch VI
+# Gallier, Germanen und Ambiorix
 
 ## Kurzbeschreibung
 
@@ -12,50 +12,50 @@ Vollständige und quellengerechte Übernahme des antiken Buches.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Kapitel 1 | `revision` |
-| 6.2 | Kapitel 2 | `revision` |
-| 6.3 | Kapitel 3 | `revision` |
-| 6.4 | Kapitel 4 | `revision` |
-| 6.5 | Kapitel 5 | `revision` |
-| 6.6 | Kapitel 6 | `revision` |
-| 6.7 | Kapitel 7 | `revision` |
-| 6.8 | Kapitel 8 | `revision` |
-| 6.9 | Kapitel 9 | `revision` |
-| 6.10 | Kapitel 10 | `revision` |
-| 6.11 | Kapitel 11 | `revision` |
-| 6.12 | Kapitel 12 | `revision` |
-| 6.13 | Kapitel 13 | `revision` |
-| 6.14 | Kapitel 14 | `revision` |
-| 6.15 | Kapitel 15 | `revision` |
-| 6.16 | Kapitel 16 | `revision` |
-| 6.17 | Kapitel 17 | `revision` |
-| 6.18 | Kapitel 18 | `revision` |
-| 6.19 | Kapitel 19 | `revision` |
-| 6.20 | Kapitel 20 | `revision` |
-| 6.21 | Kapitel 21 | `revision` |
-| 6.22 | Kapitel 22 | `revision` |
-| 6.23 | Kapitel 23 | `revision` |
-| 6.24 | Kapitel 24 | `revision` |
-| 6.25 | Kapitel 25 | `revision` |
-| 6.26 | Kapitel 26 | `revision` |
-| 6.27 | Kapitel 27 | `revision` |
-| 6.28 | Kapitel 28 | `revision` |
-| 6.29 | Kapitel 29 | `revision` |
-| 6.30 | Kapitel 30 | `revision` |
-| 6.31 | Kapitel 31 | `revision` |
-| 6.32 | Kapitel 32 | `revision` |
-| 6.33 | Kapitel 33 | `revision` |
-| 6.34 | Kapitel 34 | `revision` |
-| 6.35 | Kapitel 35 | `revision` |
-| 6.36 | Kapitel 36 | `revision` |
-| 6.37 | Kapitel 37 | `revision` |
-| 6.38 | Kapitel 38 | `revision` |
-| 6.39 | Kapitel 39 | `revision` |
-| 6.40 | Kapitel 40 | `revision` |
-| 6.41 | Kapitel 41 | `revision` |
-| 6.42 | Kapitel 42 | `revision` |
-| 6.43 | Kapitel 43 | `revision` |
-| 6.44 | Kapitel 44 | `revision` |
+| 6.1 | Truppenaushebung | `approved` |
+| 6.2 | Die Treverer nach Indutiomarus | `approved` |
+| 6.3 | Überfall auf die Nervier | `approved` |
+| 6.4 | Acco | `approved` |
+| 6.5 | Zug gegen Treverer und Ambiorix | `approved` |
+| 6.6 | Verwüstung des Eburonenlandes | `approved` |
+| 6.7 | Labienus und die Treverer | `approved` |
+| 6.8 | Angriff auf die Nachhut | `approved` |
+| 6.9 | Caesars Plan am Rhein | `approved` |
+| 6.10 | Die Sueven sammeln sich | `approved` |
+| 6.11 | Sitten Galliens und Germaniens | `approved` |
+| 6.12 | Die Parteien in Gallien | `approved` |
+| 6.13 | Die zwei Klassen | `approved` |
+| 6.14 | Die Druiden | `approved` |
+| 6.15 | Die Ritter | `approved` |
+| 6.16 | Menschenopfer | `approved` |
+| 6.17 | Die Götter der Gallier | `approved` |
+| 6.18 | Zeitrechnung nach Nächten | `approved` |
+| 6.19 | Ehe und Mitgift | `approved` |
+| 6.20 | Gerüchte und Obrigkeit | `approved` |
+| 6.21 | Die Götter der Germanen | `approved` |
+| 6.22 | Landwirtschaft und Landverteilung | `approved` |
+| 6.23 | Die Einöden an den Grenzen | `approved` |
+| 6.24 | Frühere Auswanderungen | `approved` |
+| 6.25 | Der Hercynische Wald | `approved` |
+| 6.26 | Das einhörnige Tier | `approved` |
+| 6.27 | Das Elentier | `approved` |
+| 6.28 | Der Ur | `approved` |
+| 6.29 | Die Sueven weichen zurück | `approved` |
+| 6.30 | Basilus überfällt Ambiorix | `approved` |
+| 6.31 | Ambiorix' Flucht | `approved` |
+| 6.32 | Segner und Condruser | `approved` |
+| 6.33 | Die Legionen ziehen aus | `approved` |
+| 6.34 | Die zerstreuten Feinde | `approved` |
+| 6.35 | Der siebente Tag | `approved` |
+| 6.36 | Ciceros Sorge | `approved` |
+| 6.37 | Germanische Reiter am Hintertor | `approved` |
+| 6.38 | Sextius Baculus | `approved` |
+| 6.39 | Die Cohorten kehren zurück | `approved` |
+| 6.40 | Die Troßknechte | `approved` |
+| 6.41 | Rückzug der Germanen | `approved` |
+| 6.42 | Caesars Tadel | `approved` |
+| 6.43 | Die Züchtigung der Eburonen | `approved` |
+| 6.44 | Versammlung in Durocortorum | `approved` |
 
 ## Kapitelstatus
 

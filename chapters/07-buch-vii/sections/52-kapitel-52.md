@@ -1,7 +1,7 @@
 ---
 id: sec-07-52
 number: "7.52"
-title: "Kapitel 52"
+title: "Der Tadel nach Gergovia"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.52 Kapitel 52
+# Der Tadel nach Gergovia
 
 ## Ziel des Abschnitts
 

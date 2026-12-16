@@ -1,7 +1,7 @@
 ---
 id: sec-08-22
 number: "8.22"
-title: "Kapitel 22"
+title: "Caesars Antwort an die Bellovaken"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.22 Kapitel 22
+# Caesars Antwort an die Bellovaken
 
 ## Ziel des Abschnitts
 

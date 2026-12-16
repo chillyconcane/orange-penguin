@@ -1,7 +1,7 @@
 ---
 id: sec-05-18
 number: "5.18"
-title: "Kapitel 18"
+title: "Übergang über den Tamesis"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cassivellaunus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.18 Kapitel 18
+# Übergang über den Tamesis
 
 ## Ziel des Abschnitts
 

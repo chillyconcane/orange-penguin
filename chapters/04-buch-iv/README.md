@@ -1,4 +1,4 @@
-# Kapitel 4 – Buch IV
+# Germanen und Britannien
 
 ## Kurzbeschreibung
 
@@ -12,44 +12,44 @@ Vollständige und quellengerechte Übernahme des antiken Buches.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Kapitel 1 | `revision` |
-| 4.2 | Kapitel 2 | `revision` |
-| 4.3 | Kapitel 3 | `revision` |
-| 4.4 | Kapitel 4 | `revision` |
-| 4.5 | Kapitel 5 | `revision` |
-| 4.6 | Kapitel 6 | `revision` |
-| 4.7 | Kapitel 7 | `revision` |
-| 4.8 | Kapitel 8 | `revision` |
-| 4.9 | Kapitel 9 | `revision` |
-| 4.10 | Kapitel 10 | `revision` |
-| 4.11 | Kapitel 11 | `revision` |
-| 4.12 | Kapitel 12 | `revision` |
-| 4.13 | Kapitel 13 | `revision` |
-| 4.14 | Kapitel 14 | `revision` |
-| 4.15 | Kapitel 15 | `revision` |
-| 4.16 | Kapitel 16 | `revision` |
-| 4.17 | Kapitel 17 | `revision` |
-| 4.18 | Kapitel 18 | `revision` |
-| 4.19 | Kapitel 19 | `revision` |
-| 4.20 | Kapitel 20 | `revision` |
-| 4.21 | Kapitel 21 | `revision` |
-| 4.22 | Kapitel 22 | `revision` |
-| 4.23 | Kapitel 23 | `revision` |
-| 4.24 | Kapitel 24 | `revision` |
-| 4.25 | Kapitel 25 | `revision` |
-| 4.26 | Kapitel 26 | `revision` |
-| 4.27 | Kapitel 27 | `revision` |
-| 4.28 | Kapitel 28 | `revision` |
-| 4.29 | Kapitel 29 | `revision` |
-| 4.30 | Kapitel 30 | `revision` |
-| 4.31 | Kapitel 31 | `revision` |
-| 4.32 | Kapitel 32 | `revision` |
-| 4.33 | Kapitel 33 | `revision` |
-| 4.34 | Kapitel 34 | `revision` |
-| 4.35 | Kapitel 35 | `revision` |
-| 4.36 | Kapitel 36 | `revision` |
-| 4.37 | Kapitel 37 | `revision` |
-| 4.38 | Kapitel 38 | `revision` |
+| 4.1 | Usipeter und Tenchtherer | `approved` |
+| 4.2 | Germanische Sitten | `approved` |
+| 4.3 | Die Einöde um das Suevenland | `approved` |
+| 4.4 | Der Zug der Usipeter | `approved` |
+| 4.5 | Caesars Misstrauen | `approved` |
+| 4.6 | Die Einladung der Gallier | `approved` |
+| 4.7 | Gesandte der Germanen | `approved` |
+| 4.8 | Caesars Antwort | `approved` |
+| 4.9 | Die Bitte um Aufschub | `approved` |
+| 4.10 | Der Lauf der Maas | `approved` |
+| 4.11 | Die Gesandten kehren zurück | `approved` |
+| 4.12 | Überfall der germanischen Reiter | `approved` |
+| 4.13 | Ende der Verhandlungen | `approved` |
+| 4.14 | Überfall auf das Germanenlager | `approved` |
+| 4.15 | Flucht der Germanen | `approved` |
+| 4.16 | Der Plan des Rheinübergangs | `approved` |
+| 4.17 | Vorbereitung der Brücke | `approved` |
+| 4.18 | Die Brücke steht | `approved` |
+| 4.19 | Brandschatzung bei den Sigambren | `approved` |
+| 4.20 | Vorbereitung der Britannienfahrt | `approved` |
+| 4.21 | Volusenus erkundet | `approved` |
+| 4.22 | Gesandte der Moriner | `approved` |
+| 4.23 | Die Überfahrt | `approved` |
+| 4.24 | Die Landung | `approved` |
+| 4.25 | Die Kriegsschiffe greifen ein | `approved` |
+| 4.26 | Kampf am Ufer | `approved` |
+| 4.27 | Frieden und Geiseln | `approved` |
+| 4.28 | Sturm und Schiffbruch | `approved` |
+| 4.29 | Die Flut | `approved` |
+| 4.30 | Die Britannier fassen Mut | `approved` |
+| 4.31 | Vorsorge im Lager | `approved` |
+| 4.32 | Überfall auf die Siebente | `approved` |
+| 4.33 | Die Streitwagen der Britannier | `approved` |
+| 4.34 | Caesars Eingreifen | `approved` |
+| 4.35 | Die Verfolgung | `approved` |
+| 4.36 | Neuer Frieden mit den Britanniern | `approved` |
+| 4.37 | Überfall der Moriner | `approved` |
+| 4.38 | Labienus gegen die Moriner | `approved` |
 
 ## Kapitelstatus
 

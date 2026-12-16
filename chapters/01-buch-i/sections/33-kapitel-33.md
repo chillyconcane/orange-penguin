@@ -1,7 +1,7 @@
 ---
 id: sec-01-33
 number: "1.33"
-title: "Kapitel 33"
+title: "Caesars Zusage"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.33 Kapitel 33
+# Caesars Zusage
 
 ## Ziel des Abschnitts
 

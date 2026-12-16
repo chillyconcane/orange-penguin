@@ -1,7 +1,7 @@
 ---
 id: sec-03-01-text
 number: "3.1"
-title: "Kapitel 1"
+title: "Galba in den Alpen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-publius-sextius-baculus, char-servius-galba, char-cajus-volusenus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.1 Kapitel 1
+# Galba in den Alpen
 
 ## Ziel des Abschnitts
 

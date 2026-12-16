@@ -1,7 +1,7 @@
 ---
 id: sec-05-43
 number: "5.43"
-title: "Kapitel 43"
+title: "Brand der Hütten"
 status: approved
 fact_check: requested
 characters: [char-quintus-cicero]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.43 Kapitel 43
+# Brand der Hütten
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-04-28
 number: "4.28"
-title: "Kapitel 28"
+title: "Sturm und Schiffbruch"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.28 Kapitel 28
+# Sturm und Schiffbruch
 
 ## Ziel des Abschnitts
 

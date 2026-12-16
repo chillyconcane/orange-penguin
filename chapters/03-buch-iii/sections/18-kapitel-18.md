@@ -1,7 +1,7 @@
 ---
 id: sec-03-18
 number: "3.18"
-title: "Kapitel 18"
+title: "Der Überläufer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-titurius-sabinus, char-viridovix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.18 Kapitel 18
+# Der Überläufer
 
 ## Ziel des Abschnitts
 

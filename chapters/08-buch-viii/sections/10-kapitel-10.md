@@ -1,7 +1,7 @@
 ---
 id: sec-08-10
 number: "8.10"
-title: "Kapitel 10"
+title: "Der doppelte Zweck der Befestigung"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.10 Kapitel 10
+# Der doppelte Zweck der Befestigung
 
 ## Ziel des Abschnitts
 

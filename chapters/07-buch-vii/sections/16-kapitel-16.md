@@ -1,7 +1,7 @@
 ---
 id: sec-07-16
 number: "7.16"
-title: "Kapitel 16"
+title: "Vercingetorix folgt Caesar"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.16 Kapitel 16
+# Vercingetorix folgt Caesar
 
 ## Ziel des Abschnitts
 

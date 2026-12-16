@@ -1,7 +1,7 @@
 ---
 id: sec-06-06
 number: "6.6"
-title: "Kapitel 6"
+title: "Verwüstung des Eburonenlandes"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-commius, char-ambiorix, char-cajus-fabius, char-marcus-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.6 Kapitel 6
+# Verwüstung des Eburonenlandes
 
 ## Ziel des Abschnitts
 

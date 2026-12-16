@@ -1,7 +1,7 @@
 ---
 id: sec-08-08
 number: "8.8"
-title: "Kapitel 8"
+title: "Die Pläne der Bellovaken"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.8 Kapitel 8
+# Die Pläne der Bellovaken
 
 ## Ziel des Abschnitts
 

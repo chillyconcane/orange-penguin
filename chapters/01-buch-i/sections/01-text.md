@@ -1,7 +1,7 @@
 ---
 id: sec-01-01-text
 number: "1.1"
-title: "Kapitel 1"
+title: "Gallien in drei Teilen"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.1 Kapitel 1
+# Gallien in drei Teilen
 
 ## Ziel des Abschnitts
 

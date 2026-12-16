@@ -1,7 +1,7 @@
 ---
 id: sec-05-49
 number: "5.49"
-title: "Kapitel 49"
+title: "Die Gallier wenden sich gegen Caesar"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-cicero, char-vertico]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.49 Kapitel 49
+# Die Gallier wenden sich gegen Caesar
 
 ## Ziel des Abschnitts
 

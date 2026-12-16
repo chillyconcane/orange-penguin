@@ -1,7 +1,7 @@
 ---
 id: sec-07-43
 number: "7.43"
-title: "Kapitel 43"
+title: "Die Untersuchung"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-litavicus, char-marcus-aristius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.43 Kapitel 43
+# Die Untersuchung
 
 ## Ziel des Abschnitts
 

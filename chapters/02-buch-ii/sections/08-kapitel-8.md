@@ -1,7 +1,7 @@
 ---
 id: sec-02-08
 number: "2.8"
-title: "Kapitel 8"
+title: "Reitergefechte"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.8 Kapitel 8
+# Reitergefechte
 
 ## Ziel des Abschnitts
 

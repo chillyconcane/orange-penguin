@@ -1,7 +1,7 @@
 ---
 id: sec-01-39
 number: "1.39"
-title: "Kapitel 39"
+title: "Panik im Heer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.39 Kapitel 39
+# Panik im Heer
 
 ## Ziel des Abschnitts
 

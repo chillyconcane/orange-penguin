@@ -1,7 +1,7 @@
 ---
 id: sec-07-25
 number: "7.25"
-title: "Kapitel 25"
+title: "Der nächtliche Sturm"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.25 Kapitel 25
+# Der nächtliche Sturm
 
 ## Ziel des Abschnitts
 

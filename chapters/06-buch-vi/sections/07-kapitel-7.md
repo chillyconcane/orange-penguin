@@ -1,7 +1,7 @@
 ---
 id: sec-06-07
 number: "6.7"
-title: "Kapitel 7"
+title: "Labienus und die Treverer"
 status: approved
 fact_check: requested
 characters: [char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.7 Kapitel 7
+# Labienus und die Treverer
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-07-40
 number: "7.40"
-title: "Kapitel 40"
+title: "Zug gegen Litavicus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-fabius, char-litavicus, char-eporedorix, char-viridomarus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.40 Kapitel 40
+# Zug gegen Litavicus
 
 ## Ziel des Abschnitts
 

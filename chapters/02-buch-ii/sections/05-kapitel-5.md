@@ -1,7 +1,7 @@
 ---
 id: sec-02-05
 number: "2.5"
-title: "Kapitel 5"
+title: "Geiseln der Remer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus, char-titurius-sabinus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.5 Kapitel 5
+# Geiseln der Remer
 
 ## Ziel des Abschnitts
 

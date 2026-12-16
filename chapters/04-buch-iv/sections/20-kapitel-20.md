@@ -1,7 +1,7 @@
 ---
 id: sec-04-20
 number: "4.20"
-title: "Kapitel 20"
+title: "Vorbereitung der Britannienfahrt"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.20 Kapitel 20
+# Vorbereitung der Britannienfahrt
 
 ## Ziel des Abschnitts
 

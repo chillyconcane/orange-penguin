@@ -1,7 +1,7 @@
 ---
 id: sec-06-39
 number: "6.39"
-title: "Kapitel 39"
+title: "Die Cohorten kehren zurück"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.39 Kapitel 39
+# Die Cohorten kehren zurück
 
 ## Ziel des Abschnitts
 

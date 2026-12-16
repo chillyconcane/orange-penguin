@@ -1,7 +1,7 @@
 ---
 id: sec-07-81
 number: "7.81"
-title: "Kapitel 81"
+title: "Der nächtliche Angriff"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cajus-trebonius, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.81 Kapitel 81
+# Der nächtliche Angriff
 
 ## Ziel des Abschnitts
 

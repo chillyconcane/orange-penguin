@@ -1,7 +1,7 @@
 ---
 id: sec-01-06
 number: "1.6"
-title: "Kapitel 6"
+title: "Die zwei Wege"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.6 Kapitel 6
+# Die zwei Wege
 
 ## Ziel des Abschnitts
 

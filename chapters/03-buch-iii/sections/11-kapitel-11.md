@@ -1,7 +1,7 @@
 ---
 id: sec-03-11
 number: "3.11"
-title: "Kapitel 11"
+title: "Labienus bei den Treverern"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-publius-crassus, char-titurius-sabinus, char-decimus-brutus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.11 Kapitel 11
+# Labienus bei den Treverern
 
 ## Ziel des Abschnitts
 

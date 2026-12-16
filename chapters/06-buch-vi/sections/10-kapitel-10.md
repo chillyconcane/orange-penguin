@@ -1,7 +1,7 @@
 ---
 id: sec-06-10
 number: "6.10"
-title: "Kapitel 10"
+title: "Die Sueven sammeln sich"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.10 Kapitel 10
+# Die Sueven sammeln sich
 
 ## Ziel des Abschnitts
 

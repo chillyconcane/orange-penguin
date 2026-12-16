@@ -1,7 +1,7 @@
 ---
 id: sec-07-58
 number: "7.58"
-title: "Kapitel 58"
+title: "Labienus' Abbruch"
 status: approved
 fact_check: requested
 characters: [char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.58 Kapitel 58
+# Labienus' Abbruch
 
 ## Ziel des Abschnitts
 

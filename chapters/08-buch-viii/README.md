@@ -1,4 +1,4 @@
-# Kapitel 8 – Buch VIII
+# Die letzten Feldzüge
 
 ## Kurzbeschreibung
 
@@ -12,61 +12,61 @@ Vollständige und quellengerechte Übernahme des antiken Buches.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Sendschreiben und Kapitel 1 | `revision` |
-| 8.2 | Kapitel 2 | `revision` |
-| 8.3 | Kapitel 3 | `revision` |
-| 8.4 | Kapitel 4 | `revision` |
-| 8.5 | Kapitel 5 | `revision` |
-| 8.6 | Kapitel 6 | `revision` |
-| 8.7 | Kapitel 7 | `revision` |
-| 8.8 | Kapitel 8 | `revision` |
-| 8.9 | Kapitel 9 | `revision` |
-| 8.10 | Kapitel 10 | `revision` |
-| 8.11 | Kapitel 11 | `revision` |
-| 8.12 | Kapitel 12 | `revision` |
-| 8.13 | Kapitel 13 | `revision` |
-| 8.14 | Kapitel 14 | `revision` |
-| 8.15 | Kapitel 15 | `revision` |
-| 8.16 | Kapitel 16 | `revision` |
-| 8.17 | Kapitel 17 | `revision` |
-| 8.18 | Kapitel 18 | `revision` |
-| 8.19 | Kapitel 19 | `revision` |
-| 8.20 | Kapitel 20 | `revision` |
-| 8.21 | Kapitel 21 | `revision` |
-| 8.22 | Kapitel 22 | `revision` |
-| 8.23 | Kapitel 23 | `revision` |
-| 8.24 | Kapitel 24 | `revision` |
-| 8.25 | Kapitel 25 | `revision` |
-| 8.26 | Kapitel 26 | `revision` |
-| 8.27 | Kapitel 27 | `revision` |
-| 8.28 | Kapitel 28 | `revision` |
-| 8.29 | Kapitel 29 | `revision` |
-| 8.30 | Kapitel 30 | `revision` |
-| 8.31 | Kapitel 31 | `revision` |
-| 8.32 | Kapitel 32 | `revision` |
-| 8.33 | Kapitel 33 | `revision` |
-| 8.34 | Kapitel 34 | `revision` |
-| 8.35 | Kapitel 35 | `revision` |
-| 8.36 | Kapitel 36 | `revision` |
-| 8.37 | Kapitel 37 | `revision` |
-| 8.38 | Kapitel 38 | `revision` |
-| 8.39 | Kapitel 39 | `revision` |
-| 8.40 | Kapitel 40 | `revision` |
-| 8.41 | Kapitel 41 | `revision` |
-| 8.42 | Kapitel 42 | `revision` |
-| 8.43 | Kapitel 43 | `revision` |
-| 8.44 | Kapitel 44 | `revision` |
-| 8.45 | Kapitel 45 | `revision` |
-| 8.46 | Kapitel 46 | `revision` |
-| 8.47 | Kapitel 47 | `revision` |
-| 8.48 | Kapitel 48 | `revision` |
-| 8.49 | Kapitel 49 | `revision` |
-| 8.50 | Kapitel 50 | `revision` |
-| 8.51 | Kapitel 51 | `revision` |
-| 8.52 | Kapitel 52 | `revision` |
-| 8.53 | Kapitel 53 | `revision` |
-| 8.54 | Kapitel 54 | `revision` |
-| 8.55 | Kapitel 55 | `revision` |
+| 8.1 | Sendschreiben des Hirtius | `approved` |
+| 8.2 | Aufbruch zur dreizehnten Legion | `approved` |
+| 8.3 | Überfall auf das offene Land | `approved` |
+| 8.4 | Belohnung der Soldaten | `approved` |
+| 8.5 | Die Carnuten fliehen | `approved` |
+| 8.6 | Winterquartiere im Aufstandsgebiet | `approved` |
+| 8.7 | Zug gegen die Bellovaken | `approved` |
+| 8.8 | Die Pläne der Bellovaken | `approved` |
+| 8.9 | Die Aufstellung der Bellovaken | `approved` |
+| 8.10 | Der doppelte Zweck der Befestigung | `approved` |
+| 8.11 | Das feste Lager | `approved` |
+| 8.12 | Der Hinterhalt der Bellovaken | `approved` |
+| 8.13 | Germanen im Sumpfgefecht | `approved` |
+| 8.14 | Der nächtliche Abzug der Führer | `approved` |
+| 8.15 | Der Abzug in Abteilungen | `approved` |
+| 8.16 | Die Flammen im Weg | `approved` |
+| 8.17 | Correus' Plan | `approved` |
+| 8.18 | Der Hinterhalt im Wald | `approved` |
+| 8.19 | Der Kampf mit Correus | `approved` |
+| 8.20 | Verfolgung der Bellovaken | `approved` |
+| 8.21 | Commius flieht zu den Germanen | `approved` |
+| 8.22 | Caesars Antwort an die Bellovaken | `approved` |
+| 8.23 | Die Geiseln werden gebracht | `approved` |
+| 8.24 | Verstecke in Wäldern und Sümpfen | `approved` |
+| 8.25 | Ambiorix' verwüstetes Land | `approved` |
+| 8.26 | Caninius bei den Pictonen | `approved` |
+| 8.27 | Fabius und Caninius | `approved` |
+| 8.28 | Die Reiterei wird vorausgeschickt | `approved` |
+| 8.29 | Dumnacus' Fußvolk | `approved` |
+| 8.30 | Drappes | `approved` |
+| 8.31 | Fabius bei den Carnuten | `approved` |
+| 8.32 | Drappes und Lucterius | `approved` |
+| 8.33 | Caninius vor Uxellodunum | `approved` |
+| 8.34 | Die Einwohner und Lucterius | `approved` |
+| 8.35 | Der Getreidevorrat | `approved` |
+| 8.36 | Drappes' Lager | `approved` |
+| 8.37 | Caninius' Rückkehr zur Belagerung | `approved` |
+| 8.38 | Antonius bei den Bellovaken | `approved` |
+| 8.39 | Nachricht von Uxellodunum | `approved` |
+| 8.40 | Caesars Ankunft | `approved` |
+| 8.41 | Die Quelle | `approved` |
+| 8.42 | Die brennenden Fässer | `approved` |
+| 8.43 | Caesars Scheinangriff | `approved` |
+| 8.44 | Das Strafgericht | `approved` |
+| 8.45 | Labienus' Sieg über die Treverer | `approved` |
+| 8.46 | Aufbruch nach Aquitanien | `approved` |
+| 8.47 | Commius' Gefecht | `approved` |
+| 8.48 | Volusenus Quadratus | `approved` |
+| 8.49 | Winter in Belgien | `approved` |
+| 8.50 | Reise nach Oberitalien | `approved` |
+| 8.51 | Empfang in den Municipien | `approved` |
+| 8.52 | Rückkehr zum Heer | `approved` |
+| 8.53 | Der Beschluss des Senats | `approved` |
+| 8.54 | Die Legionen für den Partherkrieg | `approved` |
+| 8.55 | Die Legionen bei Marcellus | `approved` |
 
 ## Kapitelstatus
 

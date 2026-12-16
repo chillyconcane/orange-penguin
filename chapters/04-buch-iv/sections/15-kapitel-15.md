@@ -1,7 +1,7 @@
 ---
 id: sec-04-15
 number: "4.15"
-title: "Kapitel 15"
+title: "Flucht der Germanen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.15 Kapitel 15
+# Flucht der Germanen
 
 ## Ziel des Abschnitts
 

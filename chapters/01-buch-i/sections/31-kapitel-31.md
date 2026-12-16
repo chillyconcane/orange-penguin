@@ -1,7 +1,7 @@
 ---
 id: sec-01-31
 number: "1.31"
-title: "Kapitel 31"
+title: "Die Klage der Häuptlinge"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus, char-divitiacus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.31 Kapitel 31
+# Die Klage der Häuptlinge
 
 ## Ziel des Abschnitts
 

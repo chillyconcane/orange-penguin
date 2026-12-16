@@ -1,7 +1,7 @@
 ---
 id: sec-02-16
 number: "2.16"
-title: "Kapitel 16"
+title: "Die Nervier am Sabis"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.16 Kapitel 16
+# Die Nervier am Sabis
 
 ## Ziel des Abschnitts
 

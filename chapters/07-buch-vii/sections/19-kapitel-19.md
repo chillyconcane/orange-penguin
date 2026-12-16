@@ -1,7 +1,7 @@
 ---
 id: sec-07-19
 number: "7.19"
-title: "Kapitel 19"
+title: "Die Anhöhe im Sumpf"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.19 Kapitel 19
+# Die Anhöhe im Sumpf
 
 ## Ziel des Abschnitts
 

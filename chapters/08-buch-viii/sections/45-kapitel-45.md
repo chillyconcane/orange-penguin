@@ -1,7 +1,7 @@
 ---
 id: sec-08-45
 number: "8.45"
-title: "Kapitel 45"
+title: "Labienus' Sieg über die Treverer"
 status: approved
 fact_check: requested
 characters: [char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.45 Kapitel 45
+# Labienus' Sieg über die Treverer
 
 ## Ziel des Abschnitts
 

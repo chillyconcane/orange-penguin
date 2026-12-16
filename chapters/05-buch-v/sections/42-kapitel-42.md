@@ -1,7 +1,7 @@
 ---
 id: sec-05-42
 number: "5.42"
-title: "Kapitel 42"
+title: "Der Wall um das Lager"
 status: approved
 fact_check: requested
 characters: [char-quintus-cicero]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.42 Kapitel 42
+# Der Wall um das Lager
 
 ## Ziel des Abschnitts
 

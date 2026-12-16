@@ -1,7 +1,7 @@
 ---
 id: sec-02-34
 number: "2.34"
-title: "Kapitel 34"
+title: "Crassus an der Atlantikküste"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.34 Kapitel 34
+# Crassus an der Atlantikküste
 
 ## Ziel des Abschnitts
 

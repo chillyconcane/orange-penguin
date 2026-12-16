@@ -1,7 +1,7 @@
 ---
 id: sec-08-35
 number: "8.35"
-title: "Kapitel 35"
+title: "Der Getreidevorrat"
 status: approved
 fact_check: requested
 characters: [char-lucterius, char-cajus-caninius-rebilus, char-drappes]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.35 Kapitel 35
+# Der Getreidevorrat
 
 ## Ziel des Abschnitts
 

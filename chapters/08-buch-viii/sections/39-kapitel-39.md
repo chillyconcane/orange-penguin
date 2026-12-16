@@ -1,7 +1,7 @@
 ---
 id: sec-08-39
 number: "8.39"
-title: "Kapitel 39"
+title: "Nachricht von Uxellodunum"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-lucterius, char-cajus-caninius-rebilus, char-drappes, char-quintus-calenus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.39 Kapitel 39
+# Nachricht von Uxellodunum
 
 ## Ziel des Abschnitts
 

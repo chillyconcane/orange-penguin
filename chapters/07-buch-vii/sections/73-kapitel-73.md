@@ -1,7 +1,7 @@
 ---
 id: sec-07-73
 number: "7.73"
-title: "Kapitel 73"
+title: "Arbeit und Zufuhr"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.73 Kapitel 73
+# Arbeit und Zufuhr
 
 ## Ziel des Abschnitts
 

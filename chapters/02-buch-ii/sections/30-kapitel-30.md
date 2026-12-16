@@ -1,7 +1,7 @@
 ---
 id: sec-02-30
 number: "2.30"
-title: "Kapitel 30"
+title: "Einschließung der Aduatuker"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.30 Kapitel 30
+# Einschließung der Aduatuker
 
 ## Ziel des Abschnitts
 

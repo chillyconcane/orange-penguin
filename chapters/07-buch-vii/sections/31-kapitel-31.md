@@ -1,7 +1,7 @@
 ---
 id: sec-07-31
 number: "7.31"
-title: "Kapitel 31"
+title: "Gesandte zu den Völkern"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix, char-teutomatus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.31 Kapitel 31
+# Gesandte zu den Völkern
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-07-63
 number: "7.63"
-title: "Kapitel 63"
+title: "Der Krieg wächst"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix, char-eporedorix, char-viridomarus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.63 Kapitel 63
+# Der Krieg wächst
 
 ## Ziel des Abschnitts
 

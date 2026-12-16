@@ -1,7 +1,7 @@
 ---
 id: sec-04-26
 number: "4.26"
-title: "Kapitel 26"
+title: "Kampf am Ufer"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.26 Kapitel 26
+# Kampf am Ufer
 
 ## Ziel des Abschnitts
 

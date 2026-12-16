@@ -1,7 +1,7 @@
 ---
 id: sec-07-09
 number: "7.9"
-title: "Kapitel 9"
+title: "Caesar verlässt das Heer"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-decimus-brutus, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.9 Kapitel 9
+# Caesar verlässt das Heer
 
 ## Ziel des Abschnitts
 

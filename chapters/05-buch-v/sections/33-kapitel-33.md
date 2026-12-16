@@ -1,7 +1,7 @@
 ---
 id: sec-05-33
 number: "5.33"
-title: "Kapitel 33"
+title: "Titurius' Angst"
 status: approved
 fact_check: requested
 characters: [char-lucius-aurunculejus-cotta]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.33 Kapitel 33
+# Titurius' Angst
 
 ## Ziel des Abschnitts
 

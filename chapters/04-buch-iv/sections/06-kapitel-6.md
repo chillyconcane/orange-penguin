@@ -1,7 +1,7 @@
 ---
 id: sec-04-06
 number: "4.6"
-title: "Kapitel 6"
+title: "Die Einladung der Gallier"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.6 Kapitel 6
+# Die Einladung der Gallier
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-07-49
 number: "7.49"
-title: "Kapitel 49"
+title: "Caesars Sorge"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-titus-sextius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.49 Kapitel 49
+# Caesars Sorge
 
 ## Ziel des Abschnitts
 

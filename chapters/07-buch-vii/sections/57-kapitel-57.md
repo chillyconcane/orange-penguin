@@ -1,7 +1,7 @@
 ---
 id: sec-07-57
 number: "7.57"
-title: "Kapitel 57"
+title: "Labienus gegen Lutetia"
 status: approved
 fact_check: requested
 characters: [char-labienus, char-camulogenus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.57 Kapitel 57
+# Labienus gegen Lutetia
 
 ## Ziel des Abschnitts
 

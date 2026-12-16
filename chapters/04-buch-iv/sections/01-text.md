@@ -1,7 +1,7 @@
 ---
 id: sec-04-01-text
 number: "4.1"
-title: "Kapitel 1"
+title: "Usipeter und Tenchtherer"
 status: approved
 fact_check: requested
 characters: [char-marcus-crassus, char-cnejus-pompejus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 4.1 Kapitel 1
+# Usipeter und Tenchtherer
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-02-10
 number: "2.10"
-title: "Kapitel 10"
+title: "Kampf um die Zufuhr"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.10 Kapitel 10
+# Kampf um die Zufuhr
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-07-33
 number: "7.33"
-title: "Kapitel 33"
+title: "Streit bei den Aeduern"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix, char-cotus, char-convictolitavis]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.33 Kapitel 33
+# Streit bei den Aeduern
 
 ## Ziel des Abschnitts
 

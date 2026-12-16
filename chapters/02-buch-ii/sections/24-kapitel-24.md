@@ -1,7 +1,7 @@
 ---
 id: sec-02-24
 number: "2.24"
-title: "Kapitel 24"
+title: "Die Reiter und das Lager"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.24 Kapitel 24
+# Die Reiter und das Lager
 
 ## Ziel des Abschnitts
 

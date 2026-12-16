@@ -1,7 +1,7 @@
 ---
 id: sec-05-14
 number: "5.14"
-title: "Kapitel 14"
+title: "Sitten der Britannier"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.14 Kapitel 14
+# Sitten der Britannier
 
 ## Ziel des Abschnitts
 

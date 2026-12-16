@@ -1,7 +1,7 @@
 ---
 id: sec-05-11
 number: "5.11"
-title: "Kapitel 11"
+title: "Beschädigte Schiffe"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-cassivellaunus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.11 Kapitel 11
+# Beschädigte Schiffe
 
 ## Ziel des Abschnitts
 

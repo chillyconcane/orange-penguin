@@ -1,7 +1,7 @@
 ---
 id: sec-05-50
 number: "5.50"
-title: "Kapitel 50"
+title: "Reitergefechte am Wasser"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.50 Kapitel 50
+# Reitergefechte am Wasser
 
 ## Ziel des Abschnitts
 

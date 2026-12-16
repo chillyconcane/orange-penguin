@@ -1,7 +1,7 @@
 ---
 id: sec-08-15
 number: "8.15"
-title: "Kapitel 15"
+title: "Der Abzug in Abteilungen"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.15 Kapitel 15
+# Der Abzug in Abteilungen
 
 ## Ziel des Abschnitts
 

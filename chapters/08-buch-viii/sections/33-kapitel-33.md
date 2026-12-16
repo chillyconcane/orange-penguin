@@ -1,7 +1,7 @@
 ---
 id: sec-08-33
 number: "8.33"
-title: "Kapitel 33"
+title: "Caninius vor Uxellodunum"
 status: approved
 fact_check: requested
 characters: [char-cajus-caninius-rebilus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.33 Kapitel 33
+# Caninius vor Uxellodunum
 
 ## Ziel des Abschnitts
 

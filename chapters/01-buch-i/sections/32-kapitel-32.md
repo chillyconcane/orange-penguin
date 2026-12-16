@@ -1,7 +1,7 @@
 ---
 id: sec-01-32
 number: "1.32"
-title: "Kapitel 32"
+title: "Der Bericht des Divitiacus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-ariovistus, char-divitiacus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.32 Kapitel 32
+# Der Bericht des Divitiacus
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-01-14
 number: "1.14"
-title: "Kapitel 14"
+title: "Antwort an die Helvetier"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divico]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.14 Kapitel 14
+# Antwort an die Helvetier
 
 ## Ziel des Abschnitts
 

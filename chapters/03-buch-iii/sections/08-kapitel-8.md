@@ -1,7 +1,7 @@
 ---
 id: sec-03-08
 number: "3.8"
-title: "Kapitel 8"
+title: "Die Veneter"
 status: approved
 fact_check: requested
 characters: [char-publius-crassus, char-titus-terrasidius, char-quintus-velanius, char-titus-silius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.8 Kapitel 8
+# Die Veneter
 
 ## Ziel des Abschnitts
 

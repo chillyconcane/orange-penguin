@@ -1,7 +1,7 @@
 ---
 id: sec-07-77
 number: "7.77"
-title: "Kapitel 77"
+title: "Die Versammlung in Alesia"
 status: approved
 fact_check: requested
 characters: [char-critognatus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.77 Kapitel 77
+# Die Versammlung in Alesia
 
 ## Ziel des Abschnitts
 

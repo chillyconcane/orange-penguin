@@ -1,7 +1,7 @@
 ---
 id: sec-08-47
 number: "8.47"
-title: "Kapitel 47"
+title: "Commius' Gefecht"
 status: approved
 fact_check: requested
 characters: [char-commius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.47 Kapitel 47
+# Commius' Gefecht
 
 ## Ziel des Abschnitts
 

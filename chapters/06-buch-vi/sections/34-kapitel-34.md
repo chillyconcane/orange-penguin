@@ -1,7 +1,7 @@
 ---
 id: sec-06-34
 number: "6.34"
-title: "Kapitel 34"
+title: "Die zerstreuten Feinde"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.34 Kapitel 34
+# Die zerstreuten Feinde
 
 ## Ziel des Abschnitts
 

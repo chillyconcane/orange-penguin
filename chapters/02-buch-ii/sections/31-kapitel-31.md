@@ -1,7 +1,7 @@
 ---
 id: sec-02-31
 number: "2.31"
-title: "Kapitel 31"
+title: "Der Turm vor der Mauer"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.31 Kapitel 31
+# Der Turm vor der Mauer
 
 ## Ziel des Abschnitts
 

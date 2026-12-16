@@ -1,7 +1,7 @@
 ---
 id: sec-08-44
 number: "8.44"
-title: "Kapitel 44"
+title: "Das Strafgericht"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-lucterius, char-cajus-caninius-rebilus, char-drappes]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.44 Kapitel 44
+# Das Strafgericht
 
 ## Ziel des Abschnitts
 

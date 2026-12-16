@@ -1,7 +1,7 @@
 ---
 id: sec-05-12
 number: "5.12"
-title: "Kapitel 12"
+title: "Die Bewohner Britanniens"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.12 Kapitel 12
+# Die Bewohner Britanniens
 
 ## Ziel des Abschnitts
 

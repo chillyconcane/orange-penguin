@@ -1,7 +1,7 @@
 ---
 id: sec-06-20
 number: "6.20"
-title: "Kapitel 20"
+title: "Gerüchte und Obrigkeit"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.20 Kapitel 20
+# Gerüchte und Obrigkeit
 
 ## Ziel des Abschnitts
 

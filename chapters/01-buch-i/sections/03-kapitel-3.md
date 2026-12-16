@@ -1,7 +1,7 @@
 ---
 id: sec-01-03
 number: "1.3"
-title: "Kapitel 3"
+title: "Vorbereitung des Auszugs"
 status: approved
 fact_check: requested
 characters: [char-orgetorix, char-divitiacus, char-dumnorix, char-casticus, char-catamantalondes]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.3 Kapitel 3
+# Vorbereitung des Auszugs
 
 ## Ziel des Abschnitts
 

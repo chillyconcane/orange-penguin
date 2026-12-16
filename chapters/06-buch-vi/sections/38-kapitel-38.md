@@ -1,7 +1,7 @@
 ---
 id: sec-06-38
 number: "6.38"
-title: "Kapitel 38"
+title: "Sextius Baculus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-publius-sextius-baculus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.38 Kapitel 38
+# Sextius Baculus
 
 ## Ziel des Abschnitts
 

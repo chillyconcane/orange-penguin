@@ -1,7 +1,7 @@
 ---
 id: sec-08-03
 number: "8.3"
-title: "Kapitel 3"
+title: "Überfall auf das offene Land"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.3 Kapitel 3
+# Überfall auf das offene Land
 
 ## Ziel des Abschnitts
 

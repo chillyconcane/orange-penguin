@@ -1,7 +1,7 @@
 ---
 id: sec-03-19
 number: "3.19"
-title: "Kapitel 19"
+title: "Der Sturm auf den Hügel"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-titurius-sabinus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.19 Kapitel 19
+# Der Sturm auf den Hügel
 
 ## Ziel des Abschnitts
 

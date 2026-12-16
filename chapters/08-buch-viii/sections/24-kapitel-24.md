@@ -1,7 +1,7 @@
 ---
 id: sec-08-24
 number: "8.24"
-title: "Kapitel 24"
+title: "Verstecke in Wäldern und Sümpfen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-ambiorix, char-cajus-fabius, char-cajus-caninius-rebilus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.24 Kapitel 24
+# Verstecke in Wäldern und Sümpfen
 
 ## Ziel des Abschnitts
 

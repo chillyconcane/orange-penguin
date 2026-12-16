@@ -1,7 +1,7 @@
 ---
 id: sec-02-02
 number: "2.2"
-title: "Kapitel 2"
+title: "Neue Legionen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-pedius]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.2 Kapitel 2
+# Neue Legionen
 
 ## Ziel des Abschnitts
 

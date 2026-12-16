@@ -1,7 +1,7 @@
 ---
 id: sec-07-21
 number: "7.21"
-title: "Kapitel 21"
+title: "Vercingetorix' Rechtfertigung"
 status: approved
 fact_check: requested
 characters: [char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.21 Kapitel 21
+# Vercingetorix' Rechtfertigung
 
 ## Ziel des Abschnitts
 

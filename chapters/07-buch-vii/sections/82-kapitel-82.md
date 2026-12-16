@@ -1,7 +1,7 @@
 ---
 id: sec-07-82
 number: "7.82"
-title: "Kapitel 82"
+title: "Die Fußangeln"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.82 Kapitel 82
+# Die Fußangeln
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-02-14
 number: "2.14"
-title: "Kapitel 14"
+title: "Divitiacus und die Bellovaken"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.14 Kapitel 14
+# Divitiacus und die Bellovaken
 
 ## Ziel des Abschnitts
 

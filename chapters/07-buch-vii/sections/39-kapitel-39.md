@@ -1,7 +1,7 @@
 ---
 id: sec-07-39
 number: "7.39"
-title: "Kapitel 39"
+title: "Eporedorix und Viridomarus"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-divitiacus, char-litavicus, char-eporedorix, char-viridomarus, char-cotus, char-convictolitavis]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.39 Kapitel 39
+# Eporedorix und Viridomarus
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-05-45
 number: "5.45"
-title: "Kapitel 45"
+title: "Die Belagerung dauert an"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-quintus-cicero, char-vertico]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.45 Kapitel 45
+# Die Belagerung dauert an
 
 ## Ziel des Abschnitts
 

@@ -1,7 +1,7 @@
 ---
 id: sec-08-02
 number: "8.2"
-title: "Kapitel 2"
+title: "Aufbruch zur dreizehnten Legion"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 8.2 Kapitel 2
+# Aufbruch zur dreizehnten Legion
 
 ## Ziel des Abschnitts
 

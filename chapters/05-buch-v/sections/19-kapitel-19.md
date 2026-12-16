@@ -1,7 +1,7 @@
 ---
 id: sec-05-19
 number: "5.19"
-title: "Kapitel 19"
+title: "Cassivellaunus' Kriegführung"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-cassivellaunus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 5.19 Kapitel 19
+# Cassivellaunus' Kriegführung
 
 ## Ziel des Abschnitts
 

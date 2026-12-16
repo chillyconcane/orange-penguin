@@ -1,7 +1,7 @@
 ---
 id: sec-07-59
 number: "7.59"
-title: "Kapitel 59"
+title: "Das Gerücht vom Abfall"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus, char-camulogenus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.59 Kapitel 59
+# Das Gerücht vom Abfall
 
 ## Ziel des Abschnitts
 

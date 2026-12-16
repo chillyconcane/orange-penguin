@@ -1,7 +1,7 @@
 ---
 id: sec-06-26
 number: "6.26"
-title: "Kapitel 26"
+title: "Das einhörnige Tier"
 status: approved
 fact_check: requested
 characters: []
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.26 Kapitel 26
+# Das einhörnige Tier
 
 ## Ziel des Abschnitts
 

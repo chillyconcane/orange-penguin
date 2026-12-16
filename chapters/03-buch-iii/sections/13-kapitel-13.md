@@ -1,7 +1,7 @@
 ---
 id: sec-03-13
 number: "3.13"
-title: "Kapitel 13"
+title: "Die Schiffe der Veneter"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 3.13 Kapitel 13
+# Die Schiffe der Veneter
 
 ## Ziel des Abschnitts
 

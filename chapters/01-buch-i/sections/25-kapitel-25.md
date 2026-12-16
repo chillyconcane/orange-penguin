@@ -1,7 +1,7 @@
 ---
 id: sec-01-25
 number: "1.25"
-title: "Kapitel 25"
+title: "Beginn der Schlacht"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.25 Kapitel 25
+# Beginn der Schlacht
 
 ## Ziel des Abschnitts
 

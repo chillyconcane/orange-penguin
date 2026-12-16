@@ -1,7 +1,7 @@
 ---
 id: sec-07-20
 number: "7.20"
-title: "Kapitel 20"
+title: "Der Vorwurf des Verrats"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-vercingetorix]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.20 Kapitel 20
+# Der Vorwurf des Verrats
 
 ## Ziel des Abschnitts
 

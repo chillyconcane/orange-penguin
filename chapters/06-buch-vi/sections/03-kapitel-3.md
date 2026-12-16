@@ -1,7 +1,7 @@
 ---
 id: sec-06-03
 number: "6.3"
-title: "Kapitel 3"
+title: "Überfall auf die Nervier"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 6.3 Kapitel 3
+# Überfall auf die Nervier
 
 ## Ziel des Abschnitts
 

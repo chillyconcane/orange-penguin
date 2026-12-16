@@ -1,7 +1,7 @@
 ---
 id: sec-01-10
 number: "1.10"
-title: "Kapitel 10"
+title: "Gefahr für die Provinz"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-labienus]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 1.10 Kapitel 10
+# Gefahr für die Provinz
 
 ## Ziel des Abschnitts
 

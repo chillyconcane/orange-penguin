@@ -1,7 +1,7 @@
 ---
 id: sec-07-72
 number: "7.72"
-title: "Kapitel 72"
+title: "Die Belagerungswerke"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.72 Kapitel 72
+# Die Belagerungswerke
 
 ## Ziel des Abschnitts
 

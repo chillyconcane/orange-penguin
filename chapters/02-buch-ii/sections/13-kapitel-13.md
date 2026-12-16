@@ -1,7 +1,7 @@
 ---
 id: sec-02-13
 number: "2.13"
-title: "Kapitel 13"
+title: "Unterwerfung der Suessionen"
 status: approved
 fact_check: requested
 characters: [char-caesar, char-galba-belgier]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 2.13 Kapitel 13
+# Unterwerfung der Suessionen
 
 ## Ziel des Abschnitts
 

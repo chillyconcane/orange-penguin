@@ -1,7 +1,7 @@
 ---
 id: sec-07-10
 number: "7.10"
-title: "Kapitel 10"
+title: "Caesars Lage im Winter"
 status: approved
 fact_check: requested
 characters: [char-caesar]
@@ -10,7 +10,7 @@ approvals:
   section: true
 ---
 
-# 7.10 Kapitel 10
+# Caesars Lage im Winter
 
 ## Ziel des Abschnitts
 
