@@ -1,4 +1,4 @@
-# Textgrundlage und Rechte – Der Gallische Krieg – modern erzählt
+# Textgrundlage und Rechte – Von Flucht und Eroberung (Arbeitstitel zuvor: Der Gallische Krieg – modern erzählt)
 
 Eigene, neu erzählte Fassung nach dem historischen Stoff von Gaius Julius Caesar (Commentarii de bello Gallico) und dem achten Buch von Aulus Hirtius. Beide starben vor über 2000 Jahren; der Stoff ist frei.
 

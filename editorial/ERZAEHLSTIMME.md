@@ -1,4 +1,4 @@
-# Erzählstimme – Der Gallische Krieg – modern erzählt
+# Erzählstimme – Von Flucht und Eroberung
 
 Festgelegt von Peter (chillyconcane) im Chat am 15.12.2026. Wortlaut der Vorgabe, danach die Anpassung für dieses Buch.
 
