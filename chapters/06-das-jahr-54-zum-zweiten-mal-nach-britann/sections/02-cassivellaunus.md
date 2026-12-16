@@ -21,7 +21,7 @@ Die Briten hatten sich in der Zwischenzeit zusammengetan und einem Mann das Komm
 
 Sein Mittel waren Streitwagen, zweirädrige Karren mit je einem Fahrer und einem Krieger. Man fährt heran, wirft Speere, springt ab, kämpft zu Fuß, während der Fahrer in Rufweite wartet, und wenn es brenzlig wird, steigt man ein und verschwindet. Die Römer hatten so etwas noch nicht gesehen, und es verwirrte sie. Ihre schweren Reihen kamen kaum an den Gegner heran, und wenn sie nachsetzten, war da nur Staub. Man muss sich das so vorstellen wie Gelsen beim Grillen: Man schlägt zu, es ist keine da.
 
-Caesar verlor ein paar Reiter, ein Tribun fiel. Dann erst begriff er die Taktik und stellte die Reiter nicht mehr vor die Legion, sondern daneben. Als die Briten wieder angriffen, warfen sich die Römer ihnen gemeinsam entgegen, und es gab die erste ordentliche Schlacht.
+Caesar verlor ein paar Reiter, ein Tribun fiel. Dann erst begriff er die Taktik und stellte die Reiter nicht mehr vor die Legion, sondern daneben. Als die Briten wieder angriffen, warfen sich die Römer ihnen gemeinsam entgegen, und es gab die erste richtige Schlacht.
 
 Er zog an die Themse und fand sie nur an einer Stelle durchquerbar. Das andere Ufer war mit angespitzten Pfählen gesichert, auch im Wasser selbst waren Pfähle versenkt. Die Römer gingen trotzdem hindurch, Reiter und Fußvolk zugleich, mit dem Wasser bis an den Hals. Caesar sagt, so schnell seien sie gewesen, dass die Briten nicht standhielten.
 

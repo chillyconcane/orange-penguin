@@ -17,7 +17,7 @@ Das Jahr 57 vor Christus: Caesar zieht gegen die Belger. Am Fluss Sabis steht er
 
 ## Manuskript
 
-Man muss sich vorstellen, wie ein römisches Heer lagert: ordentlich. Wenn eine Legion einen Platz für die Nacht erreicht, rückt eine Vorhut aus, steckt ab, gräbt Gräben, setzt Zeltreihen, und die Hauptmacht folgt im Marsch, die Packwagen hinterher. Das Prinzip hat sich seit Jahren bewährt, und genau darauf bauten die Nervier. Sie warteten, bis die Reiter über den Fluss gegangen waren und die Legionen anfingen, ihre Lager zu schlagen. Dann stürmten sie aus dem Wald.
+Man muss sich vorstellen, wie ein römisches Heer lagert: mustergültig. Wenn eine Legion einen Platz für die Nacht erreicht, rückt eine Vorhut aus, steckt ab, gräbt Gräben, setzt Zeltreihen, und die Hauptmacht folgt im Marsch, die Packwagen hinterher. Das Prinzip hat sich seit Jahren bewährt, und genau darauf bauten die Nervier. Sie warteten, bis die Reiter über den Fluss gegangen waren und die Legionen anfingen, ihre Lager zu schlagen. Dann stürmten sie aus dem Wald.
 
 Die Römer waren ohne Helme, ohne Schildüberzüge, die Waffen auf den Wagen. Der Tross lag zwischen den Truppen. Die Nervier waren schneller über den Fluss, als man es für möglich hielt, den ganzen Hang hinauf, mitten in die halb fertigen Schanzen. Caesar sagt selbst, es sei kaum Zeit gewesen, die Feldzeichen aufzurichten, den Helm aufzusetzen oder die Hauptleute zu suchen. Wer in diesem Augenblick seine Truppen zu finden suchte, fand sie jeweils an der falschen Stelle.
 
