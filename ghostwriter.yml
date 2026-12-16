@@ -1,8 +1,8 @@
 data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
 project:
-  title: "Der Gallische Krieg – modern erzählt"
-  title_short: "Der Gallische Krieg – modern erzählt"          # Kurztitel für Badge, Listen und Auflagen-Namen
-  working_title: "Der Gallische Krieg – modern erzählt"
+  title: "Von Flucht und Eroberung"
+  title_short: "Von Flucht und Eroberung"          # Kurztitel für Badge, Listen und Auflagen-Namen
+  working_title: "Von Flucht und Eroberung"
   subtitle: "Caesars Feldzug, frei und modern nacherzählt"
   author: "OrangePenguin"
   language: "de"
