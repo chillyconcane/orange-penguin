@@ -17,7 +17,7 @@ Die Jahre 51 und 50 vor Christus: Aufräumarbeiten, die Hirtius, ein Mitarbeiter
 
 ## Manuskript
 
-Caesar hat sieben Bücher über den Krieg in Gallien geschrieben, und in keinem schreibt er „ich“. Er schreibt „Caesar“, wie ein Mensch, der über sich selbst im Amtsblatt berichtet: „Caesar sah.“ „Caesar befahl.“ „Caesar war der Ansicht.“ Das hat den Vorteil, dass es nach Tatsachenbericht klingt, und den Nachteil, dass man jede Seite wie eine Pressemitteilung liest. Es kommt in der Politik bis heute vor, und bei kleinen Kindern.
+Caesar hat sieben Bücher über den Krieg in Gallien geschrieben, und in keinem schreibt er „ich“. Er schreibt „Caesar“, wie ein Mensch, der über sich selbst im Amtsblatt berichtet: „Caesar sah.“ „Caesar befahl.“ „Caesar war der Ansicht.“ Das hat den Vorteil, dass es nach Tatsachenbericht klingt, und den Nachteil, dass man jede Seite wie eine Aussendung liest. Es kommt in der Politik bis heute vor, und bei kleinen Kindern.
 
 Das achte Buch stammt von einem anderen. Aulus Hirtius, ein Offizier und enger Mitarbeiter, schrieb es nach Caesars Tod. Im Vorwort gibt er zu, dass er sich mit Caesars Stil nicht messen will, aber ein Freund habe darauf bestanden, dass das Ende nicht fehle. Das ist eine der freundlicheren Entschuldigungen der lateinischen Literatur.
 
