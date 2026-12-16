@@ -17,7 +17,7 @@ Das Jahr 58 vor Christus: Die Helvetier brechen auf, Caesar hält sie auf und we
 
 ## Manuskript
 
-Der Teil, der am Ostufer wartete, waren die Tiguriner, ein Viertel der Helvetier und gerade die, die vor fünfzig Jahren einen römischen Konsul samt Heer erschlagen hatten. Caesar hatte eine persönliche Rechnung offen: Der Großvater seines Schwiegervaters, ein gewisser Piso, war damals gefallen. Er erwähnt das in seinem Bericht, beiläufig, wie man erwähnt, dass es draußen regnet. Man kann ihm daraus keinen Vorwurf machen. Man kann nur festhalten, dass er es erwähnt.
+Der Teil, der am Ostufer wartete, waren die Tiguriner, ein Viertel der Helvetier und gerade die, die vor fünfzig Jahren einen römischen Konsul samt Heer erschlagen hatten. Caesar hatte eine persönliche Rechnung offen: Der Großvater seines Schwiegervaters, ein gewisser Piso, war damals gefallen. Er erwähnt das in seinem Bericht, beiläufig, wie man erwähnt, dass es draußen regnet. Einen Vorwurf kann man ihm daraus nicht machen. Festhalten darf man es trotzdem.
 
 Er schlug die Tiguriner in einer Nacht und einem Vormittag, schlug eine Brücke über den Arar und stand am nächsten Tag vor dem Rest. Die Helvetier wunderten sich. Ihr Anführer Divico, ein alter Mann mit Würde und schlechter Laune, kam zum Gespräch und sagte, die Römer sollten bedenken, wie es dem einen Heer ergangen sei, damals. Caesar antwortete, genau daran denke er die ganze Zeit.
 

@@ -17,7 +17,7 @@ Die zweite Landung in Britannien, Cassivellaunus am Fluss, dann der Winter, in d
 
 ## Manuskript
 
-Die Briten hatten sich in der Zwischenzeit zusammengetan und einem Mann das Kommando übertragen, der sonst mit allen im Streit lag. Cassivellaunus war König eines Stammes nördlich der Themse. Er hatte, wie sich zeigte, die Römer gründlich beobachtet. Er kämpfte nicht gegen die Legionen, er kämpfte gegen den Nachschub.
+Die Briten hatten sich in der Zwischenzeit zusammengetan und einem Mann das Kommando übertragen, der sonst mit allen im Streit lag. Cassivellaunus war König eines Stammes nördlich der Themse. Er hatte die Römer lange beobachtet. Gegen die Legionen kämpfte er nicht. Er kämpfte gegen den Nachschub.
 
 Sein Mittel waren Streitwagen, zweirädrige Karren mit je einem Fahrer und einem Krieger. Man fährt heran, wirft Speere, springt ab, kämpft zu Fuß, während der Fahrer in Rufweite wartet, und wenn es brenzlig wird, steigt man ein und verschwindet. Die Römer hatten so etwas noch nicht gesehen, und es verwirrte sie. Ihre schweren Reihen kamen kaum an den Gegner heran, und wenn sie nachsetzten, war da nur Staub. Man muss sich das so vorstellen wie ein Mückenschwarm bei der Gartenparty: Man schlägt zu, es ist keiner da.
 

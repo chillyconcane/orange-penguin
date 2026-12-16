@@ -17,7 +17,7 @@ Das Jahr 52 vor Christus: Ganz Gallien erhebt sich unter einem jungen Anführer 
 
 ## Manuskript
 
-Danach ging es nach Süden, gegen Gergovia, die Hauptstadt der Arverner, hoch auf einem Berg, mit steilen Hängen und gutem Wasser. Man kann sie nicht stürmen. Man kann sie nur belagern, und das mit zu wenig Leuten.
+Danach ging es nach Süden, gegen Gergovia, die Hauptstadt der Arverner, hoch auf einem Berg, mit steilen Hängen und gutem Wasser. Stürmen ließ sie sich nicht. Belagern ließ sie sich nur mit mehr Leuten, als Caesar hatte.
 
 Caesar teilte sein Heer. Mit sechs Legionen zog er gegen Gergovia, vier unter Labienus schickte er nach Norden. Der Sekretär stand, nach seinen eigenen Aufzeichnungen, eine ganze Nacht vor einer Karte und fand keinen Fehler. Am nächsten Morgen kam die Nachricht, dass die Häduer, Caesars treueste Verbündete, auf Seiten der Aufständischen waren. Ein Unterhändler hatte ihnen erzählt, die Römer hätten ihre Reiter ermordet. Das stimmte nicht. Aber es glaubte jeder, der es hören wollte, und viele hörten es gern.
 
