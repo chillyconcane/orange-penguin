@@ -296,7 +296,14 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 4,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-16T12:36:36Z",
       "last_commit": "GhostWriter aktualisiert auf 1.9.16 (4913292)",
       "editions": [],
