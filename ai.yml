@@ -27,3 +27,7 @@ ai:
     url: http://127.0.0.1:3000/api
     model: ''
   default_model: deepseek-v4.1-flash
+  cloud_consent:
+    granted: true
+    granted_at: '2026-12-16T22:30:25.833Z'
+    granted_by: chillyconcane
