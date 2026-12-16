@@ -23,7 +23,7 @@ ai:
       model: ''
       key_name: LOCAL_API_KEY
       base_url: http://127.0.0.1:3000/api
-  default_model: deepseek-v4.1-flash
+  default_model: claude-sonnet-5-5
   local_server:
     url: http://127.0.0.1:3000/api
     model: ''
