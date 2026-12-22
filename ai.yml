@@ -31,3 +31,6 @@ ai:
     granted: true
     granted_at: '2026-12-16T22:30:25.833Z'
     granted_by: chillyconcane
+  roles:
+    writing:
+      provider: anthropic
