@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die Alpen, die Veneter an der Atlantikküste, Aquitanien und die Menapier im Wald.
+Die Seeschlacht gegen die Veneter, die Strafe und die übrigen Feldzüge des Jahres 56.
 
 ## Manuskript
 

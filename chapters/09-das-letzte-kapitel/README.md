@@ -6,7 +6,7 @@ Die Jahre 51 und 50 vor Christus: Aufräumarbeiten, die Hirtius, ein Mitarbeiter
 
 ## Ziel des Kapitels
 
-Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md`) erzählen.
+Die Nachlese der Jahre 51 und 50 und den Weg zum Bürgerkrieg erzählen, mit Hirtius als Erzähler im Hintergrund.
 
 ## Abschnitte
 

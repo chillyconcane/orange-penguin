@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Der Winter 54/53: Das Lager des Quintus Cicero hält durch, im Jahr darauf geht Caesar mit Vergeltung durchs Land und erklärt, wer eigentlich wer ist.
+Der Winter 54/53: Das Lager des Quintus Cicero hält durch, Caesar schlägt die Gallier mit sieben gegen sechzig, überquert den Rhein ein zweites Mal und erklärt, wer Gallier und Germanen eigentlich sind.
 
 ## Ziel des Kapitels
 
-Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md`) erzählen.
+Die Belagerung von Ciceros Lager, den zweiten Rheinübergang und Caesars Bericht über Gallier und Germanen erzählen.
 
 ## Abschnitte
 

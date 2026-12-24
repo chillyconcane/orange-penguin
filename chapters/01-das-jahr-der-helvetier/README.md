@@ -6,7 +6,7 @@ Das Jahr 58 vor Christus: Die Helvetier brechen auf, Caesar hält sie auf und we
 
 ## Ziel des Kapitels
 
-Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md`) erzählen.
+Den Auszug der Helvetier und Caesars ersten Erfolg in der Erzählstimme des Buchs erzählen.
 
 ## Abschnitte
 

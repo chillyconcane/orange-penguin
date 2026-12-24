@@ -473,3 +473,42 @@ checks:
     sec-09-03-alle-rechnungen: sha256:106ad97637e69fa3
   report: editorial/pruefbericht-2026-12-24.md
   notes: 0
+- id: pr-013
+  kind: quality_correction
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '10:14'
+  commit: 0eee15461ea288fa5f1e1e099a35cfebd568db0c
+  digests:
+    sec-01-01-ein-volk-uebersiedelt: sha256:1e95cf010fdb7b31
+    sec-01-02-die-bruecke-bei-genf: sha256:76d2d22d2b25daab
+    sec-01-03-die-zehnte-und-die-wagenburg: sha256:5970b17678c10ce0
+    sec-02-01-der-koenig-an-der-falschen-adresse: sha256:9f93a462f5d9ec7f
+    sec-02-02-besancon: sha256:b81700378a165573
+    sec-02-03-ein-gespraech-auf-einem-huegel: sha256:4bc2ac1dafda12f1
+    sec-03-01-die-belger: sha256:6628bb501ba967fe
+    sec-03-02-der-rueckzug: sha256:1f02b3dd1caeec7e
+    sec-03-03-am-fluss-sabis: sha256:9ce69a1de936147b
+    sec-03-04-die-aduatuker: sha256:d75ed57788ecf558
+    sec-04-01-aerger-in-den-alpen: sha256:111ee916512a88c5
+    sec-04-02-eine-flotte-aus-eichenholz: sha256:c924af2893d5901e
+    sec-04-03-sicheln-an-stangen: sha256:694c9857f3ba5c2f
+    sec-05-01-verhandlungen-mit-folgen: sha256:28b14c4331cb6bc6
+    sec-05-02-die-bruecke: sha256:078c16ced98c7a56
+    sec-05-03-der-adlertraeger: sha256:6c349a1e1399e902
+    sec-06-01-fuenfhundert-schiffe: sha256:ecef1b500ad3c8a4
+    sec-06-02-cassivellaunus: sha256:1cdbd3fd6a9ba8b8
+    sec-06-03-der-winter-des-ambiorix: sha256:d20421b0cf768e46
+    sec-07-01-ein-brief-in-griechischer-schrift: sha256:fa699bb2da2e97c7
+    sec-07-02-siebentausend-gegen-sechzigtausend: sha256:853842eab0efb456
+    sec-07-03-wer-sind-diese-leute-eigentlich: sha256:33aca29843ab7ddc
+    sec-08-01-verbrannte-erde: sha256:26cff834c8cccb1d
+    sec-08-02-gergovia: sha256:9fa084e0a37854da
+    sec-08-03-alesia: sha256:8ecefe9b93f86ba7
+    sec-09-01-der-mitarbeiter: sha256:d1ff6b24a5082558
+    sec-09-02-uxellodunum: sha256:e22a33bf57743c4c
+    sec-09-03-alle-rechnungen: sha256:106ad97637e69fa3
+  report: editorial/qualitaetspruefung-2026-12-24.md
+  notes: 3

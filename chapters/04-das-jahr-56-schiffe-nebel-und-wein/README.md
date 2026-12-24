@@ -6,7 +6,7 @@ Die Alpen, die Veneter an der Atlantikküste, Aquitanien und die Menapier im Wal
 
 ## Ziel des Kapitels
 
-Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md`) erzählen.
+Die Kämpfe des Jahres 56 erzählen: von den Alpen über die Seeschlacht gegen die Veneter bis in die Sümpfe.
 
 ## Abschnitte
 

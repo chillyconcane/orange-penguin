@@ -8,7 +8,7 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Caesars Krieg in Gallien, erzählt von einem Außenstehenden mit österreichischem Ton, trockenem Humor und ohne Pathos."   # ein Satz
-  description: "Eigene, frei nacherzählte Fassung des Gallischen Kriegs (58 bis 50 vor Christus) in neun Kapiteln. Entwurf, nicht freigegeben, Fakten noch nicht gegen eine Ausgabe geprüft."          # ausführliche Beschreibung
+  description: "Eigene, frei nacherzählte Fassung des Gallischen Kriegs (58 bis 50 vor Christus) in neun Kapiteln, erzählt von einem Außenstehenden mit österreichischem Ton und trockenem Humor. Entwurf, nicht freigegeben. Die tragenden Fakten sind am 24.12.2026 gegen Baumstarks Übersetzung geprüft."          # ausführliche Beschreibung
   target_audience: "Erwachsene Leserinnen und Leser, die Geschichte unterhaltsam erzählt bekommen wollen"
   book_type: "Erzählung · Geschichte"
   status: "concept"

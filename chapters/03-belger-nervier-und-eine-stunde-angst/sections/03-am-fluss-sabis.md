@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Das Jahr 57 vor Christus: Caesar zieht gegen die Belger. Am Fluss Sabis steht er kurz vor der Niederlage.
+Der Überfall der Nervier am Sabis und wie Caesar die Lage rettet.
 
 ## Manuskript
 

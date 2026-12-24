@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Das Jahr 58 vor Christus: Die Helvetier brechen auf, Caesar hält sie auf und wendet sich dann gegen Ariovist.
+Zeigt, wie die Helvetier aufbrechen und warum Caesar, verschuldet und mit einer einzigen Legion in der Provinz, darin seine Gelegenheit sieht.
 
 ## Manuskript
 

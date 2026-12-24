@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die zweite Landung in Britannien, Cassivellaunus am Fluss, dann der Winter, in dem eine Legion in einen Hinterhalt läuft.
+Der Winter bei den Eburonen: Ambiorix’ List, der Streit der Legaten und der Hinterhalt im Tal.
 
 ## Manuskript
 

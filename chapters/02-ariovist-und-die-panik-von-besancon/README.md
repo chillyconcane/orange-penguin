@@ -6,7 +6,7 @@ Die Häduer und Sequaner rufen Caesar gegen den Suebenkönig Ariovist zu Hilfe. 
 
 ## Ziel des Kapitels
 
-Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md`) erzählen.
+Caesars Zug gegen Ariovist erzählen, mit der Panik im Heer als Wendepunkt.
 
 ## Abschnitte
 

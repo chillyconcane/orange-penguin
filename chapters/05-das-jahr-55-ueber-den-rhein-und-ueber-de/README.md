@@ -6,7 +6,7 @@ Caesar schlägt Usipeter und Tenkterer, baut eine Brücke über den Rhein und se
 
 ## Ziel des Kapitels
 
-Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md`) erzählen.
+Das Jahr 55 erzählen: Germanenkrieg, Rheinbrücke und erste Überfahrt nach Britannien.
 
 ## Abschnitte
 

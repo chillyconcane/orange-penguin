@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Das Jahr 58 vor Christus: Die Helvetier brechen auf, Caesar hält sie auf und wendet sich dann gegen Ariovist.
+Caesar sperrt Genf, hält die Helvetier mit einer List hin, rüstet auf sechs Legionen auf und fängt die Tiguriner am Arar ab.
 
 ## Manuskript
 

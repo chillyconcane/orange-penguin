@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Caesar schlägt Usipeter und Tenkterer, baut eine Brücke über den Rhein und setzt zum ersten Mal nach Britannien über.
+Die Brücke über den Rhein und der Zug gegen die Sueben, der ohne Schlacht endet.
 
 ## Manuskript
 

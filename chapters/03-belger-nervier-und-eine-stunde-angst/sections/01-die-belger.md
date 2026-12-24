@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Das Jahr 57 vor Christus: Caesar zieht gegen die Belger. Am Fluss Sabis steht er kurz vor der Niederlage.
+Die Belger schließen sich zusammen, die Remer halten zu Rom, und beide Heere stehen sich an der Aisne gegenüber.
 
 ## Manuskript
 

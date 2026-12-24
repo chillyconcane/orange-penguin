@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Caesar schlägt Usipeter und Tenkterer, baut eine Brücke über den Rhein und setzt zum ersten Mal nach Britannien über.
+Usipeter und Tenkterer am Rhein, der gebrochene Waffenstillstand und Catos Zorn im Senat.
 
 ## Manuskript
 

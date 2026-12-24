@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die Häduer und Sequaner rufen Caesar gegen den Suebenkönig Ariovist zu Hilfe. Vor der Schlacht bricht im Heer Panik aus.
+Das gescheiterte Gespräch mit Ariovist, die Schlacht gegen die Germanen und das Winterlager mitten in Gallien.
 
 ## Manuskript
 

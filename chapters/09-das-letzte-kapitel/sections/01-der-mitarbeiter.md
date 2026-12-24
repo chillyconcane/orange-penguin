@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die Jahre 51 und 50 vor Christus: Aufräumarbeiten, die Hirtius, ein Mitarbeiter, aufgeschrieben hat, und ein Heer, das nach Hause blickt.
+Caesars Schreibstil, Hirtius und das achte Buch und die Nachlese des Jahres 51.
 
 ## Manuskript
 

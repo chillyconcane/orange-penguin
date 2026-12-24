@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Das Jahr 58 vor Christus: Die Helvetier brechen auf, Caesar hält sie auf und wendet sich dann gegen Ariovist.
+Die persönliche Rechnung mit den Tigurinern, der Marsch zu den Helvetiern und die Schlacht bei Bibracte bis zur Wagenburg.
 
 ## Manuskript
 
