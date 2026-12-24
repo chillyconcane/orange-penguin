@@ -46,11 +46,10 @@ befunde:
   abschnitt: book
   schweregrad: mittel
   art: ton
-  befund: Der Sekretär-Gag beschließt etwa 15 der 28 Abschnitte, die Formel „ohne Kommentar / ohne Zorn / ohne Pointe“ kehrt sechsmal wieder (3.3, 3.4, 6.1, 7.3, 9.1 u. a.). Als Running Gag gewollt, aber vorhersehbar.
+  befund: Der Sekretär-Gag beschließt etwa 15 der 28 Abschnitte, die Formel „ohne Kommentar / ohne Zorn / ohne Pointe“ kehrt sechsmal wieder (3.3, 3.4, 6.1, 7.3, 9.1 u. a.). Als Running Gag gewollt, aber vorhersehbar. – Sekretär-Schlüsse in 2.3, 3.4, 4.1, 5.2, 6.1, 6.2 und 7.2 variiert (Peter, 24.12.2026); 8 Abschnitte enden weiter mit dem Sekretär.
   richtung: Einige Schlüsse auf ein Bild statt auf den Sekretär legen, die Formel variieren.
   muster: wiederkehrende-formel
-  frage: Soll ich variieren?
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: sec-03-02-der-rueckzug
   schweregrad: gering
@@ -105,9 +104,8 @@ befunde:
   abschnitt: book
   schweregrad: gering
   art: fakt
-  befund: Faktencheck gegen Baumstarks Übersetzung (Branch buch/der-gallische-krieg) auf die tragenden Zahlen, Namen und Abläufe; kein zeilenweiser Abgleich. Plutarch, Cicero und Sueton sind darin nicht enthalten.
-  frage: Soll ein zeilenweiser Abgleich folgen?
-  status: offen
+  befund: 'Faktencheck gegen Baumstarks Übersetzung (Branch buch/der-gallische-krieg) auf die tragenden Zahlen, Namen und Abläufe; kein zeilenweiser Abgleich. Plutarch, Cicero und Sueton sind darin nicht enthalten. – Peter: Faktencheck ist genug wie er ist.'
+  status: entschieden
 - id: b-016
   abschnitt: sec-05-01-verhandlungen-mit-folgen
   schweregrad: mittel

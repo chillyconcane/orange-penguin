@@ -24,7 +24,3 @@ Einen Rhein zu überbrücken ist keine kleine Arbeit. Der Fluss ist breit, tief,
 Zehn Tage, sagt er, habe es gedauert, von dem Tag an, als das Holz geschlagen wurde. Zehn Tage, und das Heer ging hinüber. Man kann sich das als eine der schönsten Verwaltungsleistungen der Weltgeschichte betrachten, sofern man nicht dazugehörte.
 
 Die Sueben hörten es und zogen sich in die Wälder zurück. Caesar verbrannte Dörfer, verwüstete Felder, wartete auf eine Schlacht, die nicht kam. Nach achtzehn Tagen kehrte er zurück, riss die Brücke hinter sich ab und erklärte, er habe erreicht, was er wollte, nämlich zu zeigen, dass es möglich sei.
-
-„Und was haben wir davon?“, fragte der Sekretär.
-
-„Wir haben es gezeigt“, sagte Caesar.

@@ -48,7 +48,9 @@ Inhalt, Handlung und Pointen blieben unverändert. Alle Änderungen sind Wortlau
 - Zeiten und Orte (b-017, b-018): 4.2 Illyricum, 9.3 Empfang im Frühjahr, Ravenna im Winter.
 - Quellen außerhalb Caesars (Schulden, Cato, Plutarch-Mischung, Cicero; b-004, b-006, b-012): in Ordnung, unverändert.
 - Ohne Rückfrage erledigt, weil eindeutig: Sabis (b-008), Unellier (b-009), Rest der Legion (b-011), Schlusssatz 9.1 (b-013), „Widersprochen hat keiner“ (b-014), Titel 6.1 „Sechshundert Schiffe“ (b-005, passend zum Text).
-- Weiter offen: b-007 (Sekretär-Gag und „ohne Kommentar“-Formel variieren?) und b-015 (zeilenweiser Abgleich gegen Baumstark).
+- Sekretär-Schlüsse (b-007): in 2.3, 3.4, 4.1, 5.2, 6.1, 6.2 und 7.2 variiert, in den übrigen Abschnitten beibehalten.
+- Faktencheck (b-015): Peter: genug, wie er ist. Kein zeilenweiser Abgleich.
+- Damit sind keine Befunde mehr offen.
 
 Die folgende Liste zeigt den Stand vor diesen Entscheidungen.
 
@@ -88,4 +90,4 @@ Die Befunde stehen mit Nummer in `editorial/pruefbericht-2026-12-24.yml`.
 
 ## Ergebnis
 
-Strukturprüfung: bestanden. Sprache und Schlusskorrektur: bestanden mit Hinweisen. Fakten und Kontinuität: bestanden mit Hinweisen, 2 offene Punkte (b-007, b-015). Das ist eine Empfehlung, keine Freigabe; alle Abschnitte bleiben `ready_for_approval`, `approvals.yml` ist unverändert.
+Strukturprüfung: bestanden. Sprache und Schlusskorrektur: bestanden mit Hinweisen. Fakten und Kontinuität: bestanden mit Hinweisen, keine offenen Punkte. Das ist eine Empfehlung, keine Freigabe; alle Abschnitte bleiben `ready_for_approval`, `approvals.yml` ist unverändert.

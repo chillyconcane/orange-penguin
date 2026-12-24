@@ -25,4 +25,4 @@ Dann kam der Tag, an dem die Einheimischen verschwanden. Man sollte das ernst ne
 
 Ein Drittel ihrer Männer fiel, der Rest verschwand in die Berge. Galba brannte das Dorf nieder und marschierte nach Süden. Niemand nannte es Flucht, weil niemand es nachprüfen konnte.
 
-Der Sekretär notierte: „Verluste im Winter: unerfreulich.“ Caesar hatte im Jahr zuvor ins Buch geschrieben, ganz Gallien sei befriedet. Das Buch wurde nicht umgeschrieben, aber der Satz stand jetzt etwas schief.
+Caesar hatte im Jahr zuvor ins Buch geschrieben, ganz Gallien sei befriedet. Das Buch wurde nicht umgeschrieben, aber der Satz stand jetzt etwas schief.

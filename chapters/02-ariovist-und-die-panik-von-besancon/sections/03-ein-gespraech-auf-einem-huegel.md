@@ -29,6 +29,4 @@ Der rechte Flügel der Römer war im Vorteil, der linke geriet in Bedrängnis. D
 
 Ariovist erreichte den Rhein, fand ein Boot und fuhr nach Hause. Seine beiden Frauen und eine Tochter starben auf der Flucht, die zweite Tochter geriet in Gefangenschaft. Er selbst überlebte nur ein paar Jahre.
 
-Caesar legte die Truppen in Winterlager. Nicht nach Süden, nicht in die Provinz, sondern mitten in Gallien, im Land der Sequaner. Der Sekretär bemerkte, das sehe nicht nach einem Besuch aus.
-
-„Nein“, sagte Caesar. „Nach Ferienwohnung auch nicht.“
+Caesar legte die Truppen in Winterlager. Nicht nach Süden, nicht in die Provinz, sondern mitten in Gallien, im Land der Sequaner. Das sah weder nach einem Besuch aus noch nach einer Ferienwohnung.

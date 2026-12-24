@@ -25,4 +25,4 @@ Dann setzte sich der Turm in Bewegung. Die Aduatuker hörten auf zu lachen und b
 
 Sie lieferten Waffen ab. Einen Teil davon, wie sich später herausstellte, hatten sie behalten, und mit dem versteckten Rest machten sie bei Nacht einen Ausfall. Es war ein respektabler Versuch. Er scheiterte, weil Caesar auf so etwas vorbereitet war und Feuerzeichen in den Wällen hatte aufstellen lassen. Von den Angreifern fielen rund viertausend, und am nächsten Morgen ließ Caesar die Tore aufbrechen. Alle, die noch in der Stadt waren, verkaufte er an Händler, dreiundfünfzigtausend Köpfe. Auch das steht bei Caesar. Auch das schreibt er ohne Kommentar.
 
-In Rom erfuhr man von den Siegen und ordnete fünfzehn Tage Dankfest an. Bis dahin hatte kein Römer für einen Feldzug so lange feiern dürfen. Der Sekretär schrieb ins Journal: „Dankfest. 15 Tage.“ Darunter schrieb er: „Das reicht gerade für die Rückzahlung der Zinsen.“
+In Rom erfuhr man von den Siegen und ordnete fünfzehn Tage Dankfest an. Bis dahin hatte kein Römer für einen Feldzug so lange feiern dürfen. Die Zinsen liefen in dieser Zeit weiter.

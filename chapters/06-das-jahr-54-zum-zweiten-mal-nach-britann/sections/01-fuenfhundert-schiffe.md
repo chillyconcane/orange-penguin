@@ -25,4 +25,4 @@ Dumnorix wollte nicht mit. Er brachte Ausreden vor: die Seekrankheit, religiöse
 
 Am Ende fuhr die größte Flotte, die der Ärmelkanal bis dahin gesehen hatte, nach Britannien. Die Briten, die sie sahen, gaben nach Caesars Worten ihre Küstenstellungen auf und zogen sich ins Landesinnere zurück. Man kann es ihnen nicht verübeln.
 
-In der Nacht kam ein Sturm, und die Schiffe, die man vor Anker gelassen hatte, zerrissen sich wieder. Vierzig Boote gingen verloren. Caesar ließ die übrigen an Land ziehen und mit einem Wall zu einem Lager verbinden, zehn Tage Arbeit. Der Sekretär vermerkte: „Flottenverluste: vierzig. Kosten der Werft: siehe Flottenverluste.“
+In der Nacht kam ein Sturm, und die Schiffe, die man vor Anker gelassen hatte, zerrissen sich wieder. Vierzig Boote gingen verloren. Caesar ließ die übrigen an Land ziehen und mit einem Wall zu einem Lager verbinden, zehn Tage Arbeit.
