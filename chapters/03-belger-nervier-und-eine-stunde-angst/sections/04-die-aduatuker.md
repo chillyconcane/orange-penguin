@@ -17,7 +17,7 @@ Das Jahr 57 vor Christus: Caesar zieht gegen die Belger. Am Fluss Sabis steht er
 
 ## Manuskript
 
-Blieb noch ein Stamm, der sich aus der ganzen Sache gern herausgehalten hätte: die Aduatuker, Nachkommen der Kimbern und Teutonen, die ein halbes Jahrhundert zuvor Rom das Fürchten gelehrt hatten. Sie hatten sich auf die Nachricht von der Schlacht an der Sabis nach Hause aufgemacht und in ihre Bergfestung am Fluss zurückgezogen, eine natürliche Burg mit Felsen ringsum und nur einem schmalen Zugang, den sie doppelt ummauert hatten.
+Blieb noch ein Stamm, der zu spät gekommen war: die Aduatuker, Nachkommen der Kimbern und Teutonen, die ein halbes Jahrhundert zuvor Rom das Fürchten gelehrt hatten. Sie waren den Nerviern zu Hilfe gezogen, hatten sich aber auf die Nachricht von der Schlacht an der Sabis nach Hause aufgemacht und in ihre Bergfestung am Fluss zurückgezogen, eine natürliche Burg mit Felsen ringsum und nur einem schmalen Zugang, den sie doppelt ummauert hatten.
 
 Caesar belagerte sie. Er ließ einen Wall ziehen, einen Graben, Türme. Die Aduatuker lachten. Sie standen auf der Mauer und fragten, wozu die kleinen Römer so einen großen Turm bräuchten. So ein Ding aus einer Entfernung von vielen Hundert Fuß, wer sollte das bewegen, bei der Statur? Das ist ein Satz, den man aus dem Mund jedes Zuschauers hört, der noch nie eine Baustelle gesehen hat.
 

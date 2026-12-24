@@ -17,7 +17,7 @@ Die Alpen, die Veneter an der Atlantikküste, Aquitanien und die Menapier im Wal
 
 ## Manuskript
 
-Im Winter darauf lag der junge Publius Crassus mit einer Legion an der Loire und schickte Offiziere los, um Getreide zu besorgen. Die Veneter, ein Seefahrerstamm in der heutigen Bretagne, behielten die Offiziere als Geiseln, um ihre eigenen Leute zurückzubekommen. Caesar hatte sich bis dahin wie ein Mensch gefühlt, der ein Zinshaus zur allgemeinen Zufriedenheit verwaltet. Jetzt bekam er die Nachricht in Oberitalien.
+Im selben Winter lag der junge Publius Crassus mit einer Legion an der Loire und schickte Offiziere los, um Getreide zu besorgen. Die Veneter, ein Seefahrerstamm in der heutigen Bretagne, behielten die Offiziere als Geiseln, um ihre eigenen Leute zurückzubekommen. Caesar hatte sich bis dahin wie ein Mensch gefühlt, der ein Zinshaus zur allgemeinen Zufriedenheit verwaltet. Jetzt bekam er die Nachricht in Oberitalien.
 
 Er gab Anweisung, an der Loire Schiffe zu bauen. Das war ein Gedankensprung, wenn man bedenkt, dass seine Legionäre bisher in Schlachtreihen gedacht hatten. Er rief Ruderer und Steuerleute aus der Provinz zusammen, ließ Kriegsschiffe zimmern und setzte einen jungen Mann namens Decimus Brutus an ihre Spitze.
 
@@ -25,4 +25,4 @@ Das Problem war, dass die Veneter ihr Handwerk besser verstanden. Ihre Schiffe w
 
 Der Feldzug kam zum Stillstand. Caesar hatte zum ersten Mal einen Gegner, der nicht verlor, wenn er die Schlacht verweigerte. Das ist, wie jeder weiß, das größte Problem, das Armeen mit ihren Zeitplänen kennen.
 
-Dann, an einem Tag Ende August, kam die Flotte des Decimus Brutus aus der Loire, und der Wind legte sich. Die Veneter wollten ausrücken und lagen auf einmal still wie in Öl.
+Dann, an einem Tag im Spätsommer, kam die Flotte des Decimus Brutus aus der Loire, und der Wind legte sich. Die Veneter wollten ausrücken und lagen auf einmal still wie in Öl.

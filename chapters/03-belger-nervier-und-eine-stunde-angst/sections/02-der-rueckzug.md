@@ -23,8 +23,8 @@ Sie zogen ab, in der Nacht, mit Lärm, ohne Ordnung, jeder hatte Eile, jeder wol
 
 In den nächsten Tagen nahm er die Städte der Suessionen, der Bellovaker und der Ambianer. Die Städte öffneten die Tore, sobald er mit Belagerungsgerät und Sturmdach ankam. Ein Sturmdach ist ein Schutzbau aus Holz, den man auf Rädern vor die Mauer schiebt, und die Gallier hatten noch nie ein solches Ding gesehen und fanden es beängstigend. Das ist eine Eigenheit jeder neuen Technik: Sie schreckt am meisten, solange sie noch keiner kennt.
 
-Die Remer dagegen zahlten sich aus. Caesar machte sie in den folgenden Jahren zu seinen wichtigsten Verbündeten in Gallien, und diese Rolle spielten sie bis zum Schluss.
+Für die Remer dagegen zahlte sich ihre Entscheidung aus. Caesar machte sie in den folgenden Jahren zu seinen wichtigsten Verbündeten in Gallien, und diese Rolle spielten sie bis zum Schluss.
 
-Einen Stamm gab es, der sich der ganzen Sache nicht anschließen wollte, und er hieß Nervier. Die Nervier hatten, anders als die Belger, nicht einmal Händler mit Wein hereingelassen. Sie hielten Wein und Luxuswaren für Gifte, die Männer weich machten und ihnen die Tugend raubten. Das ist eine Haltung, die man heute eher bei Landesverbänden für Abstinenz findet. Damals führte sie zu sehr kräftigen Gegnern.
+Einen Stamm gab es, der sich nicht unterwerfen wollte, und er hieß Nervier. Die Nervier hatten, noch strenger als die übrigen Belger, nicht einmal Händler mit Wein hereingelassen. Sie hielten Wein und Luxuswaren für Gifte, die Männer weich machten und ihnen die Tugend raubten. Das ist eine Haltung, die man heute eher bei Landesverbänden für Abstinenz findet. Damals führte sie zu sehr kräftigen Gegnern.
 
 Die Nervier hatten Verbündete mobilisiert, die Atrebaten und die Viromanduer, und warteten im Wald hinter dem Fluss Sabis, der heute Selle heißt. Sie hatten sich Zeit genommen. Sie wussten, wann die Römer im Lager sein würden und in welcher Reihenfolge, denn Gefangene hatten es ausgeplaudert.

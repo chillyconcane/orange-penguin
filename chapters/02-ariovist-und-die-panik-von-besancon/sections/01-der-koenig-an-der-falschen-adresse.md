@@ -19,11 +19,11 @@ Die Häduer und Sequaner rufen Caesar gegen den Suebenkönig Ariovist zu Hilfe. 
 
 Kaum waren die Helvetier verabschiedet, standen die Gesandten fast ganz Galliens bei Caesar auf der Matte. Sie gratulierten höflich und fügten an, sie hätten noch ein kleines Anliegen.
 
-Das kleine Anliegen hieß Ariovist. Er war König der Sueben, ein Germane mit Ellbogen, und man hatte ihn vor Jahren als Söldner ins Land geholt, um den Sequanern gegen die Häduer zu helfen. Er hatte gewonnen, und zwar restlos. Dann hatte er beschlossen zu bleiben. Ein Drittel des Sequanerlandes hatte er sich genommen, und jetzt wollte er ein zweites Drittel, weil sich inzwischen weitere hunderttausend Landsleute über den Rhein gedrängt hatten und auch Platz brauchten.
+Das kleine Anliegen hieß Ariovist. Er war König der Sueben, ein Germane mit Ellbogen, und man hatte ihn vor Jahren als Söldner ins Land geholt, um den Sequanern gegen die Häduer zu helfen. Er hatte gewonnen, und zwar restlos. Dann hatte er beschlossen zu bleiben. Ein Drittel des Sequanerlandes hatte er sich genommen, und jetzt wollte er ein zweites Drittel, weil sich inzwischen an die hundertzwanzigtausend Landsleute über den Rhein gedrängt hatten und auch Platz brauchten.
 
 Das ist, im kleinen Maßstab, ein bekanntes Muster. Man lädt einen Handwerker ein, um die Dachrinne zu richten, und drei Jahre später wohnt seine ganze Verwandtschaft im ersten Stock.
 
-Der Häduer Diviciacus warf sich Caesar zu Füßen, was bei Gesandten dieser Zeit durchaus üblich war und bei Caesar trotzdem Eindruck machte. Er schilderte die Lage: Geiseln, Tribute, Willkür. Caesar hörte zu und kam zu dem Schluss, dass er selbst im Jahr zuvor, als Konsul, den Ariovist offiziell zum „Freund und Verbündeten des römischen Volkes“ hatte erklären lassen. Der Mann stand also auf der Gästeliste. Das Römische Reich hatte ein Etikett vergeben, und der Etikettierte benahm sich daneben.
+Der Häduer Diviciacus warf sich Caesar zu Füßen, was bei Gesandten dieser Zeit durchaus üblich war und bei Caesar trotzdem Eindruck machte. Er schilderte die Lage: Geiseln, Tribute, Willkür. Caesar hörte zu und kam zu dem Schluss, dass er selbst im Jahr zuvor, als Konsul, den Ariovist offiziell zum „Freund und Verbündeten des römischen Volkes“ hatte erklären lassen. Der Mann stand also auf der Gästeliste. Rom hatte ein Etikett vergeben, und der Etikettierte benahm sich daneben.
 
 Caesar schickte Boten. Er schlug ein Gespräch vor. Ariovist antwortete sinngemäß: Wenn ich etwas von Caesar wollte, ginge ich zu ihm, und wenn Caesar etwas von mir will, soll er gefälligst kommen. Außerdem verstehe er nicht, was die Römer in seinem Gallien zu suchen hätten.
 

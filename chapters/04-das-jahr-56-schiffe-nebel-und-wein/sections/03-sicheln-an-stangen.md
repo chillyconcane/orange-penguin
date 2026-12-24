@@ -17,7 +17,7 @@ Die Alpen, die Veneter an der Atlantikküste, Aquitanien und die Menapier im Wal
 
 ## Manuskript
 
-Die Römer hatten sich überlegt, wie man ein Schiff entern kann, das viel höher liegt als das eigene. Sie hatten keine Lösung, außer es zu versuchen und zu sterben. Dann kam einem Matrosen die Idee mit den Sicheln. Man befestigte scharfe Haken an langen Stangen, fuhr unter die Takelage, die bei den Venetern aus Seilen und Ketten bestand, und riss die Segelstangen herunter. Ein Segelschiff ohne Segel ist eine Gaststube mit Dach.
+Die Römer hatten sich überlegt, wie man ein Schiff entern kann, das viel höher liegt als das eigene. Sie hatten keine Lösung, außer es zu versuchen und zu sterben. Dann kam jemand auf die Idee mit den Sicheln. Man befestigte scharfe Haken an langen Stangen, fuhr unter die Takelage, die bei den Venetern aus Seilen und Ketten bestand, und riss die Segelstangen herunter. Ein Segelschiff ohne Segel ist eine Gaststube mit Dach.
 
 Ein Schiff nach dem anderen blieb ohne Antrieb liegen, und die römischen Ruderer fuhren heran und enterten, und von da an galt Landrecht. Die Veneter versuchten abzuhauen, aber es war Windstille, und die Römer sahen zu. Gegen Sonnenuntergang war alles vorbei. Von der ganzen Flotte erreichte kaum ein Schiff die Küste, und der Stamm hatte, als die Nacht kam, so ziemlich alles verloren, was er an seetüchtigen Männern besaß.
 

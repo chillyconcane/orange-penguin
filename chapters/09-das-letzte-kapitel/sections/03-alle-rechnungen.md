@@ -25,7 +25,7 @@ Er verbrachte den Winter in Oberitalien, in Ravenna, und die Städte der Gegend 
 
 Seine Schulden waren bezahlt, mit gallischem Gold. Der Sekretär stellte fest, dass er nichts mehr auszurechnen hatte, und fragte sich, wozu man ihn nun noch brauchte.
 
-Es war der Winter des Jahres 50. Nur ein Fluss in Oberitalien, der Rubikon, wusste schon, was im Winter darauf kommen würde.
+Es war der Winter des Jahres 50. Nur ein Fluss in Oberitalien, der Rubikon, wusste schon, was im Jahr darauf kommen würde.
 
 An einem Abend, in Ravenna, saß Caesar am Tisch und las einen Brief aus Rom. Er las ihn langsam zu Ende.
 

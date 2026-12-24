@@ -25,6 +25,6 @@ Als die Gesandten wiederkamen, sagte er Nein. Der Weg war zu, die Helvetier prob
 
 Caesar sah zu und rechnete. Wenn dieses Volk bis an die Atlantikküste zog, würden die Germanen das leere Land hinter ihm nachbesiedeln, und dann säßen sie an der Grenze seiner Provinz, und er hätte statt der Helvetier neue Nachbarn, die niemand gefragt hatte. Das war, wenn man ehrlich war, seine ganze politische Begründung. Der Rest war Beigabe.
 
-Er kehrte nach Oberitalien um, holte zwei neue Legionen, ließ drei alte aus Aquileia in Marsch setzen, und im Herbst standen sechs Legionen bereit. Aus einer waren sechs geworden. Der Sekretär hatte inzwischen aufgehört, die Zahlen nachzuprüfen.
+Er kehrte nach Oberitalien um, holte zwei neue Legionen, ließ drei alte aus Aquileia in Marsch setzen, und im Frühsommer standen sechs Legionen bereit. Aus einer waren sechs geworden. Der Sekretär hatte inzwischen aufgehört, die Zahlen nachzuprüfen.
 
 An einem Fluss namens Arar, der so langsam floss, dass man seine Richtung kaum erkennen konnte, brauchten die Helvetier zwanzig Tage, um mit ihren Wagen überzusetzen. Caesar brauchte einen Vormittag, um den Teil zu erwischen, der noch am Ostufer wartete.
