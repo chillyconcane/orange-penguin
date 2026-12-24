@@ -39,7 +39,20 @@ Die geschichtlichen Angaben stimmen überwiegend mit Caesars Bericht in Baumstar
 
 Inhalt, Handlung und Pointen blieben unverändert. Alle Änderungen sind Wortlaut im Rahmen der Stimme.
 
-## Rückfragen an Peter (offen, nicht geändert)
+## Entscheidungen von Peter (24.12.2026) und Umsetzung
+
+- Kapitel 7 (b-001): Titel „Cicero in Not und ein paar Gedanken über Gallier und Germanen“; „die Rache“ entfällt, kein neuer Abschnitt.
+- 5.1 (b-016): „mehr als vierhunderttausend Menschen“.
+- 9.2 (b-002): bleibt, wie es ist.
+- „Das ist …“-Absatzschlüsse (b-003): alle 14 Stellen umformuliert (1.1, 1.2, 2.1, 2.2, 3.2 ×2, 3.4, 4.1, 4.2 ×2, 4.3, 6.3, 8.1, 9.1).
+- Zeiten und Orte (b-017, b-018): 4.2 Illyricum, 9.3 Empfang im Frühjahr, Ravenna im Winter.
+- Quellen außerhalb Caesars (Schulden, Cato, Plutarch-Mischung, Cicero; b-004, b-006, b-012): in Ordnung, unverändert.
+- Ohne Rückfrage erledigt, weil eindeutig: Sabis (b-008), Unellier (b-009), Rest der Legion (b-011), Schlusssatz 9.1 (b-013), „Widersprochen hat keiner“ (b-014), Titel 6.1 „Sechshundert Schiffe“ (b-005, passend zum Text).
+- Weiter offen: b-007 (Sekretär-Gag und „ohne Kommentar“-Formel variieren?) und b-015 (zeilenweiser Abgleich gegen Baumstark).
+
+Die folgende Liste zeigt den Stand vor diesen Entscheidungen.
+
+## Rückfragen an Peter (Stand vor den Entscheidungen)
 
 Die Befunde stehen mit Nummer in `editorial/pruefbericht-2026-12-24.yml`.
 
@@ -75,4 +88,4 @@ Die Befunde stehen mit Nummer in `editorial/pruefbericht-2026-12-24.yml`.
 
 ## Ergebnis
 
-Strukturprüfung: bestanden. Sprache und Schlusskorrektur: bestanden mit Hinweisen. Fakten und Kontinuität: bestanden mit Hinweisen, 3 wesentliche und 14 weitere offene Punkte. Das ist eine Empfehlung, keine Freigabe; alle Abschnitte bleiben `ready_for_approval`, `approvals.yml` ist unverändert.
+Strukturprüfung: bestanden. Sprache und Schlusskorrektur: bestanden mit Hinweisen. Fakten und Kontinuität: bestanden mit Hinweisen, 2 offene Punkte (b-007, b-015). Das ist eine Empfehlung, keine Freigabe; alle Abschnitte bleiben `ready_for_approval`, `approvals.yml` ist unverändert.

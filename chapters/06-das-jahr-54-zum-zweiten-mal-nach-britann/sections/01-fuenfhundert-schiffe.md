@@ -1,7 +1,7 @@
 ---
 id: sec-06-01-fuenfhundert-schiffe
 number: '6.1'
-title: Fünfhundert Schiffe
+title: Sechshundert Schiffe
 status: ready_for_approval
 fact_check: optional
 approvals:
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# Fünfhundert Schiffe
+# Sechshundert Schiffe
 
 ## Ziel des Abschnitts
 

@@ -4,140 +4,129 @@ befunde:
   abschnitt: sec-07-03-wer-sind-diese-leute-eigentlich
   schweregrad: wesentlich
   art: aufbau
-  befund: 'Der Kapiteltitel „Cicero, die Rache und ein paar Gedanken über Gallier und Germanen“ verspricht die Rache, aber kein Abschnitt erzählt sie (Caesars Rache an den Eburonen 53 v. Chr.). Sie kommt nur nebenbei in 9.1 vor.'
-  richtung: 'Abschnitt zur Rache ergänzen oder Titel kürzen.'
-  frage: 'Soll ein Abschnitt „Die Rache“ dazukommen, oder soll der Titel ohne „die Rache“ auskommen?'
-  varianten:
-  - 'Neuen Abschnitt zwischen 7.2 und 7.3 schreiben (Eburonen, Ambiorix entkommt)'
-  - 'Titel auf „Cicero und ein paar Gedanken über Gallier und Germanen“ kürzen'
-  status: offen
+  befund: Der Kapiteltitel „Cicero, die Rache und ein paar Gedanken über Gallier und Germanen“ verspricht die Rache, aber kein Abschnitt erzählt sie (Caesars Rache an den Eburonen 53 v. Chr.). Sie kommt nur nebenbei in 9.1 vor. – Titel geändert zu „Cicero in Not und ein paar Gedanken über Gallier und Germanen“ (Peter, 24.12.2026).
+  richtung: Abschnitt zur Rache ergänzen oder Titel kürzen.
+  status: entschieden
 - id: b-002
   abschnitt: sec-09-02-uxellodunum
   schweregrad: wesentlich
   art: kontinuitaet
-  befund: 'Caesar und der Sekretär prüfen dort einen Satz von Hirtius („Es ist bekannt.“). Nach 9.1 schrieb Hirtius das achte Buch nach Caesars Tod.'
+  befund: 'Caesar und der Sekretär prüfen dort einen Satz von Hirtius („Es ist bekannt.“). Nach 9.1 schrieb Hirtius das achte Buch nach Caesars Tod. – Peter: passt so.'
   alt: 'Caesar sagte: „Es ist bekannt.“ Der Sekretär hat es dann stehen lassen.'
-  frage: 'Soll die Szene anders gerahmt werden (z. B. der Sekretär als Hirtius), oder ist der Zeitsprung gewollt?'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: book
   schweregrad: wesentlich
   art: ton
-  befund: 'Viele Absätze enden auf eine kleine Lebensweisheit mit „Das ist …“ (1.1, 1.2, 2.1, 3.2, 3.4, 4.1, 4.2, 4.3, 6.3, 8.1). Einzeln Pointe, gehäuft „erklärende Moral am Absatzende“ (QS-Regel 5).'
-  richtung: 'Etwa die Hälfte streichen oder in Handlung umsetzen.'
+  befund: Viele Absätze enden auf eine kleine Lebensweisheit mit „Das ist …“ (1.1, 1.2, 2.1, 3.2, 3.4, 4.1, 4.2, 4.3, 6.3, 8.1). Einzeln Pointe, gehäuft „erklärende Moral am Absatzende“ (QS-Regel 5). – Alle „Das ist …“-Schlüsse umformuliert (Peter, 24.12.2026).
+  richtung: Etwa die Hälfte streichen oder in Handlung umsetzen.
   muster: moral-am-absatzende
-  frage: 'Soll ich die Stellen ausdünnen?'
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-01-01-ein-volk-uebersiedelt
   schweregrad: mittel
   art: fakt
-  befund: '„fünfundzwanzig Millionen Sesterzen“ Schulden. Die Summe steht nicht bei Caesar; die Überlieferung nennt unterschiedliche Summen (Plutarch: 1300 Talente, rund 31 Millionen Sesterzen).'
-  alt: 'Die Schulden betrugen, so erzählt man, fünfundzwanzig Millionen Sesterzen.'
-  frage: 'Welche Quelle gilt für die Summe?'
-  status: offen
+  befund: '„fünfundzwanzig Millionen Sesterzen“ Schulden. Die Summe steht nicht bei Caesar; die Überlieferung nennt unterschiedliche Summen (Plutarch: 1300 Talente, rund 31 Millionen Sesterzen). – Peter: Quellen außerhalb Caesars sind in Ordnung.'
+  alt: Die Schulden betrugen, so erzählt man, fünfundzwanzig Millionen Sesterzen.
+  status: entschieden
 - id: b-005
   abschnitt: sec-06-01-fuenfhundert-schiffe
   schweregrad: mittel
   art: fakt
-  befund: 'Der Titel „Fünfhundert Schiffe“ passt weder zum Text (600 Transporter und 28 Kriegsschiffe) noch zu Caesars Gesamtzahl „über achthundert Fahrzeuge“ beim Auslaufen (V, 8).'
-  frage: 'Titel anpassen (z. B. „Sechshundert Schiffe“ oder „Achthundert Schiffe“)?'
-  status: offen
+  befund: Der Titel „Fünfhundert Schiffe“ passt weder zum Text (600 Transporter und 28 Kriegsschiffe) noch zu Caesars Gesamtzahl „über achthundert Fahrzeuge“ beim Auslaufen (V, 8). – Titel auf „Sechshundert Schiffe“ gesetzt, passend zum Text.
+  status: erledigt
 - id: b-006
   abschnitt: sec-05-01-verhandlungen-mit-folgen
   schweregrad: mittel
   art: fakt
-  befund: '„Caesar erfuhr davon in einem Brief seiner Freunde“ ist nirgends belegt. Plutarch erzählt, Caesar habe dem Senat einen Schmähbrief auf Cato geschickt.'
-  alt: 'Caesar erfuhr davon in einem Brief seiner Freunde.'
-  frage: 'Auf Plutarch umstellen oder streichen?'
-  status: offen
+  befund: '„Caesar erfuhr davon in einem Brief seiner Freunde“ ist nirgends belegt. Plutarch erzählt, Caesar habe dem Senat einen Schmähbrief auf Cato geschickt. – Peter: Quellen außerhalb Caesars sind in Ordnung.'
+  alt: Caesar erfuhr davon in einem Brief seiner Freunde.
+  status: entschieden
 - id: b-007
   abschnitt: book
   schweregrad: mittel
   art: ton
-  befund: 'Der Sekretär-Gag beschließt etwa 15 der 28 Abschnitte, die Formel „ohne Kommentar / ohne Zorn / ohne Pointe“ kehrt sechsmal wieder (3.3, 3.4, 6.1, 7.3, 9.1 u. a.). Als Running Gag gewollt, aber vorhersehbar.'
-  richtung: 'Einige Schlüsse auf ein Bild statt auf den Sekretär legen, die Formel variieren.'
+  befund: Der Sekretär-Gag beschließt etwa 15 der 28 Abschnitte, die Formel „ohne Kommentar / ohne Zorn / ohne Pointe“ kehrt sechsmal wieder (3.3, 3.4, 6.1, 7.3, 9.1 u. a.). Als Running Gag gewollt, aber vorhersehbar.
+  richtung: Einige Schlüsse auf ein Bild statt auf den Sekretär legen, die Formel variieren.
   muster: wiederkehrende-formel
-  frage: 'Soll ich variieren?'
+  frage: Soll ich variieren?
   status: offen
 - id: b-008
   abschnitt: sec-03-02-der-rueckzug
   schweregrad: gering
   art: fakt
-  befund: '„dem Fluss Sabis, der heute Selle heißt“: Die Gleichsetzung ist in der Forschung umstritten (Selle oder Sambre).'
-  alt: 'Fluss Sabis, der heute Selle heißt'
-  neu: 'Fluss Sabis, der wohl der heutigen Sambre oder der Selle entspricht'
-  status: offen
+  befund: '„dem Fluss Sabis, der heute Selle heißt“: Die Gleichsetzung ist in der Forschung umstritten (Selle oder Sambre). – Text: „Sambre oder Selle heißen dürfte“.'
+  alt: Fluss Sabis, der heute Selle heißt
+  neu: Fluss Sabis, der wohl der heutigen Sambre oder der Selle entspricht
+  status: erledigt
 - id: b-009
   abschnitt: sec-04-03-sicheln-an-stangen
   schweregrad: gering
   art: fakt
-  befund: 'Bei den Unelliern schickt Sabinus nach Caesar einen Sklaven als scheinbaren Überläufer; der Text sagt, er „ließ sich beobachten“.'
-  alt: 'Er ließ sich vom feindlichen Heerführer Viridovix beobachten, wie er im Lager Angst zeigte.'
-  status: offen
+  befund: Bei den Unelliern schickt Sabinus nach Caesar einen Sklaven als scheinbaren Überläufer; der Text sagt, er „ließ sich beobachten“. – Text an Caesar (III, 18) angepasst.
+  alt: Er ließ sich vom feindlichen Heerführer Viridovix beobachten, wie er im Lager Angst zeigte.
+  status: erledigt
 - id: b-010
   abschnitt: sec-05-02-die-bruecke
   schweregrad: gering
   art: fakt
-  befund: 'Caesars zweiter genannter Grund für den Rheinübergang, die Sugambrer, fehlte (IV, 16). Im Text ergänzt.'
+  befund: Caesars zweiter genannter Grund für den Rheinübergang, die Sugambrer, fehlte (IV, 16). Im Text ergänzt.
   status: erledigt
 - id: b-011
   abschnitt: sec-06-03-der-winter-des-ambiorix
   schweregrad: gering
   art: fakt
-  befund: 'Der Rest der Legion „fiel unter den Schwertern“; bei Caesar kehrt er ins Lager zurück und tötet sich dort in der Nacht. Dieselbe Wendung steht schon bei Dumnorix (6.1).'
-  alt: 'fiel unter den Schwertern. Fünfzehn Kohorten'
-  status: offen
+  befund: Der Rest der Legion „fiel unter den Schwertern“; bei Caesar kehrt er ins Lager zurück und tötet sich dort in der Nacht. Dieselbe Wendung steht schon bei Dumnorix (6.1). – Text an Caesar (V, 37) angepasst.
+  alt: fiel unter den Schwertern. Fünfzehn Kohorten
+  status: erledigt
 - id: b-012
   abschnitt: sec-08-03-alesia
   schweregrad: gering
   art: fakt
-  befund: 'Die Übergabe des Vercingetorix mischt Caesars Stuhl (Caesar) mit dem Ritt im Kreis (Plutarch).'
-  frage: 'Als Mischung lassen oder die Quelle klarstellen?'
-  status: offen
+  befund: 'Die Übergabe des Vercingetorix mischt Caesars Stuhl (Caesar) mit dem Ritt im Kreis (Plutarch). – Peter: Quellen außerhalb Caesars sind in Ordnung.'
+  status: entschieden
 - id: b-013
   abschnitt: sec-09-01-der-mitarbeiter
   schweregrad: gering
   art: sprache
-  befund: 'Der Schlusssatz fasst zusammen („Aus diesen Geschichten besteht das achte Buch …“).'
-  alt: 'Aus diesen Geschichten besteht das achte Buch. Es hat keinen Helden und keine Schlacht, die man auswendig kennt, dafür sehr viele Lager.'
-  neu: 'Das achte Buch hat keinen Helden und keine Schlacht, die man auswendig kennt, dafür sehr viele Lager.'
-  status: offen
+  befund: Der Schlusssatz fasst zusammen („Aus diesen Geschichten besteht das achte Buch …“). – Schlusssatz gekürzt.
+  alt: Aus diesen Geschichten besteht das achte Buch. Es hat keinen Helden und keine Schlacht, die man auswendig kennt, dafür sehr viele Lager.
+  neu: Das achte Buch hat keinen Helden und keine Schlacht, die man auswendig kennt, dafür sehr viele Lager.
+  status: erledigt
 - id: b-014
   abschnitt: sec-09-03-alle-rechnungen
   schweregrad: gering
   art: sprache
-  befund: 'Plutarch schrieb rund 150 Jahre nach Caesars Tod; „Widersprochen hat Caesar nicht“ ist sachlich schief, die Pointe trägt aber.'
-  alt: 'Widersprochen hat Caesar nicht.'
-  neu: 'Widersprochen hat keiner.'
-  status: offen
+  befund: Plutarch schrieb rund 150 Jahre nach Caesars Tod; „Widersprochen hat Caesar nicht“ ist sachlich schief, die Pointe trägt aber. – „Widersprochen hat keiner.“
+  alt: Widersprochen hat Caesar nicht.
+  neu: Widersprochen hat keiner.
+  status: erledigt
 - id: b-015
   abschnitt: book
   schweregrad: gering
   art: fakt
-  befund: 'Faktencheck gegen Baumstarks Übersetzung (Branch buch/der-gallische-krieg) auf die tragenden Zahlen, Namen und Abläufe; kein zeilenweiser Abgleich. Plutarch, Cicero und Sueton sind darin nicht enthalten.'
-  frage: 'Soll ein zeilenweiser Abgleich folgen?'
+  befund: Faktencheck gegen Baumstarks Übersetzung (Branch buch/der-gallische-krieg) auf die tragenden Zahlen, Namen und Abläufe; kein zeilenweiser Abgleich. Plutarch, Cicero und Sueton sind darin nicht enthalten.
+  frage: Soll ein zeilenweiser Abgleich folgen?
   status: offen
 - id: b-016
   abschnitt: sec-05-01-verhandlungen-mit-folgen
   schweregrad: mittel
   art: fakt
-  befund: 'Der Text nennt „rund vierhunderttausend Menschen nach Caesars Rechnung“. Baumstark (IV, 15) schreibt 180 000 Köpfe; die lateinischen Handschriften lesen 430 000.'
-  alt: 'rund vierhunderttausend Menschen nach Caesars Rechnung'
-  frage: 'Welche Lesart soll gelten (180 000 nach Baumstark oder 430 000 nach dem Latein)?'
-  status: offen
+  befund: 'Der Text nennt „rund vierhunderttausend Menschen nach Caesars Rechnung“. Baumstark (IV, 15) schreibt 180 000 Köpfe; die lateinischen Handschriften lesen 430 000. – Peter: „mehr als vierhunderttausend“, im Text umgesetzt.'
+  alt: rund vierhunderttausend Menschen nach Caesars Rechnung
+  status: entschieden
 - id: b-017
   abschnitt: sec-09-03-alle-rechnungen
   schweregrad: gering
   art: fakt
-  befund: 'Der Empfang in den oberitalischen Städten fällt nach Hirtius (VIII, 50 f.) ins Frühjahr 50, nicht in den Winter in Ravenna.'
-  alt: 'Er verbrachte den Winter in Oberitalien, in Ravenna, und die Städte der Gegend bereiteten ihm einen Empfang, wie man ihn sonst nur Göttern bereitet.'
-  status: offen
+  befund: Der Empfang in den oberitalischen Städten fällt nach Hirtius (VIII, 50 f.) ins Frühjahr 50, nicht in den Winter in Ravenna. – Empfang ins Frühjahr, Ravenna in den Winter gelegt.
+  alt: Er verbrachte den Winter in Oberitalien, in Ravenna, und die Städte der Gegend bereiteten ihm einen Empfang, wie man ihn sonst nur Göttern bereitet.
+  status: erledigt
 - id: b-018
   abschnitt: sec-04-02-eine-flotte-aus-eichenholz
   schweregrad: gering
   art: fakt
-  befund: 'Nach Caesar (III, 7) reiste er im Winter 57/56 nach Illyricum; 4.1 und 4.2 lassen ihn in Oberitalien sitzen.'
-  alt: 'Jetzt bekam er die Nachricht in Oberitalien.'
-  neu: 'Jetzt bekam er die Nachricht in Illyricum.'
-  status: offen
+  befund: Nach Caesar (III, 7) reiste er im Winter 57/56 nach Illyricum; 4.1 und 4.2 lassen ihn in Oberitalien sitzen. – Illyricum im Text.
+  alt: Jetzt bekam er die Nachricht in Oberitalien.
+  neu: Jetzt bekam er die Nachricht in Illyricum.
+  status: erledigt

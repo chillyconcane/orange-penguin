@@ -12,7 +12,7 @@ Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Fünfhundert Schiffe | `ready_for_approval` |
+| 6.1 | Sechshundert Schiffe | `ready_for_approval` |
 | 6.2 | Cassivellaunus | `ready_for_approval` |
 | 6.3 | Der Winter des Ambiorix | `ready_for_approval` |
 

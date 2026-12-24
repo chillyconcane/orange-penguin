@@ -21,7 +21,7 @@ Kaum waren die Helvetier verabschiedet, standen die Gesandten fast ganz Galliens
 
 Das kleine Anliegen hieß Ariovist. Er war König der Sueben, ein Germane mit Ellbogen, und man hatte ihn vor Jahren als Söldner ins Land geholt, um den Sequanern gegen die Häduer zu helfen. Er hatte gewonnen, und zwar restlos. Dann hatte er beschlossen zu bleiben. Ein Drittel des Sequanerlandes hatte er sich genommen, und jetzt wollte er ein zweites Drittel, weil sich inzwischen an die hundertzwanzigtausend Landsleute über den Rhein gedrängt hatten und auch Platz brauchten.
 
-Das ist, im kleinen Maßstab, ein bekanntes Muster. Man lädt einen Handwerker ein, um die Dachrinne zu richten, und drei Jahre später wohnt seine ganze Verwandtschaft im ersten Stock.
+Im kleinen Maßstab kennt man das: Man lädt einen Handwerker ein, um die Dachrinne zu richten, und drei Jahre später wohnt seine ganze Verwandtschaft im ersten Stock.
 
 Der Häduer Diviciacus warf sich Caesar zu Füßen, was bei Gesandten dieser Zeit durchaus üblich war und bei Caesar trotzdem Eindruck machte. Er schilderte die Lage: Geiseln, Tribute, Willkür. Caesar hörte zu und kam zu dem Schluss, dass er selbst im Jahr zuvor, als Konsul, den Ariovist offiziell zum „Freund und Verbündeten des römischen Volkes“ hatte erklären lassen. Der Mann stand also auf der Gästeliste. Rom hatte ein Etikett vergeben, und der Etikettierte benahm sich daneben.
 

@@ -169,7 +169,7 @@ structure:
     status: ready_for_approval
     sections:
     - id: sec-06-01-fuenfhundert-schiffe
-      title: "Fünfhundert Schiffe"
+      title: "Sechshundert Schiffe"
       path: chapters/06-das-jahr-54-zum-zweiten-mal-nach-britann/sections/01-fuenfhundert-schiffe.md
     - id: sec-06-02-cassivellaunus
       title: "Cassivellaunus"
@@ -178,7 +178,7 @@ structure:
       title: "Der Winter des Ambiorix"
       path: chapters/06-das-jahr-54-zum-zweiten-mal-nach-britann/sections/03-der-winter-des-ambiorix.md
   - id: ch-07-cicero-die-rache-und-ein-paar-gedanken-u
-    title: "Cicero, die Rache und ein paar Gedanken über Gallier und Germanen"
+    title: "Cicero in Not und ein paar Gedanken über Gallier und Germanen"
     path: chapters/07-cicero-die-rache-und-ein-paar-gedanken-u
     status: ready_for_approval
     sections:

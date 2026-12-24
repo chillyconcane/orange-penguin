@@ -19,10 +19,10 @@ Die Jahre 51 und 50 vor Christus: Aufräumarbeiten, die Hirtius, ein Mitarbeiter
 
 Über all das hat Caesar sieben Bücher geschrieben, und kaum einmal sagt er „ich“. Er schreibt „Caesar“, wie ein Mensch, der über sich selbst im Amtsblatt berichtet: „Caesar sah.“ „Caesar befahl.“ „Caesar war der Ansicht.“ Das hat den Vorteil, dass es nach Tatsachenbericht klingt, und den Nachteil, dass man jede Seite wie eine Aussendung liest. Es kommt in der Politik bis heute vor, und bei kleinen Kindern.
 
-Das achte Buch stammt von einem anderen. Aulus Hirtius, ein Offizier und enger Mitarbeiter, schrieb es nach Caesars Tod. Im Vorwort gibt er zu, dass er sich mit Caesars Stil nicht messen will, aber ein Freund habe darauf bestanden, dass das Ende nicht fehle. Das ist eine der freundlicheren Entschuldigungen der lateinischen Literatur.
+Das achte Buch stammt von einem anderen. Aulus Hirtius, ein Offizier und enger Mitarbeiter, schrieb es nach Caesars Tod. Im Vorwort gibt er zu, dass er sich mit Caesars Stil nicht messen will, aber ein Freund habe darauf bestanden, dass das Ende nicht fehle. Freundlicher hat sich in der lateinischen Literatur selten einer entschuldigt.
 
 Hirtius erzählt also, wie das Jahr 51 verlief. Es war ein Jahr der Nachlese. Der große Aufstand war gebrochen, aber überall im Land brannten noch kleine Feuer: bei den Bellovakern im Norden, bei den Eburonen, die Ambiorix immer noch deckten, bei den Carnuten, bei den Treverern. Caesar zog mit dem Heer von Stamm zu Stamm, ließ Felder verbrennen, Dörfer verwüsten und Anführer hinrichten. Man nennt das heute Befriedung.
 
 Gegen die Bellovaker zog er mit mehreren Legionen. Sie stellten sich auf einem Hügel auf und warteten. Caesar wartete auch. Man baute Lager, Gräben, Türme, schickte Reiter, und die Bellovaker ließen Strohbündel anzünden, um in dem Rauch unterzutauchen. Es ging wochenlang so. Am Ende zogen sie ab, und Caesar entließ sie mit Strafen und Geiseln.
 
-Aus diesen Geschichten besteht das achte Buch. Es hat keinen Helden und keine Schlacht, die man auswendig kennt, dafür sehr viele Lager.
+Das achte Buch hat keinen Helden und keine Schlacht, die man auswendig kennt, dafür sehr viele Lager.
