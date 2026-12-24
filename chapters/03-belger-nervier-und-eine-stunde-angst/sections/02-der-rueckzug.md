@@ -27,4 +27,4 @@ Für die Remer dagegen zahlte sich ihre Entscheidung aus. Caesar machte sie in d
 
 Einen Stamm gab es, der sich nicht unterwerfen wollte, und er hieß Nervier. Die Nervier hatten, noch strenger als die übrigen Belger, nicht einmal Händler mit Wein hereingelassen. Sie hielten Wein und Luxuswaren für Gifte, die Männer weich machten und ihnen die Tugend raubten. Das ist eine Haltung, die man heute eher bei Landesverbänden für Abstinenz findet. Damals führte sie zu sehr kräftigen Gegnern.
 
-Die Nervier hatten Verbündete mobilisiert, die Atrebaten und die Viromanduer, und warteten im Wald hinter dem Fluss Sabis, der heute Selle heißt. Sie hatten sich Zeit genommen. Sie wussten, wann die Römer im Lager sein würden und in welcher Reihenfolge, denn Gefangene hatten es ausgeplaudert.
+Die Nervier hatten Verbündete mobilisiert, die Atrebaten und die Viromanduer, und warteten im Wald hinter dem Fluss Sabis, der heute Selle heißt. Sie hatten sich Zeit genommen. Sie wussten, wann die Römer im Lager sein würden und in welcher Reihenfolge, denn belgische Hilfstruppen aus Caesars eigenem Heer hatten es ihnen verraten.

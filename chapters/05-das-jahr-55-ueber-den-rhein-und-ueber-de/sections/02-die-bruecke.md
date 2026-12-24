@@ -17,7 +17,7 @@ Caesar schlägt Usipeter und Tenkterer, baut eine Brücke über den Rhein und se
 
 ## Manuskript
 
-Er hatte beschlossen, den Rhein zu überschreiten, aus drei Gründen, von denen er zwei selbst aufzählt. Erstens: Die Germanen sollten wissen, dass Rom auch dort hinkommt. Zweitens: Die Ubier baten um Hilfe gegen die Sueben. Drittens, und das nennt er nicht, aber es steht dazwischen: Es sollte beeindrucken. Er hatte in der Provinz genug Brücken gebaut, um zu wissen, wie sehr man damit beeindrucken kann.
+Er hatte beschlossen, den Rhein zu überschreiten, aus Gründen, die er selbst aufzählt. Erstens: Die Germanen sollten wissen, dass Rom auch dort hinkommt. Zweitens: Die Sugambrer hatten die geschlagenen Reiter der Usipeter und Tenkterer aufgenommen und wollten sie nicht herausgeben. Drittens: Die Ubier baten um Hilfe gegen die Sueben. Ein vierter Grund, den er nicht nennt, steht dazwischen: Es sollte beeindrucken. Er hatte in der Provinz genug Brücken gebaut, um zu wissen, wie sehr man damit beeindrucken kann.
 
 Einen Rhein zu überbrücken ist keine kleine Arbeit. Der Fluss ist breit, tief, schnell, und er führt Baumstämme mit, die Germanen im Oberlauf gern ins Wasser warfen, um Brücken zu rammen. Caesar ließ Stämme zurechtschneiden, die an einem Ende zugespitzt und je anderthalb Fuß dick waren, ließ sie paarweise verbinden, mit Hilfe eines Floßes und einer Ramme in den Grund treiben, schräg gegen die Strömung, und verband sie oben mit Balken. Davor setzte er Schutzpfähle gegen die schwimmenden Stämme. Das Ganze ist so genau beschrieben, dass sich Ingenieure bis heute darüber streiten, wie es funktioniert hat.
 

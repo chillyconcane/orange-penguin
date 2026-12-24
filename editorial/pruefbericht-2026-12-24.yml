@@ -32,7 +32,7 @@ befunde:
   abschnitt: sec-01-01-ein-volk-uebersiedelt
   schweregrad: mittel
   art: fakt
-  befund: '„fünfundzwanzig Millionen Sesterzen“ Schulden. Die Überlieferung nennt unterschiedliche Summen (Plutarch: 1300 Talente, rund 31 Millionen Sesterzen).'
+  befund: '„fünfundzwanzig Millionen Sesterzen“ Schulden. Die Summe steht nicht bei Caesar; die Überlieferung nennt unterschiedliche Summen (Plutarch: 1300 Talente, rund 31 Millionen Sesterzen).'
   alt: 'Die Schulden betrugen, so erzählt man, fünfundzwanzig Millionen Sesterzen.'
   frage: 'Welche Quelle gilt für die Summe?'
   status: offen
@@ -40,7 +40,7 @@ befunde:
   abschnitt: sec-06-01-fuenfhundert-schiffe
   schweregrad: mittel
   art: fakt
-  befund: 'Der Titel „Fünfhundert Schiffe“ passt weder zum Text (600 Transporter und 28 Kriegsschiffe) noch zu Caesars Gesamtzahl von rund 800 Schiffen beim Auslaufen.'
+  befund: 'Der Titel „Fünfhundert Schiffe“ passt weder zum Text (600 Transporter und 28 Kriegsschiffe) noch zu Caesars Gesamtzahl „über achthundert Fahrzeuge“ beim Auslaufen (V, 8).'
   frage: 'Titel anpassen (z. B. „Sechshundert Schiffe“ oder „Achthundert Schiffe“)?'
   status: offen
 - id: b-006
@@ -79,9 +79,8 @@ befunde:
   abschnitt: sec-05-02-die-bruecke
   schweregrad: gering
   art: fakt
-  befund: 'Caesars zweiter genannter Grund für den Rheinübergang, die Strafe an den Sugambrern, fehlt.'
-  frage: 'Ergänzen?'
-  status: offen
+  befund: 'Caesars zweiter genannter Grund für den Rheinübergang, die Sugambrer, fehlte (IV, 16). Im Text ergänzt.'
+  status: erledigt
 - id: b-011
   abschnitt: sec-06-03-der-winter-des-ambiorix
   schweregrad: gering
@@ -116,6 +115,29 @@ befunde:
   abschnitt: book
   schweregrad: gering
   art: fakt
-  befund: 'Ein Faktencheck gegen eine konkrete Ausgabe (Caesar, Hirtius, Plutarch, Cicero) steht weiter aus. Die Prüfung hier beruht auf der Kenntnis des Assistenten ohne Quelle im Repository.'
-  frage: 'Welche Ausgabe soll der Faktencheck zugrunde legen?'
+  befund: 'Faktencheck gegen Baumstarks Übersetzung (Branch buch/der-gallische-krieg) auf die tragenden Zahlen, Namen und Abläufe; kein zeilenweiser Abgleich. Plutarch, Cicero und Sueton sind darin nicht enthalten.'
+  frage: 'Soll ein zeilenweiser Abgleich folgen?'
+  status: offen
+- id: b-016
+  abschnitt: sec-05-01-verhandlungen-mit-folgen
+  schweregrad: mittel
+  art: fakt
+  befund: 'Der Text nennt „rund vierhunderttausend Menschen nach Caesars Rechnung“. Baumstark (IV, 15) schreibt 180 000 Köpfe; die lateinischen Handschriften lesen 430 000.'
+  alt: 'rund vierhunderttausend Menschen nach Caesars Rechnung'
+  frage: 'Welche Lesart soll gelten (180 000 nach Baumstark oder 430 000 nach dem Latein)?'
+  status: offen
+- id: b-017
+  abschnitt: sec-09-03-alle-rechnungen
+  schweregrad: gering
+  art: fakt
+  befund: 'Der Empfang in den oberitalischen Städten fällt nach Hirtius (VIII, 50 f.) ins Frühjahr 50, nicht in den Winter in Ravenna.'
+  alt: 'Er verbrachte den Winter in Oberitalien, in Ravenna, und die Städte der Gegend bereiteten ihm einen Empfang, wie man ihn sonst nur Göttern bereitet.'
+  status: offen
+- id: b-018
+  abschnitt: sec-04-02-eine-flotte-aus-eichenholz
+  schweregrad: gering
+  art: fakt
+  befund: 'Nach Caesar (III, 7) reiste er im Winter 57/56 nach Illyricum; 4.1 und 4.2 lassen ihn in Oberitalien sitzen.'
+  alt: 'Jetzt bekam er die Nachricht in Oberitalien.'
+  neu: 'Jetzt bekam er die Nachricht in Illyricum.'
   status: offen
