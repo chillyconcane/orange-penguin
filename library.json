@@ -317,15 +317,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-24T11:07:23+01:00",
-      "last_commit": "Merge pull request #169 from chillyconcane/claude/project-thread-thwfsn",
+      "updated_at": "2026-12-24T11:26:42+01:00",
+      "last_commit": "Merge pull request #170 from chillyconcane/claude/project-thread-thwfsn",
       "editions": [],
       "last_edition": null,
       "jobs": {
