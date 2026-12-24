@@ -6,7 +6,7 @@ Die zweite Landung in Britannien, Cassivellaunus am Fluss, dann der Winter, in d
 
 ## Ziel des Kapitels
 
-Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md`) erzählen.
+Das Jahr 54 erzählen: zweite Überfahrt, Cassivellaunus und der Untergang der Legion des Sabinus.
 
 ## Abschnitte
 

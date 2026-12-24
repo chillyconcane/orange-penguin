@@ -6,7 +6,7 @@ Das Jahr 52 vor Christus: Ganz Gallien erhebt sich unter einem jungen Anführer 
 
 ## Ziel des Kapitels
 
-Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md`) erzählen.
+Den großen Aufstand des Jahres 52 von Cenabum bis Alesia erzählen.
 
 ## Abschnitte
 

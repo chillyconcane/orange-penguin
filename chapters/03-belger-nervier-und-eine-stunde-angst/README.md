@@ -6,7 +6,7 @@ Das Jahr 57 vor Christus: Caesar zieht gegen die Belger. Am Fluss Sabis steht er
 
 ## Ziel des Kapitels
 
-Den Abschnitt des Feldzugs im Ton der Erzählstimme (`editorial/ERZAEHLSTIMME.md`) erzählen.
+Den Feldzug gegen die Belger erzählen, mit der Schlacht am Sabis als Höhepunkt.
 
 ## Abschnitte
 

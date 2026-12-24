@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die Alpen, die Veneter an der Atlantikküste, Aquitanien und die Menapier im Wald.
+Die Veneter nehmen Offiziere gefangen, und Caesars Feldzug bleibt an ihren Schiffen und Landzungen hängen.
 
 ## Manuskript
 

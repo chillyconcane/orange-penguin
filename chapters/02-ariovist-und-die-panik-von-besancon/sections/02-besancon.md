@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die Häduer und Sequaner rufen Caesar gegen den Suebenkönig Ariovist zu Hilfe. Vor der Schlacht bricht im Heer Panik aus.
+Die Panik im Heer vor Besançon und wie Caesar es mit der Zehnten Legion zurückgewinnt.
 
 ## Manuskript
 

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die Alpen, die Veneter an der Atlantikküste, Aquitanien und die Menapier im Wald.
+Der Überfall auf die zwölfte Legion in Octodurus und Galbas Ausfall.
 
 ## Manuskript
 

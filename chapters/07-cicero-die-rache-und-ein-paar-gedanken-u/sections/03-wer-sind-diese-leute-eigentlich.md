@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Winter 54/53: Das Lager des Quintus Cicero hält durch, im Jahr darauf geht Caesar mit Vergeltung durchs Land und erklärt, wer eigentlich wer ist.
+Der zweite Rheinübergang und Caesars Exkurs über Gallier, Germanen und den Herkynischen Wald.
 
 ## Manuskript
 

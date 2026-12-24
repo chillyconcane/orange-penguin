@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Winter 54/53: Das Lager des Quintus Cicero hält durch, im Jahr darauf geht Caesar mit Vergeltung durchs Land und erklärt, wer eigentlich wer ist.
+Caesars List mit dem kleinen Lager, Labienus gegen Indutiomarus und der Aufmarsch auf zehn Legionen.
 
 ## Manuskript
 

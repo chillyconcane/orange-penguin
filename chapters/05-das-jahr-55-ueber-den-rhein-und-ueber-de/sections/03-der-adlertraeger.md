@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Caesar schlägt Usipeter und Tenkterer, baut eine Brücke über den Rhein und setzt zum ersten Mal nach Britannien über.
+Die erste Überfahrt nach Britannien: Landung, Adlerträger, Sturm und Rückkehr.
 
 ## Manuskript
 

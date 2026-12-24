@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Das Jahr 57 vor Christus: Caesar zieht gegen die Belger. Am Fluss Sabis steht er kurz vor der Niederlage.
+Die Belagerung der Aduatuker, ihr Wortbruch, der Verkauf der Besiegten und das Dankfest in Rom.
 
 ## Manuskript
 

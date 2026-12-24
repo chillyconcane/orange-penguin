@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Winter 54/53: Das Lager des Quintus Cicero hält durch, im Jahr darauf geht Caesar mit Vergeltung durchs Land und erklärt, wer eigentlich wer ist.
+Die Belagerung des Lagers von Quintus Cicero und die Briefe, die zu Caesar und zurück gelangen.
 
 ## Manuskript
 

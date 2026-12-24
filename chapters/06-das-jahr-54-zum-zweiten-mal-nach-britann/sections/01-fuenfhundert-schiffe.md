@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die zweite Landung in Britannien, Cassivellaunus am Fluss, dann der Winter, in dem eine Legion in einen Hinterhalt läuft.
+Die Flotte für die zweite Überfahrt, Dumnorix’ Ende und der Sturm über den Schiffen.
 
 ## Manuskript
 

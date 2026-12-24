@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Das Jahr 52 vor Christus: Ganz Gallien erhebt sich unter einem jungen Anführer der Arverner. Es endet in Alesia.
+Alesia: Einschließung, Entsatzheer, Übergabe und das Ende des Vercingetorix.
 
 ## Manuskript
 

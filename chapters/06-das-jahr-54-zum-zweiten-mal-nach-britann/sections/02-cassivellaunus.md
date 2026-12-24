@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die zweite Landung in Britannien, Cassivellaunus am Fluss, dann der Winter, in dem eine Legion in einen Hinterhalt läuft.
+Cassivellaunus kämpft mit Streitwagen gegen den Nachschub, Caesar erreicht die Themse und fährt mit magerem Gewinn zurück.
 
 ## Manuskript
 

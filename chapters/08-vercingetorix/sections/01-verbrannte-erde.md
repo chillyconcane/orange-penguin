@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Das Jahr 52 vor Christus: Ganz Gallien erhebt sich unter einem jungen Anführer der Arverner. Es endet in Alesia.
+Der Aufstand beginnt in Cenabum, Vercingetorix wird König und setzt auf verbrannte Erde bis zum Fall von Avaricum.
 
 ## Manuskript
 
