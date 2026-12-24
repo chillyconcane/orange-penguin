@@ -25,4 +25,4 @@ Dann marschierte er zu Cicero. Man führte ihm die Verwundeten vor. Von zehn Mä
 
 Gallien lag nun im Winter 54/53 in Aufruhr. Die Treverer, geführt vom ehrgeizigen Indutiomarus, hatten das Lager des Labienus angreifen wollen. Der Legat tat, als sei er schwach, bis die Treverer im Gelände unvorsichtig wurden, und ließ Indutiomarus samt Gefolge erschlagen. Es hätte eine Warnung sein sollen. Es war keine.
 
-Im Frühjahr stand Caesar mit zehn Legionen im Land und zeigte, dass er schneller war als die Gerüchte. Er hatte zwei zusätzliche Legionen aufgestellt und eine von Pompeius geliehen, mit der Begründung, den Frieden in Gallien zu sichern. Der Sekretär sagte nichts dazu. Er hatte sich längst daran gewöhnt, dass die Zahl der Legionen wuchs wie die Liste der Beschwerden bei einer Hausverwaltung.
+Im Frühjahr stand Caesar mit zehn Legionen im Land und zeigte, dass er schneller war als die Gerüchte. Er hatte zwei zusätzliche Legionen aufgestellt und eine von Pompeius geliehen, mit der Begründung, den Frieden in Gallien zu sichern. Die Zahl der Legionen wuchs wie die Liste der Beschwerden bei einer Hausverwaltung.

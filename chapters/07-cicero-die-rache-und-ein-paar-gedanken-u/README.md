@@ -1,4 +1,4 @@
-# Kapitel 7 – Cicero, die Rache und ein paar Gedanken über Gallier und Germanen
+# Kapitel 7 – Cicero in Not und ein paar Gedanken über Gallier und Germanen
 
 ## Kurzbeschreibung
 

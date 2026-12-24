@@ -17,12 +17,12 @@ Das Jahr 57 vor Christus: Caesar zieht gegen die Belger. Am Fluss Sabis steht er
 
 ## Manuskript
 
-Blieb noch ein Stamm, der sich aus der ganzen Sache gern herausgehalten hätte: die Aduatuker, Nachkommen der Kimbern und Teutonen, die ein halbes Jahrhundert zuvor Rom das Fürchten gelehrt hatten. Sie hatten sich auf die Nachricht von der Schlacht an der Sabis nach Hause aufgemacht und in ihre Bergfestung am Fluss zurückgezogen, eine natürliche Burg mit Felsen ringsum und nur einem schmalen Zugang, den sie doppelt ummauert hatten.
+Blieb noch ein Stamm, der zu spät gekommen war: die Aduatuker, Nachkommen der Kimbern und Teutonen, die ein halbes Jahrhundert zuvor Rom das Fürchten gelehrt hatten. Sie waren den Nerviern zu Hilfe gezogen, hatten sich aber auf die Nachricht von der Schlacht an der Sabis nach Hause aufgemacht und in ihre Bergfestung am Fluss zurückgezogen, eine natürliche Burg mit Felsen ringsum und nur einem schmalen Zugang, den sie doppelt ummauert hatten.
 
-Caesar belagerte sie. Er ließ einen Wall ziehen, einen Graben, Türme. Die Aduatuker lachten. Sie standen auf der Mauer und fragten, wozu die kleinen Römer so einen großen Turm bräuchten. So ein Ding aus einer Entfernung von vielen Hundert Fuß, wer sollte das bewegen, bei der Statur? Das ist ein Satz, den man aus dem Mund jedes Zuschauers hört, der noch nie eine Baustelle gesehen hat.
+Caesar belagerte sie. Er ließ einen Wall ziehen, einen Graben, Türme. Die Aduatuker lachten. Sie standen auf der Mauer und fragten, wozu die kleinen Römer so einen großen Turm bräuchten. So ein Ding aus einer Entfernung von vielen Hundert Fuß, wer sollte das bewegen, bei der Statur? Den Satz hört man von jedem Zuschauer, der noch nie eine Baustelle gesehen hat.
 
 Dann setzte sich der Turm in Bewegung. Die Aduatuker hörten auf zu lachen und baten um Frieden.
 
 Sie lieferten Waffen ab. Einen Teil davon, wie sich später herausstellte, hatten sie behalten, und mit dem versteckten Rest machten sie bei Nacht einen Ausfall. Es war ein respektabler Versuch. Er scheiterte, weil Caesar auf so etwas vorbereitet war und Feuerzeichen in den Wällen hatte aufstellen lassen. Von den Angreifern fielen rund viertausend, und am nächsten Morgen ließ Caesar die Tore aufbrechen. Alle, die noch in der Stadt waren, verkaufte er an Händler, dreiundfünfzigtausend Köpfe. Auch das steht bei Caesar. Auch das schreibt er ohne Kommentar.
 
-In Rom erfuhr man von den Siegen und ordnete fünfzehn Tage Dankfest an. Bis dahin hatte kein Römer für einen Feldzug so lange feiern dürfen. Der Sekretär schrieb ins Journal: „Dankfest. 15 Tage.“ Darunter schrieb er: „Das reicht gerade für die Rückzahlung der Zinsen.“
+In Rom erfuhr man von den Siegen und ordnete fünfzehn Tage Dankfest an. Bis dahin hatte kein Römer für einen Feldzug so lange feiern dürfen. Die Zinsen liefen in dieser Zeit weiter.
